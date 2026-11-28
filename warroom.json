@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T17:12:54-06:00",
+ "generated_at": "2026-11-28T17:17:53-06:00",
  "season": {
-  "fleet_pnl": -2594.01,
-  "closed_total": 697,
-  "open_total": 1,
+  "fleet_pnl": -2572.59,
+  "closed_total": 698,
+  "open_total": 0,
   "milestones": [
    {
     "name": "First Blood",
@@ -105,27 +105,27 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 277 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 276, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 34,
-    "Record": "11W\u201323L",
-    "Win rate": "32%",
-    "PnL": "$-194.11",
-    "Profit factor": "0.38",
-    "Watching": 277,
-    "Open": 1,
+    "Closed": 35,
+    "Record": "12W\u201323L",
+    "Win rate": "34%",
+    "PnL": "$-172.69",
+    "Profit factor": "0.45",
+    "Watching": 276,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "629 closed \u00b7 156W\u2013473L \u00b7 $-2601.33",
+    "All-time": "630 closed \u00b7 157W\u2013473L \u00b7 $-2579.91",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 26
    },
    "demerits": [
-    "Bag Holder \u00d7186"
+    "Bag Holder \u00d7187"
    ]
   },
   {
@@ -208,7 +208,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 1 in a row (last 04:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 05:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Big Fix \u2014 Waves C + D (queued behind B)",
