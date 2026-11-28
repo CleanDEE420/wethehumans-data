@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T12:12:54-06:00",
+ "generated_at": "2026-11-28T12:17:56-06:00",
  "season": {
   "fleet_pnl": -2489.89,
   "closed_total": 689,
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 268 fresh Solana launches.",
+   "doing": "Holding 1 snipe and tracking 269 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 26,
@@ -113,7 +113,7 @@
     "Win rate": "35%",
     "PnL": "$-89.99",
     "Profit factor": "0.56",
-    "Watching": 268,
+    "Watching": 269,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -122,7 +122,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "621 closed \u00b7 154W\u2013467L \u00b7 $-2497.21",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 29
+    "Entries (24h)": 28
    },
    "demerits": [
     "Bag Holder \u00d7182"
@@ -208,7 +208,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 11:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 12:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Big Fix \u2014 Waves C + D (queued behind B)",
@@ -324,7 +324,7 @@
    "next_gate": "You \u2014 run the webhook table SQL in the ForeverHumans Supabase project; then alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-11-28 11:49 AM CT",
+ "projects_as_of": "2026-11-28 12:14 PM CT",
  "waiting": [
   {
    "title": "StoreFab drip is flapping \u2014 add a flap alert?",
