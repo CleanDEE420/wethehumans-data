@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T15:07:54-06:00",
+ "generated_at": "2026-11-28T15:12:54-06:00",
  "season": {
   "fleet_pnl": -2487.39,
   "closed_total": 692,
@@ -147,7 +147,7 @@
    "id": "forge",
    "name": "FORGE",
    "role": "Image maker",
-   "alive": null,
+   "alive": true,
    "doing": "Nightly stacker \u2014 last run 2026-11-27 22:37 CT (run 20, nightly stacker): 6 pieces made. Next run tonight.",
    "stats": {
     "Last run": "2026-11-27 22:37 CT (run 20, nightly stacker)",
