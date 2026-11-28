@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-28T22:58:36.898668+00:00",
+ "generated_at": "2026-11-28T23:03:35.111791+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-11-28 16:55 CST \u2014 44 new coins seen. \u00b7 105134 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-11-28 17:00 CST \u2014 20 new coins seen. \u00b7 105154 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,12 +35,12 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-11-28T22:50:53.542771+00:00"
+   "detail": "journal last entry 2026-11-28T23:00:52.404980+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-2,083.78 of $500 start \u00b7 max drawdown $2,583.78 (516.8% of bankroll) \u00b7 2 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-2,071.47 of $500 start \u00b7 max drawdown $2,583.78 (516.8% of bankroll) \u00b7 2 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
@@ -179,7 +179,7 @@
    }
   ],
   "open": 2,
-  "watching": 277
+  "watching": 274
  },
  "racers": [
   {
@@ -1727,7 +1727,7 @@
  ],
  "equity_summary": {
   "start": 500.0,
-  "ending_equity": -2083.78,
+  "ending_equity": -2071.47,
   "max_dd_usd": 2583.78,
   "max_dd_pct": 516.8,
   "open_count": 2
@@ -1735,11 +1735,11 @@
  "equity_line": [
   {
    "racer": "ORBIT",
-   "equity": -2083.78,
+   "equity": -2071.47,
    "basis": 500.0,
    "basis_source": "shadow bankroll (report_card convention)",
-   "dd_usd": 2583.78,
-   "dd_pct": 516.8,
+   "dd_usd": 2571.47,
+   "dd_pct": 514.3,
    "flagged": true
   },
   {
@@ -1789,6 +1789,16 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-11-28T23:00:52.404617+00:00",
+   "racer": "ORBIT",
+   "kind": "double_out",
+   "symbol": "KarenBench",
+   "pnl": null,
+   "reason": null,
+   "stake": null,
+   "suspect": false
+  },
   {
    "ts": "2026-11-28T22:46:06.568582+00:00",
    "racer": "ORBIT",
@@ -2072,14 +2082,6 @@
    "reason": null,
    "stake": 25.0,
    "suspect": false
-  },
-  {
-   "ts": "2026-11-28T15:00:11.011000+00:00",
-   "racer": "GOVERNOR",
-   "kind": "exit",
-   "symbol": "ETH/USD",
-   "pnl": 0.32,
-   "reason": "dip_reversion"
   }
  ],
  "decision_log": [
