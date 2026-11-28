@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-11-28T21:33:14.461277+00:00",
+ "generated_at": "2026-11-28T22:13:47.727196+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-11-28 15:30 CST \u2014 44 new coins seen. \u00b7 104767 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-11-28 16:11 CST \u2014 23 new coins seen. \u00b7 104831 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
-     "status": "answered (200 coins)"
+     "status": "FAILED \u2014 stale \u2014 newest launch event is 34 min old (listener down?)"
     },
     {
      "name": "dexscreener_profiles",
-     "status": "answered (16 coins)"
+     "status": "answered (13 coins)"
     },
     {
      "name": "dexscreener_boosts",
@@ -25,7 +25,7 @@
   {
    "seat": "SNIPER / EXECUTOR",
    "status": "live",
-   "detail": "ORBIT paper \u00b7 627 entered all time \u00b7 0 open now \u00b7 3 Freqtrade racers (all running)"
+   "detail": "ORBIT paper \u00b7 629 entered all time \u00b7 2 open now \u00b7 3 Freqtrade racers (all running)"
   },
   {
    "seat": "EXIT",
@@ -35,12 +35,12 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-11-28T21:30:52.329381+00:00"
+   "detail": "journal last entry 2026-11-28T22:12:04.622073+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-2,044.71 of $500 start \u00b7 max drawdown $2,544.71 (508.9% of bankroll) \u00b7 0 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-2,044.71 of $500 start \u00b7 max drawdown $2,544.71 (508.9% of bankroll) \u00b7 2 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
@@ -178,7 +178,7 @@
     "pnl": 182037.18
    }
   ],
-  "open": 0,
+  "open": 2,
   "watching": 274
  },
  "racers": [
@@ -1730,7 +1730,7 @@
   "ending_equity": -2044.71,
   "max_dd_usd": 2544.71,
   "max_dd_pct": 508.9,
-  "open_count": 0
+  "open_count": 2
  },
  "equity_line": [
   {
@@ -1789,6 +1789,26 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-11-28T22:12:04.618771+00:00",
+   "racer": "ORBIT",
+   "kind": "enter",
+   "symbol": "JIFFPOM",
+   "pnl": null,
+   "reason": null,
+   "stake": 25.0,
+   "suspect": false
+  },
+  {
+   "ts": "2026-11-28T22:12:03.583045+00:00",
+   "racer": "ORBIT",
+   "kind": "enter",
+   "symbol": "KarenBench",
+   "pnl": null,
+   "reason": null,
+   "stake": 25.0,
+   "suspect": false
+  },
   {
    "ts": "2026-11-28T21:20:56.611156+00:00",
    "racer": "ORBIT",
@@ -2057,26 +2077,6 @@
    "pnl": 10.02,
    "reason": "trailing_-5%_from_peak",
    "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-28T14:46:32.481032+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "Mona",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-28T14:40:55.478245+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "Mona Lisa",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
    "suspect": false
   }
  ],
