@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-28T18:03:17.069142+00:00",
+ "generated_at": "2026-11-28T18:08:27.813371+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-11-28 12:00 CST \u2014 34 new coins seen. \u00b7 103362 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-11-28 12:05 CST \u2014 32 new coins seen. \u00b7 103394 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-11-28T18:00:56.976204+00:00"
+   "detail": "journal last entry 2026-11-28T18:05:51.694020+00:00"
   },
   {
    "seat": "EQUITY",
@@ -45,7 +45,7 @@
   {
    "seat": "RISK GATE",
    "status": "shadow",
-   "detail": "622 verdicts logged \u00b7 208 would-block \u00b7 shadow only \u2014 blocks nothing \u00b7 last 2026-11-28T17:25:28.733023+00:00"
+   "detail": "623 verdicts logged \u00b7 208 would-block \u00b7 shadow only \u2014 blocks nothing \u00b7 last 2026-11-28T18:05:26.788094+00:00"
   }
  ],
  "crew": {
@@ -179,7 +179,7 @@
    }
   ],
   "open": 1,
-  "watching": 267
+  "watching": 268
  },
  "racers": [
   {
@@ -228,17 +228,17 @@
    "crew": "amp",
    "block_no": 1,
    "start": 500.0,
-   "now_worth": 501.52,
-   "open": 1,
-   "last_close": "2026-11-27T22:05:43.740000+00:00",
-   "last_activity": "2026-11-28T12:05:02.139520+00:00",
-   "closed": 11,
+   "now_worth": 500.33,
+   "open": 0,
+   "last_close": "2026-11-28T18:05:37.548000+00:00",
+   "last_activity": "2026-11-28T18:05:37.548000+00:00",
+   "closed": 12,
    "wins": 5,
-   "losses": 6,
-   "win_pct": 45.5,
-   "pf": 1.24,
+   "losses": 7,
+   "win_pct": 41.7,
+   "pf": 1.04,
    "pf_inf": false,
-   "pnl": 1.52,
+   "pnl": 0.33,
    "best_pct": 0.049668867282672696,
    "best_streak": 2
   }
@@ -1771,11 +1771,11 @@
   },
   {
    "racer": "AMP",
-   "equity": 501.52,
+   "equity": 500.33,
    "basis": 500.0,
    "basis_source": "dry_run_wallet in user_data/config-chatter.runtime.json",
-   "dd_usd": 0.74,
-   "dd_pct": 0.1,
+   "dd_usd": 1.93,
+   "dd_pct": 0.4,
    "flagged": false
   },
   {
@@ -1789,6 +1789,14 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-11-28T18:05:37.548000+00:00",
+   "racer": "AMP",
+   "kind": "exit",
+   "symbol": "SOL/USD",
+   "pnl": -1.19,
+   "reason": "max_hold_6h"
+  },
   {
    "ts": "2026-11-28T18:00:56.976204+00:00",
    "racer": "ORBIT",
@@ -2054,17 +2062,17 @@
    "symbol": "BTC/USD",
    "pnl": null,
    "reason": null
-  },
-  {
-   "ts": "2026-11-28T10:30:02.243898+00:00",
-   "racer": "RECOIL",
-   "kind": "enter",
-   "symbol": "BTC/USD",
-   "pnl": null,
-   "reason": null
   }
  ],
  "decision_log": [
+  {
+   "ts": "2026-11-28T18:05:37.548000+00:00",
+   "racer": "AMP",
+   "kind": "exit",
+   "symbol": "SOL/USD",
+   "pnl": -1.19,
+   "reason": "max_hold_6h"
+  },
   {
    "ts": "2026-11-28T18:00:56.976204+00:00",
    "racer": "ORBIT",
@@ -2220,16 +2228,6 @@
    "symbol": "Air",
    "pnl": -14.66,
    "reason": "unarmed_floor_-40%",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-28T06:35:44.932333+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "WLFI",
-   "pnl": -25.0,
-   "reason": "rugged",
    "stake": null,
    "suspect": false
   }
