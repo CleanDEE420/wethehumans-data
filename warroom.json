@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T14:32:54-06:00",
+ "generated_at": "2026-11-28T14:47:58-06:00",
  "season": {
   "fleet_pnl": -2487.39,
   "closed_total": 692,
@@ -104,7 +104,7 @@
    "id": "orbit",
    "name": "ORBIT",
    "role": "Moonshot sniper",
-   "alive": true,
+   "alive": false,
    "doing": "Holding 1 snipe and tracking 277 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
@@ -190,9 +190,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the 1:00 PM profile post \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 21,
+    "Jobs tracked on the board": 20,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 80,
     "Open decisions": 1,
