@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T16:02:54-06:00",
+ "generated_at": "2026-11-28T16:07:54-06:00",
  "season": {
   "fleet_pnl": -2537.39,
   "closed_total": 694,
@@ -147,7 +147,7 @@
    "id": "forge",
    "name": "FORGE",
    "role": "Image maker",
-   "alive": null,
+   "alive": true,
    "doing": "Nightly stacker \u2014 last run 2026-11-27 22:37 CT (run 20, nightly stacker): 6 pieces made. Next run tonight.",
    "stats": {
     "Last run": "2026-11-27 22:37 CT (run 20, nightly stacker)",
@@ -190,9 +190,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the 4:00 PM profile post \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 21,
+    "Jobs tracked on the board": 20,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 80,
     "Open decisions": 1,
