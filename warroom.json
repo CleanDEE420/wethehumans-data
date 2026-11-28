@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T15:47:54-06:00",
+ "generated_at": "2026-11-28T15:52:53-06:00",
  "season": {
   "fleet_pnl": -2537.39,
   "closed_total": 694,
@@ -104,7 +104,7 @@
    "id": "orbit",
    "name": "ORBIT",
    "role": "Moonshot sniper",
-   "alive": true,
+   "alive": false,
    "doing": "Scanning brand-new Solana coins \u2014 tracking 274, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
@@ -147,7 +147,7 @@
    "id": "forge",
    "name": "FORGE",
    "role": "Image maker",
-   "alive": true,
+   "alive": null,
    "doing": "Nightly stacker \u2014 last run 2026-11-27 22:37 CT (run 20, nightly stacker): 6 pieces made. Next run tonight.",
    "stats": {
     "Last run": "2026-11-27 22:37 CT (run 20, nightly stacker)",
@@ -190,9 +190,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the midday pins \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 21,
+    "Jobs tracked on the board": 20,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 80,
     "Open decisions": 1,
