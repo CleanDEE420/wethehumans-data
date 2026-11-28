@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T12:07:53-06:00",
+ "generated_at": "2026-11-28T12:12:54-06:00",
  "season": {
-  "fleet_pnl": -2488.7,
-  "closed_total": 688,
-  "open_total": 2,
+  "fleet_pnl": -2489.89,
+  "closed_total": 689,
+  "open_total": 1,
   "milestones": [
    {
     "name": "First Blood",
@@ -85,16 +85,16 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Listening for Reddit chatter spikes \u2014 quiet right now",
    "stats": {
     "Block": "Block 1",
-    "Closed": 11,
-    "Road to 100": "11/100",
-    "Record": "5W\u20136L",
-    "Win rate": "45%",
-    "PnL": "$+1.52",
-    "Open": 1,
-    "Profit factor": "1.24"
+    "Closed": 12,
+    "Road to 100": "12/100",
+    "Record": "5W\u20137L",
+    "Win rate": "42%",
+    "PnL": "$+0.33",
+    "Open": 0,
+    "Profit factor": "1.04"
    },
    "demerits": [
     "FOMO Chase \u00d71"
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 267 fresh Solana launches.",
+   "doing": "Holding 1 snipe and tracking 268 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 26,
@@ -113,7 +113,7 @@
     "Win rate": "35%",
     "PnL": "$-89.99",
     "Profit factor": "0.56",
-    "Watching": 267,
+    "Watching": 268,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
