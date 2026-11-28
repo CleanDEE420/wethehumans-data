@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T11:42:53-06:00",
+ "generated_at": "2026-11-28T11:47:53-06:00",
  "season": {
   "fleet_pnl": -2486.0,
   "closed_total": 687,
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 263 fresh Solana launches.",
+   "doing": "Holding 1 snipe and tracking 264 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 25,
@@ -113,7 +113,7 @@
     "Win rate": "36%",
     "PnL": "$-87.29",
     "Profit factor": "0.56",
-    "Watching": 263,
+    "Watching": 264,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -324,7 +324,7 @@
    "next_gate": "You \u2014 run the webhook table SQL in the ForeverHumans Supabase project; then alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-11-28 08:06 AM CT",
+ "projects_as_of": "2026-11-28 11:43 AM CT",
  "waiting": [
   {
    "title": "Book the Joe Pace sitting \u2014 the 3 money questions for your tax preparer",
