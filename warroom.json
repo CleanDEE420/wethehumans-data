@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T15:12:54-06:00",
+ "generated_at": "2026-11-28T15:17:53-06:00",
  "season": {
-  "fleet_pnl": -2487.39,
-  "closed_total": 692,
+  "fleet_pnl": -2512.39,
+  "closed_total": 693,
   "open_total": 1,
   "milestones": [
    {
@@ -104,28 +104,28 @@
    "id": "orbit",
    "name": "ORBIT",
    "role": "Moonshot sniper",
-   "alive": false,
-   "doing": "Holding 1 snipe and tracking 277 fresh Solana launches.",
+   "alive": true,
+   "doing": "Holding 1 snipe and tracking 274 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 29,
-    "Record": "11W\u201318L",
-    "Win rate": "38%",
-    "PnL": "$-87.49",
-    "Profit factor": "0.57",
-    "Watching": 277,
+    "Closed": 30,
+    "Record": "11W\u201319L",
+    "Win rate": "37%",
+    "PnL": "$-112.49",
+    "Profit factor": "0.51",
+    "Watching": 274,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "624 closed \u00b7 156W\u2013468L \u00b7 $-2494.71",
+    "All-time": "625 closed \u00b7 156W\u2013469L \u00b7 $-2519.71",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 25
    },
    "demerits": [
-    "Bag Holder \u00d7182"
+    "Bag Holder \u00d7183"
    ]
   },
   {
@@ -208,7 +208,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 02:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 03:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Big Fix \u2014 Waves C + D (queued behind B)",
