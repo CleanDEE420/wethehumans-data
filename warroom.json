@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T11:32:53-06:00",
+ "generated_at": "2026-11-28T11:37:54-06:00",
  "season": {
   "fleet_pnl": -2486.0,
   "closed_total": 687,
@@ -190,9 +190,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "On watch over the machine.",
+   "doing": "Posting the morning pins \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 20,
+    "Jobs tracked on the board": 21,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 80,
     "Open decisions": 3,
@@ -324,7 +324,7 @@
    "next_gate": "You \u2014 run the webhook table SQL in the ForeverHumans Supabase project; then alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-11-28 06:13 AM CT",
+ "projects_as_of": "2026-11-28 08:06 AM CT",
  "waiting": [
   {
    "title": "Book the Joe Pace sitting \u2014 the 3 money questions for your tax preparer",
