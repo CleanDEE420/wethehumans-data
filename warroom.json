@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T11:47:53-06:00",
+ "generated_at": "2026-11-28T11:52:53-06:00",
  "season": {
   "fleet_pnl": -2486.0,
   "closed_total": 687,
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 264 fresh Solana launches.",
+   "doing": "Holding 1 snipe and tracking 265 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 25,
@@ -113,7 +113,7 @@
     "Win rate": "36%",
     "PnL": "$-87.29",
     "Profit factor": "0.56",
-    "Watching": 264,
+    "Watching": 265,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -195,7 +195,7 @@
     "Jobs tracked on the board": 21,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 80,
-    "Open decisions": 3,
+    "Open decisions": 1,
     "Projects": 19
    },
    "demerits": []
@@ -324,18 +324,8 @@
    "next_gate": "You \u2014 run the webhook table SQL in the ForeverHumans Supabase project; then alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-11-28 11:43 AM CT",
+ "projects_as_of": "2026-11-28 11:49 AM CT",
  "waiting": [
-  {
-   "title": "Book the Joe Pace sitting \u2014 the 3 money questions for your tax preparer",
-   "detail": "FOUNDER ASK 2026-11-23: set the money structure up right. The 3 questions, verbatim from ~/workspace/your_files/big-dogs-money-map-2026-11-23.md \u2014 copy-paste ready: (1) \"What percentage of each payout should I be sweepin\u2026",
-   "link": "sandbox://workspace/your_files/big-dogs-money-map-2026-11-23.md"
-  },
-  {
-   "title": "Finish the account-map sitting \u2014 11 gaps left (your fact-check checklist)",
-   "detail": "The account map is BUILT (2026-11-23 12:35 CT, ~/workspace/your_files/account-map-2026-11-23.md): 55 accounts across 6 brand sections, 12 conflicts/gaps. The central knot is GOOGLE OWNERSHIP: the records rarely say which\u2026",
-   "link": "sandbox://workspace/your_files/account-map-2026-11-23.md"
-  },
   {
    "title": "StoreFab drip is flapping \u2014 add a flap alert?",
    "detail": "Nightly sweep 2026-11-27: the hourly StoreFab drip wake failed about half of today's wakes (timeout, 'no evidence', posted 0), interleaved with clean runs \u2014 so the 24-consecutive-failure escalation never fires and a half\u2026",
@@ -343,27 +333,37 @@
   },
   {
    "title": "Mail the DC Mechanical winding-up envelope",
-   "detail": "Form LLC-13 + check to the Secretary of State \u00b7 the kit is filled out and ready (due: when ready)",
+   "detail": "Form LLC-13 + check to the Secretary of State \u00b7 the kit is filled out and ready Link: no link \u2014 it's a paper envelope. Steps: 1) The kit is filled out: Form LLC-13 + check. 2) Mail it to the Secretary of State. 3) Tell G\u2026 (due: when ready)",
    "link": null
   },
   {
    "title": "Update the card on GitHub billing (Belabox)",
-   "detail": "Belabox Cloud rides the GitHub Sponsors sub \u2014 payment failed Oct 30, retries into mid-Nov; if it lapses, FPV\u2192OBS goes dark. Your tap only: github.com/settings/billing/payment_information (due: mid-Nov)",
+   "detail": "Belabox Cloud rides the GitHub Sponsors sub \u2014 payment failed Oct 30, retries into mid-Nov; if it lapses, FPV\u2192OBS goes dark. Status unverified either way (Phase 0 re-date 2026-11-28: the 'mid-Nov' wording was stale). Link\u2026 (due: check now \u2014 unverified)",
    "link": "https://github.com/settings/billing/payment_information"
   },
   {
    "title": "Driver's license renewal",
-   "detail": "Expires Dec 16, 2026 \u2014 a license-office trip, ~30 min. \u2014 Expires Dec 16, 2026 \u2014 yours to handle (already on your list; shown here so the board carries it). (due: Dec 16, 2026)",
+   "detail": "Expires Dec 16, 2026 \u2014 a license-office trip, ~30 min. \u2014 Expires Dec 16, 2026 \u2014 yours to handle (already on your list; shown here so the board carries it). Link: Missouri DOR license-office finder \u2014 http://dor.mo.gov/off\u2026 (due: Dec 16, 2026)",
+   "link": "http://dor.mo.gov/offloc/"
+  },
+  {
+   "title": "Experian: check the OneMain dispute result and report back",
+   "detail": "Sign in to Experian and report back what the OneMain result says. \u2014 The Experian/OneMain dispute results are ready (Nov 25, ~2 weeks early) \u2014 viewable online only, inside his own Experian account, for about 30 days. Gumb\u2026 (due: before Dec 3)",
    "link": null
   },
   {
-   "title": "Spotify: re-run Connect once (2 min)",
-   "detail": "Next PC sitting \u2014 2 minutes, unblocks the queue feature. \u2014 Re-running Connect grants the queueAdd scope so Stream Buddy can add to your Spotify queue; the same test settles the Nov 18 twin-account question. Your separate\u2026 (due: re-run Spotify Connect once on the PC (~2 min))",
+   "title": "Delete the duplicate 8:30 AM Facebook post",
+   "detail": "Today \u2014 two identical copies of the 8:30 AM post are live on Gumby's Stage; Gumby's tools can't delete a published Page post, so this one's yours (~2 min). \u2014 The first create timed out but had landed server-side; the ret\u2026 (due: today)",
    "link": null
   },
   {
-   "title": "Stream Buddy first-use setup (~3 min)",
-   "detail": "Next PC sitting \u2014 3 minutes and it's done for good. \u2014 The last real item on the PC sitting list (#6). Stream Buddy (Pip) has been live since Nov 17; this is just its first-use setup on CLEANmachine. (due: run Stream Buddy's first-use setup once on the PC (~3 min))",
+   "title": "Groq key \u2014 paste GROQ_API_KEY into the dc-command env",
+   "detail": "Paste the key \u2014 one step, and the in-page Groq seat goes live beside Gemini. \u2014 The council hub is built + staged with two seats (Gemini + Groq). Gemini is live (key already in the dc-command env). Groq has NO key in the\u2026 (due: 2 min)",
+   "link": null
+  },
+  {
+   "title": "Supabase: run sql/007 + sql/008 in the ForeverHumans project",
+   "detail": "One trip, 2 minutes \u2014 the webhook table (007) and the show-state table (008) both go into the foreverhumans-toolkit project. \u2014 The first sql/007 attempt landed in the wrong org's project: foreverhumans-toolkit lives in t\u2026 (due: before the next show)",
    "link": null
   }
  ]
