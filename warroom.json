@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T10:42:56-06:00",
+ "generated_at": "2026-11-29T10:52:53-06:00",
  "season": {
   "fleet_pnl": -2489.5,
   "closed_total": 730,
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 294, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 293, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 61,
@@ -113,7 +113,7 @@
     "Win rate": "39%",
     "PnL": "$-91.60",
     "Profit factor": "0.79",
-    "Watching": 294,
+    "Watching": 293,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -324,7 +324,7 @@
    "next_gate": "You - run sql/007 + sql/008 in the ForeverHumans Supabase project (his hands); then the toolkit deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-11-29 06:03 AM CT",
+ "projects_as_of": "2026-11-29 10:22 AM CT",
  "waiting": [
   {
    "title": "StoreFab drip is flapping \u2014 add a flap alert?",
