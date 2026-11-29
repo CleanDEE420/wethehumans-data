@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T00:27:53-06:00",
+ "generated_at": "2026-11-29T00:32:53-06:00",
  "season": {
   "fleet_pnl": -2546.77,
   "closed_total": 707,
@@ -122,7 +122,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "639 closed \u00b7 160W\u2013479L \u00b7 $-2554.09",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 30
+    "Entries (24h)": 29
    },
    "demerits": [
     "Bag Holder \u00d7188"
@@ -136,9 +136,9 @@
    "doing": "Reviewing 2026-11-28-toolkit-showdoor right now.",
    "stats": {
     "Reviews done": "188/194",
-    "Reviews filed": 129,
+    "Reviews filed": 130,
     "Held in queue": 4,
-    "Latest report": "2026-11-28-bluesky_api.py.md",
+    "Latest report": "2026-11-28-toolkit-showdoor-VET.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
