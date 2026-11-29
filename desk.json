@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-29T08:58:09.469495+00:00",
+ "generated_at": "2026-11-29T09:03:10.172881+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-11-29 02:55 CST \u2014 13 new coins seen. \u00b7 108047 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-11-29 03:00 CST \u2014 19 new coins seen. \u00b7 108066 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-11-29T08:55:42.671480+00:00"
+   "detail": "journal last entry 2026-11-29T09:00:43.388045+00:00"
   },
   {
    "seat": "EQUITY",
@@ -45,7 +45,7 @@
   {
    "seat": "RISK GATE",
    "status": "shadow",
-   "detail": "643 verdicts logged \u00b7 210 would-block \u00b7 shadow only \u2014 blocks nothing \u00b7 last 2026-11-29T08:10:26.711517+00:00"
+   "detail": "644 verdicts logged \u00b7 210 would-block \u00b7 shadow only \u2014 blocks nothing \u00b7 last 2026-11-29T09:00:26.803024+00:00"
   }
  ],
  "crew": {
@@ -179,7 +179,7 @@
    }
   ],
   "open": 2,
-  "watching": 277
+  "watching": 278
  },
  "racers": [
   {
@@ -189,9 +189,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 502.71,
-   "open": 2,
+   "open": 3,
    "last_close": "2026-11-28T16:00:11.643000+00:00",
-   "last_activity": "2026-11-29T08:30:02.505269+00:00",
+   "last_activity": "2026-11-29T09:00:02.801385+00:00",
    "closed": 42,
    "wins": 27,
    "losses": 15,
@@ -209,9 +209,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 504.28,
-   "open": 2,
+   "open": 3,
    "last_close": "2026-11-28T16:00:11.643000+00:00",
-   "last_activity": "2026-11-29T08:45:02.619245+00:00",
+   "last_activity": "2026-11-29T09:00:03.437435+00:00",
    "closed": 14,
    "wins": 10,
    "losses": 4,
@@ -1790,6 +1790,22 @@
  ],
  "flow": [
   {
+   "ts": "2026-11-29T09:00:03.437435+00:00",
+   "racer": "GOVERNOR",
+   "kind": "enter",
+   "symbol": "SOL/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
+   "ts": "2026-11-29T09:00:02.801385+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "SOL/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-11-29T08:55:42.671480+00:00",
    "racer": "ORBIT",
    "kind": "double_out",
@@ -2059,26 +2075,6 @@
    "pnl": -21.69,
    "reason": "unarmed_floor_-40%",
    "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-29T00:01:13.614674+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "SIS",
-   "pnl": 43.3,
-   "reason": "trailing_-5%_from_peak",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-28T23:50:58.374820+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "FIX6900",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
    "suspect": false
   }
  ],
