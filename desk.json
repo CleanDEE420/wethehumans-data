@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-29T16:13:37.973282+00:00",
+ "generated_at": "2026-11-29T16:18:09.818723+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-11-29 10:10 CST \u2014 32 new coins seen. \u00b7 110720 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-11-29 10:15 CST \u2014 31 new coins seen. \u00b7 110751 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -25,7 +25,7 @@
   {
    "seat": "SNIPER / EXECUTOR",
    "status": "live",
-   "detail": "ORBIT paper \u00b7 656 entered all time \u00b7 2 open now \u00b7 3 Freqtrade racers (all running)"
+   "detail": "ORBIT paper \u00b7 657 entered all time \u00b7 3 open now \u00b7 3 Freqtrade racers (all running)"
   },
   {
    "seat": "EXIT",
@@ -35,12 +35,12 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-11-29T16:11:15.454245+00:00"
+   "detail": "journal last entry 2026-11-29T16:16:07.382746+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-1,994.44 of $500 start \u00b7 max drawdown $2,589.02 (517.8% of bankroll) \u00b7 2 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-1,994.44 of $500 start \u00b7 max drawdown $2,589.02 (517.8% of bankroll) \u00b7 3 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
@@ -178,8 +178,8 @@
     "pnl": 182037.18
    }
   ],
-  "open": 2,
-  "watching": 296
+  "open": 3,
+  "watching": 297
  },
  "racers": [
   {
@@ -1730,7 +1730,7 @@
   "ending_equity": -1994.44,
   "max_dd_usd": 2589.02,
   "max_dd_pct": 517.8,
-  "open_count": 2
+  "open_count": 3
  },
  "equity_line": [
   {
@@ -1789,6 +1789,16 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-11-29T16:16:07.382746+00:00",
+   "racer": "ORBIT",
+   "kind": "enter",
+   "symbol": "Greg",
+   "pnl": null,
+   "reason": null,
+   "stake": 25.0,
+   "suspect": false
+  },
   {
    "ts": "2026-11-29T15:50:49.164145+00:00",
    "racer": "ORBIT",
@@ -2065,16 +2075,6 @@
    "pnl": null,
    "reason": null,
    "stake": 25.0,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-29T09:50:47.047969+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "DCTY",
-   "pnl": 4.81,
-   "reason": "hard_stop_-60%",
-   "stake": null,
    "suspect": false
   }
  ],
