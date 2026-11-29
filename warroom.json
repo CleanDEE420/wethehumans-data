@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T23:37:54-06:00",
+ "generated_at": "2026-11-28T23:42:53-06:00",
  "season": {
   "fleet_pnl": -2546.77,
   "closed_total": 707,
@@ -132,8 +132,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: KRYPTON nightly review \u2014 bluesky_api.py.",
+   "alive": true,
+   "doing": "Reviewing 2026-11-28-toolkit-showdoor right now.",
    "stats": {
     "Reviews done": "188/194",
     "Reviews filed": 129,
@@ -194,7 +194,7 @@
    "stats": {
     "Jobs tracked on the board": 21,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 80,
+    "Open tasks": 81,
     "Open decisions": 1,
     "Projects": 19
    },
@@ -324,7 +324,7 @@
    "next_gate": "You \u2014 run the webhook table SQL in the ForeverHumans Supabase project; then alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-11-28 12:14 PM CT",
+ "projects_as_of": "2026-11-28 11:41 PM CT",
  "waiting": [
   {
    "title": "StoreFab drip is flapping \u2014 add a flap alert?",
