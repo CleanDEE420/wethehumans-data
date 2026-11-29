@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29T16:07:54-06:00",
+ "generated_at": "2026-11-29T16:12:54-06:00",
  "season": {
   "fleet_pnl": -2585.63,
   "closed_total": 736,
-  "open_total": 6,
+  "open_total": 7,
   "milestones": [
    {
     "name": "First Blood",
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 284 fresh Solana launches.",
+   "doing": "Holding 2 snipes and tracking 285 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 67,
@@ -113,8 +113,8 @@
     "Win rate": "36%",
     "PnL": "$-187.73",
     "Profit factor": "0.65",
-    "Watching": 284,
-    "Open": 1,
+    "Watching": 285,
+    "Open": 2,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
@@ -122,7 +122,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "662 closed \u00b7 169W\u2013493L \u00b7 $-2594.95",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 37
+    "Entries (24h)": 36
    },
    "demerits": [
     "Bag Holder \u00d7197"
@@ -190,9 +190,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the 4:00 PM profile post \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 23,
+    "Jobs tracked on the board": 22,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 80,
     "Open decisions": 1,
