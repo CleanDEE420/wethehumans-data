@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T19:47:53-06:00",
+ "generated_at": "2026-11-28T20:22:53-06:00",
  "season": {
-  "fleet_pnl": -2535.56,
-  "closed_total": 702,
-  "open_total": 1,
+  "fleet_pnl": -2536.62,
+  "closed_total": 703,
+  "open_total": 0,
   "milestones": [
    {
     "name": "First Blood",
@@ -105,22 +105,22 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 277 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 278, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 39,
-    "Record": "14W\u201325L",
-    "Win rate": "36%",
-    "PnL": "$-135.66",
+    "Closed": 40,
+    "Record": "14W\u201326L",
+    "Win rate": "35%",
+    "PnL": "$-136.72",
     "Profit factor": "0.60",
-    "Watching": 277,
-    "Open": 1,
+    "Watching": 278,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "634 closed \u00b7 159W\u2013475L \u00b7 $-2542.88",
+    "All-time": "635 closed \u00b7 159W\u2013476L \u00b7 $-2543.94",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 30
    },
@@ -161,7 +161,7 @@
    "id": "dragnet",
    "name": "DRAGNET",
    "role": "Lead hunter",
-   "alive": true,
+   "alive": null,
    "doing": "Banking card shops state by state and small streamers on the side \u2014 outreach on hold, zero sends.",
    "stats": {
     "Shops banked": 4691,
@@ -190,7 +190,7 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the evening quotes \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
     "Jobs tracked on the board": 21,
     "Crew reporting in": "3 racers + ORBIT",
@@ -208,7 +208,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 07:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 08:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Big Fix \u2014 Waves C + D (queued behind B)",
@@ -224,7 +224,7 @@
   },
   {
    "label": "Quote card pool",
-   "value": "55 posted of 85 cards \u2014 30 fresh on the bench"
+   "value": "56 posted of 85 cards \u2014 29 fresh on the bench"
   }
  ],
  "projects": [
