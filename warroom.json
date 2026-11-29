@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T17:17:53-06:00",
+ "generated_at": "2026-11-29T17:22:54-06:00",
  "season": {
-  "fleet_pnl": -2602.23,
-  "closed_total": 738,
+  "fleet_pnl": -2605.97,
+  "closed_total": 739,
   "open_total": 6,
   "milestones": [
    {
@@ -108,11 +108,11 @@
    "doing": "Holding 1 snipe and tracking 282 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 69,
-    "Record": "24W\u201345L",
-    "Win rate": "35%",
-    "PnL": "$-204.33",
-    "Profit factor": "0.63",
+    "Closed": 70,
+    "Record": "24W\u201346L",
+    "Win rate": "34%",
+    "PnL": "$-208.07",
+    "Profit factor": "0.62",
     "Watching": 282,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
@@ -120,9 +120,9 @@
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "664 closed \u00b7 169W\u2013495L \u00b7 $-2611.55",
+    "All-time": "665 closed \u00b7 169W\u2013496L \u00b7 $-2615.29",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 35
+    "Entries (24h)": 36
    },
    "demerits": [
     "Bag Holder \u00d7199"
