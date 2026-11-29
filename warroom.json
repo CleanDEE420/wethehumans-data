@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T05:22:53-06:00",
+ "generated_at": "2026-11-29T05:27:55-06:00",
  "season": {
   "fleet_pnl": -2519.79,
   "closed_total": 714,
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 285 fresh Solana launches.",
+   "doing": "Holding 1 snipe and tracking 286 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 51,
@@ -113,7 +113,7 @@
     "Win rate": "35%",
     "PnL": "$-119.89",
     "Profit factor": "0.67",
-    "Watching": 285,
+    "Watching": 286,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -194,7 +194,7 @@
    "stats": {
     "Jobs tracked on the board": 21,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 81,
+    "Open tasks": 80,
     "Open decisions": 1,
     "Projects": 19
    },
@@ -231,7 +231,7 @@
   {
    "name": "StoreFab \u2014 seller tools",
    "status": "active",
-   "next_gate": "You \u2014 one deploy word ships the staged StoreFab pile."
+   "next_gate": "Machine - the repair deploy shipped Nov 28 (deployed, soaking; drip-wake proof not landing yet - flap-alert decision open). The next StoreFab pile waits on your deploy word in a sitting."
   },
   {
    "name": "Gemini chatbot \u2014 wethehumans.cool",
@@ -301,7 +301,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Owed: Magic loader relaunch (main agent, log in hand) \u00b7 nightly-driver watchdog-coverage build \u00b7 dead-man's switch vet (oldest proof debt) \u00b7 #147 sc-bundle vet \u00b7 Gumby's vet of the toolkit lane-1 + Whatnot-pipe RAW reviews. StoreFab pile wa\u2026"
+   "next_gate": "Owed: drip.js gap re-run (chunks 6-12) - nightly-driver watchdog-coverage build - Cut 4 quote-runner conversion - KRYPTON work-dir trim (2,260 MB) - Gumby's vet of toolkit lane-1 + Whatnot-pipe RAW reviews. Founder gates: Supabase sql/007 +\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -321,10 +321,10 @@
   {
    "name": "ForeverHumans toolkit \u2014 streamer tools",
    "status": "live",
-   "next_gate": "You \u2014 run the webhook table SQL in the ForeverHumans Supabase project; then alerts push live instead of polling."
+   "next_gate": "You - run sql/007 + sql/008 in the ForeverHumans Supabase project (his hands); then the toolkit deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-11-29 12:32 AM CT",
+ "projects_as_of": "2026-11-29 05:23 AM CT",
  "waiting": [
   {
    "title": "StoreFab drip is flapping \u2014 add a flap alert?",
