@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29T15:47:54-06:00",
+ "generated_at": "2026-11-29T15:52:53-06:00",
  "season": {
-  "fleet_pnl": -2560.63,
-  "closed_total": 735,
-  "open_total": 3,
+  "fleet_pnl": -2585.63,
+  "closed_total": 736,
+  "open_total": 4,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,7 +47,7 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
+   "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 45,
@@ -55,7 +55,7 @@
     "Record": "30W\u201315L",
     "Win rate": "67%",
     "PnL": "$+3.74",
-    "Open": 0,
+    "Open": 2,
     "Profit factor": "1.21"
    },
    "demerits": [
@@ -105,22 +105,22 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 284 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 283, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 66,
-    "Record": "24W\u201342L",
+    "Closed": 67,
+    "Record": "24W\u201343L",
     "Win rate": "36%",
-    "PnL": "$-162.73",
-    "Profit factor": "0.68",
-    "Watching": 284,
-    "Open": 1,
+    "PnL": "$-187.73",
+    "Profit factor": "0.65",
+    "Watching": 283,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "661 closed \u00b7 169W\u2013492L \u00b7 $-2569.95",
+    "All-time": "662 closed \u00b7 169W\u2013493L \u00b7 $-2594.95",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 36
    },
@@ -190,9 +190,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the midday pins \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 23,
+    "Jobs tracked on the board": 22,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 80,
     "Open decisions": 1,
