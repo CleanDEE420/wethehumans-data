@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-29T23:43:34.801055+00:00",
+ "generated_at": "2026-11-29T23:48:28.329098+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-11-29 17:40 CST \u2014 34 new coins seen. \u00b7 114121 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-11-29 17:45 CST \u2014 43 new coins seen. \u00b7 114164 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -25,7 +25,7 @@
   {
    "seat": "SNIPER / EXECUTOR",
    "status": "live",
-   "detail": "ORBIT paper \u00b7 668 entered all time \u00b7 1 open now \u00b7 3 Freqtrade racers (all running)"
+   "detail": "ORBIT paper \u00b7 669 entered all time \u00b7 2 open now \u00b7 3 Freqtrade racers (all running)"
   },
   {
    "seat": "EXIT",
@@ -35,12 +35,12 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-11-29T23:41:05.900912+00:00"
+   "detail": "journal last entry 2026-11-29T23:46:27.080200+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-2,121.45 of $500 start \u00b7 max drawdown $2,621.45 (524.3% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-2,121.45 of $500 start \u00b7 max drawdown $2,621.45 (524.3% of bankroll) \u00b7 2 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
@@ -178,8 +178,8 @@
     "pnl": 182037.18
    }
   ],
-  "open": 1,
-  "watching": 286
+  "open": 2,
+  "watching": 287
  },
  "racers": [
   {
@@ -188,17 +188,17 @@
    "crew": "recoil",
    "block_no": 1,
    "start": 500.0,
-   "now_worth": 503.74,
-   "open": 2,
-   "last_close": "2026-11-29T11:45:06.083000+00:00",
-   "last_activity": "2026-11-29T21:45:02.475123+00:00",
-   "closed": 45,
-   "wins": 30,
+   "now_worth": 504.46,
+   "open": 1,
+   "last_close": "2026-11-29T23:45:01.375000+00:00",
+   "last_activity": "2026-11-29T23:45:01.375000+00:00",
+   "closed": 46,
+   "wins": 31,
    "losses": 15,
-   "win_pct": 66.7,
-   "pf": 1.21,
+   "win_pct": 67.4,
+   "pf": 1.26,
    "pf_inf": false,
-   "pnl": 3.74,
+   "pnl": 4.46,
    "best_pct": 0.020488301526409444,
    "best_streak": 6
   },
@@ -1730,7 +1730,7 @@
   "ending_equity": -2121.45,
   "max_dd_usd": 2621.45,
   "max_dd_pct": 524.3,
-  "open_count": 1
+  "open_count": 2
  },
  "equity_line": [
   {
@@ -1753,11 +1753,11 @@
   },
   {
    "racer": "RECOIL",
-   "equity": 503.74,
+   "equity": 504.46,
    "basis": 500.0,
    "basis_source": "dry_run_wallet in user_data/config-dip.runtime.json",
-   "dd_usd": 2.06,
-   "dd_pct": 0.4,
+   "dd_usd": 1.34,
+   "dd_pct": 0.3,
    "flagged": false
   },
   {
@@ -1789,6 +1789,24 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-11-29T23:46:27.080200+00:00",
+   "racer": "ORBIT",
+   "kind": "enter",
+   "symbol": "SATOSHI",
+   "pnl": null,
+   "reason": null,
+   "stake": 25.0,
+   "suspect": false
+  },
+  {
+   "ts": "2026-11-29T23:45:01.375000+00:00",
+   "racer": "RECOIL",
+   "kind": "exit",
+   "symbol": "ETH/USD",
+   "pnl": 0.72,
+   "reason": "exit_signal"
+  },
   {
    "ts": "2026-11-29T23:35:51.114503+00:00",
    "racer": "ORBIT",
@@ -2058,29 +2076,17 @@
    "reason": "rugged",
    "stake": null,
    "suspect": false
-  },
-  {
-   "ts": "2026-11-29T16:31:12.464935+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "ABR",
-   "pnl": 15.9,
-   "reason": "max_hold_60m",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-29T16:21:09.682986+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "BOPZOP",
-   "pnl": 4.72,
-   "reason": "trailing_-5%_from_peak",
-   "stake": null,
-   "suspect": false
   }
  ],
  "decision_log": [
+  {
+   "ts": "2026-11-29T23:45:01.375000+00:00",
+   "racer": "RECOIL",
+   "kind": "exit",
+   "symbol": "ETH/USD",
+   "pnl": 0.72,
+   "reason": "exit_signal"
+  },
   {
    "ts": "2026-11-29T23:35:51.114503+00:00",
    "racer": "ORBIT",
@@ -2248,16 +2254,6 @@
    "symbol": "Taurus",
    "pnl": 2.06,
    "reason": "trailing_-5%_from_peak",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-29T12:51:01.256489+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "Taurus",
-   "pnl": -25.0,
-   "reason": "rugged",
    "stake": null,
    "suspect": false
   }
