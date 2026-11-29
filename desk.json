@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-29T10:13:06.730635+00:00",
+ "generated_at": "2026-11-29T10:18:09.728570+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-11-29 04:10 CST \u2014 19 new coins seen. \u00b7 108527 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-11-29 04:15 CST \u2014 62 new coins seen. \u00b7 108589 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,12 +35,12 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-11-29T10:10:38.419854+00:00"
+   "detail": "journal last entry 2026-11-29T10:15:53.728471+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-2,027.24 of $500 start \u00b7 max drawdown $2,589.02 (517.8% of bankroll) \u00b7 3 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-2,008.79 of $500 start \u00b7 max drawdown $2,589.02 (517.8% of bankroll) \u00b7 3 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
@@ -1727,7 +1727,7 @@
  ],
  "equity_summary": {
   "start": 500.0,
-  "ending_equity": -2027.24,
+  "ending_equity": -2008.79,
   "max_dd_usd": 2589.02,
   "max_dd_pct": 517.8,
   "open_count": 3
@@ -1735,11 +1735,11 @@
  "equity_line": [
   {
    "racer": "ORBIT",
-   "equity": -2027.24,
+   "equity": -2008.79,
    "basis": 500.0,
    "basis_source": "shadow bankroll (report_card convention)",
-   "dd_usd": 2527.24,
-   "dd_pct": 505.4,
+   "dd_usd": 2508.79,
+   "dd_pct": 501.8,
    "flagged": true
   },
   {
@@ -1789,6 +1789,16 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-11-29T10:15:53.728471+00:00",
+   "racer": "ORBIT",
+   "kind": "double_out",
+   "symbol": "MoonBoy",
+   "pnl": null,
+   "reason": null,
+   "stake": null,
+   "suspect": false
+  },
   {
    "ts": "2026-11-29T10:05:44.704448+00:00",
    "racer": "ORBIT",
@@ -2065,16 +2075,6 @@
    "pnl": -1.06,
    "reason": "trailing_-5%_from_peak",
    "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-29T01:21:07.980977+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "MoonDoge",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
    "suspect": false
   }
  ],
