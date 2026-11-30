@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T05:07:56-06:00",
+ "generated_at": "2026-11-30T05:17:54-06:00",
  "season": {
   "fleet_pnl": -2662.51,
   "closed_total": 758,
@@ -208,7 +208,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 1 in a row (last 04:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 2 in a row (last 05:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Big Fix \u2014 Waves C + D (queued behind B)",
