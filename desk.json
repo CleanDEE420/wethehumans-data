@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-30T08:28:07.869654+00:00",
+ "generated_at": "2026-11-30T08:33:16.588327+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-11-30 02:25 CST \u2014 19 new coins seen. \u00b7 116869 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-11-30 02:30 CST \u2014 26 new coins seen. \u00b7 116895 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-11-30T08:25:47.423460+00:00"
+   "detail": "journal last entry 2026-11-30T08:30:39.394217+00:00"
   },
   {
    "seat": "EQUITY",
@@ -189,9 +189,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 505.41,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-11-30T00:00:27.299000+00:00",
-   "last_activity": "2026-11-30T00:00:27.299000+00:00",
+   "last_activity": "2026-11-30T08:30:02.238865+00:00",
    "closed": 47,
    "wins": 32,
    "losses": 15,
@@ -209,9 +209,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 505.94,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-11-30T00:00:27.301000+00:00",
-   "last_activity": "2026-11-30T00:00:27.301000+00:00",
+   "last_activity": "2026-11-30T08:30:01.972635+00:00",
    "closed": 18,
    "wins": 14,
    "losses": 4,
@@ -1790,6 +1790,22 @@
  ],
  "flow": [
   {
+   "ts": "2026-11-30T08:30:02.238865+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
+   "ts": "2026-11-30T08:30:01.972635+00:00",
+   "racer": "GOVERNOR",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-11-30T05:30:40.712746+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2057,26 +2073,6 @@
    "pnl": null,
    "reason": null,
    "stake": 25.0,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-29T22:46:15.357379+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "Fortnite2",
-   "pnl": -0.32,
-   "reason": "rugged",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-29T22:16:02.306111+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "Spud",
-   "pnl": -16.28,
-   "reason": "unarmed_floor_-40%",
-   "stake": null,
    "suspect": false
   }
  ],
