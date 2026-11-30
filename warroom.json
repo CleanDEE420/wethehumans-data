@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T15:28:00-06:00",
+ "generated_at": "2026-11-30T15:38:02-06:00",
  "season": {
-  "fleet_pnl": -2690.69,
-  "closed_total": 778,
-  "open_total": 2,
+  "fleet_pnl": -2691.94,
+  "closed_total": 780,
+  "open_total": 0,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,16 +47,16 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 50,
-    "Road to 100": "50/100",
-    "Record": "35W\u201315L",
-    "Win rate": "70%",
-    "PnL": "$+6.11",
-    "Open": 1,
-    "Profit factor": "1.35"
+    "Closed": 51,
+    "Road to 100": "51/100",
+    "Record": "35W\u201316L",
+    "Win rate": "69%",
+    "PnL": "$+5.55",
+    "Open": 0,
+    "Profit factor": "1.31"
    },
    "demerits": [
     "Bag Holder \u00d71"
@@ -67,16 +67,16 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 21,
-    "Road to 100": "21/100",
-    "Record": "17W\u20134L",
-    "Win rate": "81%",
-    "PnL": "$+6.64",
-    "Open": 1,
-    "Profit factor": "4.19"
+    "Closed": 22,
+    "Road to 100": "22/100",
+    "Record": "17W\u20135L",
+    "Win rate": "77%",
+    "PnL": "$+5.95",
+    "Open": 0,
+    "Profit factor": "3.15"
    },
    "demerits": []
   },
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 286, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 285, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 98,
@@ -113,7 +113,7 @@
     "Win rate": "37%",
     "PnL": "$-293.47",
     "Profit factor": "0.62",
-    "Watching": 286,
+    "Watching": 285,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -190,9 +190,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "On watch over the machine.",
+   "doing": "Posting the midday pins \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 24,
+    "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 80,
     "Open decisions": 1,
