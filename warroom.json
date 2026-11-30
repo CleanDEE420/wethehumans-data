@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T08:23:00-06:00",
+ "generated_at": "2026-11-30T08:33:00-06:00",
  "season": {
-  "fleet_pnl": -2668.87,
-  "closed_total": 760,
-  "open_total": 9,
+  "fleet_pnl": -2664.05,
+  "closed_total": 761,
+  "open_total": 8,
   "milestones": [
    {
     "name": "First Blood",
@@ -105,24 +105,24 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 3 snipes and tracking 287 fresh Solana launches.",
+   "doing": "Holding 2 snipes and tracking 286 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 84,
-    "Record": "28W\u201356L",
-    "Win rate": "33%",
-    "PnL": "$-270.47",
-    "Profit factor": "0.58",
-    "Watching": 287,
-    "Open": 3,
+    "Closed": 85,
+    "Record": "29W\u201356L",
+    "Win rate": "34%",
+    "PnL": "$-265.65",
+    "Profit factor": "0.59",
+    "Watching": 286,
+    "Open": 2,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "679 closed \u00b7 173W\u2013506L \u00b7 $-2677.69",
+    "All-time": "680 closed \u00b7 174W\u2013506L \u00b7 $-2672.87",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 30
+    "Entries (24h)": 29
    },
    "demerits": [
     "Bag Holder \u00d7203"
@@ -132,10 +132,10 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: KRYPTON nightly review \u2014 drip.js.",
+   "alive": true,
+   "doing": "Reviewing 2026-11-30-storefab-pack-spend right now.",
    "stats": {
-    "Reviews done": "189/194",
+    "Reviews done": "189/195",
     "Reviews filed": 131,
     "Held in queue": 4,
     "Latest report": "2026-11-29-drip.js.md",
