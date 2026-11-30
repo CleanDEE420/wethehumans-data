@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T05:17:54-06:00",
+ "generated_at": "2026-11-30T05:22:53-06:00",
  "season": {
   "fleet_pnl": -2662.51,
   "closed_total": 758,
@@ -301,7 +301,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Owed: drip.js gap re-run (chunks 6-12) - nightly-driver watchdog-coverage build - Cut 4 quote-runner conversion - KRYPTON work-dir trim (2,260 MB) - Gumby's vet of toolkit lane-1 + Whatnot-pipe RAW reviews. Founder gates: Supabase sql/007 +\u2026"
+   "next_gate": "Owed: Nov 30 nightly fix.js re-run (stalled chunk 1) - drip.js gap re-run (chunks 6-12) - nightly-driver watchdog-coverage build - Cut 4 quote-runner conversion - KRYPTON work-dir trim (2,260 MB) - Gumby's vet of toolkit lane-1 + Whatnot-pi\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -311,7 +311,7 @@
   {
    "name": "StoreFab \u2014 outreach",
    "status": "active",
-   "next_gate": "You \u2014 RK Collectibles: send or hold."
+   "next_gate": "Machine \u2014 follow-up timing ruled Nov 28: 7 days after a human click, one second touch at 14 days, then the postcard pile. No send is waiting on you today."
   },
   {
    "name": "Etsy \u2014 WeTheHumansPrints",
@@ -324,7 +324,7 @@
    "next_gate": "You - run sql/007 + sql/008 in the ForeverHumans Supabase project (his hands); then the toolkit deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-11-29 08:31 PM CT",
+ "projects_as_of": "2026-11-30 05:21 AM CT",
  "waiting": [
   {
    "title": "StoreFab drip is flapping \u2014 add a flap alert?",
