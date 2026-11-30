@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T12:13:00-06:00",
+ "generated_at": "2026-11-30T12:17:59-06:00",
  "season": {
-  "fleet_pnl": -2633.64,
-  "closed_total": 773,
-  "open_total": 3,
+  "fleet_pnl": -2621.95,
+  "closed_total": 774,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -105,22 +105,22 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 283 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 281, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 93,
-    "Record": "34W\u201359L",
+    "Closed": 94,
+    "Record": "35W\u201359L",
     "Win rate": "37%",
-    "PnL": "$-236.42",
-    "Profit factor": "0.66",
-    "Watching": 283,
-    "Open": 1,
+    "PnL": "$-224.73",
+    "Profit factor": "0.68",
+    "Watching": 281,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "688 closed \u00b7 179W\u2013509L \u00b7 $-2643.64",
+    "All-time": "689 closed \u00b7 180W\u2013509L \u00b7 $-2631.95",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 31
    },
@@ -208,7 +208,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 2 in a row (last 11:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 3 in a row (last 12:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
