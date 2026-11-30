@@ -1,10 +1,10 @@
 {
  "totals": {
-  "bank": 4681,
-  "selling_on_ebay": 1471,
-  "listings_counted": 687111,
-  "with_email": 970,
-  "with_socials": 1639,
+  "bank": 4691,
+  "selling_on_ebay": 1477,
+  "listings_counted": 21751014,
+  "with_email": 1288,
+  "with_socials": 1897,
   "on_tcgplayer": 190,
   "waiting_on_your_tap": 3,
   "seeds_unchecked": 22
@@ -1643,19 +1643,6 @@
    "stage": "no-email-yet",
    "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
    "ebay_user": "bobcollects1961",
-   "ebay_status": "confirmed-selling",
-   "live_count": null,
-   "socials": {},
-   "platforms": []
-  },
-  {
-   "name": "bobo-custom-game-boosts",
-   "town": null,
-   "state": null,
-   "kind": "online-seller",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "bobo-custom-game-boosts",
    "ebay_status": "confirmed-selling",
    "live_count": null,
    "socials": {},
@@ -12096,19 +12083,6 @@
    "platforms": []
   },
   {
-   "name": "sflcardsunlimited",
-   "town": null,
-   "state": null,
-   "kind": "online-seller",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "sflcardsunlimited",
-   "ebay_status": "confirmed-selling",
-   "live_count": null,
-   "socials": {},
-   "platforms": []
-  },
-  {
    "name": "shado-703",
    "town": null,
    "state": null,
@@ -13282,19 +13256,6 @@
    "platforms": []
   },
   {
-   "name": "sunvalleygamingcom",
-   "town": null,
-   "state": null,
-   "kind": "online-seller",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "sunvalleygamingcom",
-   "ebay_status": "confirmed-selling",
-   "live_count": null,
-   "socials": {},
-   "platforms": []
-  },
-  {
    "name": "superiorsportsinvestments",
    "town": null,
    "state": null,
@@ -13302,19 +13263,6 @@
    "stage": "no-email-yet",
    "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
    "ebay_user": "superiorsportsinvestments",
-   "ebay_status": "confirmed-selling",
-   "live_count": null,
-   "socials": {},
-   "platforms": []
-  },
-  {
-   "name": "superkobe",
-   "town": null,
-   "state": null,
-   "kind": "online-seller",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "superkobe",
    "ebay_status": "confirmed-selling",
    "live_count": null,
    "socials": {},
@@ -14253,19 +14201,6 @@
    "stage": "no-email-yet",
    "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
    "ebay_user": "therenewco",
-   "ebay_status": "confirmed-selling",
-   "live_count": null,
-   "socials": {},
-   "platforms": []
-  },
-  {
-   "name": "theseekersvault",
-   "town": null,
-   "state": null,
-   "kind": "online-seller",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "theseekersvault",
    "ebay_status": "confirmed-selling",
    "live_count": null,
    "socials": {},
@@ -15792,7 +15727,9 @@
    "live_count": 108,
    "socials": {
     "youtube": "https://www.youtube.com/channel/UCpe1XDgp_q2loaV-zHoAMfQ",
-    "tiktok": "https://www.tiktok.com/@holohaven"
+    "tiktok": "https://www.tiktok.com/@holohaven",
+    "facebook": "https://facebook.com/holohaven",
+    "instagram": "https://instagram.com/holohaven/"
    },
    "platforms": [
     "ebay"
@@ -15810,26 +15747,6 @@
    "live_count": 4896,
    "socials": {
     "facebook": "https://www.facebook.com/RGPER"
-   },
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Rocket City Toys",
-   "town": "Owens Cross Roads",
-   "state": "AL",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "rocketcitytoys",
-   "ebay_status": "confirmed-selling",
-   "live_count": 6042,
-   "socials": {
-    "instagram": "https://instagram.com/rocketcitytoys",
-    "facebook": "https://www.facebook.com/rocketcitytoys",
-    "x": "https://x.com/rocketcitytoys",
-    "tiktok": "https://www.tiktok.com/@rocketcitytoys"
    },
    "platforms": [
     "ebay"
@@ -16129,21 +16046,6 @@
    ]
   },
   {
-   "name": "Draft Town Sports Cards",
-   "town": "Sharpsburg",
-   "state": "GA",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "drafttown",
-   "ebay_status": "confirmed-selling",
-   "live_count": 126,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
    "name": "Green Lotus Dreams",
    "town": "Hinesville",
    "state": "GA",
@@ -16265,21 +16167,6 @@
    ]
   },
   {
-   "name": "The Dwarven Dice Hall",
-   "town": "Brunswick",
-   "state": "GA",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "dwarvendicehall",
-   "ebay_status": "confirmed-selling",
-   "live_count": 1,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
    "name": "Ugc Atl",
    "town": "Stockbridge",
    "state": "GA",
@@ -16350,7 +16237,8 @@
    "socials": {
     "facebook": "https://www.facebook.com/corridorcardsiowa",
     "youtube": "https://youtube.com/@CorridorCards",
-    "instagram": "https://instagram.com/corridorcards"
+    "instagram": "https://instagram.com/corridorcards",
+    "x": "https://x.com/mapbox"
    },
    "platforms": [
     "ebay"
@@ -16386,24 +16274,6 @@
    "live_count": 35212,
    "socials": {
     "facebook": "https://www.facebook.com/mustangsportscards"
-   },
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "RK Collectibles",
-   "town": "Coralville",
-   "state": "IA",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "rkcollectibles",
-   "ebay_status": "confirmed-selling",
-   "live_count": 14336,
-   "socials": {
-    "instagram": "https://instagram.com/rkcollectiblesiowa",
-    "facebook": "https://www.facebook.com/profile.php?id=100067863591944"
    },
    "platforms": [
     "ebay"
@@ -16468,24 +16338,6 @@
    "live_count": 10,
    "socials": {
     "facebook": "https://www.facebook.com/baseballcardcity"
-   },
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Baseline Sports Cards",
-   "town": "Schaumburg",
-   "state": "IL",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "baselinesportscards",
-   "ebay_status": "confirmed-selling",
-   "live_count": 17596,
-   "socials": {
-    "facebook": "https://www.facebook.com/baselinecards",
-    "instagram": "https://www.instagram.com/baselinecards"
    },
    "platforms": [
     "ebay"
@@ -16982,21 +16834,6 @@
    ]
   },
   {
-   "name": "Long Street Comics",
-   "town": "London",
-   "state": "KY",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "longstreetcomicsandcards",
-   "ebay_status": "confirmed-selling",
-   "live_count": 89,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
    "name": "Search and Rescue Cards",
    "town": "Lexington",
    "state": "KY",
@@ -17011,21 +16848,6 @@
     "youtube": "https://www.youtube.com/channel/UCfrpCl9sQ6TUkN8wDjMyshw",
     "tiktok": "https://tiktok.com/@search_and_rescue_cards"
    },
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Talkin' Baseball",
-   "town": "Danville",
-   "state": "KY",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "talkinbaseball",
-   "ebay_status": "confirmed-selling",
-   "live_count": 7,
-   "socials": {},
    "platforms": [
     "ebay"
    ]
@@ -17097,25 +16919,6 @@
    ]
   },
   {
-   "name": "Bradham Memorabilia and Trading Cards",
-   "town": "Oxford",
-   "state": "MS",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "bradhammemorabilia",
-   "ebay_status": "confirmed-selling",
-   "live_count": 294,
-   "socials": {
-    "facebook": "https://www.facebook.com/p/Bradham-Memorabilia-and-Trading-Cards-61576551083395",
-    "instagram": "https://www.instagram.com/bradham_trading_cards",
-    "tiktok": "https://www.tiktok.com/@willbradham551"
-   },
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
    "name": "Impulse Collectibles",
    "town": "Olive Branch",
    "state": "MS",
@@ -17149,26 +16952,6 @@
    ]
   },
   {
-   "name": "Blue Ox Games",
-   "town": "Greenville",
-   "state": "NC",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "blueoxgames",
-   "ebay_status": "confirmed-selling",
-   "live_count": 28,
-   "socials": {
-    "instagram": "https://instagram.com/blueoxgames",
-    "facebook": "https://www.facebook.com/blueoxgames",
-    "x": "https://x.com/blueoxgames",
-    "youtube": "https://www.youtube.com/channel/UCk8OWd20V9Ah4wvwCMWFCaA"
-   },
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
    "name": "Buzz City Games",
    "town": "Concord",
    "state": "NC",
@@ -17182,25 +16965,6 @@
    "platforms": [
     "ebay",
     "tcgplayer"
-   ]
-  },
-  {
-   "name": "Cape Fear Games",
-   "town": "Wilmington",
-   "state": "NC",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "capefeargames",
-   "ebay_status": "confirmed-selling",
-   "live_count": 21657,
-   "socials": {
-    "instagram": "https://instagram.com/capefeargamesnc",
-    "facebook": "https://www.facebook.com/CapeFearGames",
-    "x": "https://x.com/CapeFearGames"
-   },
-   "platforms": [
-    "ebay"
    ]
   },
   {
@@ -17228,22 +16992,9 @@
    "ebay_user": "elkinantiquesmall",
    "ebay_status": "confirmed-selling",
    "live_count": 2,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Ham House Sports",
-   "town": "Wilmington",
-   "state": "NC",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "hamhousesports",
-   "ebay_status": "confirmed-selling",
-   "live_count": 12,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/pages/Elkin-Antiques-and-Collectibles-Mall/333208710031930"
+   },
    "platforms": [
     "ebay"
    ]
@@ -17258,55 +17009,9 @@
    "ebay_user": "hitpointhobbies",
    "ebay_status": "confirmed-selling",
    "live_count": 320,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Ignition Sports Cards",
-   "town": "Wilmington",
-   "state": "NC",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "ignitionsportscards",
-   "ebay_status": "confirmed-selling",
-   "live_count": 22,
    "socials": {
-    "x": "https://x.com/ignitionsportsc",
-    "youtube": "https://www.youtube.com/channel/UCiyToYCZWo63YPr7uJIo5SA"
+    "facebook": "https://facebook.com/HitPointHobbies\\"
    },
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Lostboy Comics",
-   "town": "Washington",
-   "state": "NC",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "lostboycomics",
-   "ebay_status": "confirmed-selling",
-   "live_count": 74,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Molten Makerspace",
-   "town": "High Point",
-   "state": "NC",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "moltenmakerspace",
-   "ebay_status": "confirmed-selling",
-   "live_count": 8,
-   "socials": {},
    "platforms": [
     "ebay"
    ]
@@ -17321,21 +17026,6 @@
    "ebay_user": "mudbrothersvtg",
    "ebay_status": "confirmed-selling",
    "live_count": 139,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Nerdibles",
-   "town": "Roxboro",
-   "state": "NC",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "nerdibles",
-   "ebay_status": "confirmed-selling",
-   "live_count": 1115,
    "socials": {},
    "platforms": [
     "ebay"
@@ -17359,24 +17049,6 @@
    ]
   },
   {
-   "name": "Oak City Sports Cards",
-   "town": "Raleigh",
-   "state": "NC",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "oakcitysportscards",
-   "ebay_status": "confirmed-selling",
-   "live_count": 139,
-   "socials": {
-    "instagram": "https://instagram.com/oakcitysportscards",
-    "facebook": "https://www.facebook.com/oakcitysportscards"
-   },
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
    "name": "Rare Decks",
    "town": "Benson",
    "state": "NC",
@@ -17386,36 +17058,6 @@
    "ebay_user": "raredecks",
    "ebay_status": "confirmed-selling",
    "live_count": 170,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Raven Forge Games",
-   "town": "Sanford",
-   "state": "NC",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "ravenforgegames",
-   "ebay_status": "confirmed-selling",
-   "live_count": 2,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Red Fox Gaming",
-   "town": "Hickory",
-   "state": "NC",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "redfoxgaming",
-   "ebay_status": "confirmed-selling",
-   "live_count": 9,
    "socials": {},
    "platforms": [
     "ebay"
@@ -17434,7 +17076,8 @@
    "socials": {
     "instagram": "https://instagram.com/retroidgamesnc",
     "facebook": "https://www.facebook.com/retroidgamesnc",
-    "tiktok": "https://www.tiktok.com/@retroidgames"
+    "tiktok": "https://www.tiktok.com/@retroidgames",
+    "youtube": "https://youtube.com/@retroidgamesnc"
    },
    "platforms": [
     "ebay"
@@ -17467,7 +17110,12 @@
    "ebay_user": "startowncards",
    "ebay_status": "confirmed-selling",
    "live_count": 29,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/p/Startown-Cards-61583469207555/",
+    "instagram": "https://instagram.com/startowncards/",
+    "tiktok": "https://tiktok.com/@startown.cards",
+    "youtube": "https://youtube.com/@startowncards"
+   },
    "platforms": [
     "ebay"
    ]
@@ -17482,36 +17130,6 @@
    "ebay_user": "themanadojo",
    "ebay_status": "confirmed-selling",
    "live_count": 171,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Time Tunnel Comics",
-   "town": "Hickory",
-   "state": "NC",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "timetunnelcomics",
-   "ebay_status": "confirmed-selling",
-   "live_count": 14,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Trade-It! Rocky Mount",
-   "town": "Rocky Mount",
-   "state": "NC",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "tradeitrockymount",
-   "ebay_status": "confirmed-selling",
-   "live_count": 123,
    "socials": {},
    "platforms": [
     "ebay"
@@ -17563,6 +17181,19 @@
    ]
   },
   {
+   "name": "Probstein123",
+   "town": "Clifton",
+   "state": "NJ",
+   "kind": "online-seller",
+   "stage": "no-email-yet",
+   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
+   "ebay_user": "probstein123",
+   "ebay_status": "confirmed-selling",
+   "live_count": 1144,
+   "socials": {},
+   "platforms": []
+  },
+  {
    "name": "Bills poke store",
    "town": "Akron",
    "state": "OH",
@@ -17573,25 +17204,6 @@
    "ebay_status": "confirmed-selling",
    "live_count": 9,
    "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Bomber Sports Cards",
-   "town": "Broadview Heights",
-   "state": "OH",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "bombersportscards",
-   "ebay_status": "confirmed-selling",
-   "live_count": 831,
-   "socials": {
-    "facebook": "https://www.facebook.com/BomberBreaks",
-    "instagram": "https://www.instagram.com/bomberbreaks",
-    "x": "https://twitter.com/BomberBreaks"
-   },
    "platforms": [
     "ebay"
    ]
@@ -17644,57 +17256,6 @@
    "live_count": 161,
    "socials": {
     "instagram": "http://www.instagram.com/hartvillesportscards"
-   },
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "JWigglesCAB",
-   "town": "Wooster",
-   "state": "OH",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "jwigglescab",
-   "ebay_status": "confirmed-selling",
-   "live_count": 67,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Lendo's Lair",
-   "town": "Litchfield",
-   "state": "OH",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "lendoslair",
-   "ebay_status": "confirmed-selling",
-   "live_count": 2,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Marzcardz Shop",
-   "town": "Brunswick",
-   "state": "OH",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "marzcardz",
-   "ebay_status": "confirmed-selling",
-   "live_count": 33,
-   "socials": {
-    "instagram": "https://instagram.com/marzcardz",
-    "facebook": "https://www.facebook.com/profile.php?id=100078394258003",
-    "x": "https://x.com/MarzCardz1",
-    "youtube": "https://www.youtube.com/channel/UCca5IeL8Mx29mimBJsBU3rA",
-    "tiktok": "https://www.tiktok.com/@marzcardzshop"
    },
    "platforms": [
     "ebay"
@@ -17926,40 +17487,6 @@
    ]
   },
   {
-   "name": "Dugoutdug Sports Collectibles",
-   "town": "Harriman",
-   "state": "TN",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "dugoutdug",
-   "ebay_status": "confirmed-selling",
-   "live_count": 38331,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Evolve Card Shop",
-   "town": "Nashville",
-   "state": "TN",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "evolvecardshop",
-   "ebay_status": "confirmed-selling",
-   "live_count": 501,
-   "socials": {
-    "instagram": "https://instagram.com/evolvecardshop",
-    "facebook": "https://www.facebook.com/evolvecardshop",
-    "tiktok": "https://www.tiktok.com/@evolvecardshop"
-   },
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
    "name": "Fieldhouse Sports Cards",
    "town": "Knoxville",
    "state": "TN",
@@ -17984,22 +17511,12 @@
    "ebay_user": "gradingtcg",
    "ebay_status": "confirmed-selling",
    "live_count": 58,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Grand Slam Collectibles",
-   "town": "Murfreesboro",
-   "state": "TN",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "grandslamcollectibles",
-   "ebay_status": "confirmed-selling",
-   "live_count": 457,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/GradingTCG",
+    "instagram": "https://instagram.com/gradingtcg/",
+    "youtube": "https://youtube.com/@gradingtcg",
+    "x": "https://x.com/_gradingtcg"
+   },
    "platforms": [
     "ebay"
    ]
@@ -18016,42 +17533,9 @@
    "live_count": 185,
    "socials": {
     "facebook": "https://www.facebook.com/jonenglishantiquesportsandcards",
-    "instagram": "https://www.instagram.com/jonenglishsportsantiques"
+    "instagram": "https://www.instagram.com/jonenglishsportsantiques",
+    "x": "https://twitter.com/widgets"
    },
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Little Shop of Cards",
-   "town": "White House",
-   "state": "TN",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "littleshopofcards",
-   "ebay_status": "confirmed-selling",
-   "live_count": 506,
-   "socials": {
-    "instagram": "https://instagram.com/little_shop_of_cardsllc",
-    "facebook": "https://www.facebook.com/profile.php?id=100091924826460",
-    "tiktok": "https://www.tiktok.com/@littleshopofcards"
-   },
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "Nat20 Games, LLC",
-   "town": "Crossville",
-   "state": "TN",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "nat20games",
-   "ebay_status": "confirmed-selling",
-   "live_count": 47,
-   "socials": {},
    "platforms": [
     "ebay"
    ]
@@ -18072,21 +17556,6 @@
    ]
   },
   {
-   "name": "Outer Limits Boro",
-   "town": "Murfreesboro",
-   "state": "TN",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "outerlimitsboro",
-   "ebay_status": "confirmed-selling",
-   "live_count": 1505,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
    "name": "Smyrna Everything Sports Cards & Collectibles",
    "town": "Smyrna",
    "state": "TN",
@@ -18096,7 +17565,11 @@
    "ebay_user": "smyrnaeverything",
    "ebay_status": "confirmed-selling",
    "live_count": 225,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/smyrnaeverything/",
+    "tiktok": "https://tiktok.com/@smyrnaeverything"
+   },
    "platforms": [
     "ebay"
    ]
@@ -18154,36 +17627,6 @@
    ]
   },
   {
-   "name": "The Game Lodge",
-   "town": "Lebanon",
-   "state": "TN",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "thegamelodge",
-   "ebay_status": "confirmed-selling",
-   "live_count": 27,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
-   "name": "The Great Escape",
-   "town": "Nashville",
-   "state": "TN",
-   "kind": "brick-and-mortar",
-   "stage": "no-email-yet",
-   "next_action": "Sells on eBay but no email yet \u2014 a website or socials check could find one.",
-   "ebay_user": "thegreatescape",
-   "ebay_status": "confirmed-selling",
-   "live_count": 603,
-   "socials": {},
-   "platforms": [
-    "ebay"
-   ]
-  },
-  {
    "name": "bmccollectables",
    "town": null,
    "state": null,
@@ -18191,6 +17634,19 @@
    "stage": "not-on-ebay",
    "next_action": "Not selling on eBay (checked) \u2014 stays in the bank for ads later.",
    "ebay_user": "bmccollectables",
+   "ebay_status": "store-exists-empty",
+   "live_count": null,
+   "socials": {},
+   "platforms": []
+  },
+  {
+   "name": "bobo-custom-game-boosts",
+   "town": null,
+   "state": null,
+   "kind": "online-seller",
+   "stage": "not-on-ebay",
+   "next_action": "Not selling on eBay (checked) \u2014 stays in the bank for ads later.",
+   "ebay_user": "bobo-custom-game-boosts",
    "ebay_status": "store-exists-empty",
    "live_count": null,
    "socials": {},
@@ -18230,6 +17686,45 @@
    "stage": "not-on-ebay",
    "next_action": "Not selling on eBay (checked) \u2014 stays in the bank for ads later.",
    "ebay_user": "rookie.333",
+   "ebay_status": "store-exists-empty",
+   "live_count": null,
+   "socials": {},
+   "platforms": []
+  },
+  {
+   "name": "sflcardsunlimited",
+   "town": null,
+   "state": null,
+   "kind": "online-seller",
+   "stage": "not-on-ebay",
+   "next_action": "Not selling on eBay (checked) \u2014 stays in the bank for ads later.",
+   "ebay_user": "sflcardsunlimited",
+   "ebay_status": "store-exists-empty",
+   "live_count": null,
+   "socials": {},
+   "platforms": []
+  },
+  {
+   "name": "superkobe",
+   "town": null,
+   "state": null,
+   "kind": "online-seller",
+   "stage": "not-on-ebay",
+   "next_action": "Not selling on eBay (checked) \u2014 stays in the bank for ads later.",
+   "ebay_user": "superkobe",
+   "ebay_status": "store-exists-empty",
+   "live_count": null,
+   "socials": {},
+   "platforms": []
+  },
+  {
+   "name": "theseekersvault",
+   "town": null,
+   "state": null,
+   "kind": "online-seller",
+   "stage": "not-on-ebay",
+   "next_action": "Not selling on eBay (checked) \u2014 stays in the bank for ads later.",
+   "ebay_user": "theseekersvault",
    "ebay_status": "store-exists-empty",
    "live_count": null,
    "socials": {},
@@ -18562,7 +18057,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/covertcomicsfoley",
+    "instagram": "https://instagram.com/covertcomicsfoley"
+   },
    "platforms": []
   },
   {
@@ -18649,7 +18147,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/deesextremecards/"
+   },
    "platforms": []
   },
   {
@@ -18742,7 +18243,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/gamedaysportsal/photos/a.10151237640393609.482005.148169358608/10155220124778609/"
+   },
    "platforms": []
   },
   {
@@ -18755,7 +18258,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/GameKastleOrangeBeach/",
+    "instagram": "https://instagram.com/gk.orangebeach/",
+    "tiktok": "https://tiktok.com/@gamekastle",
+    "x": "https://twitter.com/gamekastle"
+   },
    "platforms": []
   },
   {
@@ -18951,7 +18459,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php"
+   },
    "platforms": []
   },
   {
@@ -19325,7 +18835,8 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "instagram": "https://instagram.com/legendsofhuntsville"
+    "instagram": "https://instagram.com/legendsofhuntsville",
+    "facebook": "https://facebook.com/p/Legends-of-Huntsville-61578881668948/"
    },
    "platforms": []
   },
@@ -19372,7 +18883,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/magiccitycollectibles",
+    "instagram": "https://instagram.com/magiccitytcg/",
+    "tiktok": "https://tiktok.com/@magic_city_collectibles",
+    "youtube": "https://youtube.com/@MagicCityCollectibles"
+   },
    "platforms": []
   },
   {
@@ -20028,7 +19544,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/toyshoppenorthport/",
+    "instagram": "https://instagram.com/toyshoppeinc/",
+    "tiktok": "https://tiktok.com/@toyshoppeinc"
+   },
    "platforms": []
   },
   {
@@ -20054,7 +19574,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/covertcomicsfoley",
+    "instagram": "https://instagram.com/covertcomicsfoley"
+   },
    "platforms": []
   },
   {
@@ -22260,7 +21783,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "instagram": "https://instagram.com/bmb.collective",
+    "tiktok": "https://tiktok.com/@bmbcollective",
+    "youtube": "https://youtube.com/@bmb.collective",
+    "x": "https://x.com/bmbcollective"
+   },
    "platforms": []
   },
   {
@@ -22417,7 +21945,8 @@
    "socials": {
     "facebook": "https://www.facebook.com/watch/bigescollectibles",
     "instagram": "https://www.instagram.com/big_es_collectibles",
-    "tiktok": "https://www.tiktok.com/@big.es.collectibles"
+    "tiktok": "https://www.tiktok.com/@big.es.collectibles",
+    "x": "https://x.com/place"
    },
    "platforms": []
   },
@@ -22490,7 +22019,8 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "instagram": "http://instagram.com/shopify"
+    "instagram": "http://instagram.com/shopify",
+    "facebook": "https://facebook.com/shopify"
    },
    "platforms": []
   },
@@ -23339,7 +22869,8 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "facebook": "https://www.facebook.com/CoolStuffGamesSouthOrlando"
+    "facebook": "https://www.facebook.com/CoolStuffGamesSouthOrlando",
+    "x": "https://twitter.com/CSGMaitland"
    },
    "platforms": []
   },
@@ -23354,7 +22885,8 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "facebook": "https://www.facebook.com/CoolStuffGamesJacksonville"
+    "facebook": "https://www.facebook.com/CoolStuffGamesJacksonville",
+    "x": "https://twitter.com/CSGMaitland"
    },
    "platforms": []
   },
@@ -23369,7 +22901,8 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "facebook": "https://www.facebook.com/CoolStuffGamesSouthOrlando"
+    "facebook": "https://www.facebook.com/CoolStuffGamesSouthOrlando",
+    "x": "https://twitter.com/CSGMaitland"
    },
    "platforms": []
   },
@@ -23384,7 +22917,8 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "facebook": "https://www.facebook.com/CoolStuffGamesSouthOrlando"
+    "facebook": "https://www.facebook.com/CoolStuffGamesSouthOrlando",
+    "x": "https://twitter.com/CSGMaitland"
    },
    "platforms": []
   },
@@ -23415,7 +22949,8 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "facebook": "https://www.facebook.com/CoolStuffGamesSouthOrlando"
+    "facebook": "https://www.facebook.com/CoolStuffGamesSouthOrlando",
+    "x": "https://twitter.com/CSGMaitland"
    },
    "platforms": []
   },
@@ -24009,7 +23544,8 @@
    "live_count": null,
    "socials": {
     "facebook": "https://www.facebook.com/EastCoastAnime",
-    "instagram": "https://www.instagram.com/eastcoastanime"
+    "instagram": "https://www.instagram.com/eastcoastanime",
+    "x": "https://x.com/bolt"
    },
    "platforms": []
   },
@@ -24064,7 +23600,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "tiktok": "https://tiktok.com/@poketcgworld1"
+   },
    "platforms": []
   },
   {
@@ -24415,7 +23953,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/SLOT5K",
+    "instagram": "https://instagram.com/SLOT5K",
+    "x": "https://twitter.com/SLOT5K"
+   },
    "platforms": []
   },
   {
@@ -24959,7 +24501,8 @@
    "live_count": null,
    "socials": {
     "facebook": "https://www.facebook.com/goatcardshop",
-    "instagram": "https://www.instagram.com/goatcardsshop"
+    "instagram": "https://www.instagram.com/goatcardsshop",
+    "x": "https://twitter.com/widgets"
    },
    "platforms": [
     "crystalcommerce"
@@ -25186,7 +24729,8 @@
    "socials": {
     "instagram": "https://www.instagram.com/gunpla_box",
     "facebook": "https://www.facebook.com/people/Gunpla-Box/100091511274178",
-    "tiktok": "https://www.tiktok.com/@gunplabox"
+    "tiktok": "https://www.tiktok.com/@gunplabox",
+    "x": "https://x.com/cdn"
    },
    "platforms": []
   },
@@ -26075,7 +25619,8 @@
    "socials": {
     "facebook": "http://www.facebook.com/chillchatcollecttcg",
     "instagram": "http://www.instagram.com/chillchatcollecttcg",
-    "youtube": "https://www.youtube.com/@chillchatcollecttcg"
+    "youtube": "https://www.youtube.com/@chillchatcollecttcg",
+    "x": "https://x.com/bolt"
    },
    "platforms": []
   },
@@ -26330,7 +25875,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "instagram": "https://instagram.com/madcardsfl",
+    "tiktok": "https://tiktok.com/@madcardsfl",
+    "youtube": "https://youtube.com/@MadcardsFL"
+   },
    "platforms": []
   },
   {
@@ -26358,7 +25907,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/2008/fbml",
+    "instagram": "https://instagram.com/badtothematt_tcg",
+    "tiktok": "https://tiktok.com/@badtothematt",
+    "youtube": "https://youtube.com/channel/UC6KbqMbLgirNLOvVhPIpIKQ"
+   },
    "platforms": []
   },
   {
@@ -27185,7 +26739,8 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "facebook": "https://www.facebook.com/pastpresentfuturecomics"
+    "facebook": "https://www.facebook.com/pastpresentfuturecomics",
+    "x": "https://x.com/geocoding"
    },
    "platforms": []
   },
@@ -27199,7 +26754,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/Pauls-Coins-LLC-1161068987340985"
+   },
    "platforms": []
   },
   {
@@ -27583,7 +27140,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/popsnsoncollectibles/",
+    "instagram": "https://instagram.com/popsnsoncollectibles",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -27757,7 +27318,8 @@
    "socials": {
     "facebook": "https://www.facebook.com/rbstoybox",
     "instagram": "https://www.instagram.com/rbstoybox",
-    "youtube": "https://www.youtube.com/@rbsmusicandadventures"
+    "youtube": "https://www.youtube.com/@rbsmusicandadventures",
+    "x": "https://x.com/xmlrpc"
    },
    "platforms": []
   },
@@ -28131,7 +27693,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "x": "https://x.com/favicon"
+   },
    "platforms": []
   },
   {
@@ -28891,7 +28455,8 @@
    "live_count": null,
    "socials": {
     "facebook": "https://www.facebook.com/theatticnaplesfl",
-    "instagram": "https://www.instagram.com/theatticnaplesfl"
+    "instagram": "https://www.instagram.com/theatticnaplesfl",
+    "x": "https://x.com/bolt"
    },
    "platforms": []
   },
@@ -29014,7 +28579,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/thedeckanddagger",
+    "instagram": "https://instagram.com/thedeckanddagger",
+    "x": "https://x.com/place"
+   },
    "platforms": []
   },
   {
@@ -30196,7 +29765,8 @@
    "socials": {
     "facebook": "https://www.facebook.com/profile.php?id=61552044062658",
     "instagram": "https://www.instagram.com/triplecardsplano",
-    "tiktok": "https://www.tiktok.com/@waxxedbreaks"
+    "tiktok": "https://www.tiktok.com/@waxxedbreaks",
+    "x": "https://x.com/place"
    },
    "platforms": []
   },
@@ -30213,7 +29783,8 @@
    "socials": {
     "facebook": "https://www.facebook.com/profile.php?id=61552044062658",
     "instagram": "https://www.instagram.com/triplecardsplano",
-    "tiktok": "https://www.tiktok.com/@waxxedbreaks"
+    "tiktok": "https://www.tiktok.com/@waxxedbreaks",
+    "x": "https://x.com/place"
    },
    "platforms": []
   },
@@ -30230,7 +29801,8 @@
    "socials": {
     "facebook": "https://www.facebook.com/profile.php?id=61552044062658",
     "instagram": "https://www.instagram.com/triplecardsplano",
-    "tiktok": "https://www.tiktok.com/@waxxedbreaks"
+    "tiktok": "https://www.tiktok.com/@waxxedbreaks",
+    "x": "https://x.com/place"
    },
    "platforms": []
   },
@@ -30247,7 +29819,8 @@
    "socials": {
     "facebook": "https://www.facebook.com/profile.php?id=61552044062658",
     "instagram": "https://www.instagram.com/triplecardsplano",
-    "tiktok": "https://www.tiktok.com/@waxxedbreaks"
+    "tiktok": "https://www.tiktok.com/@waxxedbreaks",
+    "x": "https://x.com/place"
    },
    "platforms": []
   },
@@ -30264,7 +29837,8 @@
    "socials": {
     "facebook": "https://www.facebook.com/profile.php?id=61552044062658",
     "instagram": "https://www.instagram.com/triplecardsplano",
-    "tiktok": "https://www.tiktok.com/@waxxedbreaks"
+    "tiktok": "https://www.tiktok.com/@waxxedbreaks",
+    "x": "https://x.com/place"
    },
    "platforms": []
   },
@@ -30306,7 +29880,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/sportscardconnect/"
+   },
    "platforms": []
   },
   {
@@ -30392,7 +29968,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/tisteelemco",
+    "tiktok": "https://tiktok.com/@xo_steele"
+   },
    "platforms": []
   },
   {
@@ -30580,7 +30160,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -30666,7 +30248,10 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "instagram": "https://www.instagram.com/animeremixllc"
+    "instagram": "https://www.instagram.com/animeremixllc",
+    "facebook": "https://facebook.com/Anime-Remix-164321243584435/",
+    "youtube": "https://youtube.com/channel/UCXESR47YM2Psg6YrVGETW7Q",
+    "x": "https://x.com/wp"
    },
    "platforms": []
   },
@@ -30878,7 +30463,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "x": "https://x.com/contact"
+   },
    "platforms": []
   },
   {
@@ -31135,7 +30722,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/ShopCards101/",
+    "instagram": "https://instagram.com/shopcards101/"
+   },
    "platforms": []
   },
   {
@@ -31331,7 +30921,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/CCGFlowerMound",
+    "instagram": "https://instagram.com/collectiblescardsandgames/",
+    "tiktok": "https://tiktok.com/@collectiblescardsandgame"
+   },
    "platforms": []
   },
   {
@@ -31448,7 +31042,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/CoolStuffGamesMaitland/",
+    "x": "https://twitter.com/CSGMaitland"
+   },
    "platforms": []
   },
   {
@@ -31820,7 +31417,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/flintriveroutfittersllc/",
+    "instagram": "https://instagram.com/flintriveroutfitters/",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -33755,7 +33356,8 @@
    "socials": {
     "instagram": "https://www.instagram.com/trickortradeshop",
     "youtube": "https://www.youtube.com/channel/UCCAqMVZ2IvPCAWwiXWNJgEA",
-    "tiktok": "https://www.tiktok.com/@trickortradeshop"
+    "tiktok": "https://www.tiktok.com/@trickortradeshop",
+    "facebook": "https://facebook.com/2008/fbml"
    },
    "platforms": [
     "whatnot"
@@ -33827,7 +33429,13 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://Facebook.com/videogametrader",
+    "instagram": "https://instagram.com/video_game_trader/",
+    "tiktok": "https://tiktok.com/@videogametrader.com",
+    "youtube": "https://youtube.com/channel/UC4AUZxCA0uOXz6OCatwC2Yg",
+    "x": "https://twitter.com/VideoGameTrader"
+   },
    "platforms": []
   },
   {
@@ -33853,7 +33461,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/VisionsCCG",
+    "instagram": "https://instagram.com/visionscomicsandgames/"
+   },
    "platforms": []
   },
   {
@@ -34357,7 +33968,8 @@
    "socials": {
     "facebook": "https://www.facebook.com/corridorcardsiowa",
     "youtube": "https://youtube.com/@CorridorCards",
-    "instagram": "https://instagram.com/corridorcards"
+    "instagram": "https://instagram.com/corridorcards",
+    "x": "https://x.com/mapbox"
    },
    "platforms": []
   },
@@ -34605,7 +34217,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/policy/cookies",
+    "x": "https://twitter.com/en"
+   },
    "platforms": []
   },
   {
@@ -35503,7 +35118,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -37103,7 +36720,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/dunhamssports",
+    "instagram": "https://instagram.com/dunhamssports",
+    "youtube": "https://youtube.com/user/dunhamssports1"
+   },
    "platforms": []
   },
   {
@@ -37337,7 +36958,8 @@
    "live_count": null,
    "socials": {
     "facebook": "https://www.facebook.com/fastbreaksportssgf",
-    "youtube": "https://www.youtube.com/@FastbreakSports"
+    "youtube": "https://www.youtube.com/@FastbreakSports",
+    "x": "https://x.com/bolt"
    },
    "platforms": []
   },
@@ -37895,7 +37517,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/grahamcrackerscomics",
+    "instagram": "https://instagram.com/gccomics/",
+    "x": "https://twitter.com/gccomics"
+   },
    "platforms": []
   },
   {
@@ -37921,7 +37547,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/grognardgames",
+    "instagram": "https://instagram.com/grognardstore"
+   },
    "platforms": []
   },
   {
@@ -38273,7 +37902,8 @@
    "socials": {
     "facebook": "https://www.facebook.com/p/Kappa-Collectibles-61580915656563",
     "instagram": "https://www.instagram.com/kappacollectiblesstore",
-    "tiktok": "https://www.tiktok.com/@kappacollectiblesstore"
+    "tiktok": "https://www.tiktok.com/@kappacollectiblesstore",
+    "x": "https://x.com/place"
    },
    "platforms": []
   },
@@ -38534,7 +38164,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/pages/Sports-N-More/186495104862"
+   },
    "platforms": []
   },
   {
@@ -39646,7 +39278,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "instagram": "https://instagram.com/supernovatoys_/"
+   },
    "platforms": [
     "tcgplayer"
    ]
@@ -40695,7 +40329,8 @@
    "socials": {
     "instagram": "https://www.instagram.com/untapgames",
     "tiktok": "https://www.tiktok.com/@untapgames",
-    "x": "https://x.com/UntapGames"
+    "x": "https://x.com/UntapGames",
+    "facebook": "https://facebook.com/2008/fbml"
    },
    "platforms": [
     "manapool"
@@ -40988,7 +40623,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/comiccarnival/",
+    "x": "https://twitter.com/ComicCarnival"
+   },
    "platforms": []
   },
   {
@@ -41101,7 +40740,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "instagram": "https://instagram.com/fancaveindy"
+   },
    "platforms": []
   },
   {
@@ -41317,7 +40958,8 @@
    "socials": {
     "facebook": "https://www.facebook.com/IndyCardExchange",
     "instagram": "https://www.instagram.com/ballcardxchange",
-    "x": "https://www.twitter.com/ballcardxchange"
+    "x": "https://www.twitter.com/ballcardxchange",
+    "youtube": "https://youtube.com/c/exchangercardbreaks"
    },
    "platforms": []
   },
@@ -42222,7 +41864,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/dunhamssports",
+    "instagram": "https://instagram.com/dunhamssports",
+    "youtube": "https://youtube.com/user/dunhamssports1"
+   },
    "platforms": []
   },
   {
@@ -42235,7 +41881,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/dunhamssports",
+    "instagram": "https://instagram.com/dunhamssports",
+    "youtube": "https://youtube.com/user/dunhamssports1"
+   },
    "platforms": []
   },
   {
@@ -43422,7 +43072,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/animeholdercardextendedart/",
+    "instagram": "https://instagram.com/anime_holder_display_case/",
+    "youtube": "https://youtube.com/@AnimeHolderCardExtendedArt",
+    "x": "https://x.com/animeholdercard"
+   },
    "platforms": []
   },
   {
@@ -43482,7 +43137,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/Big.Bang.Comics.Games",
+    "instagram": "https://instagram.com/buybigbang/",
+    "x": "https://twitter.com/buybigbang"
+   },
    "platforms": [
     "crystalcommerce"
    ]
@@ -44891,7 +44550,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/secretcastletoysandgames/",
+    "instagram": "https://instagram.com/secretcastletoys/",
+    "tiktok": "https://tiktok.com/@secretcastletoys",
+    "youtube": "https://youtube.com/channel/UCpu_BTIxi2o3ofmrkTdX0rg"
+   },
    "platforms": []
   },
   {
@@ -44958,7 +44622,13 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/wix",
+    "instagram": "https://instagram.com/wix",
+    "tiktok": "https://tiktok.com/@wix",
+    "youtube": "https://youtube.com/user/Wix",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -46683,7 +46353,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/showmecollectibles",
+    "instagram": "https://instagram.com/showmecollectibles",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -48020,7 +47694,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/CollegeCornerStore/",
+    "instagram": "https://instagram.com/collegecornerms/"
+   },
    "platforms": []
   },
   {
@@ -48237,7 +47914,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/528Collectibles",
+    "instagram": "https://instagram.com/528collectibles/",
+    "tiktok": "https://tiktok.com/@528breaks"
+   },
    "platforms": []
   },
   {
@@ -48278,7 +47959,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/amhobbyshop",
+    "instagram": "https://instagram.com/amhobbyshop",
+    "x": "https://x.com/AMHobbyShop"
+   },
    "platforms": []
   },
   {
@@ -48406,7 +48091,8 @@
     "instagram": "https://instagram.com/animazedstore",
     "facebook": "https://www.facebook.com/animazedstore",
     "x": "https://x.com/animazedstore",
-    "tiktok": "https://www.tiktok.com/@animazedstore"
+    "tiktok": "https://www.tiktok.com/@animazedstore",
+    "youtube": "https://youtube.com/@AnimazedStore"
    },
    "platforms": []
   },
@@ -48475,7 +48161,8 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "x": "https://x.com/atomic_empire"
+    "x": "https://x.com/atomic_empire",
+    "facebook": "https://facebook.com/groups/atomicempire/"
    },
    "platforms": []
   },
@@ -48489,7 +48176,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/backwoodswizards",
+    "instagram": "https://instagram.com/backwoods_wizards"
+   },
    "platforms": []
   },
   {
@@ -48515,7 +48205,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/BallgameHeroes",
+    "instagram": "https://instagram.com/BallgameHeroes",
+    "tiktok": "https://tiktok.com/@ballgameheroes"
+   },
    "platforms": []
   },
   {
@@ -48557,7 +48251,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/bazooka_games_sp/",
+    "x": "https://x.com/beacon"
+   },
    "platforms": []
   },
   {
@@ -48622,7 +48320,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/Bills.Sports.Collectibles"
+   },
    "platforms": []
   },
   {
@@ -48635,7 +48335,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/canopieman1/",
+    "x": "https://x.com/place"
+   },
    "platforms": []
   },
   {
@@ -48743,7 +48447,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "instagram": "https://instagram.com/bullcityslabs",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -48925,7 +48632,8 @@
    "socials": {
     "instagram": "https://instagram.com/capefearcollectibles",
     "facebook": "https://www.facebook.com/CapeFearCollectibles",
-    "x": "https://x.com/cfcollectibles"
+    "x": "https://x.com/cfcollectibles",
+    "youtube": "https://youtube.com/c/CapeFearCollectibles"
    },
    "platforms": []
   },
@@ -48965,7 +48673,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/cardzoneshop",
+    "instagram": "https://instagram.com/cardzoneshop",
+    "tiktok": "https://tiktok.com/@card_zone_",
+    "youtube": "https://youtube.com/@cardzoneshop"
+   },
    "platforms": []
   },
   {
@@ -49004,7 +48717,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/wix",
+    "youtube": "https://youtube.com/user/Wix",
+    "x": "https://twitter.com/wix"
+   },
    "platforms": []
   },
   {
@@ -49069,7 +48786,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "instagram": "https://instagram.com/biggiebreaks/",
+    "youtube": "https://youtube.com/channel/UCAAp42pu4n1HKm3k7oRvM6w",
+    "x": "https://x.com/BiggieBreaks"
+   },
    "platforms": []
   },
   {
@@ -49138,7 +48859,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/carolinatreasuresonmain/",
+    "instagram": "https://instagram.com/carolina_treasures_on_main"
+   },
    "platforms": []
   },
   {
@@ -49151,7 +48875,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/CarrMillMall/",
+    "instagram": "https://instagram.com/carrmillmall/"
+   },
    "platforms": []
   },
   {
@@ -49166,7 +48893,8 @@
    "live_count": null,
    "socials": {
     "instagram": "https://instagram.com/catch.emcollectibles",
-    "facebook": "https://facebook.com/catchemcollectible"
+    "facebook": "https://facebook.com/catchemcollectible",
+    "x": "https://x.com/place"
    },
    "platforms": []
   },
@@ -49193,7 +48921,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/J.PeguesPhotography/"
+   },
    "platforms": []
   },
   {
@@ -49206,7 +48936,13 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/CharliesCollectibleShow",
+    "instagram": "https://instagram.com/ccs_raleigh",
+    "tiktok": "https://tiktok.com/@ccs_raleigh",
+    "youtube": "https://youtube.com/@CharliesCollectibleShow",
+    "x": "https://x.com/CCS_Raleigh"
+   },
    "platforms": []
   },
   {
@@ -49458,7 +49194,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/ComicMonstore/"
+   },
    "platforms": []
   },
   {
@@ -49471,7 +49209,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/ComicMonstore/"
+   },
    "platforms": []
   },
   {
@@ -49497,7 +49237,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/zebuloncomics",
+    "instagram": "https://instagram.com/comicworld_zebulon/",
+    "tiktok": "https://tiktok.com/@comic.world.zebul"
+   },
    "platforms": []
   },
   {
@@ -49660,7 +49404,8 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "instagram": "https://instagram.com/crunchtimesportsnc"
+    "instagram": "https://instagram.com/crunchtimesportsnc",
+    "x": "https://x.com/bolt"
    },
    "platforms": []
   },
@@ -49728,7 +49473,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/curiousgamesnc",
+    "instagram": "https://Instagram.com/curiousgamesnc",
+    "x": "https://Twitter.com/curiousgamesnc"
+   },
    "platforms": []
   },
   {
@@ -49767,7 +49516,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/CyberRealmsNC"
+   },
    "platforms": []
   },
   {
@@ -49793,7 +49544,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/2008/fbml",
+    "instagram": "https://instagram.com/dalessportinggoods/"
+   },
    "platforms": []
   },
   {
@@ -49821,7 +49575,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/Docs-Basement-Comics-Toys-Games-530005503862889",
+    "instagram": "https://instagram.com/docsbsmt",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -49834,7 +49592,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/DogBranchAntiquesandAuctions",
+    "instagram": "https://instagram.com/dogbranchantiques/"
+   },
    "platforms": []
   },
   {
@@ -49890,7 +49651,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/DragonsDenBoone",
+    "instagram": "https://instagram.com/dragonsdenboone/",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -49936,7 +49701,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/DreamersVaultGames/",
+    "instagram": "https://instagram.com/dreamersvaultgames/",
+    "x": "https://twitter.com/dreamersvault"
+   },
    "platforms": []
   },
   {
@@ -49949,7 +49718,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/dunhamssports",
+    "instagram": "https://instagram.com/dunhamssports",
+    "youtube": "https://youtube.com/user/dunhamssports1"
+   },
    "platforms": []
   },
   {
@@ -49962,7 +49735,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/dunhamssports",
+    "instagram": "https://instagram.com/dunhamssports",
+    "youtube": "https://youtube.com/user/dunhamssports1"
+   },
    "platforms": []
   },
   {
@@ -50057,7 +49834,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/eastcarolinacollectibles"
+   },
    "platforms": []
   },
   {
@@ -50100,7 +49879,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/eastcoastsports/",
+    "instagram": "https://instagram.com/eastcoastsportsnc/"
+   },
    "platforms": []
   },
   {
@@ -50128,7 +49910,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/edentonbaytradingcompany"
+   },
    "platforms": []
   },
   {
@@ -50171,7 +49955,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/wix",
+    "instagram": "https://instagram.com/wix",
+    "tiktok": "https://tiktok.com/@wix",
+    "x": "https://x.com/favicon"
+   },
    "platforms": []
   },
   {
@@ -50242,7 +50031,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/farmvillegatheringplace/"
+   },
    "platforms": []
   },
   {
@@ -50268,7 +50060,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/FioAnime/",
+    "instagram": "https://instagram.com/figurineit.out/",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -50282,7 +50078,8 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "facebook": "https://www.facebook.com/groups/flashpointgames"
+    "facebook": "https://www.facebook.com/groups/flashpointgames",
+    "instagram": "https://instagram.com/flashpointgamesnc/"
    },
    "platforms": []
   },
@@ -50322,7 +50119,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/GalacticGamesNC"
+   },
    "platforms": []
   },
   {
@@ -50361,7 +50160,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/GameNookStore/"
+   },
    "platforms": []
   },
   {
@@ -50374,7 +50175,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/GameOnNC/",
+    "instagram": "https://instagram.com/gameonnc/"
+   },
    "platforms": []
   },
   {
@@ -50400,7 +50204,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/gamesourceig",
+    "youtube": "https://youtube.com/@gamesourcecollectibles"
+   },
    "platforms": []
   },
   {
@@ -50413,7 +50221,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/groups/gametheorystore"
+   },
    "platforms": []
   },
   {
@@ -50426,7 +50236,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/groups/gametheorystore"
+   },
    "platforms": []
   },
   {
@@ -50500,7 +50312,9 @@
    "live_count": null,
    "socials": {
     "x": "https://x.com/CUatGU",
-    "youtube": "https://www.youtube.com/channel/UCKAlq5jiKAeEX-KxKkn3VxA"
+    "youtube": "https://www.youtube.com/channel/UCKAlq5jiKAeEX-KxKkn3VxA",
+    "facebook": "https://facebook.com/pages/category/Collectibles-Store/Gaming-Underground-LLC-132965653468710/",
+    "instagram": "https://instagram.com/gamingunderground/"
    },
    "platforms": []
   },
@@ -50540,7 +50354,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "instagram": "https://instagram.com/Geekdout704"
+   },
    "platforms": []
   },
   {
@@ -50582,7 +50398,13 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/360673730721692",
+    "instagram": "https://instagram.com/genxtoybox",
+    "tiktok": "https://tiktok.com/@genxtoybox",
+    "youtube": "https://youtube.com/user/PhantomInkProduction",
+    "x": "https://x.com/shop"
+   },
    "platforms": []
   },
   {
@@ -50668,7 +50490,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/GuildhallGamesNC",
+    "instagram": "https://instagram.com/guildhallnc/"
+   },
    "platforms": []
   },
   {
@@ -50694,7 +50519,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/heroclashcollectibles",
+    "instagram": "https://instagram.com/heroclashcollectibles/"
+   },
    "platforms": []
   },
   {
@@ -50707,7 +50535,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/p/Hero-Source-Toys-Collectibles-61552051533291/",
+    "instagram": "https://instagram.com/herosourcetoyscollectibles/"
+   },
    "platforms": []
   },
   {
@@ -50720,7 +50551,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/herringsoutdoorsports/",
+    "instagram": "https://instagram.com/herrings_outdoor_sports/"
+   },
    "platforms": []
   },
   {
@@ -50762,7 +50596,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "tiktok": "https://tiktok.com/@hidden.temple.toy"
+   },
    "platforms": []
   },
   {
@@ -50788,7 +50624,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/groups/1526850450966577/"
+   },
    "platforms": []
   },
   {
@@ -50801,7 +50639,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/houseofcardswinston",
+    "tiktok": "https://tiktok.com/@houseofcards4007",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -50815,7 +50657,9 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "x": "https://x.com/HyperMindOnline"
+    "x": "https://x.com/HyperMindOnline",
+    "facebook": "https://facebook.com/Hypermind-111769275526437/",
+    "instagram": "https://instagram.com/hypermind_ig/"
    },
    "platforms": []
   },
@@ -50936,7 +50780,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/Jostens",
+    "instagram": "https://instagram.com/jostensinc/",
+    "youtube": "https://youtube.com/user/jostensinc",
+    "x": "https://x.com/login"
+   },
    "platforms": []
   },
   {
@@ -51034,7 +50883,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/KitKringle/",
+    "instagram": "https://instagram.com/wizards_magic",
+    "youtube": "https://youtube.com/user/wizardsmtg",
+    "x": "https://twitter.com/KitKringle"
+   },
    "platforms": []
   },
   {
@@ -51060,7 +50914,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/krakenskeepobx/",
+    "x": "https://x.com/dms"
+   },
    "platforms": []
   },
   {
@@ -51073,7 +50931,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php"
+   },
    "platforms": []
   },
   {
@@ -51086,7 +50946,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/lkn_sports_cards/",
+    "tiktok": "https://tiktok.com/@lknsportscards",
+    "youtube": "https://youtube.com/channel/UCArrfyfJU-7VI7njEIMt2sA"
+   },
    "platforms": []
   },
   {
@@ -51205,7 +51070,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/LuckyDogRacingCollectibles",
+    "instagram": "https://instagram.com/luckydogsportsstore/",
+    "youtube": "https://youtube.com/@LuckyDogSportsStore"
+   },
    "platforms": []
   },
   {
@@ -51286,7 +51155,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/p/Gold-Leaf-Screen-Printing-Embroidery-61571817312314/",
+    "instagram": "https://instagram.com/goldleafnc/",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -51299,7 +51172,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/2008/fbml",
+    "instagram": "https://instagram.com/maggiemountaineercrafts/"
+   },
    "platforms": []
   },
   {
@@ -51338,7 +51214,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/MyManCaveStore/",
+    "instagram": "https://instagram.com/mymancavestore",
+    "tiktok": "https://tiktok.com/@mymancavestore.com",
+    "x": "https://twitter.com/mymancavestore"
+   },
    "platforms": []
   },
   {
@@ -51366,7 +51247,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/mastgeneralstore/",
+    "instagram": "https://instagram.com/mastgeneralstore/",
+    "x": "https://x.com/maststore"
+   },
    "platforms": []
   },
   {
@@ -51392,7 +51277,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "x": "https://x.com/Cdn"
+   },
    "platforms": []
   },
   {
@@ -51405,7 +51292,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -51444,7 +51333,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "instagram": "https://instagram.com/mintcitycollectibles/"
+   },
    "platforms": []
   },
   {
@@ -51472,7 +51363,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/mooresportscardsnc/"
+   },
    "platforms": []
   },
   {
@@ -51524,7 +51418,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/pages/Mountain-Treasures/1526843507600944"
+   },
    "platforms": []
   },
   {
@@ -51537,7 +51433,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/2008/fbml",
+    "instagram": "https://instagram.com/mrgameandlounge/"
+   },
    "platforms": []
   },
   {
@@ -51602,7 +51501,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/mymusescardshop",
+    "instagram": "https://instagram.com/my.muses.card.shop/",
+    "youtube": "https://youtube.com/@mymusescardshop",
+    "x": "https://twitter.com/CardMuses"
+   },
    "platforms": []
   },
   {
@@ -51615,7 +51519,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/p/Mystic-Grove-Games-Gathering-61576916984741/",
+    "instagram": "https://instagram.com/mysticgrove_tcg/",
+    "youtube": "https://youtube.com/@mysticgrovegg"
+   },
    "platforms": []
   },
   {
@@ -51697,7 +51605,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/NeuseSportShop",
+    "instagram": "https://instagram.com/neusesportshop/"
+   },
    "platforms": []
   },
   {
@@ -51710,7 +51621,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/newhorizonsdowntown",
+    "instagram": "https://instagram.com/newhorizonsdowntown"
+   },
    "platforms": []
   },
   {
@@ -51738,7 +51652,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/NickNacksFullFrontalAttack/",
+    "instagram": "https://instagram.com/nicknacksfullfrontalattack/",
+    "tiktok": "https://tiktok.com/@nicknacksatk",
+    "x": "https://twitter.com/NickNacksAttack"
+   },
    "platforms": []
   },
   {
@@ -51751,7 +51670,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/nicodemusenterprises",
+    "instagram": "https://instagram.com/nicodemus_enterprises/",
+    "x": "https://twitter.com/nicodemusenter1"
+   },
    "platforms": []
   },
   {
@@ -51803,7 +51726,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/wix",
+    "instagram": "https://instagram.com/v/t51.82787-15/929220600_17929176165436549_2972235179778569891_n.jpg",
+    "youtube": "https://youtube.com/user/Wix",
+    "x": "https://x.com/place"
+   },
    "platforms": []
   },
   {
@@ -51829,7 +51757,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/OffTheChainz",
+    "instagram": "https://instagram.com/offthechainzdiscgolf/",
+    "tiktok": "https://tiktok.com/@offthechainzdiscs",
+    "youtube": "https://youtube.com/channel/UCntO6JrXAxovWs31zvwnHxw"
+   },
    "platforms": []
   },
   {
@@ -51896,7 +51829,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "instagram": "https://instagram.com/otaku_night_in/",
+    "tiktok": "https://tiktok.com/@otaku_night_in",
+    "youtube": "https://youtube.com/@OtakuNightIn"
+   },
    "platforms": []
   },
   {
@@ -51974,7 +51911,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/PaperSkyscraperGifts",
+    "instagram": "https://instagram.com/paperskyscrapergifts",
+    "tiktok": "https://tiktok.com/@paperskyscraper",
+    "youtube": "https://youtube.com/@PaperSkyscraperGifts/featured"
+   },
    "platforms": []
   },
   {
@@ -52000,7 +51942,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/partytimeinc1996"
+   },
    "platforms": []
   },
   {
@@ -52039,7 +51983,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/2008/fbml",
+    "instagram": "https://instagram.com/peninsulasportscards/",
+    "x": "https://twitter.com/PeninsulaSC"
+   },
    "platforms": []
   },
   {
@@ -52065,7 +52013,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/PicanteTCG/",
+    "instagram": "https://instagram.com/picantetcg/"
+   },
    "platforms": []
   },
   {
@@ -52108,7 +52059,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/p/Play-It-Again-Sports-Hiram-GA-100090268998226/",
+    "instagram": "https://instagram.com/playitagainsportshiram/"
+   },
    "platforms": []
   },
   {
@@ -52121,7 +52075,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/p/Play-It-Again-Sports-Hiram-GA-100090268998226/",
+    "instagram": "https://instagram.com/playitagainsportshiram/"
+   },
    "platforms": []
   },
   {
@@ -52134,7 +52091,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/PlayNTradeGarner"
+   },
    "platforms": []
   },
   {
@@ -52214,7 +52173,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/shopify",
+    "instagram": "https://instagram.com/shopify"
+   },
    "platforms": []
   },
   {
@@ -52320,7 +52282,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/pages/Ravenhawk-Inc-Lories-Fresh-Fudge/152444151441509"
+   },
    "platforms": []
   },
   {
@@ -52346,7 +52310,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/2008/fbml",
+    "instagram": "https://instagram.com/replaysportscards/",
+    "tiktok": "https://tiktok.com/@replaysportscards",
+    "youtube": "https://youtube.com/channel/UCwKzW0pSQ3qJSxAfRamhHaw"
+   },
    "platforms": []
   },
   {
@@ -52359,7 +52328,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/2008/fbml",
+    "instagram": "https://instagram.com/replaysportscards/",
+    "tiktok": "https://tiktok.com/@replaysportscards",
+    "youtube": "https://youtube.com/channel/UCwKzW0pSQ3qJSxAfRamhHaw"
+   },
    "platforms": []
   },
   {
@@ -52375,7 +52349,8 @@
    "socials": {
     "instagram": "https://instagram.com/replaysportscards",
     "youtube": "https://www.youtube.com/channel/UCwKzW0pSQ3qJSxAfRamhHaw",
-    "tiktok": "https://www.tiktok.com/@replaysportscards"
+    "tiktok": "https://www.tiktok.com/@replaysportscards",
+    "facebook": "https://facebook.com/2008/fbml"
    },
    "platforms": []
   },
@@ -52430,7 +52405,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/retroidgamesnc/",
+    "instagram": "https://instagram.com/retroidgamesnc/",
+    "tiktok": "https://tiktok.com/@retroidgames",
+    "youtube": "https://youtube.com/@retroidgamesnc"
+   },
    "platforms": []
   },
   {
@@ -52469,7 +52449,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/rivershoreoutfitters",
+    "instagram": "https://instagram.com/rivershoreoutfitters",
+    "tiktok": "https://tiktok.com/@rivershoreoutfitters"
+   },
    "platforms": []
   },
   {
@@ -52562,7 +52546,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/shopsportsmania",
+    "x": "https://twitter.com/shopsportsmania"
+   },
    "platforms": []
   },
   {
@@ -52575,7 +52562,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/242200826189990",
+    "instagram": "https://instagram.com/saludaoutfitters",
+    "x": "https://twitter.com/SaludaOutfitter"
+   },
    "platforms": []
   },
   {
@@ -52591,7 +52582,8 @@
    "socials": {
     "instagram": "https://instagram.com/scoremoresports",
     "facebook": "https://www.facebook.com/scoremoresports",
-    "tiktok": "https://www.tiktok.com/@scoremoresports"
+    "tiktok": "https://www.tiktok.com/@scoremoresports",
+    "x": "https://x.com/bolt"
    },
    "platforms": []
   },
@@ -52605,7 +52597,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/scoremoresports/",
+    "instagram": "https://instagram.com/scoremoresports/",
+    "tiktok": "https://tiktok.com/@scoremoresports",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -52618,7 +52615,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/scoremoresports/",
+    "instagram": "https://instagram.com/scoremoresports/",
+    "tiktok": "https://tiktok.com/@scoremoresports",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -52657,7 +52659,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "instagram": "https://instagram.com/shiningshadowscards/",
+    "tiktok": "https://tiktok.com/@shiningshadowscards",
+    "youtube": "https://youtube.com/@Shiningshadowscards"
+   },
    "platforms": []
   },
   {
@@ -52727,7 +52733,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/smallshopsmall/"
+   },
    "platforms": []
   },
   {
@@ -52740,7 +52748,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/2008/fbml",
+    "instagram": "https://instagram.com/spandexcitycomics/"
+   },
    "platforms": []
   },
   {
@@ -52768,7 +52779,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/spencersportscardsandcomics",
+    "youtube": "https://youtube.com/channel/UCFRp_dTneWGvmOm7VPM24DA"
+   },
    "platforms": []
   },
   {
@@ -52820,7 +52834,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/sportszonetoyscomics/",
+    "instagram": "https://instagram.com/sportszonetoyscomics/",
+    "youtube": "https://youtube.com/channel/UCG7w0w9WDnsTqSsvlMwCCMw"
+   },
    "platforms": []
   },
   {
@@ -52846,7 +52864,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/SpurMaGettin/",
+    "instagram": "https://instagram.com/spurmagettin/",
+    "tiktok": "https://tiktok.com/@spurmagettin",
+    "youtube": "https://youtube.com/@Spur-Ma-Gettin"
+   },
    "platforms": []
   },
   {
@@ -52859,7 +52882,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/stokesdalemarketplace",
+    "instagram": "https://instagram.com/page"
+   },
    "platforms": []
   },
   {
@@ -52885,7 +52911,13 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/SuperheroWatches",
+    "instagram": "https://instagram.com/superherowatches/",
+    "tiktok": "https://tiktok.com/@superherowatches",
+    "youtube": "https://youtube.com/@Nikos8BitStereo",
+    "x": "https://twitter.com/widgets"
+   },
    "platforms": []
   },
   {
@@ -52972,7 +53004,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/metamadnessgaming",
+    "youtube": "https://youtube.com/@MetaMadGaming",
+    "x": "https://twitter.com/widgets"
+   },
    "platforms": []
   },
   {
@@ -53089,7 +53126,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/661446167314583"
+   },
    "platforms": []
   },
   {
@@ -53118,7 +53157,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/thedeckboxcards",
+    "instagram": "https://instagram.com/the_deck_box/",
+    "youtube": "https://youtube.com/channel/UCNabfK74oCpbu59KvJtSoPw",
+    "x": "https://x.com/products"
+   },
    "platforms": []
   },
   {
@@ -53278,7 +53322,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/thehydropumppokeshop",
+    "instagram": "https://instagram.com/thehydropumppokeshop/",
+    "tiktok": "https://tiktok.com/@thehydropumppokeshop"
+   },
    "platforms": []
   },
   {
@@ -53306,7 +53354,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/themagickalmerchant/"
+   },
    "platforms": []
   },
   {
@@ -53319,7 +53370,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/mightymeeple"
+   },
    "platforms": []
   },
   {
@@ -53332,7 +53385,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/newcrazyalansemporium",
+    "instagram": "https://instagram.com/crazyalansemporium/"
+   },
    "platforms": []
   },
   {
@@ -53345,7 +53401,13 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/NerdDungeonAsheville",
+    "instagram": "https://instagram.com/thenerddungeon/",
+    "tiktok": "https://tiktok.com/@secondwins",
+    "youtube": "https://youtube.com/channel/UCSb8LKfbATdTsXPi5MObMWA",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -53358,7 +53420,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/TheOtakuHangout",
+    "instagram": "https://instagram.com/theotakuhangoutllc/",
+    "youtube": "https://youtube.com/channel/UCF4wDczfIczhEqF0CuzFVvw\\"
+   },
    "platforms": []
   },
   {
@@ -53386,7 +53452,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/ThePolkaDotPalm/",
+    "instagram": "https://instagram.com/shopthepolkadotpalm"
+   },
    "platforms": []
   },
   {
@@ -53412,7 +53481,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/groups/theracingwarehouse",
+    "instagram": "https://instagram.com/the_racing_warehouse/",
+    "tiktok": "https://tiktok.com/@theracingwarehouse",
+    "x": "https://twitter.com/trwgastonia"
+   },
    "platforms": []
   },
   {
@@ -53494,7 +53568,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/pages/The-Toy-Factory-Hillsborough-NC/113995761952727"
+   },
    "platforms": []
   },
   {
@@ -53617,7 +53693,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/pages/Hickory-comic-con/766161760075940"
+   },
    "platforms": []
   },
   {
@@ -53630,7 +53708,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/tokyotoybox",
+    "instagram": "https://instagram.com/tokyotoybox",
+    "youtube": "https://youtube.com/@tokyotoyboxnc"
+   },
    "platforms": []
   },
   {
@@ -53682,7 +53764,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/TopsailIslandTradingCompany/",
+    "instagram": "https://instagram.com/Topsail_island_trading_co",
+    "tiktok": "https://tiktok.com/@topsailislandtradingco",
+    "x": "https://twitter.com/Topsail_Turtle"
+   },
    "platforms": []
   },
   {
@@ -53708,7 +53795,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/toy.pickers/",
+    "instagram": "https://instagram.com/toypickers/"
+   },
    "platforms": []
   },
   {
@@ -53749,7 +53839,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/trailsidegaming/",
+    "instagram": "https://instagram.com/trailsidegaming",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -53788,7 +53882,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/TriangleAreaTradingCards",
+    "instagram": "https://instagram.com/triangleareatradingcards",
+    "tiktok": "https://tiktok.com/@trangleareatradingcards",
+    "youtube": "https://youtube.com/@TriangleAreaTradingCards"
+   },
    "platforms": []
   },
   {
@@ -53840,7 +53939,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "instagram": "https://instagram.com/undergroundcardss",
+    "tiktok": "https://tiktok.com/@undergroundcardslive"
+   },
    "platforms": []
   },
   {
@@ -53866,7 +53968,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/2008/fbml",
+    "instagram": "https://instagram.com/underworldtcg/"
+   },
    "platforms": []
   },
   {
@@ -53920,7 +54025,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/people/Valentino-Card-Shop/61576858329714/",
+    "instagram": "https://instagram.com/valentinocardshop"
+   },
    "platforms": []
   },
   {
@@ -53974,7 +54082,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/Victorypointlgs/",
+    "instagram": "https://instagram.com/victorypointlgs"
+   },
    "platforms": []
   },
   {
@@ -54043,7 +54154,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/SportsZoneWNC",
+    "instagram": "https://instagram.com/wnc.sportszone/",
+    "x": "https://twitter.com/WNCSportsZone"
+   },
    "platforms": []
   },
   {
@@ -54056,7 +54171,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/Wagnercardshop",
+    "instagram": "https://instagram.com/wagnercardshop/",
+    "tiktok": "https://tiktok.com/@wagnercards",
+    "youtube": "https://youtube.com/channel/UC-IF0cyGqthdUzxqKFeKoWw"
+   },
    "platforms": []
   },
   {
@@ -54957,7 +55077,8 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "facebook": "https://www.facebook.com/darkholdgames"
+    "facebook": "https://www.facebook.com/darkholdgames",
+    "x": "https://x.com/beacon"
    },
    "platforms": []
   },
@@ -55270,7 +55391,9 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "tiktok": "https://www.tiktok.com/@gemcitycollects"
+    "tiktok": "https://www.tiktok.com/@gemcitycollects",
+    "facebook": "https://facebook.com/gemcitycollects",
+    "instagram": "https://instagram.com/gem_city_collects"
    },
    "platforms": []
   },
@@ -55326,7 +55449,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/people/Hall-of-Framers-Cleveland/100094028326753/",
+    "instagram": "https://instagram.com/hallofframers/"
+   },
    "platforms": []
   },
   {
@@ -55365,7 +55491,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://Facebook.com/ushobbymall",
+    "instagram": "https://Instagram.com/shophobbymall"
+   },
    "platforms": []
   },
   {
@@ -55611,7 +55740,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/JumbosCards/",
+    "instagram": "https://instagram.com/jumboscards/",
+    "youtube": "https://youtube.com/@JumbosCardBreaks"
+   },
    "platforms": []
   },
   {
@@ -56212,7 +56345,9 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "youtube": "https://www.youtube.com/@RarelyMintCardShop"
+    "youtube": "https://www.youtube.com/@RarelyMintCardShop",
+    "instagram": "https://instagram.com/maycecollectibles",
+    "x": "https://x.com/Mayce_Cards"
    },
    "platforms": []
   },
@@ -56303,7 +56438,8 @@
    "socials": {
     "instagram": "https://instagram.com/ridinhighcards",
     "youtube": "https://www.youtube.com/@RidinHighCards",
-    "tiktok": "https://www.tiktok.com/@ridinhighcards"
+    "tiktok": "https://www.tiktok.com/@ridinhighcards",
+    "x": "https://x.com/bolt"
    },
    "platforms": []
   },
@@ -56706,7 +56842,8 @@
    "live_count": null,
    "socials": {
     "instagram": "https://instagram.com/cardspotoh",
-    "facebook": "https://www.facebook.com/profile.php?id=61553826534553"
+    "facebook": "https://www.facebook.com/profile.php?id=61553826534553",
+    "x": "https://x.com/bolt"
    },
    "platforms": []
   },
@@ -56813,7 +56950,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/Geekpeek",
+    "instagram": "https://instagram.com/thegeekpeek/",
+    "tiktok": "https://tiktok.com/@thegeekpeek",
+    "youtube": "https://youtube.com/@MichaelJosephPierce"
+   },
    "platforms": []
   },
   {
@@ -56826,7 +56968,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/theguardtower/",
+    "youtube": "https://youtube.com/channel/UCXqa2a-mEv4fvz-wfmMP6PA/featured"
+   },
    "platforms": []
   },
   {
@@ -56839,7 +56984,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/theguardtower/",
+    "youtube": "https://youtube.com/channel/UCXqa2a-mEv4fvz-wfmMP6PA/featured"
+   },
    "platforms": []
   },
   {
@@ -57026,7 +57174,8 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "tiktok": "https://www.tiktok.com/@tpvpokecenter"
+    "tiktok": "https://www.tiktok.com/@tpvpokecenter",
+    "facebook": "https://facebook.com/tripleplayvintage"
    },
    "platforms": []
   },
@@ -57085,7 +57234,13 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/VGMXNERD",
+    "instagram": "https://instagram.com/vgmxthenerdemporium",
+    "tiktok": "https://tiktok.com/@vgmx1",
+    "youtube": "https://youtube.com/@VGMXTheNerdEmporium",
+    "x": "https://x.com/cdn"
+   },
    "platforms": []
   },
   {
@@ -57378,7 +57533,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/2008/fbml"
+   },
    "platforms": []
   },
   {
@@ -58684,7 +58841,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/borderlandscomicsandgames/",
+    "instagram": "https://instagram.com/borderlandscg/"
+   },
    "platforms": []
   },
   {
@@ -58793,7 +58953,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/CaptainsComicsAndToys/",
+    "instagram": "https://instagram.com/captainscomicsandtoys/",
+    "x": "https://x.com/captscomicstoys"
+   },
    "platforms": []
   },
   {
@@ -59222,7 +59386,8 @@
    "ebay_status": "no-ebay-found",
    "live_count": null,
    "socials": {
-    "instagram": "https://instagram.com/deckdropz"
+    "instagram": "https://instagram.com/deckdropz",
+    "facebook": "https://facebook.com/people/DeckDropz/61571621195287/"
    },
    "platforms": []
   },
@@ -59236,7 +59401,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/people/DeckDropz/61571621195287/",
+    "instagram": "https://instagram.com/deckdropz/"
+   },
    "platforms": []
   },
   {
@@ -59278,7 +59446,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/DecksandDiceLLC",
+    "instagram": "https://instagram.com/decks_dice_llc/",
+    "youtube": "https://youtube.com/@decksdicellc882",
+    "x": "https://x.com/Decks_Dice"
+   },
    "platforms": []
   },
   {
@@ -59529,7 +59702,8 @@
    "socials": {
     "facebook": "https://www.facebook.com/FireflyToysandGames",
     "instagram": "https://www.instagram.com/fireflytoysandgames",
-    "tiktok": "https://www.tiktok.com/@fireflytoysandgamessc"
+    "tiktok": "https://www.tiktok.com/@fireflytoysandgamessc",
+    "x": "https://x.com/bolt"
    },
    "platforms": []
   },
@@ -59546,7 +59720,8 @@
    "socials": {
     "instagram": "https://instagram.com/fireflytoysandgames",
     "facebook": "https://www.facebook.com/FireflyToysandGames",
-    "tiktok": "https://www.tiktok.com/@fireflytoysandgamessc"
+    "tiktok": "https://www.tiktok.com/@fireflytoysandgamessc",
+    "x": "https://x.com/bolt"
    },
    "platforms": []
   },
@@ -59560,7 +59735,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/G2KGAMES",
+    "instagram": "https://instagram.com/g2kgames",
+    "tiktok": "https://tiktok.com/@g2k.games"
+   },
    "platforms": []
   },
   {
@@ -60257,7 +60436,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/MyManCaveStore/",
+    "instagram": "https://instagram.com/mymancavestore",
+    "tiktok": "https://tiktok.com/@mymancavestore.com",
+    "x": "https://twitter.com/mymancavestore"
+   },
    "platforms": []
   },
   {
@@ -60270,7 +60454,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/MyManCaveStore/",
+    "instagram": "https://instagram.com/mymancavestore",
+    "tiktok": "https://tiktok.com/@mymancavestore.com",
+    "x": "https://twitter.com/mymancavestore"
+   },
    "platforms": []
   },
   {
@@ -60415,7 +60604,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -60690,7 +60881,13 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/PlayersChoiceMB/",
+    "instagram": "https://instagram.com/playerschoicemb/",
+    "tiktok": "https://tiktok.com/@playerschoicemb",
+    "youtube": "https://youtube.com/@PlayersChoiceMB",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -60915,7 +61112,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/seavey.sportscards/"
+   },
    "platforms": []
   },
   {
@@ -61198,7 +61398,8 @@
     "instagram": "https://instagram.com/tapstartgames",
     "facebook": "https://www.facebook.com/tapstartgames",
     "x": "https://x.com/TapstartGames",
-    "youtube": "https://www.youtube.com/@tapstartgames1234"
+    "youtube": "https://www.youtube.com/@tapstartgames1234",
+    "tiktok": "https://tiktok.com/@tapstartgamestiktok"
    },
    "platforms": []
   },
@@ -61345,7 +61546,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/TheSideDeck/",
+    "instagram": "https://instagram.com/thesidedeck/",
+    "x": "https://twitter.com/The_Side_Deck"
+   },
    "platforms": []
   },
   {
@@ -61414,7 +61619,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/2008/fbml"
+   },
    "platforms": []
   },
   {
@@ -61657,7 +61864,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/toyshopflorence",
+    "instagram": "https://instagram.com/hakabohu_toyshopflorence/",
+    "tiktok": "https://tiktok.com/@hakabohu"
+   },
    "platforms": []
   },
   {
@@ -61809,7 +62020,8 @@
    "socials": {
     "instagram": "https://instagram.com/allstarbreakers",
     "x": "https://x.com/allstarbreaker",
-    "youtube": "https://www.youtube.com/channel/UCfInCeQHKjC2Fk0tqaYP4xQ"
+    "youtube": "https://www.youtube.com/channel/UCfInCeQHKjC2Fk0tqaYP4xQ",
+    "facebook": "https://facebook.com/groups/605911012895642/"
    },
    "platforms": []
   },
@@ -61962,7 +62174,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/brass_dragon_games",
+    "tiktok": "https://tiktok.com/@brass_dragon_games",
+    "youtube": "https://youtube.com/@BrassDragonGames"
+   },
    "platforms": []
   },
   {
@@ -62018,7 +62235,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/BuckboardToo/"
+   },
    "platforms": []
   },
   {
@@ -62143,7 +62362,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/CardFoxGames",
+    "instagram": "https://instagram.com/cardfoxjc"
+   },
    "platforms": []
   },
   {
@@ -62156,7 +62378,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/cardboardshuffle/",
+    "x": "https://twitter.com/CrystalCommerce"
+   },
    "platforms": []
   },
   {
@@ -62169,7 +62394,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/people/Cardboardkingz/61577457633985/",
+    "instagram": "https://instagram.com/cardboardkingztn/"
+   },
    "platforms": []
   },
   {
@@ -62299,7 +62527,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/Collectible-Supplies-Inc-163369943725412/"
+   },
    "platforms": []
   },
   {
@@ -62325,7 +62555,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "instagram": "https://instagram.com/collectors_destiny/"
+   },
    "platforms": []
   },
   {
@@ -62516,7 +62748,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/diceheadgames/",
+    "instagram": "https://instagram.com/dicehead_games_and_comics/",
+    "youtube": "https://youtube.com/@DiceheadGamesandcomics"
+   },
    "platforms": []
   },
   {
@@ -62571,7 +62807,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/EGamersCafe",
+    "instagram": "https://instagram.com/egamerscafe/",
+    "x": "https://x.com/place"
+   },
    "platforms": []
   },
   {
@@ -62597,7 +62837,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/EpikosCCG/events",
+    "youtube": "https://youtube.com/@epikosccg",
+    "x": "https://twitter.com/epikosccg"
+   },
    "platforms": []
   },
   {
@@ -62610,7 +62854,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/evolvecardshop",
+    "instagram": "https://instagram.com/evolvecardshop",
+    "tiktok": "https://tiktok.com/@evolvecardshop"
+   },
    "platforms": []
   },
   {
@@ -62623,7 +62871,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/extremehobbyshoptn/",
+    "instagram": "https://instagram.com/extreme_hobby_shop/"
+   },
    "platforms": []
   },
   {
@@ -62728,7 +62979,13 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/GameOnTCG",
+    "instagram": "https://instagram.com/GameOnTCG",
+    "tiktok": "https://tiktok.com/@game.on.tcg",
+    "youtube": "https://youtube.com/c/TheMysticAlliance",
+    "x": "https://twitter.com/AllianceMystic"
+   },
    "platforms": []
   },
   {
@@ -62756,7 +63013,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/GTMadison1/",
+    "instagram": "https://instagram.com/gametrader_madison/",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -62769,7 +63030,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/GTMadison1/",
+    "instagram": "https://instagram.com/gametrader_madison/",
+    "x": "https://x.com/bolt"
+   },
    "platforms": []
   },
   {
@@ -62813,7 +63078,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/gogamexchange/"
+   },
    "platforms": []
   },
   {
@@ -62871,7 +63138,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "x": "https://x.com/geocoding"
+   },
    "platforms": []
   },
   {
@@ -62989,7 +63258,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/grandlinecollectiblesllc",
+    "instagram": "https://instagram.com/grand_line_collectibles_llc/"
+   },
    "platforms": []
   },
   {
@@ -63056,7 +63328,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/holyxseis"
+   },
    "platforms": []
   },
   {
@@ -63069,7 +63343,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/InfinityFluxChattanooga/",
+    "instagram": "https://instagram.com/infinityflux/",
+    "tiktok": "https://tiktok.com/@infinityfluxcomics",
+    "youtube": "https://youtube.com/c/InfinityFluxComics"
+   },
    "platforms": []
   },
   {
@@ -63169,7 +63448,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/kountrykards"
+   },
    "platforms": []
   },
   {
@@ -63182,7 +63463,13 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/wix",
+    "instagram": "https://instagram.com/letsrollgames/",
+    "tiktok": "https://tiktok.com/@letsrollgamesllc",
+    "youtube": "https://youtube.com/@Lets_Roll_Games",
+    "x": "https://x.com/Lets_Roll_Games"
+   },
    "platforms": []
   },
   {
@@ -63360,7 +63647,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/GiftsForMemories/",
+    "instagram": "https://instagram.com/gfmgburg9"
+   },
    "platforms": []
   },
   {
@@ -63492,7 +63782,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/nerdvanastore",
+    "instagram": "https://instagram.com/nerdvanajackson"
+   },
    "platforms": []
   },
   {
@@ -63546,7 +63839,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/obmgames",
+    "instagram": "https://instagram.com/obmgames"
+   },
    "platforms": []
   },
   {
@@ -63616,7 +63912,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/100419715049086",
+    "instagram": "https://instagram.com/patriotresale"
+   },
    "platforms": []
   },
   {
@@ -63662,7 +63961,8 @@
    "socials": {
     "facebook": "https://www.facebook.com/pntmurf",
     "instagram": "https://instagram.com/pntmurf",
-    "x": "https://x.com/pntmurf"
+    "x": "https://x.com/pntmurf",
+    "youtube": "https://youtube.com/c/mobirise"
    },
    "platforms": []
   },
@@ -63820,7 +64120,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/replaygamesandmore/"
+   },
    "platforms": []
   },
   {
@@ -63846,7 +64148,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/p/Retro-Mansion-61563960031910/",
+    "instagram": "https://instagram.com/retr.omansion/"
+   },
    "platforms": []
   },
   {
@@ -63859,7 +64164,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/rickscomiccitytn",
+    "instagram": "https://instagram.com/rickscomiccity2",
+    "youtube": "https://youtube.com/channel/UCXYoF6fdK4DmQ1hxlIO6rnw",
+    "x": "https://twitter.com/comic_rick"
+   },
    "platforms": []
   },
   {
@@ -63887,7 +64197,8 @@
    "live_count": null,
    "socials": {
     "instagram": "https://instagram.com/rockytopcardscollectibles",
-    "facebook": "https://www.facebook.com/rockytopcards"
+    "facebook": "https://www.facebook.com/rockytopcards",
+    "x": "https://x.com/studio"
    },
    "platforms": []
   },
@@ -63901,7 +64212,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/RunItBack615",
+    "instagram": "https://instagram.com/runitback615/"
+   },
    "platforms": []
   },
   {
@@ -63958,7 +64272,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "instagram": "https://instagram.com/sellyourcardstn"
+   },
    "platforms": []
   },
   {
@@ -63973,7 +64289,8 @@
    "live_count": null,
    "socials": {
     "instagram": "https://instagram.com/shepscards",
-    "facebook": "https://www.facebook.com/shepscollectibles"
+    "facebook": "https://www.facebook.com/shepscollectibles",
+    "x": "https://x.com/bolt"
    },
    "platforms": []
   },
@@ -63987,7 +64304,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/RSAutographs/",
+    "instagram": "https://instagram.com/shop.rsa/",
+    "x": "https://x.com/rsautographs"
+   },
    "platforms": []
   },
   {
@@ -64182,7 +64503,13 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/TheNextLevelGames",
+    "instagram": "https://instagram.com/tnlg_nashville/",
+    "tiktok": "https://tiktok.com/@tnlg_nashville",
+    "youtube": "https://youtube.com/channel/UCti5R_QjsksNKmxK0BkXdfw",
+    "x": "https://twitter.com/TNLG_Nashville"
+   },
    "platforms": []
   },
   {
@@ -64195,7 +64522,13 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/TheNextLevelGames",
+    "instagram": "https://instagram.com/tnlg_nashville/",
+    "tiktok": "https://tiktok.com/@tnlg_nashville",
+    "youtube": "https://youtube.com/channel/UCti5R_QjsksNKmxK0BkXdfw",
+    "x": "https://twitter.com/TNLG_Nashville"
+   },
    "platforms": []
   },
   {
@@ -64399,7 +64732,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/thegoldenage1942",
+    "instagram": "https://instagram.com/the_golden_age_1942/"
+   },
    "platforms": []
   },
   {
@@ -64425,7 +64761,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/thegreatescapenashville",
+    "instagram": "https://instagram.com/thegreatescapenashville",
+    "youtube": "https://youtube.com/@TheGreatEscapeVideos",
+    "x": "https://x.com/TGENashville"
+   },
    "platforms": []
   },
   {
@@ -64483,7 +64824,10 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/ThePUGGamingTN/",
+    "instagram": "https://instagram.com/thepuggamingtn/"
+   },
    "platforms": []
   },
   {
@@ -64509,7 +64853,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/TimeTravelToysLLC/",
+    "instagram": "https://instagram.com/timetraveltoyst3/",
+    "tiktok": "https://tiktok.com/@therealtimetraveltoys",
+    "youtube": "https://youtube.com/@TimeTravelToys-T3Toys"
+   },
    "platforms": []
   },
   {
@@ -64553,7 +64902,9 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/TowneSquareComics"
+   },
    "platforms": []
   },
   {
@@ -64611,7 +64962,12 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/tworiverscards",
+    "instagram": "https://instagram.com/tworiverscards",
+    "youtube": "https://youtube.com/@tworiverscards",
+    "x": "https://twitter.com/widgets"
+   },
    "platforms": []
   },
   {
@@ -64624,7 +64980,13 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/unpluggedtabletop",
+    "instagram": "https://instagram.com/unpluggedtabletop",
+    "tiktok": "https://tiktok.com/@unpluggedtabletop",
+    "youtube": "https://youtube.com/@UnpluggedTabletop",
+    "x": "https://x.com/unpluggedtable"
+   },
    "platforms": []
   },
   {
@@ -64763,7 +65125,11 @@
    "ebay_user": null,
    "ebay_status": "no-ebay-found",
    "live_count": null,
-   "socials": {},
+   "socials": {
+    "facebook": "https://facebook.com/thedudewithoutfear/",
+    "instagram": "https://instagram.com/dude_without_fear_comics",
+    "youtube": "https://youtube.com/c/TheDudeWithoutFear"
+   },
    "platforms": []
   },
   {
@@ -64854,6 +65220,23 @@
    "live_count": null,
    "socials": {
     "instagram": "https://www.instagram.com/premiergames_de/"
+   },
+   "platforms": []
+  },
+  {
+   "name": "sunvalleygamingcom",
+   "town": null,
+   "state": null,
+   "kind": "online-seller",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "sunvalleygamingcom",
+   "ebay_status": "confirmed-selling",
+   "live_count": null,
+   "socials": {
+    "facebook": "https://facebook.com/SunValleyGaming",
+    "instagram": "https://instagram.com/sunvalleygaming/",
+    "x": "https://twitter.com/SunValleyGaming"
    },
    "platforms": []
   },
@@ -64968,6 +65351,26 @@
    "ebay_status": "confirmed-selling",
    "live_count": 7,
    "socials": {},
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Rocket City Toys",
+   "town": "Owens Cross Roads",
+   "state": "AL",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "rocketcitytoys",
+   "ebay_status": "confirmed-selling",
+   "live_count": 6042,
+   "socials": {
+    "instagram": "https://instagram.com/rocketcitytoys",
+    "facebook": "https://www.facebook.com/rocketcitytoys",
+    "x": "https://x.com/rocketcitytoys",
+    "tiktok": "https://www.tiktok.com/@rocketcitytoys"
+   },
    "platforms": [
     "ebay"
    ]
@@ -65153,6 +65556,42 @@
    "platforms": [
     "ebay"
    ]
+  },
+  {
+   "name": "Burbank Sportscards",
+   "town": "Burbank",
+   "state": "CA",
+   "kind": "online-seller",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "burbanksportscards",
+   "ebay_status": "confirmed-selling",
+   "live_count": 40515,
+   "socials": {
+    "facebook": "https://facebook.com/BurbankSportscards/",
+    "instagram": "https://instagram.com/burbankcards/",
+    "tiktok": "https://tiktok.com/@burbanksportscards",
+    "youtube": "https://youtube.com/c/BurbankSportscards",
+    "x": "https://x.com/BurbankCards"
+   },
+   "platforms": []
+  },
+  {
+   "name": "Kit Young Cards",
+   "town": "San Diego",
+   "state": "CA",
+   "kind": "online-seller",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "kityoungcards",
+   "ebay_status": "confirmed-selling",
+   "live_count": 15926,
+   "socials": {
+    "facebook": "https://facebook.com/p/Kit-Young-Cards-100064901971648/",
+    "instagram": "https://instagram.com/kityoungcards/",
+    "tiktok": "https://tiktok.com/@kityoungcards"
+   },
+   "platforms": []
   },
   {
    "name": "American Deals TCG",
@@ -65442,6 +65881,21 @@
    ]
   },
   {
+   "name": "Draft Town Sports Cards",
+   "town": "Sharpsburg",
+   "state": "GA",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "drafttown",
+   "ebay_status": "confirmed-selling",
+   "live_count": 126,
+   "socials": {},
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
    "name": "Duck's Dugout",
    "town": "Marietta",
    "state": "GA",
@@ -65538,6 +65992,23 @@
    ]
   },
   {
+   "name": "The Dwarven Dice Hall",
+   "town": "Brunswick",
+   "state": "GA",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "dwarvendicehall",
+   "ebay_status": "confirmed-selling",
+   "live_count": 1,
+   "socials": {
+    "instagram": "https://instagram.com/thedwarvendicehall"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
    "name": "The Ript Zone",
    "town": "Milledgeville",
    "state": "GA",
@@ -65628,6 +66099,24 @@
    ]
   },
   {
+   "name": "RK Collectibles",
+   "town": "Coralville",
+   "state": "IA",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "rkcollectibles",
+   "ebay_status": "confirmed-selling",
+   "live_count": 14336,
+   "socials": {
+    "instagram": "https://instagram.com/rkcollectiblesiowa",
+    "facebook": "https://www.facebook.com/profile.php?id=100067863591944"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
    "name": "Toy Lair",
    "town": "Cedar Rapids",
    "state": "IA",
@@ -65675,6 +66164,24 @@
     "facebook": "https://www.facebook.com/bbcardconnection",
     "instagram": "https://www.instagram.com/baseballcardconnection",
     "x": "https://twitter.com/BBCCONNECTION"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Baseline Sports Cards",
+   "town": "Schaumburg",
+   "state": "IL",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "baselinesportscards",
+   "ebay_status": "confirmed-selling",
+   "live_count": 17596,
+   "socials": {
+    "facebook": "https://www.facebook.com/baselinecards",
+    "instagram": "https://www.instagram.com/baselinecards"
    },
    "platforms": [
     "ebay"
@@ -66178,6 +66685,44 @@
    ]
   },
   {
+   "name": "Long Street Comics",
+   "town": "London",
+   "state": "KY",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "longstreetcomicsandcards",
+   "ebay_status": "confirmed-selling",
+   "live_count": 89,
+   "socials": {
+    "facebook": "https://facebook.com/LongStreetComics",
+    "instagram": "https://instagram.com/LongStreetComics",
+    "tiktok": "https://tiktok.com/@longstreetcomics",
+    "x": "https://x.com/LongStreetComic"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Talkin' Baseball",
+   "town": "Danville",
+   "state": "KY",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "talkinbaseball",
+   "ebay_status": "confirmed-selling",
+   "live_count": 7,
+   "socials": {
+    "facebook": "https://facebook.com/talkinbaseballdanville",
+    "instagram": "https://instagram.com/talkinbaseball/"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
    "name": "WinCity Sports Cards",
    "town": "Winchester",
    "state": "KY",
@@ -66194,6 +66739,41 @@
    "platforms": [
     "ebay"
    ]
+  },
+  {
+   "name": "4 Sharp Corners",
+   "town": "North Attleboro",
+   "state": "MA",
+   "kind": "online-seller",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "4_sharp_corners",
+   "ebay_status": "confirmed-selling",
+   "live_count": 5989,
+   "socials": {
+    "facebook": "https://facebook.com/4sharpcorners/",
+    "instagram": "https://instagram.com/4sharpcorners/",
+    "tiktok": "https://tiktok.com/@4_sharp_corners"
+   },
+   "platforms": []
+  },
+  {
+   "name": "Kruk Cards",
+   "town": "Rochester",
+   "state": "MI",
+   "kind": "online-seller",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "krukcards",
+   "ebay_status": "confirmed-selling",
+   "live_count": 3521,
+   "socials": {
+    "facebook": "https://facebook.com/Kruk-Cards-85098129710",
+    "instagram": "https://instagram.com/thekrukcards/",
+    "youtube": "https://youtube.com/user/KrukCards",
+    "x": "https://twitter.com/krukcards"
+   },
+   "platforms": []
   },
   {
    "name": "Cardtaku",
@@ -66251,6 +66831,25 @@
    ]
   },
   {
+   "name": "Bradham Memorabilia and Trading Cards",
+   "town": "Oxford",
+   "state": "MS",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "bradhammemorabilia",
+   "ebay_status": "confirmed-selling",
+   "live_count": 294,
+   "socials": {
+    "facebook": "https://www.facebook.com/p/Bradham-Memorabilia-and-Trading-Cards-61576551083395",
+    "instagram": "https://www.instagram.com/bradham_trading_cards",
+    "tiktok": "https://www.tiktok.com/@willbradham551"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
    "name": "Mint 10 Collectibles",
    "town": "Ridgeland",
    "state": "MS",
@@ -66281,6 +66880,342 @@
    "socials": {
     "facebook": "https://www.facebook.com/tupelosportscardsandgames",
     "instagram": "https://www.instagram.com/sportscardsandgames"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Blue Ox Games",
+   "town": "Greenville",
+   "state": "NC",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "blueoxgames",
+   "ebay_status": "confirmed-selling",
+   "live_count": 28,
+   "socials": {
+    "instagram": "https://instagram.com/blueoxgames",
+    "facebook": "https://www.facebook.com/blueoxgames",
+    "x": "https://x.com/blueoxgames",
+    "youtube": "https://www.youtube.com/channel/UCk8OWd20V9Ah4wvwCMWFCaA"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Cape Fear Games",
+   "town": "Wilmington",
+   "state": "NC",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "capefeargames",
+   "ebay_status": "confirmed-selling",
+   "live_count": 21657,
+   "socials": {
+    "instagram": "https://instagram.com/capefeargamesnc",
+    "facebook": "https://www.facebook.com/CapeFearGames",
+    "x": "https://x.com/CapeFearGames",
+    "youtube": "https://youtube.com/c/CapeFearGames"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Ham House Sports",
+   "town": "Wilmington",
+   "state": "NC",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "hamhousesports",
+   "ebay_status": "confirmed-selling",
+   "live_count": 12,
+   "socials": {
+    "facebook": "https://facebook.com/matthamsr",
+    "instagram": "https://instagram.com/hamsixstring",
+    "x": "https://x.com/matthamsr"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Ignition Sports Cards",
+   "town": "Wilmington",
+   "state": "NC",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "ignitionsportscards",
+   "ebay_status": "confirmed-selling",
+   "live_count": 22,
+   "socials": {
+    "x": "https://x.com/ignitionsportsc",
+    "youtube": "https://www.youtube.com/channel/UCiyToYCZWo63YPr7uJIo5SA",
+    "facebook": "https://facebook.com/ignitionsportscards",
+    "instagram": "https://instagram.com/ignitionsportscards/"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Lostboy Comics",
+   "town": "Washington",
+   "state": "NC",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "lostboycomics",
+   "ebay_status": "confirmed-selling",
+   "live_count": 74,
+   "socials": {
+    "facebook": "https://facebook.com/Lostboycomics/",
+    "instagram": "https://instagram.com/lostboycomics/",
+    "tiktok": "https://tiktok.com/@lostboycomics"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Molten Makerspace",
+   "town": "High Point",
+   "state": "NC",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "moltenmakerspace",
+   "ebay_status": "confirmed-selling",
+   "live_count": 8,
+   "socials": {
+    "facebook": "https://facebook.com/shopify",
+    "instagram": "https://instagram.com/shopify",
+    "x": "https://twitter.com/shopify"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Nerdibles",
+   "town": "Roxboro",
+   "state": "NC",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "nerdibles",
+   "ebay_status": "confirmed-selling",
+   "live_count": 1115,
+   "socials": {
+    "facebook": "https://facebook.com/shopnerdibles",
+    "instagram": "https://instagram.com/nerdiblesshop",
+    "tiktok": "https://tiktok.com/@nerdibles"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Oak City Sports Cards",
+   "town": "Raleigh",
+   "state": "NC",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "oakcitysportscards",
+   "ebay_status": "confirmed-selling",
+   "live_count": 139,
+   "socials": {
+    "instagram": "https://instagram.com/oakcitysportscards",
+    "facebook": "https://www.facebook.com/oakcitysportscards"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Raven Forge Games",
+   "town": "Sanford",
+   "state": "NC",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "ravenforgegames",
+   "ebay_status": "confirmed-selling",
+   "live_count": 2,
+   "socials": {
+    "facebook": "https://facebook.com/ravenforgegames",
+    "instagram": "https://instagram.com/ravenforgegames",
+    "tiktok": "https://tiktok.com/@ravenforgegames"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Red Fox Gaming",
+   "town": "Hickory",
+   "state": "NC",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "redfoxgaming",
+   "ebay_status": "confirmed-selling",
+   "live_count": 9,
+   "socials": {
+    "facebook": "https://facebook.com/redfoxgamingllc",
+    "instagram": "https://instagram.com/redfoxgamingonline/",
+    "tiktok": "https://tiktok.com/@redfoxgaming",
+    "youtube": "https://youtube.com/@RedFoxGamingOnline"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Time Tunnel Comics",
+   "town": "Hickory",
+   "state": "NC",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "timetunnelcomics",
+   "ebay_status": "confirmed-selling",
+   "live_count": 14,
+   "socials": {
+    "facebook": "https://facebook.com/2008/fbml",
+    "instagram": "https://instagram.com/timetunnelcomics/"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Trade-It! Rocky Mount",
+   "town": "Rocky Mount",
+   "state": "NC",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "tradeitrockymount",
+   "ebay_status": "confirmed-selling",
+   "live_count": 123,
+   "socials": {
+    "facebook": "https://facebook.com/tradeitstores",
+    "tiktok": "https://tiktok.com/@tradeitstores"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Dave & Adam's Card World",
+   "town": "Amherst",
+   "state": "NY",
+   "kind": "online-seller",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "dacardworld",
+   "ebay_status": "confirmed-selling",
+   "live_count": 3727,
+   "socials": {},
+   "platforms": []
+  },
+  {
+   "name": "PC Sportscards",
+   "town": "Westbury",
+   "state": "NY",
+   "kind": "online-seller",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "pc_sportscards",
+   "ebay_status": "confirmed-selling",
+   "live_count": 7989,
+   "socials": {
+    "facebook": "https://facebook.com/sportscardspc/",
+    "instagram": "https://instagram.com/pc_sportscards/",
+    "youtube": "https://youtube.com/@pcsportscards"
+   },
+   "platforms": []
+  },
+  {
+   "name": "Bomber Sports Cards",
+   "town": "Broadview Heights",
+   "state": "OH",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "bombersportscards",
+   "ebay_status": "confirmed-selling",
+   "live_count": 831,
+   "socials": {
+    "facebook": "https://www.facebook.com/BomberBreaks",
+    "instagram": "https://www.instagram.com/bomberbreaks",
+    "x": "https://twitter.com/BomberBreaks"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "JWigglesCAB",
+   "town": "Wooster",
+   "state": "OH",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "jwigglescab",
+   "ebay_status": "confirmed-selling",
+   "live_count": 67,
+   "socials": {
+    "facebook": "https://facebook.com/jwigglescab/",
+    "instagram": "https://instagram.com/jwigglescab/",
+    "x": "https://twitter.com/jwigglescab"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Lendo's Lair",
+   "town": "Litchfield",
+   "state": "OH",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "lendoslair",
+   "ebay_status": "confirmed-selling",
+   "live_count": 2,
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/lendoslair"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Marzcardz Shop",
+   "town": "Brunswick",
+   "state": "OH",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "marzcardz",
+   "ebay_status": "confirmed-selling",
+   "live_count": 33,
+   "socials": {
+    "instagram": "https://instagram.com/marzcardz",
+    "facebook": "https://www.facebook.com/profile.php?id=100078394258003",
+    "x": "https://x.com/MarzCardz1",
+    "youtube": "https://www.youtube.com/channel/UCca5IeL8Mx29mimBJsBU3rA",
+    "tiktok": "https://www.tiktok.com/@marzcardzshop"
    },
    "platforms": [
     "ebay"
@@ -66417,6 +67352,19 @@
    "platforms": [
     "ebay"
    ]
+  },
+  {
+   "name": "Steel City Collectibles",
+   "town": "White Oak",
+   "state": "PA",
+   "kind": "online-seller",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "steelcitycollectibles1",
+   "ebay_status": "confirmed-selling",
+   "live_count": 11830,
+   "socials": {},
+   "platforms": []
   },
   {
    "name": "Coastal Sports Cards",
@@ -66561,6 +67509,24 @@
    ]
   },
   {
+   "name": "Dugoutdug Sports Collectibles",
+   "town": "Harriman",
+   "state": "TN",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "dugoutdug",
+   "ebay_status": "confirmed-selling",
+   "live_count": 38331,
+   "socials": {
+    "instagram": "https://instagram.com/1dugoutdug",
+    "x": "https://twitter.com/dugoutdug"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
    "name": "Epikos Comics & Games - Northgate",
    "town": "Chattanooga",
    "state": "TN",
@@ -66580,6 +67546,40 @@
     "tcgplayer",
     "manapool",
     "whatnot"
+   ]
+  },
+  {
+   "name": "Evolve Card Shop",
+   "town": "Nashville",
+   "state": "TN",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "evolvecardshop",
+   "ebay_status": "confirmed-selling",
+   "live_count": 501,
+   "socials": {
+    "instagram": "https://instagram.com/evolvecardshop",
+    "facebook": "https://www.facebook.com/evolvecardshop",
+    "tiktok": "https://www.tiktok.com/@evolvecardshop"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Grand Slam Collectibles",
+   "town": "Murfreesboro",
+   "state": "TN",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "grandslamcollectibles",
+   "ebay_status": "confirmed-selling",
+   "live_count": 457,
+   "socials": {},
+   "platforms": [
+    "ebay"
    ]
   },
   {
@@ -66604,6 +67604,40 @@
    ]
   },
   {
+   "name": "Little Shop of Cards",
+   "town": "White House",
+   "state": "TN",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "littleshopofcards",
+   "ebay_status": "confirmed-selling",
+   "live_count": 506,
+   "socials": {
+    "instagram": "https://instagram.com/little_shop_of_cardsllc",
+    "facebook": "https://www.facebook.com/profile.php?id=100091924826460",
+    "tiktok": "https://www.tiktok.com/@littleshopofcards"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Nat20 Games, LLC",
+   "town": "Crossville",
+   "state": "TN",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "nat20games",
+   "ebay_status": "confirmed-selling",
+   "live_count": 47,
+   "socials": {},
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
    "name": "On The Clock Gaming",
    "town": "Old Hickory",
    "state": "TN",
@@ -66614,6 +67648,25 @@
    "ebay_status": "confirmed-selling",
    "live_count": 53,
    "socials": {},
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "Outer Limits Boro",
+   "town": "Murfreesboro",
+   "state": "TN",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "outerlimitsboro",
+   "ebay_status": "confirmed-selling",
+   "live_count": 1505,
+   "socials": {
+    "facebook": "https://facebook.com/outerlimitsboro",
+    "instagram": "https://instagram.com/outerlimitsboro/",
+    "x": "https://twitter.com/outerlimitboro"
+   },
    "platforms": [
     "ebay"
    ]
@@ -66658,6 +67711,44 @@
    ]
   },
   {
+   "name": "The Game Lodge",
+   "town": "Lebanon",
+   "state": "TN",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "thegamelodge",
+   "ebay_status": "confirmed-selling",
+   "live_count": 27,
+   "socials": {
+    "facebook": "https://facebook.com/profile.php",
+    "instagram": "https://instagram.com/thegamelodgestore"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
+   "name": "The Great Escape",
+   "town": "Nashville",
+   "state": "TN",
+   "kind": "brick-and-mortar",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "thegreatescape",
+   "ebay_status": "confirmed-selling",
+   "live_count": 603,
+   "socials": {
+    "facebook": "https://facebook.com/thegreatescapenashville",
+    "instagram": "https://instagram.com/thegreatescapenashville",
+    "youtube": "https://youtube.com/@TheGreatEscapeVideos",
+    "x": "https://x.com/TGENashville"
+   },
+   "platforms": [
+    "ebay"
+   ]
+  },
+  {
    "name": "Underdog Collectibles",
    "town": "Knoxville",
    "state": "TN",
@@ -66676,6 +67767,37 @@
    "platforms": [
     "ebay"
    ]
+  },
+  {
+   "name": "Star City Games",
+   "town": "Roanoke",
+   "state": "VA",
+   "kind": "online-seller",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "starcitygames",
+   "ebay_status": "confirmed-selling",
+   "live_count": 45171,
+   "socials": {
+    "facebook": "https://facebook.com/StarCityGames",
+    "instagram": "https://instagram.com/starcitygames/",
+    "youtube": "https://youtube.com/@scgcoverage",
+    "x": "https://x.com/StarCityGames"
+   },
+   "platforms": []
+  },
+  {
+   "name": "COMC",
+   "town": "Redmond",
+   "state": "WA",
+   "kind": "online-seller",
+   "stage": "ready-to-sample",
+   "next_action": "Ready: sample its live listings, re-check the same day, then a draft can be made for your tap.",
+   "ebay_user": "comc_consignment",
+   "ebay_status": "confirmed-selling",
+   "live_count": 20928091,
+   "socials": {},
+   "platforms": []
   },
   {
    "name": "573 Card Vault",
@@ -66875,5 +67997,5 @@
    ]
   }
  ],
- "as_of": "2026-11-25T14:55:28.921974Z"
+ "as_of": "2026-11-30T18:53:55.165231Z"
 }
