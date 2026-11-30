@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-30T15:13:31.902953+00:00",
+ "generated_at": "2026-11-30T15:18:29.946877+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-11-30 09:10 CST \u2014 25 new coins seen. \u00b7 119061 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-11-30 09:15 CST \u2014 31 new coins seen. \u00b7 119092 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -14,7 +14,7 @@
     },
     {
      "name": "dexscreener_profiles",
-     "status": "answered (15 coins)"
+     "status": "answered (13 coins)"
     },
     {
      "name": "dexscreener_boosts",
@@ -35,12 +35,12 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-11-30T15:11:10.885623+00:00"
+   "detail": "journal last entry 2026-11-30T15:16:00.988084+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-2,113.15 of $500 start \u00b7 max drawdown $2,677.69 (535.5% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-2,102.13 of $500 start \u00b7 max drawdown $2,677.69 (535.5% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
@@ -1727,7 +1727,7 @@
  ],
  "equity_summary": {
   "start": 500.0,
-  "ending_equity": -2113.15,
+  "ending_equity": -2102.13,
   "max_dd_usd": 2677.69,
   "max_dd_pct": 535.5,
   "open_count": 1
@@ -1735,11 +1735,11 @@
  "equity_line": [
   {
    "racer": "ORBIT",
-   "equity": -2113.15,
+   "equity": -2102.13,
    "basis": 500.0,
    "basis_source": "shadow bankroll (report_card convention)",
-   "dd_usd": 2613.15,
-   "dd_pct": 522.6,
+   "dd_usd": 2602.13,
+   "dd_pct": 520.4,
    "flagged": true
   },
   {
@@ -1789,6 +1789,16 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-11-30T15:16:00.988084+00:00",
+   "racer": "ORBIT",
+   "kind": "double_out",
+   "symbol": "INFINITE",
+   "pnl": null,
+   "reason": null,
+   "stake": null,
+   "suspect": false
+  },
   {
    "ts": "2026-11-30T14:51:10.136633+00:00",
    "racer": "ORBIT",
@@ -2056,14 +2066,6 @@
   {
    "ts": "2026-11-30T08:30:02.238865+00:00",
    "racer": "RECOIL",
-   "kind": "enter",
-   "symbol": "BTC/USD",
-   "pnl": null,
-   "reason": null
-  },
-  {
-   "ts": "2026-11-30T08:30:01.972635+00:00",
-   "racer": "GOVERNOR",
    "kind": "enter",
    "symbol": "BTC/USD",
    "pnl": null,
