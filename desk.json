@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-30T16:58:24.681945+00:00",
+ "generated_at": "2026-11-30T17:03:33.019586+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-11-30 10:55 CST \u2014 33 new coins seen. \u00b7 119826 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-11-30 11:00 CST \u2014 55 new coins seen. \u00b7 119881 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-11-30T16:55:57.546083+00:00"
+   "detail": "journal last entry 2026-11-30T17:01:35.200740+00:00"
   },
   {
    "seat": "EQUITY",
@@ -179,7 +179,7 @@
    }
   ],
   "open": 1,
-  "watching": 280
+  "watching": 279
  },
  "racers": [
   {
@@ -188,19 +188,19 @@
    "crew": "recoil",
    "block_no": 1,
    "start": 500.0,
-   "now_worth": 505.52,
-   "open": 3,
-   "last_close": "2026-11-30T11:02:31.017000+00:00",
-   "last_activity": "2026-11-30T14:15:02.327822+00:00",
-   "closed": 48,
-   "wins": 33,
+   "now_worth": 505.93,
+   "open": 2,
+   "last_close": "2026-11-30T17:00:11.006000+00:00",
+   "last_activity": "2026-11-30T17:00:11.006000+00:00",
+   "closed": 49,
+   "wins": 34,
    "losses": 15,
-   "win_pct": 68.8,
-   "pf": 1.32,
+   "win_pct": 69.4,
+   "pf": 1.34,
    "pf_inf": false,
-   "pnl": 5.52,
+   "pnl": 5.93,
    "best_pct": 0.020488301526409444,
-   "best_streak": 8
+   "best_streak": 9
   },
   {
    "label": "GOVERNOR",
@@ -208,19 +208,19 @@
    "crew": "governor",
    "block_no": 1,
    "start": 500.0,
-   "now_worth": 506.05,
-   "open": 3,
-   "last_close": "2026-11-30T11:02:31.017000+00:00",
-   "last_activity": "2026-11-30T14:15:02.439214+00:00",
-   "closed": 19,
-   "wins": 15,
+   "now_worth": 506.46,
+   "open": 2,
+   "last_close": "2026-11-30T17:00:11.006000+00:00",
+   "last_activity": "2026-11-30T17:00:11.006000+00:00",
+   "closed": 20,
+   "wins": 16,
    "losses": 4,
-   "win_pct": 78.9,
-   "pf": 3.91,
+   "win_pct": 80.0,
+   "pf": 4.11,
    "pf_inf": false,
-   "pnl": 6.05,
+   "pnl": 6.46,
    "best_pct": 0.020035098872480447,
-   "best_streak": 7
+   "best_streak": 8
   },
   {
    "label": "AMP",
@@ -1753,16 +1753,16 @@
   },
   {
    "racer": "RECOIL",
-   "equity": 505.52,
+   "equity": 505.93,
    "basis": 500.0,
    "basis_source": "dry_run_wallet in user_data/config-dip.runtime.json",
-   "dd_usd": 0.28,
-   "dd_pct": 0.1,
+   "dd_usd": 0.0,
+   "dd_pct": 0.0,
    "flagged": false
   },
   {
    "racer": "GOVERNOR",
-   "equity": 506.05,
+   "equity": 506.46,
    "basis": 500.0,
    "basis_source": "dry_run_wallet in user_data/config-regime.runtime.json",
    "dd_usd": 0.0,
@@ -1789,6 +1789,22 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-11-30T17:00:11.006000+00:00",
+   "racer": "RECOIL",
+   "kind": "exit",
+   "symbol": "SOL/USD",
+   "pnl": 0.41,
+   "reason": "exit_signal"
+  },
+  {
+   "ts": "2026-11-30T17:00:11.006000+00:00",
+   "racer": "GOVERNOR",
+   "kind": "exit",
+   "symbol": "SOL/USD",
+   "pnl": 0.41,
+   "reason": "dip_reversion"
+  },
   {
    "ts": "2026-11-30T16:51:02.952588+00:00",
    "racer": "ORBIT",
@@ -2056,27 +2072,25 @@
    "reason": null,
    "stake": 25.0,
    "suspect": false
-  },
-  {
-   "ts": "2026-11-30T11:30:43.088672+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "RIKU",
-   "pnl": 6.41,
-   "reason": "rugged",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-30T11:02:31.017000+00:00",
-   "racer": "RECOIL",
-   "kind": "exit",
-   "symbol": "BTC/USD",
-   "pnl": 0.12,
-   "reason": "exit_signal"
   }
  ],
  "decision_log": [
+  {
+   "ts": "2026-11-30T17:00:11.006000+00:00",
+   "racer": "RECOIL",
+   "kind": "exit",
+   "symbol": "SOL/USD",
+   "pnl": 0.41,
+   "reason": "exit_signal"
+  },
+  {
+   "ts": "2026-11-30T17:00:11.006000+00:00",
+   "racer": "GOVERNOR",
+   "kind": "exit",
+   "symbol": "SOL/USD",
+   "pnl": 0.41,
+   "reason": "dip_reversion"
+  },
   {
    "ts": "2026-11-30T16:51:02.952588+00:00",
    "racer": "ORBIT",
@@ -2230,26 +2244,6 @@
    "symbol": "30",
    "pnl": -5.27,
    "reason": "trailing_-5%_from_peak",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-30T01:46:02.892801+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "HUTTER",
-   "pnl": -9.34,
-   "reason": "max_hold_60m",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-30T01:40:56.570078+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "MIM",
-   "pnl": -21.19,
-   "reason": "unarmed_floor_-40%",
    "stake": null,
    "suspect": false
   }
