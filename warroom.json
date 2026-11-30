@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29T17:57:54-06:00",
+ "generated_at": "2026-11-29T18:07:54-06:00",
  "season": {
-  "fleet_pnl": -2611.41,
-  "closed_total": 741,
-  "open_total": 6,
+  "fleet_pnl": -2609.77,
+  "closed_total": 743,
+  "open_total": 4,
   "milestones": [
    {
     "name": "First Blood",
@@ -27,7 +27,7 @@
    },
    {
     "name": "The Edge",
-    "holder": null
+    "holder": "RECOIL"
    },
    {
     "name": "Moonshot",
@@ -47,16 +47,16 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 46,
-    "Road to 100": "46/100",
-    "Record": "31W\u201315L",
-    "Win rate": "67%",
-    "PnL": "$+4.46",
-    "Open": 1,
-    "Profit factor": "1.26"
+    "Closed": 47,
+    "Road to 100": "47/100",
+    "Record": "32W\u201315L",
+    "Win rate": "68%",
+    "PnL": "$+5.41",
+    "Open": 0,
+    "Profit factor": "1.31"
    },
    "demerits": [
     "Bag Holder \u00d71"
@@ -67,16 +67,16 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 17,
-    "Road to 100": "17/100",
-    "Record": "13W\u20134L",
-    "Win rate": "76%",
-    "PnL": "$+5.25",
-    "Open": 1,
-    "Profit factor": "3.52"
+    "Closed": 18,
+    "Road to 100": "18/100",
+    "Record": "14W\u20134L",
+    "Win rate": "78%",
+    "PnL": "$+5.94",
+    "Open": 0,
+    "Profit factor": "3.85"
    },
    "demerits": []
   },
