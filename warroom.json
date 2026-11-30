@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T08:03:00-06:00",
+ "generated_at": "2026-11-30T08:08:00-06:00",
  "season": {
   "fleet_pnl": -2668.87,
   "closed_total": 760,
-  "open_total": 1,
+  "open_total": 3,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,7 +47,7 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 48,
@@ -55,7 +55,7 @@
     "Record": "33W\u201315L",
     "Win rate": "69%",
     "PnL": "$+5.52",
-    "Open": 0,
+    "Open": 1,
     "Profit factor": "1.32"
    },
    "demerits": [
@@ -67,7 +67,7 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 19,
@@ -75,7 +75,7 @@
     "Record": "15W\u20134L",
     "Win rate": "79%",
     "PnL": "$+6.05",
-    "Open": 0,
+    "Open": 1,
     "Profit factor": "3.91"
    },
    "demerits": []
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 288 fresh Solana launches.",
+   "doing": "Holding 1 snipe and tracking 286 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 84,
@@ -113,7 +113,7 @@
     "Win rate": "33%",
     "PnL": "$-270.47",
     "Profit factor": "0.58",
-    "Watching": 288,
+    "Watching": 286,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -209,6 +209,10 @@
   {
    "label": "StoreFab drip wake",
    "value": "Hourly wake returning 200 \u2014 0 in a row (last 07:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+  },
+  {
+   "label": "Netlify credits",
+   "value": "~2410 left (range 2404\u20132415) \u00b7 4 deploys this cycle \u00b7 pool resets Nov 27"
   },
   {
    "label": "Big Fix \u2014 Waves C + D (queued behind B)",
