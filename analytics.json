@@ -1,17 +1,12 @@
 {
- "generated": "2026-11-29T14:39:44",
+ "generated": "2026-11-30T11:40:49",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 80,
+   "pageviews7d": 79,
    "visits7d": 54,
    "by_day": [
-    {
-     "date": "2026-11-23",
-     "pageviews": 7,
-     "visits": 6
-    },
     {
      "date": "2026-11-24",
      "pageviews": 7,
@@ -39,14 +34,19 @@
     },
     {
      "date": "2026-11-29",
-     "pageviews": 7,
-     "visits": 7
+     "pageviews": 11,
+     "visits": 11
+    },
+    {
+     "date": "2026-11-30",
+     "pageviews": 2,
+     "visits": 2
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 23
+     "pageviews": 24
     },
     {
      "path": "/links/",
@@ -61,21 +61,16 @@
      "pageviews": 4
     },
     {
-     "path": "/minecraft/our-realm/",
+     "path": "/contact-us/",
      "pageviews": 3
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 35,
-   "visits7d": 27,
+   "pageviews7d": 34,
+   "visits7d": 26,
    "by_day": [
-    {
-     "date": "2026-11-23",
-     "pageviews": 1,
-     "visits": 1
-    },
     {
      "date": "2026-11-24",
      "pageviews": 5,
@@ -105,20 +100,15 @@
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 35
+     "pageviews": 34
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 31,
-   "visits7d": 29,
+   "pageviews7d": 30,
+   "visits7d": 28,
    "by_day": [
-    {
-     "date": "2026-11-23",
-     "pageviews": 2,
-     "visits": 2
-    },
     {
      "date": "2026-11-24",
      "pageviews": 7,
@@ -148,16 +138,21 @@
      "date": "2026-11-29",
      "pageviews": 1,
      "visits": 1
+    },
+    {
+     "date": "2026-11-30",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "top_pages": [
     {
      "path": "/app/",
-     "pageviews": 23
+     "pageviews": 21
     },
     {
      "path": "/",
-     "pageviews": 8
+     "pageviews": 9
     }
    ]
   }
