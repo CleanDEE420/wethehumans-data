@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29T19:37:54-06:00",
+ "generated_at": "2026-11-29T19:42:55-06:00",
  "season": {
-  "fleet_pnl": -2623.19,
-  "closed_total": 747,
-  "open_total": 4,
+  "fleet_pnl": -2624.82,
+  "closed_total": 748,
+  "open_total": 3,
   "milestones": [
    {
     "name": "First Blood",
@@ -105,22 +105,22 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 3 snipes and tracking 284 fresh Solana launches.",
+   "doing": "Holding 2 snipes and tracking 283 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 74,
-    "Record": "25W\u201349L",
-    "Win rate": "34%",
-    "PnL": "$-226.70",
+    "Closed": 75,
+    "Record": "25W\u201350L",
+    "Win rate": "33%",
+    "PnL": "$-228.33",
     "Profit factor": "0.60",
-    "Watching": 284,
-    "Open": 3,
+    "Watching": 283,
+    "Open": 2,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "669 closed \u00b7 170W\u2013499L \u00b7 $-2633.92",
+    "All-time": "670 closed \u00b7 170W\u2013500L \u00b7 $-2635.55",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 37
    },
@@ -161,12 +161,12 @@
    "id": "dragnet",
    "name": "DRAGNET",
    "role": "Lead hunter",
-   "alive": null,
+   "alive": true,
    "doing": "Banking card shops state by state and small streamers on the side \u2014 outreach on hold, zero sends.",
    "stats": {
     "Shops banked": 4691,
     "Emails": 1288,
-    "Streamers": 393,
+    "Streamers": 423,
     "States in the bank": 24
    },
    "demerits": []
