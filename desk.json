@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-01T14:03:13.078819+00:00",
+ "generated_at": "2026-12-01T14:08:10.231959+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-01 08:00 CST \u2014 0 new coins seen. \u00b7 128008 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-01 08:05 CST \u2014 0 new coins seen. \u00b7 128008 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
-     "status": "FAILED \u2014 stale \u2014 newest launch event is 135 min old (listener down?)"
+     "status": "FAILED \u2014 stale \u2014 newest launch event is 141 min old (listener down?)"
     },
     {
      "name": "dexscreener_profiles",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (23 coins)"
+     "status": "answered (22 coins)"
     }
    ]
   },
@@ -239,9 +239,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 497.25,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-11-30T01:40:06.010000+00:00",
-   "last_activity": "2026-11-30T01:40:06.010000+00:00",
+   "last_activity": "2026-12-01T14:05:02.376986+00:00",
    "closed": 14,
    "wins": 5,
    "losses": 9,
@@ -1800,6 +1800,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-01T14:05:02.376986+00:00",
+   "racer": "AMP",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-01T13:45:56.255563+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2086,14 +2094,6 @@
    "symbol": "BTC/USD",
    "pnl": -0.56,
    "reason": "exit_signal"
-  },
-  {
-   "ts": "2026-11-30T21:30:16.006000+00:00",
-   "racer": "GOVERNOR",
-   "kind": "exit",
-   "symbol": "BTC/USD",
-   "pnl": -0.69,
-   "reason": "dip_reversion"
   }
  ],
  "decision_log": [
