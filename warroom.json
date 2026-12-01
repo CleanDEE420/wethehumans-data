@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T05:18:23-06:00",
+ "generated_at": "2026-12-01T05:23:28-06:00",
  "season": {
   "fleet_pnl": -2783.0,
   "closed_total": 789,
@@ -250,7 +250,7 @@
   {
    "name": "eBay store \u2014 CleanDEE's CleanCards",
    "status": "active",
-   "next_gate": "You \u2014 say the word and the last 23 republish fixes run."
+   "next_gate": "CleanDEE \u2014 your ruling on Gumby's recommendation: run the remaining 21 with a 4-5h sale-badge verdict window (PKMNB1-013 rejoined by ~4h16; PKMNC17-030 was still out at the ~4h20 re-check on Nov 30). The word to run was already given Nov 30\u2026"
   },
   {
    "name": "wethehumans.cool",
@@ -305,7 +305,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Owed: Nov 30 nightly fix.js re-run (stalled chunk 1) - drip.js gap re-run (chunks 6-12) - nightly-driver watchdog-coverage build - Cut 4 quote-runner conversion - KRYPTON work-dir trim (2,260 MB) - Gumby's vet of toolkit lane-1 + Whatnot-pi\u2026"
+   "next_gate": "Owed: fix.js gap re-run (Dec 1 nightly partial) - drip.js gap re-run (chunks 6-12) - nightly-driver watchdog-coverage build - sprite-picker vet - Gumby's vet of toolkit lane-1 + Whatnot-pipe RAW reviews - live proof of the Nov 30 cuts 2 + 4\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -328,7 +328,7 @@
    "next_gate": "Machine - sql/007 + sql/008 ran 2026-11-30 (founder's hands, done and verified). Only sql/009 remains, and it rides the toolkit deploy; then the deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-11-30 10:28 PM CT",
+ "projects_as_of": "2026-12-01 05:22 AM CT",
  "waiting": [
   {
    "title": "Start the daily eBay listing habit \u2014 10 fresh listings a day for a 14-day test?",
