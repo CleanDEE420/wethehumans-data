@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:38:00-06:00",
+ "generated_at": "2026-11-30T19:43:00-06:00",
  "season": {
   "fleet_pnl": -2729.1,
   "closed_total": 784,
@@ -161,12 +161,12 @@
    "id": "dragnet",
    "name": "DRAGNET",
    "role": "Lead hunter",
-   "alive": null,
+   "alive": true,
    "doing": "Banking card shops state by state and small streamers on the side \u2014 outreach on hold, zero sends.",
    "stats": {
     "Shops banked": 4691,
     "Emails": 1288,
-    "Streamers": 423,
+    "Streamers": 424,
     "States in the bank": 24
    },
    "demerits": []
@@ -190,9 +190,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the evening quotes \u2014 ",
+   "doing": "Posting the evening pins \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 25,
+    "Jobs tracked on the board": 26,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 52,
     "Open decisions": 8,
