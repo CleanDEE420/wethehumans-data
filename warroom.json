@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T04:43:37-06:00",
+ "generated_at": "2026-12-01T04:48:29-06:00",
  "season": {
   "fleet_pnl": -2783.0,
   "closed_total": 789,
@@ -133,12 +133,12 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": null,
-   "doing": "Last review filed: KRYPTON StoreFab copy-fix delta review \u2014 Gumby vet (FINAL).",
+   "doing": "Last review filed: KRYPTON StoreFab 0a/0b delta review \u2014 Gumby vet (FINAL).",
    "stats": {
     "Reviews done": "195/200",
-    "Reviews filed": 137,
+    "Reviews filed": 138,
     "Held in queue": 4,
-    "Latest report": "2026-11-30-storefab-copyfix-delta-VET.md",
+    "Latest report": "2026-12-01-storefab-0ab-delta-VET.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
