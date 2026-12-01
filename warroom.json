@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T00:58:47-06:00",
+ "generated_at": "2026-12-01T01:18:41-06:00",
  "season": {
-  "fleet_pnl": -2774.85,
-  "closed_total": 788,
-  "open_total": 1,
+  "fleet_pnl": -2783.0,
+  "closed_total": 789,
+  "open_total": 0,
   "milestones": [
    {
     "name": "First Blood",
@@ -105,22 +105,22 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 285 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 283, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 4,
-    "Record": "0W\u20134L",
+    "Closed": 5,
+    "Record": "0W\u20135L",
     "Win rate": "0%",
-    "PnL": "$-45.75",
+    "PnL": "$-53.90",
     "Profit factor": "0.00",
-    "Watching": 285,
-    "Open": 1,
+    "Watching": 283,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "701 closed \u00b7 182W\u2013519L \u00b7 $-2783.60",
+    "All-time": "702 closed \u00b7 182W\u2013520L \u00b7 $-2791.75",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 27
    },
@@ -133,9 +133,9 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": true,
-   "doing": "Reviewing 2026-11-30-toolkit-ui-pile right now.",
+   "doing": "Reviewing 2026-11-30-storefab-copyfix-delta right now.",
    "stats": {
-    "Reviews done": "191/199",
+    "Reviews done": "192/199",
     "Reviews filed": 132,
     "Held in queue": 4,
     "Latest report": "2026-11-30-storefab-pack-spend-VET.md",
@@ -208,7 +208,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 1 in a row (last 12:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 2 in a row (last 01:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
