@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T01:58:48.968693+00:00",
+ "generated_at": "2026-12-01T02:01:19.583874+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
@@ -30,7 +30,7 @@
   {
    "seat": "EXIT",
    "status": "live",
-   "detail": "trail arms at +5% peak, \u22125% drop \u00b7 un-armed floor \u221240% \u00b7 double-out at 2\u00d7 \u00b7 \u221260% hard stop \u00b7 60-min max hold \u00b7 rug exit under $2K mcap \u00b7 entry gate: concentration / creator / rugcheck"
+   "detail": "trail arms at +5% peak, \u22125% drop \u00b7 un-armed floor \u221230% \u00b7 double-out at 2\u00d7 \u00b7 \u221260% hard stop \u00b7 60-min max hold \u00b7 rug exit under $2K mcap \u00b7 entry gate: concentration / creator / rugcheck"
   },
   {
    "seat": "LOGGER",
@@ -137,16 +137,16 @@
    },
    {
     "no": 6,
-    "lo": 597,
+    "lo": 699,
     "hi": 698,
-    "n": 102,
-    "wins": 37,
-    "losses": 65,
-    "pnl": -330.63,
-    "pf": 0.59,
+    "n": 0,
+    "wins": 0,
+    "losses": 0,
+    "pnl": 0.0,
+    "pf": null,
     "final": false,
     "start": 500.0,
-    "now_worth": 169.37
+    "now_worth": 500.0
    }
   ],
   "quarantine": [
@@ -168,6 +168,16 @@
     "losses": 63,
     "pnl": -324.49,
     "pf": 0.51,
+    "pf_inf": false
+   },
+   {
+    "lo": 597,
+    "hi": 698,
+    "n": 102,
+    "wins": 37,
+    "losses": 65,
+    "pnl": -330.63,
+    "pf": 0.59,
     "pf_inf": false
    }
   ],
