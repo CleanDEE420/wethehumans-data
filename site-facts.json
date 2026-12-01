@@ -1,9 +1,9 @@
 {
  "sale": {
-  "active": false,
-  "percent": 0,
-  "label": "No storewide sale is currently running.",
-  "wall_note": "Prices are live eBay list prices. No storewide sale is running right now, so the wall price is the price — $2.96 is the floor they live at. Buy more, save more — the discount grows with your order, up to 33% off when you buy 4 or more cards."
+  "active": true,
+  "percent": 5,
+  "label": "5% off storewide is running now through Dec 30.",
+  "wall_note": "Prices are live eBay list prices — and a 5% storewide sale is running right now through Dec 30, so wall cards ring up at $2.81 on eBay. $2.96 is the floor they live at. Buy more, save more — the discount grows with your order, up to 33% off when you buy 4 or more cards."
  },
- "updated": "2026-11-02"
+ "updated": "2026-11-30"
 }
