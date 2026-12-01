@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-01T19:48:21.919003+00:00",
+ "generated_at": "2026-12-01T19:53:11.185686+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-01 13:45 CST \u2014 35 new coins seen. \u00b7 129465 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-01 13:50 CST \u2014 25 new coins seen. \u00b7 129490 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-01T19:46:33.917407+00:00"
+   "detail": "journal last entry 2026-12-01T19:51:08.398120+00:00"
   },
   {
    "seat": "EQUITY",
@@ -45,7 +45,7 @@
   {
    "seat": "RISK GATE",
    "status": "shadow",
-   "detail": "712 verdicts logged \u00b7 219 would-block \u00b7 shadow only \u2014 blocks nothing \u00b7 last 2026-12-01T18:25:40.095832+00:00"
+   "detail": "713 verdicts logged \u00b7 219 would-block \u00b7 shadow only \u2014 blocks nothing \u00b7 last 2026-12-01T19:50:19.458670+00:00"
   }
  ],
  "crew": {
@@ -189,7 +189,7 @@
    }
   ],
   "open": 1,
-  "watching": 277
+  "watching": 279
  },
  "racers": [
   {
