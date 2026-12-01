@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T18:43:01-06:00",
+ "generated_at": "2026-11-30T18:48:00-06:00",
  "season": {
   "fleet_pnl": -2729.1,
   "closed_total": 784,
@@ -122,7 +122,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "697 closed \u00b7 182W\u2013515L \u00b7 $-2737.85",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 27
+    "Entries (24h)": 26
    },
    "demerits": [
     "Bag Holder \u00d7212"
@@ -190,9 +190,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "On watch over the machine.",
+   "doing": "Review complete \u2014 chunk-26-done",
    "stats": {
-    "Jobs tracked on the board": 24,
+    "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 80,
     "Open decisions": 1,
