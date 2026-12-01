@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-01T14:58:12.018514+00:00",
+ "generated_at": "2026-12-01T15:03:16.226132+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-01 08:55 CST \u2014 1 new coins seen. \u00b7 128017 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-01 09:00 CST \u2014 0 new coins seen. \u00b7 128017 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
-     "status": "FAILED \u2014 stale \u2014 newest launch event is 191 min old (listener down?)"
+     "status": "FAILED \u2014 stale \u2014 newest launch event is 196 min old (listener down?)"
     },
     {
      "name": "dexscreener_profiles",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (22 coins)"
+     "status": "answered (23 coins)"
     }
    ]
   },
@@ -219,9 +219,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 505.95,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-11-30T21:30:16.006000+00:00",
-   "last_activity": "2026-11-30T21:30:16.006000+00:00",
+   "last_activity": "2026-12-01T15:00:02.157156+00:00",
    "closed": 22,
    "wins": 17,
    "losses": 5,
@@ -1800,6 +1800,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-01T15:00:02.157156+00:00",
+   "racer": "GOVERNOR",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-01T14:56:27.149399+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2085,16 +2093,6 @@
    "pnl": 0.54,
    "reason": "trailing_-5%_from_peak",
    "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-30T22:46:18.220275+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "shay",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
    "suspect": false
   }
  ],
