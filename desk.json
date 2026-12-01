@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-01T16:03:11.807119+00:00",
+ "generated_at": "2026-12-01T16:08:16.392207+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-01 10:00 CST \u2014 1 new coins seen. \u00b7 128026 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-01 10:05 CST \u2014 0 new coins seen. \u00b7 128026 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
-     "status": "FAILED \u2014 stale \u2014 newest launch event is 256 min old (listener down?)"
+     "status": "FAILED \u2014 stale \u2014 newest launch event is 261 min old (listener down?)"
     },
     {
      "name": "dexscreener_profiles",
@@ -239,9 +239,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 497.25,
-   "open": 1,
+   "open": 2,
    "last_close": "2026-11-30T01:40:06.010000+00:00",
-   "last_activity": "2026-12-01T14:05:02.376986+00:00",
+   "last_activity": "2026-12-01T16:05:01.732364+00:00",
    "closed": 14,
    "wins": 5,
    "losses": 9,
@@ -1800,6 +1800,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-01T16:05:01.732364+00:00",
+   "racer": "AMP",
+   "kind": "enter",
+   "symbol": "SOL/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-01T16:00:02.416918+00:00",
    "racer": "GOVERNOR",
    "kind": "enter",
@@ -2079,16 +2087,6 @@
    "pnl": null,
    "reason": null,
    "stake": 25.0,
-   "suspect": false
-  },
-  {
-   "ts": "2026-11-30T23:11:17.687025+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "PQC",
-   "pnl": -14.27,
-   "reason": "unarmed_floor_-40%",
-   "stake": null,
    "suspect": false
   }
  ],
