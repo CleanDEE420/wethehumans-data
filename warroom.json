@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T08:03:23-06:00",
+ "generated_at": "2026-12-01T08:08:22-06:00",
  "season": {
   "fleet_pnl": -2795.11,
   "closed_total": 794,
-  "open_total": 0,
+  "open_total": 1,
   "milestones": [
    {
     "name": "First Blood",
@@ -85,7 +85,7 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Listening for Reddit chatter spikes \u2014 quiet right now",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 14,
@@ -93,7 +93,7 @@
     "Record": "5W\u20139L",
     "Win rate": "36%",
     "PnL": "$-2.75",
-    "Open": 0,
+    "Open": 1,
     "Profit factor": "0.74"
    },
    "demerits": [
@@ -212,7 +212,7 @@
   },
   {
    "label": "Netlify credits",
-   "value": "~2410 left (range 2404\u20132415) \u00b7 4 deploys this cycle \u00b7 pool resets Nov 27"
+   "value": "~609.2 left (range 609.2\u2013609.2) \u00b7 14 deploys this cycle \u00b7 pool resets Nov 27"
   },
   {
    "label": "Big Fix \u2014 Waves C + D (queued behind B)",
