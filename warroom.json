@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:03:02-06:00",
+ "generated_at": "2026-11-30T19:13:01-06:00",
  "season": {
   "fleet_pnl": -2729.1,
   "closed_total": 784,
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 281, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 282, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 102,
@@ -113,7 +113,7 @@
     "Win rate": "36%",
     "PnL": "$-330.63",
     "Profit factor": "0.59",
-    "Watching": 281,
+    "Watching": 282,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -135,7 +135,7 @@
    "alive": true,
    "doing": "Reviewing 2026-11-30-toolkit-ui-pile right now.",
    "stats": {
-    "Reviews done": "191/197",
+    "Reviews done": "191/198",
     "Reviews filed": 132,
     "Held in queue": 4,
     "Latest report": "2026-11-30-storefab-pack-spend-VET.md",
@@ -194,8 +194,8 @@
    "stats": {
     "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 80,
-    "Open decisions": 1,
+    "Open tasks": 52,
+    "Open decisions": 8,
     "Projects": 19
    },
    "demerits": []
@@ -328,7 +328,7 @@
    "next_gate": "You - run sql/007 + sql/008 in the ForeverHumans Supabase project (his hands); then the toolkit deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-11-30 06:02 AM CT",
+ "projects_as_of": "2026-11-30 07:09 PM CT",
  "waiting": [
   {
    "title": "StoreFab drip is flapping \u2014 add a flap alert?",
@@ -336,38 +336,38 @@
    "link": null
   },
   {
-   "title": "Mail the DC Mechanical winding-up envelope",
-   "detail": "Form LLC-13 + check to the Secretary of State \u00b7 the kit is filled out and ready Link: no link \u2014 it's a paper envelope. Steps: 1) The kit is filled out: Form LLC-13 + check. 2) Mail it to the Secretary of State. 3) Tell G\u2026 (due: when ready)",
+   "title": "Approve the drafted Mastodon name + bio?",
+   "detail": "The profile-set builder is BUILT + DEPLOYED (Nov 13 pile, deploy 6af72ce1). The only step left is your taste call on the drafted name + bio \u2014 approve it and the profile set runs itself. Gumby's call: approve as drafted;\u2026",
    "link": null
   },
   {
-   "title": "Update the card on GitHub billing (Belabox)",
-   "detail": "Belabox Cloud rides the GitHub Sponsors sub \u2014 payment failed Oct 30, retries into mid-Nov; if it lapses, FPV\u2192OBS goes dark. Status unverified either way (Phase 0 re-date 2026-11-28: the 'mid-Nov' wording was stale). Link\u2026 (due: check now \u2014 unverified)",
-   "link": "https://github.com/settings/billing/payment_information"
-  },
-  {
-   "title": "Driver's license renewal",
-   "detail": "Expires Dec 16, 2026 \u2014 a license-office trip, ~30 min. \u2014 Expires Dec 16, 2026 \u2014 yours to handle (already on your list; shown here so the board carries it). Link: Missouri DOR license-office finder \u2014 http://dor.mo.gov/off\u2026 (due: Dec 16, 2026)",
-   "link": "http://dor.mo.gov/offloc/"
-  },
-  {
-   "title": "Experian: check the OneMain dispute result and report back",
-   "detail": "Sign in to Experian and report back what the OneMain result says. \u2014 The Experian/OneMain dispute results are ready (Nov 25, ~2 weeks early) \u2014 viewable online only, inside his own Experian account, for about 30 days. Gumb\u2026 (due: before Dec 3)",
+   "title": "How many StoreFab signups earn a seller a free shirt?",
+   "detail": "Founder idea 2026-11-07: a seller who brings in N signups earns a free StoreFab shirt. Needs the number, and what counts \u2014 Gumby's definition: a signup = account created + eBay store connected. Gumby's call: 5 \u2014 reachabl\u2026",
    "link": null
   },
   {
-   "title": "Delete the duplicate 8:30 AM Facebook post",
-   "detail": "Today \u2014 two identical copies of the 8:30 AM post are live on Gumby's Stage; Gumby's tools can't delete a published Page post, so this one's yours (~2 min). \u2014 The first create timed out but had landed server-side; the ret\u2026 (due: today)",
+   "title": "ORBIT Block 6: apply the staged pack, revert to Block 3, or keep current?",
+   "detail": "Paper only \u2014 no real money, verdict bars unchanged (PF >= 1.25 after costs, DD < 10%, beats buy-and-hold, >= 4 weeks per block). Block 5 was FALSIFIED Nov 27; the Block 6 apply pack is staged from its lessons. Gumby's ca\u2026",
    "link": null
   },
   {
-   "title": "Supabase: run sql/007 + sql/008 in the ForeverHumans project",
-   "detail": "One trip, 2 minutes \u2014 the webhook table (007) and the show-state table (008) both go into the foreverhumans-toolkit project. \u2014 The first sql/007 attempt landed in the wrong org's project: foreverhumans-toolkit lives in t\u2026 (due: before the next show)",
+   "title": "Sprite buddies: approve the 6 characters as-is, or name the redo list?",
+   "detail": "All 6 sprite buddy characters are built and verified on disk (348 frames, toolkit/assets/buddy-skins/). Nothing is wired until your look. Known weak spots are documented per character (a mouth scribble on Sprout's clap f\u2026",
    "link": null
   },
   {
-   "title": "Search Console: re-request the 2 validations",
-   "detail": "Two taps \u2014 the wethehumans.cool fixes are live; Google just needs the re-check requests. \u2014 The /home-2/ cleanup shipped Nov 26 and the sitemap is clean; both validations wait on a human re-request inside the property (Gu\u2026 (due: 2 min)",
+   "title": "Turn on the dex listing-watch for the last 45?",
+   "detail": "The watch is built-ready: it pattern-matches new store listings (from the daily pull other jobs already make) against the 45 missing species and wakes Gumby only on a candidate hit, SKU attached. It was staged behind you\u2026",
+   "link": null
+  },
+  {
+   "title": "Outreach letters: send the staged set, or fold into the Dec 1 wave sitting?",
+   "detail": "The Nov 26 staged set (5 sellers, each with a same-day verified finding) never got its send ruling; RK Collectibles from that set was sent Nov 27. Tomorrow (Dec 1) the sampling wave runs \u2014 12 sample-due sellers, Steel Ci\u2026",
+   "link": null
+  },
+  {
+   "title": "Approve a Gumby call to Mercy billing to settle the 2 open questions?",
+   "detail": "Mercy: at /mo, paid direct, not on the credit report. Two questions were never checked: (1) is it internal Mercy collections or an outside agency? (2) is the plan actually in force? Gumby's call: approve the call \u2014 it fi\u2026",
    "link": null
   }
  ]
