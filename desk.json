@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-01T23:03:36.730279+00:00",
+ "generated_at": "2026-12-01T23:08:28.340648+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-01 17:00 CST \u2014 27 new coins seen. \u00b7 130865 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-01 17:05 CST \u2014 39 new coins seen. \u00b7 130904 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -25,7 +25,7 @@
   {
    "seat": "SNIPER / EXECUTOR",
    "status": "live",
-   "detail": "ORBIT paper \u00b7 720 entered all time \u00b7 2 open now \u00b7 3 Freqtrade racers (all running)"
+   "detail": "ORBIT paper \u00b7 721 entered all time \u00b7 3 open now \u00b7 3 Freqtrade racers (all running)"
   },
   {
    "seat": "EXIT",
@@ -35,12 +35,12 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-01T23:01:15.855477+00:00"
+   "detail": "journal last entry 2026-12-01T23:06:06.308068+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-2,345.83 of $500 start \u00b7 max drawdown $2,845.83 (569.2% of bankroll) \u00b7 2 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-2,345.83 of $500 start \u00b7 max drawdown $2,845.83 (569.2% of bankroll) \u00b7 3 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
@@ -188,8 +188,8 @@
     "pnl": 182037.18
    }
   ],
-  "open": 2,
-  "watching": 293
+  "open": 3,
+  "watching": 294
  },
  "racers": [
   {
@@ -1740,7 +1740,7 @@
   "ending_equity": -2345.83,
   "max_dd_usd": 2845.83,
   "max_dd_pct": 569.2,
-  "open_count": 2
+  "open_count": 3
  },
  "equity_line": [
   {
@@ -1799,6 +1799,16 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-01T23:06:06.308068+00:00",
+   "racer": "ORBIT",
+   "kind": "enter",
+   "symbol": "BUFFET",
+   "pnl": null,
+   "reason": null,
+   "stake": 25.0,
+   "suspect": false
+  },
   {
    "ts": "2026-12-01T22:51:27.160024+00:00",
    "racer": "ORBIT",
@@ -2072,14 +2082,6 @@
    "symbol": "BTC/USD",
    "pnl": -0.69,
    "reason": "exit_signal"
-  },
-  {
-   "ts": "2026-12-01T16:05:01.732364+00:00",
-   "racer": "AMP",
-   "kind": "enter",
-   "symbol": "SOL/USD",
-   "pnl": null,
-   "reason": null
   }
  ],
  "decision_log": [
