@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T14:03:44-06:00",
+ "generated_at": "2026-12-01T14:08:32-06:00",
  "season": {
-  "fleet_pnl": -2815.68,
-  "closed_total": 801,
-  "open_total": 3,
+  "fleet_pnl": -2816.73,
+  "closed_total": 802,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -85,16 +85,16 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 14,
-    "Road to 100": "14/100",
-    "Record": "5W\u20139L",
-    "Win rate": "36%",
-    "PnL": "$-2.75",
-    "Open": 2,
-    "Profit factor": "0.74"
+    "Closed": 15,
+    "Road to 100": "15/100",
+    "Record": "5W\u201310L",
+    "Win rate": "33%",
+    "PnL": "$-3.80",
+    "Open": 1,
+    "Profit factor": "0.68"
    },
    "demerits": [
     "FOMO Chase \u00d71"
