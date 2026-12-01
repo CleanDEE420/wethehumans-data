@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-01T01:06:06",
+ "generated": "2026-12-01T11:41:42",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 89,
-   "visits7d": 58,
+   "pageviews7d": 94,
+   "visits7d": 62,
    "by_day": [
     {
      "date": "2026-11-25",
@@ -39,37 +39,37 @@
     },
     {
      "date": "2026-12-01",
-     "pageviews": 1,
-     "visits": 1
+     "pageviews": 6,
+     "visits": 5
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 24
+     "pageviews": 25
     },
     {
      "path": "/links/",
-     "pageviews": 9
+     "pageviews": 10
     },
     {
      "path": "/minecraft/",
-     "pageviews": 7
-    },
-    {
-     "path": "/minecraft/farms/",
-     "pageviews": 4
+     "pageviews": 8
     },
     {
      "path": "/contact-us/",
+     "pageviews": 4
+    },
+    {
+     "path": "/minecraft/farms/",
      "pageviews": 4
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 30,
-   "visits7d": 22,
+   "pageviews7d": 32,
+   "visits7d": 24,
    "by_day": [
     {
      "date": "2026-11-25",
@@ -93,14 +93,14 @@
     },
     {
      "date": "2026-12-01",
-     "pageviews": 1,
-     "visits": 1
+     "pageviews": 3,
+     "visits": 3
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 30
+     "pageviews": 32
     }
    ]
   },

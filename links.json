@@ -38,7 +38,7 @@
   },
   {
    "label": "🎥 Whatnot — Live Shows & Shop",
-   "desc": "CleanDEE's PokéShack: Surprise Sets run the show — $1-start stack on the side, spins, and the item shop",
+   "desc": "CleanDEE's PokéShack: Surprise Sets run the show — $1-start stack on the side, and the item shop",
    "url": "https://whatnot.com/s/ae8yBj0i",
    "external": true
   },
@@ -152,13 +152,13 @@
   },
   {
    "label": "🧱 The $2.96 Wall",
-   "desc": "Every floor-price card on one wall — shuffle it, spin it, dig it",
+   "desc": "Every floor-price card on one wall — shuffle it, dig it",
    "url": "/the-wall/",
    "external": false
   },
   {
    "label": "🎯 Want-List Checker",
-   "desc": "Your missing Pokédex species checked against 728 in stock",
+   "desc": "Your missing Pokédex species checked against 735 in stock",
    "url": "/want-checker/",
    "external": false
   },
@@ -178,6 +178,18 @@
    "label": "🃏 Browse the Cards",
    "desc": "Search and browse every live listing with photos",
    "url": "/cards/",
+   "external": false
+  },
+  {
+   "label": "🌟 Awesome Humans",
+   "desc": "Awesome humans inspiring others — tributes & good-human spotlights",
+   "url": "/awesome-humans/",
+   "external": false
+  },
+  {
+   "label": "❤️ Ways to Help",
+   "desc": "Support We The Humans — the heartfelt version. It's not a team or company, it's just me.",
+   "url": "/waystohelp/",
    "external": false
   }
  ]
