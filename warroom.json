@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T22:13:06-06:00",
+ "generated_at": "2026-11-30T22:18:56-06:00",
  "season": {
   "fleet_pnl": -2754.13,
   "closed_total": 786,
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 283 fresh Solana launches.",
+   "doing": "Holding 1 snipe and tracking 282 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 2,
@@ -113,7 +113,7 @@
     "Win rate": "0%",
     "PnL": "$-25.03",
     "Profit factor": "0.00",
-    "Watching": 283,
+    "Watching": 282,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -147,7 +147,7 @@
    "id": "forge",
    "name": "FORGE",
    "role": "Image maker",
-   "alive": true,
+   "alive": null,
    "doing": "Nightly stacker \u2014 last run 2026-11-29 22:37 CT (run 22, nightly stacker): 7 pieces made. Next run tonight.",
    "stats": {
     "Last run": "2026-11-29 22:37 CT (run 22, nightly stacker)",
@@ -208,7 +208,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 09:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 1 in a row (last 10:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
