@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T10:33:32-06:00",
+ "generated_at": "2026-12-01T10:43:40-06:00",
  "season": {
-  "fleet_pnl": -2797.5,
-  "closed_total": 796,
-  "open_total": 3,
+  "fleet_pnl": -2798.19,
+  "closed_total": 797,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -67,16 +67,16 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 23,
-    "Road to 100": "23/100",
-    "Record": "17W\u20136L",
-    "Win rate": "74%",
-    "PnL": "$+4.94",
-    "Open": 1,
-    "Profit factor": "2.31"
+    "Closed": 24,
+    "Road to 100": "24/100",
+    "Record": "17W\u20137L",
+    "Win rate": "71%",
+    "PnL": "$+4.25",
+    "Open": 0,
+    "Profit factor": "1.95"
    },
    "demerits": []
   },
@@ -122,7 +122,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "708 closed \u00b7 184W\u2013524L \u00b7 $-2805.24",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 22
+    "Entries (24h)": 21
    },
    "demerits": [
     "Bag Holder \u00d7212"
