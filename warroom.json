@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T22:24:05-06:00",
+ "generated_at": "2026-11-30T22:28:50-06:00",
  "season": {
   "fleet_pnl": -2754.13,
   "closed_total": 786,
@@ -194,8 +194,8 @@
    "stats": {
     "Jobs tracked on the board": 24,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 52,
-    "Open decisions": 8,
+    "Open tasks": 53,
+    "Open decisions": 5,
     "Projects": 19
    },
    "demerits": []
@@ -235,7 +235,7 @@
   {
    "name": "StoreFab \u2014 seller tools",
    "status": "active",
-   "next_gate": "Machine - the repair deploy shipped Nov 28 (deployed, soaking; drip-wake proof not landing yet - flap-alert decision open). The next StoreFab pile waits on your deploy word in a sitting."
+   "next_gate": "Machine - the repair deploy shipped Nov 28 (deployed, soaking; drip-wake proof not landing yet - flap alert ruled Nov 30, built + live). The next StoreFab pile waits on your deploy word in a sitting."
   },
   {
    "name": "Gemini chatbot \u2014 wethehumans.cool",
@@ -290,7 +290,7 @@
   {
    "name": "DC Command \u2014 the board itself",
    "status": "active",
-   "next_gate": "You \u2014 paste the Groq key in Netlify (dc-command env) when you feel like it."
+   "next_gate": "Machine \u2014 the Groq key was pasted + verified 2026-11-28; the council's Groq seat is live. Nothing owed from you."
   },
   {
    "name": "Household / admin",
@@ -310,7 +310,7 @@
   {
    "name": "Trading bot \u2014 paper experiment",
    "status": "active",
-   "next_gate": "You \u2014 Block 6 floor pick: tighten it, revert to Block 3 shape, or keep."
+   "next_gate": "Machine \u2014 Block 6 floor ruled + applied 2026-11-30: the floor is now \u221230%. Nothing owed from you."
   },
   {
    "name": "StoreFab \u2014 outreach",
@@ -320,54 +320,54 @@
   {
    "name": "Etsy \u2014 WeTheHumansPrints",
    "status": "live",
-   "next_gate": "You \u2014 the first-6 price-fit sweep rides the next sitting."
+   "next_gate": "Machine \u2014 the first-6 price-fit sweep ran 2026-11-30: all 6 listings were already at target prices. Nothing owed from you."
   },
   {
    "name": "ForeverHumans toolkit \u2014 streamer tools",
    "status": "live",
-   "next_gate": "You - run sql/007 + sql/008 in the ForeverHumans Supabase project (his hands); then the toolkit deploy word ships the showdoor fix and alerts push live instead of polling."
+   "next_gate": "Machine - sql/007 + sql/008 ran 2026-11-30 (founder's hands, done and verified). Only sql/009 remains, and it rides the toolkit deploy; then the deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-11-30 07:09 PM CT",
+ "projects_as_of": "2026-11-30 10:28 PM CT",
  "waiting": [
   {
-   "title": "StoreFab drip is flapping \u2014 add a flap alert?",
-   "detail": "Nightly sweep 2026-11-27: the hourly StoreFab drip wake failed about half of today's wakes (timeout, 'no evidence', posted 0), interleaved with clean runs \u2014 so the 24-consecutive-failure escalation never fires and a half\u2026",
+   "title": "Start the daily eBay listing habit \u2014 10 fresh listings a day for a 14-day test?",
+   "detail": "From the overnight ideas list (idea 1), built on tonight's council record. The store went quiet for ~2 weeks and impressions fell from ~6M to ~1.5-2M per 30 days. The routine: 10 fresh listings a day from the intake pile\u2026",
    "link": null
   },
   {
-   "title": "Approve the drafted Mastodon name + bio?",
-   "detail": "The profile-set builder is BUILT + DEPLOYED (Nov 13 pile, deploy 6af72ce1). The only step left is your taste call on the drafted name + bio \u2014 approve it and the profile set runs itself. Gumby's call: approve as drafted;\u2026",
+   "title": "This week's main push \u2014 StoreFab stranger proof, merch + Etsy, or both?",
+   "detail": "From the overnight ideas list (idea 2). The 6-seat council split on the single highest-leverage move: one stranger through StoreFab (2 seats), the daily eBay listing habit (2 seats), a 14-day push across the built cups (\u2026",
    "link": null
   },
   {
-   "title": "How many StoreFab signups earn a seller a free shirt?",
-   "detail": "Founder idea 2026-11-07: a seller who brings in N signups earns a free StoreFab shirt. Needs the number, and what counts \u2014 Gumby's definition: a signup = account created + eBay store connected. Gumby's call: 5 \u2014 reachabl\u2026",
+   "title": "Build the free StoreFab grade a seller gets before connecting?",
+   "detail": "From the overnight ideas list (idea 4). Today the first thing StoreFab asks a stranger is the biggest thing: connect your eBay account. This flips it: a seller pastes their store link and gets a grade plus real findings\u2026",
    "link": null
   },
   {
-   "title": "ORBIT Block 6: apply the staged pack, revert to Block 3, or keep current?",
-   "detail": "Paper only \u2014 no real money, verdict bars unchanged (PF >= 1.25 after costs, DD < 10%, beats buy-and-hold, >= 4 weeks per block). Block 5 was FALSIFIED Nov 27; the Block 6 apply pack is staged from its lessons. Gumby's ca\u2026",
+   "title": "Put the Wall bundle on the store \u2014 any 10 cards for ?",
+   "detail": "From the overnight ideas list (idea 7), a single-seat council idea (Grok). The Nov 27 Whatnot show averaged about per order in goods \u2014 lots of orders, tiny baskets. A standing deal \u2014 pick any 10 wall cards for \u2014 uses eBa\u2026",
    "link": null
   },
   {
-   "title": "Sprite buddies: approve the 6 characters as-is, or name the redo list?",
-   "detail": "All 6 sprite buddy characters are built and verified on disk (348 frames, toolkit/assets/buddy-skins/). Nothing is wired until your look. Known weak spots are documented per character (a mouth scribble on Sprout's clap f\u2026",
+   "title": "Sell a Stay Curious mini-guide on Gumroad, beside Book 1?",
+   "detail": "From the overnight ideas list (idea 9), a single-seat council idea (Gemini). Take the strongest ~30 already-written, source-checked Stay Curious cards on one theme and bind them into one tight guide at , sold on Gumroad\u2026",
    "link": null
   },
   {
-   "title": "Turn on the dex listing-watch for the last 45?",
-   "detail": "The watch is built-ready: it pattern-matches new store listings (from the daily pull other jobs already make) against the 45 missing species and wakes Gumby only on a candidate hit, SKU attached. It was staged behind you\u2026",
+   "title": "Mail the DC Mechanical winding-up envelope",
+   "detail": "Form LLC-13 + check to the Secretary of State \u00b7 the kit is filled out and ready Link: no link \u2014 it's a paper envelope. Steps: 1) The kit is filled out: Form LLC-13 + check. 2) Mail it to the Secretary of State. 3) Tell G\u2026 (due: when ready)",
    "link": null
   },
   {
-   "title": "Outreach letters: send the staged set, or fold into the Dec 1 wave sitting?",
-   "detail": "The Nov 26 staged set (5 sellers, each with a same-day verified finding) never got its send ruling; RK Collectibles from that set was sent Nov 27. Tomorrow (Dec 1) the sampling wave runs \u2014 12 sample-due sellers, Steel Ci\u2026",
-   "link": null
+   "title": "Update the card on GitHub billing (Belabox)",
+   "detail": "Belabox Cloud rides the GitHub Sponsors sub \u2014 payment failed Oct 30, retries into mid-Nov; if it lapses, FPV\u2192OBS goes dark. Status unverified either way (Phase 0 re-date 2026-11-28: the 'mid-Nov' wording was stale). Link\u2026 (due: check now \u2014 unverified)",
+   "link": "https://github.com/settings/billing/payment_information"
   },
   {
-   "title": "Approve a Gumby call to Mercy billing to settle the 2 open questions?",
-   "detail": "Mercy: at /mo, paid direct, not on the credit report. Two questions were never checked: (1) is it internal Mercy collections or an outside agency? (2) is the plan actually in force? Gumby's call: approve the call \u2014 it fi\u2026",
+   "title": "Check CLEANmachine if KRYPTON stalls",
+   "detail": "The review bridge went unreachable ~21:49 CT Nov 30 (chunk retries returning 0 bytes). If the PC is on the lock screen, log in and restart the Bionic server: lms server start --bind 0.0.0.0 --port 1235. The 2 pre-approve\u2026 (due: if KRYPTON reviews stall)",
    "link": null
   }
  ]
