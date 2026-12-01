@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T16:08:29-06:00",
+ "generated_at": "2026-12-01T16:13:38-06:00",
  "season": {
-  "fleet_pnl": -2817.49,
-  "closed_total": 806,
-  "open_total": 4,
+  "fleet_pnl": -2836.68,
+  "closed_total": 808,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -85,16 +85,16 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Listening for Reddit chatter spikes \u2014 quiet right now",
    "stats": {
     "Block": "Block 1",
-    "Closed": 15,
-    "Road to 100": "15/100",
-    "Record": "5W\u201310L",
-    "Win rate": "33%",
-    "PnL": "$-3.80",
-    "Open": 1,
-    "Profit factor": "0.68"
+    "Closed": 16,
+    "Road to 100": "16/100",
+    "Record": "5W\u201311L",
+    "Win rate": "31%",
+    "PnL": "$-4.68",
+    "Open": 0,
+    "Profit factor": "0.63"
    },
    "demerits": [
     "FOMO Chase \u00d71"
@@ -105,22 +105,22 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 3 snipes and tracking 290 fresh Solana launches.",
+   "doing": "Holding 2 snipes and tracking 289 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 18,
-    "Record": "4W\u201314L",
-    "Win rate": "22%",
-    "PnL": "$-84.79",
-    "Profit factor": "0.27",
-    "Watching": 290,
-    "Open": 3,
+    "Closed": 19,
+    "Record": "4W\u201315L",
+    "Win rate": "21%",
+    "PnL": "$-103.10",
+    "Profit factor": "0.23",
+    "Watching": 289,
+    "Open": 2,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "715 closed \u00b7 186W\u2013529L \u00b7 $-2822.64",
+    "All-time": "716 closed \u00b7 186W\u2013530L \u00b7 $-2840.95",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 25
    },
