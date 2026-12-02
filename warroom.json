@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T10:38:39-06:00",
+ "generated_at": "2026-12-02T10:48:50-06:00",
  "season": {
-  "fleet_pnl": -2754.84,
-  "closed_total": 827,
-  "open_total": 3,
+  "fleet_pnl": -2729.55,
+  "closed_total": 830,
+  "open_total": 0,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,16 +47,16 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 54,
-    "Road to 100": "54/100",
-    "Record": "37W\u201317L",
+    "Closed": 55,
+    "Road to 100": "55/100",
+    "Record": "38W\u201317L",
     "Win rate": "69%",
-    "PnL": "$+6.03",
-    "Open": 1,
-    "Profit factor": "1.34"
+    "PnL": "$+6.51",
+    "Open": 0,
+    "Profit factor": "1.36"
    },
    "demerits": [
     "Bag Holder \u00d71"
@@ -67,16 +67,16 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 25,
-    "Road to 100": "25/100",
-    "Record": "17W\u20138L",
-    "Win rate": "68%",
-    "PnL": "$+3.40",
-    "Open": 1,
-    "Profit factor": "1.64"
+    "Closed": 26,
+    "Road to 100": "26/100",
+    "Record": "18W\u20138L",
+    "Win rate": "69%",
+    "PnL": "$+3.91",
+    "Open": 0,
+    "Profit factor": "1.74"
    },
    "demerits": []
   },
@@ -105,22 +105,22 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 322 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 320, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 35,
-    "Record": "10W\u201325L",
-    "Win rate": "29%",
-    "PnL": "$-21.74",
-    "Profit factor": "0.91",
-    "Watching": 322,
-    "Open": 1,
+    "Closed": 36,
+    "Record": "11W\u201325L",
+    "Win rate": "31%",
+    "PnL": "$+2.56",
+    "Profit factor": "1.01",
+    "Watching": 320,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "732 closed \u00b7 192W\u2013540L \u00b7 $-2759.59",
+    "All-time": "733 closed \u00b7 193W\u2013540L \u00b7 $-2735.29",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 25
    },
