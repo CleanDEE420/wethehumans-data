@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-01T11:41:42",
+ "generated": "2026-12-02T02:08:47",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 94,
-   "visits7d": 62,
+   "pageviews7d": 88,
+   "visits7d": 60,
    "by_day": [
-    {
-     "date": "2026-11-25",
-     "pageviews": 16,
-     "visits": 11
-    },
     {
      "date": "2026-11-26",
      "pageviews": 3,
@@ -39,43 +34,43 @@
     },
     {
      "date": "2026-12-01",
-     "pageviews": 6,
+     "pageviews": 11,
+     "visits": 9
+    },
+    {
+     "date": "2026-12-02",
+     "pageviews": 5,
      "visits": 5
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 25
-    },
-    {
-     "path": "/links/",
-     "pageviews": 10
+     "pageviews": 23
     },
     {
      "path": "/minecraft/",
-     "pageviews": 8
+     "pageviews": 7
+    },
+    {
+     "path": "/links/",
+     "pageviews": 7
     },
     {
      "path": "/contact-us/",
      "pageviews": 4
     },
     {
-     "path": "/minecraft/farms/",
+     "path": "/dex-tracker/",
      "pageviews": 4
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 32,
-   "visits7d": 24,
+   "pageviews7d": 21,
+   "visits7d": 20,
    "by_day": [
-    {
-     "date": "2026-11-25",
-     "pageviews": 14,
-     "visits": 7
-    },
     {
      "date": "2026-11-26",
      "pageviews": 6,
@@ -95,25 +90,25 @@
      "date": "2026-12-01",
      "pageviews": 3,
      "visits": 3
+    },
+    {
+     "date": "2026-12-02",
+     "pageviews": 3,
+     "visits": 3
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 32
+     "pageviews": 21
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 26,
-   "visits7d": 24,
+   "pageviews7d": 21,
+   "visits7d": 19,
    "by_day": [
-    {
-     "date": "2026-11-25",
-     "pageviews": 6,
-     "visits": 6
-    },
     {
      "date": "2026-11-26",
      "pageviews": 8,
@@ -141,18 +136,18 @@
     },
     {
      "date": "2026-12-01",
-     "pageviews": 2,
-     "visits": 2
+     "pageviews": 3,
+     "visits": 3
     }
    ],
    "top_pages": [
     {
      "path": "/app/",
-     "pageviews": 19
+     "pageviews": 15
     },
     {
      "path": "/",
-     "pageviews": 7
+     "pageviews": 6
     }
    ]
   }
