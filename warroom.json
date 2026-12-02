@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:53:58-06:00",
+ "generated_at": "2026-12-02T10:03:29-06:00",
  "season": {
   "fleet_pnl": -2754.84,
   "closed_total": 827,
@@ -135,7 +135,7 @@
    "alive": null,
    "doing": "Last review filed: KRYPTON StoreFab free-grade delta review \u2014 Gumby vet (FINAL).",
    "stats": {
-    "Reviews done": "196/201",
+    "Reviews done": "196/202",
     "Reviews filed": 139,
     "Held in queue": 4,
     "Latest report": "2026-12-01-storefab-freegrade-delta-VET.md",
@@ -190,9 +190,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-42-done",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 25,
+    "Jobs tracked on the board": 24,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 54,
     "Open decisions": 1,
