@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T10:03:29-06:00",
+ "generated_at": "2026-12-02T10:08:43-06:00",
  "season": {
   "fleet_pnl": -2754.84,
   "closed_total": 827,
@@ -132,8 +132,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: KRYPTON StoreFab free-grade delta review \u2014 Gumby vet (FINAL).",
+   "alive": true,
+   "doing": "Reviewing 2026-12-02-storefab-founder-reconnect right now.",
    "stats": {
     "Reviews done": "196/202",
     "Reviews filed": 139,
