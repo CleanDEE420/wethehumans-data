@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T08:13:32-06:00",
+ "generated_at": "2026-12-02T08:18:37-06:00",
  "season": {
   "fleet_pnl": -2754.84,
   "closed_total": 827,
-  "open_total": 0,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,7 +47,7 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 54,
@@ -55,7 +55,7 @@
     "Record": "37W\u201317L",
     "Win rate": "69%",
     "PnL": "$+6.03",
-    "Open": 0,
+    "Open": 1,
     "Profit factor": "1.34"
    },
    "demerits": [
@@ -67,7 +67,7 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 25,
@@ -75,7 +75,7 @@
     "Record": "17W\u20138L",
     "Win rate": "68%",
     "PnL": "$+3.40",
-    "Open": 0,
+    "Open": 1,
     "Profit factor": "1.64"
    },
    "demerits": []
@@ -208,7 +208,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 1 in a row (last 07:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 08:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
