@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T05:43:20-06:00",
+ "generated_at": "2026-12-02T06:03:24-06:00",
  "season": {
   "fleet_pnl": -2754.84,
   "closed_total": 827,
@@ -328,7 +328,7 @@
    "next_gate": "Machine - sql/007 + sql/008 ran 2026-11-30 (founder's hands, done and verified). Only sql/009 remains, and it rides the toolkit deploy; then the deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-12-02 05:22 AM CT",
+ "projects_as_of": "2026-12-02 06:02 AM CT",
  "waiting": [
   {
    "title": "FH We The Humans feed refresh job has been OFF since Nov 27 \u2014 turn it back on?",
