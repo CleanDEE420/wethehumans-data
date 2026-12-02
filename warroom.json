@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T05:18:26-06:00",
+ "generated_at": "2026-12-02T05:23:30-06:00",
  "season": {
   "fleet_pnl": -2754.84,
   "closed_total": 827,
@@ -194,8 +194,8 @@
    "stats": {
     "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 53,
-    "Open decisions": 0,
+    "Open tasks": 54,
+    "Open decisions": 1,
     "Projects": 19
    },
    "demerits": []
@@ -305,7 +305,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Owed: fix.js gap re-run (Dec 1 nightly partial) - drip.js gap re-run (chunks 6-12) - nightly-driver watchdog-coverage build - sprite-picker vet - Gumby's vet of toolkit lane-1 + Whatnot-pipe RAW reviews - live proof of the Nov 30 cuts 2 + 4\u2026"
+   "next_gate": "Owed: fix.js gap re-run (Dec 1 nightly partial) - drip.js gap re-run (chunks 6-12) - nightly-driver watchdog-coverage build - sprite-picker vet - drip-wake split build (new Dec 1 card) - Gumby's vet of toolkit lane-1 + Whatnot-pipe RAW revi\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -328,8 +328,13 @@
    "next_gate": "Machine - sql/007 + sql/008 ran 2026-11-30 (founder's hands, done and verified). Only sql/009 remains, and it rides the toolkit deploy; then the deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-12-01 09:25 AM CT",
+ "projects_as_of": "2026-12-02 05:22 AM CT",
  "waiting": [
+  {
+   "title": "FH We The Humans feed refresh job has been OFF since Nov 27 \u2014 turn it back on?",
+   "detail": "FINDING (nightly sweep 2026-12-01): the fh-wth-feed-refresh-daily job \u2014 the daily job YOU ruled into existence 2026-11-20 to keep the ForeverHumans 'We The Humans Feed' shelf fresh \u2014 has been DISABLED since its last succ\u2026",
+   "link": null
+  },
   {
    "title": "Mail the DC Mechanical winding-up envelope",
    "detail": "Form LLC-13 + check to the Secretary of State \u00b7 the kit is filled out and ready Link: no link \u2014 it's a paper envelope. Steps: 1) The kit is filled out: Form LLC-13 + check. 2) Mail it to the Secretary of State. 3) Tell G\u2026 (due: when ready)",
@@ -363,11 +368,6 @@
   {
    "title": "Search Console: re-request the 2 validations",
    "detail": "Two taps \u2014 the wethehumans.cool fixes are live; Google just needs the re-check requests. \u2014 The /home-2/ cleanup shipped Nov 26 and the sitemap is clean; both validations wait on a human re-request inside the property (Gu\u2026 (due: 2 min)",
-   "link": null
-  },
-  {
-   "title": "Healthchecks \u2014 mint the 17 checks + hand over the UUIDs",
-   "detail": "Mint the 17 checks and hand the UUIDs via Secure Vault \u2014 the alert path is already proven; leave the lanes flap alone until you rule on grace vs split. \u2014 Healthchecks expansion adopted Nov 26 (board sitting: 'Adopt \u2014 run\u2026 (due: one sitting)",
    "link": null
   }
  ]
