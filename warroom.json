@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T11:23:36-06:00",
+ "generated_at": "2026-12-02T11:28:29-06:00",
  "season": {
   "fleet_pnl": -2729.55,
   "closed_total": 830,
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 322 fresh Solana launches.",
+   "doing": "Holding 1 snipe and tracking 323 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 36,
@@ -113,7 +113,7 @@
     "Win rate": "31%",
     "PnL": "$+2.56",
     "Profit factor": "1.01",
-    "Watching": 322,
+    "Watching": 323,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -132,10 +132,10 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": true,
-   "doing": "Reviewing 2026-12-02-storefab-founder-reconnect-r2 right now.",
+   "alive": null,
+   "doing": "Last review filed: KRYPTON StoreFab founder-reconnect review \u2014 Gumby vet (r1, FINAL).",
    "stats": {
-    "Reviews done": "197/203",
+    "Reviews done": "198/203",
     "Reviews filed": 140,
     "Held in queue": 4,
     "Latest report": "2026-12-02-storefab-founder-reconnect-VET.md",
