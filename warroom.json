@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T07:53:29-06:00",
+ "generated_at": "2026-12-02T08:08:43-06:00",
  "season": {
   "fleet_pnl": -2754.84,
   "closed_total": 827,
@@ -212,7 +212,7 @@
   },
   {
    "label": "Netlify credits",
-   "value": "~609.2 left (range 609.2\u2013609.2) \u00b7 14 deploys this cycle \u00b7 pool resets Nov 27"
+   "value": "~594.2 left (range 594.2\u2013594.2) \u00b7 14 deploys this cycle \u00b7 pool resets Nov 27"
   },
   {
    "label": "Big Fix \u2014 Waves C + D (queued behind B)",
