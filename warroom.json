@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T17:14:00-06:00",
+ "generated_at": "2026-12-02T17:18:57-06:00",
  "season": {
-  "fleet_pnl": -2838.75,
-  "closed_total": 842,
-  "open_total": 1,
+  "fleet_pnl": -2849.8,
+  "closed_total": 843,
+  "open_total": 4,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,7 +47,7 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
+   "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 55,
@@ -55,7 +55,7 @@
     "Record": "38W\u201317L",
     "Win rate": "69%",
     "PnL": "$+6.51",
-    "Open": 0,
+    "Open": 2,
     "Profit factor": "1.36"
    },
    "demerits": [
@@ -67,7 +67,7 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
+   "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 26,
@@ -75,7 +75,7 @@
     "Record": "18W\u20138L",
     "Win rate": "69%",
     "PnL": "$+3.91",
-    "Open": 0,
+    "Open": 2,
     "Profit factor": "1.74"
    },
    "demerits": []
@@ -105,22 +105,22 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 338 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 337, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 48,
-    "Record": "11W\u201337L",
-    "Win rate": "23%",
-    "PnL": "$-106.64",
-    "Profit factor": "0.70",
-    "Watching": 338,
-    "Open": 1,
+    "Closed": 49,
+    "Record": "11W\u201338L",
+    "Win rate": "22%",
+    "PnL": "$-117.69",
+    "Profit factor": "0.68",
+    "Watching": 337,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "745 closed \u00b7 193W\u2013552L \u00b7 $-2844.49",
+    "All-time": "746 closed \u00b7 193W\u2013553L \u00b7 $-2855.54",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 26
    },
