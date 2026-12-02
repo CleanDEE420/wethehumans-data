@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T21:13:33-06:00",
+ "generated_at": "2026-12-01T21:18:38-06:00",
  "season": {
   "fleet_pnl": -2819.94,
   "closed_total": 823,
-  "open_total": 2,
+  "open_total": 3,
   "milestones": [
    {
     "name": "First Blood",
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 2 snipes and tracking 304 fresh Solana launches.",
+   "doing": "Holding 3 snipes and tracking 305 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 31,
@@ -113,8 +113,8 @@
     "Win rate": "26%",
     "PnL": "$-86.84",
     "Profit factor": "0.62",
-    "Watching": 304,
-    "Open": 2,
+    "Watching": 305,
+    "Open": 3,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
@@ -122,7 +122,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "728 closed \u00b7 190W\u2013538L \u00b7 $-2824.69",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 32
+    "Entries (24h)": 33
    },
    "demerits": [
     "Bag Holder \u00d7216"
@@ -208,7 +208,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 08:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 09:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
