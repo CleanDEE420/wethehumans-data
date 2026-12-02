@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:38:36-06:00",
+ "generated_at": "2026-12-01T23:43:47-06:00",
  "season": {
   "fleet_pnl": -2754.84,
   "closed_total": 827,
@@ -195,7 +195,7 @@
     "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 53,
-    "Open decisions": 5,
+    "Open decisions": 0,
     "Projects": 19
    },
    "demerits": []
@@ -328,33 +328,8 @@
    "next_gate": "Machine - sql/007 + sql/008 ran 2026-11-30 (founder's hands, done and verified). Only sql/009 remains, and it rides the toolkit deploy; then the deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-12-01 06:03 AM CT",
+ "projects_as_of": "2026-12-01 09:25 AM CT",
  "waiting": [
-  {
-   "title": "Start the daily eBay listing habit \u2014 10 fresh listings a day for a 14-day test?",
-   "detail": "From the overnight ideas list (idea 1), built on tonight's council record. The store went quiet for ~2 weeks and impressions fell from ~6M to ~1.5-2M per 30 days. The routine: 10 fresh listings a day from the intake pile\u2026",
-   "link": null
-  },
-  {
-   "title": "This week's main push \u2014 StoreFab stranger proof, merch + Etsy, or both?",
-   "detail": "From the overnight ideas list (idea 2). The 6-seat council split on the single highest-leverage move: one stranger through StoreFab (2 seats), the daily eBay listing habit (2 seats), a 14-day push across the built cups (\u2026",
-   "link": null
-  },
-  {
-   "title": "Build the free StoreFab grade a seller gets before connecting?",
-   "detail": "From the overnight ideas list (idea 4). Today the first thing StoreFab asks a stranger is the biggest thing: connect your eBay account. This flips it: a seller pastes their store link and gets a grade plus real findings\u2026",
-   "link": null
-  },
-  {
-   "title": "Put the Wall bundle on the store \u2014 any 10 cards for ?",
-   "detail": "From the overnight ideas list (idea 7), a single-seat council idea (Grok). The Nov 27 Whatnot show averaged about per order in goods \u2014 lots of orders, tiny baskets. A standing deal \u2014 pick any 10 wall cards for \u2014 uses eBa\u2026",
-   "link": null
-  },
-  {
-   "title": "Sell a Stay Curious mini-guide on Gumroad, beside Book 1?",
-   "detail": "From the overnight ideas list (idea 9), a single-seat council idea (Gemini). Take the strongest ~30 already-written, source-checked Stay Curious cards on one theme and bind them into one tight guide at , sold on Gumroad\u2026",
-   "link": null
-  },
   {
    "title": "Mail the DC Mechanical winding-up envelope",
    "detail": "Form LLC-13 + check to the Secretary of State \u00b7 the kit is filled out and ready Link: no link \u2014 it's a paper envelope. Steps: 1) The kit is filled out: Form LLC-13 + check. 2) Mail it to the Secretary of State. 3) Tell G\u2026 (due: when ready)",
@@ -368,6 +343,31 @@
   {
    "title": "Check CLEANmachine if KRYPTON stalls",
    "detail": "The review bridge went unreachable ~21:49 CT Nov 30 (chunk retries returning 0 bytes). If the PC is on the lock screen, log in and restart the Bionic server: lms server start --bind 0.0.0.0 --port 1235. The 2 pre-approve\u2026 (due: if KRYPTON reviews stall)",
+   "link": null
+  },
+  {
+   "title": "Driver's license renewal",
+   "detail": "Expires Dec 16, 2026 \u2014 a license-office trip, ~30 min. \u2014 Expires Dec 16, 2026 \u2014 yours to handle (already on your list; shown here so the board carries it). Link: Missouri DOR license-office finder \u2014 http://dor.mo.gov/off\u2026 (due: Dec 16, 2026)",
+   "link": "http://dor.mo.gov/offloc/"
+  },
+  {
+   "title": "Experian: check the OneMain dispute result and report back",
+   "detail": "Sign in to Experian and report back what the OneMain result says. \u2014 The Experian/OneMain dispute results are ready (Nov 25, ~2 weeks early) \u2014 viewable online only, inside his own Experian account, for about 30 days. Gumb\u2026 (due: before Dec 3)",
+   "link": null
+  },
+  {
+   "title": "Delete the duplicate 8:30 AM Facebook post",
+   "detail": "Today \u2014 two identical copies of the 8:30 AM post are live on Gumby's Stage; Gumby's tools can't delete a published Page post, so this one's yours (~2 min). \u2014 The first create timed out but had landed server-side; the ret\u2026 (due: today)",
+   "link": null
+  },
+  {
+   "title": "Search Console: re-request the 2 validations",
+   "detail": "Two taps \u2014 the wethehumans.cool fixes are live; Google just needs the re-check requests. \u2014 The /home-2/ cleanup shipped Nov 26 and the sitemap is clean; both validations wait on a human re-request inside the property (Gu\u2026 (due: 2 min)",
+   "link": null
+  },
+  {
+   "title": "Healthchecks \u2014 mint the 17 checks + hand over the UUIDs",
+   "detail": "Mint the 17 checks and hand the UUIDs via Secure Vault \u2014 the alert path is already proven; leave the lanes flap alone until you rule on grace vs split. \u2014 Healthchecks expansion adopted Nov 26 (board sitting: 'Adopt \u2014 run\u2026 (due: one sitting)",
    "link": null
   }
  ]
