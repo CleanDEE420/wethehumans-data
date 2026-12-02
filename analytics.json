@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-02T02:08:47",
+ "generated": "2026-12-02T11:40:18",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 88,
-   "visits7d": 60,
+   "pageviews7d": 91,
+   "visits7d": 63,
    "by_day": [
     {
      "date": "2026-11-26",
@@ -39,21 +39,21 @@
     },
     {
      "date": "2026-12-02",
-     "pageviews": 5,
-     "visits": 5
+     "pageviews": 8,
+     "visits": 8
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 23
-    },
-    {
-     "path": "/minecraft/",
-     "pageviews": 7
+     "pageviews": 24
     },
     {
      "path": "/links/",
+     "pageviews": 8
+    },
+    {
+     "path": "/minecraft/",
      "pageviews": 7
     },
     {
@@ -68,8 +68,8 @@
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 21,
-   "visits7d": 20,
+   "pageviews7d": 23,
+   "visits7d": 22,
    "by_day": [
     {
      "date": "2026-11-26",
@@ -93,21 +93,21 @@
     },
     {
      "date": "2026-12-02",
-     "pageviews": 3,
-     "visits": 3
+     "pageviews": 5,
+     "visits": 5
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 21
+     "pageviews": 23
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 21,
-   "visits7d": 19,
+   "pageviews7d": 24,
+   "visits7d": 21,
    "by_day": [
     {
      "date": "2026-11-26",
@@ -138,16 +138,21 @@
      "date": "2026-12-01",
      "pageviews": 3,
      "visits": 3
+    },
+    {
+     "date": "2026-12-02",
+     "pageviews": 3,
+     "visits": 2
     }
    ],
    "top_pages": [
     {
      "path": "/app/",
-     "pageviews": 15
+     "pageviews": 16
     },
     {
      "path": "/",
-     "pageviews": 6
+     "pageviews": 8
     }
    ]
   }
