@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:14:01-06:00",
+ "generated_at": "2026-12-02T22:34:08-06:00",
  "season": {
   "fleet_pnl": -2866.53,
   "closed_total": 853,
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 327, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 326, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 55,
@@ -113,7 +113,7 @@
     "Win rate": "22%",
     "PnL": "$-136.24",
     "Profit factor": "0.66",
-    "Watching": 327,
+    "Watching": 326,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -194,8 +194,8 @@
    "stats": {
     "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 54,
-    "Open decisions": 0,
+    "Open tasks": 55,
+    "Open decisions": 2,
     "Projects": 19
    },
    "demerits": []
@@ -328,8 +328,18 @@
    "next_gate": "Machine - sql/007 + sql/008 ran 2026-11-30 (founder's hands, done and verified). Only sql/009 remains, and it rides the toolkit deploy; then the deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-12-02 07:37 PM CT",
+ "projects_as_of": "2026-12-02 10:28 PM CT",
  "waiting": [
+  {
+   "title": "Deploy sittings queueing up \u2014 5 site piles, each lands on your word when its review clears",
+   "detail": "WHERE THINGS STAND (overnight Dec 2): five deploy sittings are in the pipeline, staged the way you ruled \u2014 one sitting, one list, everything in, exclusions printed. (1) StoreFab: the next pile is LOCKED and waiting on it\u2026",
+   "link": null
+  },
+  {
+   "title": "Stay Curious: 2 TikTok posts went out with white covers (77 + 110 views) \u2014 repost with good covers, or leave them?",
+   "detail": "WHAT HAPPENED: two Stay Curious TikTok posts are live with plain white covers instead of their real art \u2014 they're the 77-view and 110-view posts, so people are finding them, but the white covers make the profile grid loo\u2026",
+   "link": null
+  },
   {
    "title": "Mail the DC Mechanical winding-up envelope",
    "detail": "Form LLC-13 + check to the Secretary of State \u00b7 the kit is filled out and ready Link: no link \u2014 it's a paper envelope. Steps: 1) The kit is filled out: Form LLC-13 + check. 2) Mail it to the Secretary of State. 3) Tell G\u2026 (due: when ready)",
@@ -347,7 +357,7 @@
   },
   {
    "title": "Driver's license renewal",
-   "detail": "Expires Dec 16, 2026 \u2014 a license-office trip, ~30 min. \u2014 Expires Dec 16, 2026 \u2014 yours to handle (already on your list; shown here so the board carries it). Link: Missouri DOR license-office finder \u2014 http://dor.mo.gov/off\u2026 (due: Dec 16, 2026)",
+   "detail": "Expires Dec 16, 2026 \u2014 make the appointment first, then a ~30-min license-office trip. \u2014 Expires Dec 16, 2026 \u2014 yours to handle (already on your list; shown here so the board carries it). Link: Missouri DOR license-offic\u2026 (due: Dec 16, 2026)",
    "link": "http://dor.mo.gov/offloc/"
   },
   {
@@ -358,16 +368,6 @@
   {
    "title": "Delete the duplicate 8:30 AM Facebook post",
    "detail": "Today \u2014 two identical copies of the 8:30 AM post are live on Gumby's Stage; Gumby's tools can't delete a published Page post, so this one's yours (~2 min). \u2014 The first create timed out but had landed server-side; the ret\u2026 (due: today)",
-   "link": null
-  },
-  {
-   "title": "Search Console: re-request the 2 validations",
-   "detail": "Two taps \u2014 the wethehumans.cool fixes are live; Google just needs the re-check requests. \u2014 The /home-2/ cleanup shipped Nov 26 and the sitemap is clean; both validations wait on a human re-request inside the property (Gu\u2026 (due: 2 min)",
-   "link": null
-  },
-  {
-   "title": "Healthchecks \u2014 mint the 17 checks + hand over the UUIDs",
-   "detail": "Mint the 17 checks and hand the UUIDs via Secure Vault \u2014 the alert path is already proven; leave the lanes flap alone until you rule on grace vs split. \u2014 Healthchecks expansion adopted Nov 26 (board sitting: 'Adopt \u2014 run\u2026 (due: one sitting)",
    "link": null
   }
  ]
