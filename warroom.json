@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T17:24:01-06:00",
+ "generated_at": "2026-12-03T17:28:56-06:00",
  "season": {
   "fleet_pnl": -3069.47,
   "closed_total": 888,
-  "open_total": 3,
+  "open_total": 4,
   "milestones": [
    {
     "name": "First Blood",
@@ -108,7 +108,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 320 fresh Solana launches.",
+   "doing": "Holding 2 snipes and tracking 320 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 74,
@@ -117,7 +117,7 @@
     "PnL": "$-302.74",
     "Profit factor": "0.49",
     "Watching": 320,
-    "Open": 1,
+    "Open": 2,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
@@ -125,7 +125,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "771 closed \u00b7 196W\u2013575L \u00b7 $-3040.59",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 25
+    "Entries (24h)": 26
    },
    "demerits": [
     "Bag Holder \u00d7228"
@@ -135,8 +135,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": true,
-   "doing": "Reviewing 2026-12-03-dc-operator right now.",
+   "alive": null,
+   "doing": "Last review filed: VET \u2014 2026-12-03-wth-skins (We The Humans: /minecraft/skins/ free skin library + in-page painter).",
    "stats": {
     "Reviews done": "207/214",
     "Reviews filed": 148,
