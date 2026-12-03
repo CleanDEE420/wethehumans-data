@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:49:02-06:00",
+ "generated_at": "2026-12-03T17:53:57-06:00",
  "season": {
   "fleet_pnl": -3083.54,
   "closed_total": 890,
@@ -136,9 +136,9 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": true,
-   "doing": "Reviewing 2026-12-03-dc-operator right now.",
+   "doing": "Reviewing 2026-12-03-storefab-n3-scopefix right now.",
    "stats": {
-    "Reviews done": "207/214",
+    "Reviews done": "208/214",
     "Reviews filed": 148,
     "Held in queue": 4,
     "Latest report": "2026-12-03-wth-skins-VET.md",
