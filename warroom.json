@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T04:18:33-06:00",
+ "generated_at": "2026-12-03T04:23:37-06:00",
  "season": {
   "fleet_pnl": -2956.37,
   "closed_total": 862,
@@ -108,7 +108,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 324, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 323, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 57,
@@ -116,7 +116,7 @@
     "Win rate": "21%",
     "PnL": "$-182.04",
     "Profit factor": "0.60",
-    "Watching": 324,
+    "Watching": 323,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -135,13 +135,13 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: KRYPTON nightly review \u2014 rarity.js.",
+   "alive": true,
+   "doing": "Reviewing 2026-12-03-wth-pile right now.",
    "stats": {
     "Reviews done": "202/208",
-    "Reviews filed": 142,
+    "Reviews filed": 143,
     "Held in queue": 4,
-    "Latest report": "2026-12-03-rarity.js.md",
+    "Latest report": "2026-12-03-storefab-nextpile-VET.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
@@ -193,9 +193,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-34-done",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 25,
+    "Jobs tracked on the board": 24,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 55,
     "Open decisions": 2,
