@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T04:58:48.767315+00:00",
+ "generated_at": "2026-12-03T05:03:38.452655+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-02 22:55 CST \u2014 27 new coins seen. \u00b7 142964 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-02 23:00 CST \u2014 22 new coins seen. \u00b7 142986 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-03T04:56:03.466761+00:00"
+   "detail": "journal last entry 2026-12-03T05:01:08.213665+00:00"
   },
   {
    "seat": "EQUITY",
@@ -199,9 +199,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 507.4,
-   "open": 1,
+   "open": 2,
    "last_close": "2026-12-03T01:45:12.634000+00:00",
-   "last_activity": "2026-12-03T04:45:02.020801+00:00",
+   "last_activity": "2026-12-03T05:00:01.795131+00:00",
    "closed": 57,
    "wins": 40,
    "losses": 17,
@@ -219,9 +219,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 504.84,
-   "open": 1,
+   "open": 2,
    "last_close": "2026-12-03T01:45:12.640000+00:00",
-   "last_activity": "2026-12-03T04:45:02.273664+00:00",
+   "last_activity": "2026-12-03T05:00:01.960346+00:00",
    "closed": 28,
    "wins": 20,
    "losses": 8,
@@ -1800,6 +1800,22 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-03T05:00:01.960346+00:00",
+   "racer": "GOVERNOR",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
+   "ts": "2026-12-03T05:00:01.795131+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-03T04:45:02.273664+00:00",
    "racer": "GOVERNOR",
    "kind": "enter",
@@ -2057,26 +2073,6 @@
    "pnl": null,
    "reason": null,
    "stake": 25.0,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-02T21:30:57.029960+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "NSETUP",
-   "pnl": -2.9,
-   "reason": "max_hold_60m",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-02T21:30:57.029918+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "NSETUP",
-   "pnl": -2.86,
-   "reason": "max_hold_60m",
-   "stake": null,
    "suspect": false
   }
  ],
