@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T08:04:00-06:00",
+ "generated_at": "2026-12-03T08:09:00-06:00",
  "season": {
   "fleet_pnl": -2952.62,
   "closed_total": 864,
-  "open_total": 2,
+  "open_total": 3,
   "milestones": [
    {
     "name": "First Blood",
@@ -108,7 +108,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 329, no open snipes right now.",
+   "doing": "Holding 1 snipe and tracking 330 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 57,
@@ -116,8 +116,8 @@
     "Win rate": "21%",
     "PnL": "$-182.04",
     "Profit factor": "0.60",
-    "Watching": 329,
-    "Open": 0,
+    "Watching": 330,
+    "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
@@ -125,7 +125,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "754 closed \u00b7 194W\u2013560L \u00b7 $-2919.89",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 22
+    "Entries (24h)": 23
    },
    "demerits": [
     "Bag Holder \u00d7224"
@@ -215,7 +215,7 @@
   },
   {
    "label": "Netlify credits",
-   "value": "~594.2 left (range 594.2\u2013594.2) \u00b7 14 deploys this cycle \u00b7 pool resets Nov 27"
+   "value": "~564.2 left (range 564.2\u2013564.2) \u00b7 15 deploys this cycle \u00b7 pool resets Nov 27"
   },
   {
    "label": "Big Fix \u2014 Waves C + D (queued behind B)",
