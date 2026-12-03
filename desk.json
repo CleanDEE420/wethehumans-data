@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T19:28:10.807084+00:00",
+ "generated_at": "2026-12-03T19:33:17.922988+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-03 13:25 CST \u2014 25 new coins seen. \u00b7 149925 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-03 13:30 CST \u2014 41 new coins seen. \u00b7 149966 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -14,18 +14,18 @@
     },
     {
      "name": "dexscreener_profiles",
-     "status": "answered (25 coins)"
+     "status": "answered (26 coins)"
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (21 coins)"
+     "status": "answered (22 coins)"
     }
    ]
   },
   {
    "seat": "SNIPER / EXECUTOR",
    "status": "live",
-   "detail": "ORBIT paper \u00b7 766 entered all time \u00b7 1 open now \u00b7 3 Freqtrade racers (all running)"
+   "detail": "ORBIT paper \u00b7 767 entered all time \u00b7 2 open now \u00b7 3 Freqtrade racers (all running)"
   },
   {
    "seat": "EXIT",
@@ -35,17 +35,17 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-03T19:26:13.991296+00:00"
+   "detail": "journal last entry 2026-12-03T19:31:26.668447+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-2,481.11 of $500 start \u00b7 max drawdown $2,981.11 (596.2% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-2,481.11 of $500 start \u00b7 max drawdown $2,981.11 (596.2% of bankroll) \u00b7 2 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
    "status": "shadow",
-   "detail": "765 verdicts logged \u00b7 224 would-block \u00b7 shadow only \u2014 blocks nothing \u00b7 last 2026-12-03T19:25:29.894720+00:00"
+   "detail": "766 verdicts logged \u00b7 224 would-block \u00b7 shadow only \u2014 blocks nothing \u00b7 last 2026-12-03T19:30:30.492754+00:00"
   }
  ],
  "crew": {
@@ -188,8 +188,8 @@
     "pnl": 182037.18
    }
   ],
-  "open": 1,
-  "watching": 335
+  "open": 2,
+  "watching": 337
  },
  "racers": [
   {
@@ -1740,7 +1740,7 @@
   "ending_equity": -2481.11,
   "max_dd_usd": 2981.11,
   "max_dd_pct": 596.2,
-  "open_count": 1
+  "open_count": 2
  },
  "equity_line": [
   {
@@ -1799,6 +1799,16 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-03T19:31:26.667971+00:00",
+   "racer": "ORBIT",
+   "kind": "enter",
+   "symbol": "QUANTITTY",
+   "pnl": null,
+   "reason": null,
+   "stake": 25.0,
+   "suspect": false
+  },
   {
    "ts": "2026-12-03T19:26:13.991296+00:00",
    "racer": "ORBIT",
@@ -2074,14 +2084,6 @@
    "reason": null,
    "stake": 25.0,
    "suspect": false
-  },
-  {
-   "ts": "2026-12-03T13:45:16.603000+00:00",
-   "racer": "RECOIL",
-   "kind": "exit",
-   "symbol": "ETH/USD",
-   "pnl": 1.15,
-   "reason": "exit_signal"
   }
  ],
  "decision_log": [
