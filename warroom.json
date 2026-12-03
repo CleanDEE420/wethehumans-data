@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:38:58-06:00",
+ "generated_at": "2026-12-03T07:43:43-06:00",
  "season": {
   "fleet_pnl": -2956.37,
   "closed_total": 862,
@@ -108,7 +108,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 331, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 329, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 57,
@@ -116,7 +116,7 @@
     "Win rate": "21%",
     "PnL": "$-182.04",
     "Profit factor": "0.60",
-    "Watching": 331,
+    "Watching": 329,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -138,7 +138,7 @@
    "alive": null,
    "doing": "Last review filed: VET \u2014 2026-12-03-wth-pile (We The Humans: discount line / Wall copy labels / one count source / Deck Builder).",
    "stats": {
-    "Reviews done": "203/208",
+    "Reviews done": "203/210",
     "Reviews filed": 144,
     "Held in queue": 4,
     "Latest report": "2026-12-03-wth-pile-VET.md",
