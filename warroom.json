@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T15:28:54-06:00",
+ "generated_at": "2026-12-03T15:33:36-06:00",
  "season": {
-  "fleet_pnl": -3045.3,
-  "closed_total": 883,
-  "open_total": 2,
+  "fleet_pnl": -3041.15,
+  "closed_total": 885,
+  "open_total": 1,
   "milestones": [
    {
     "name": "First Blood",
@@ -87,20 +87,20 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 21,
-    "Road to 100": "21/100",
-    "Record": "8W\u201313L",
-    "Win rate": "38%",
-    "PnL": "$-8.55",
-    "Open": 2,
-    "Profit factor": "0.63"
+    "Closed": 23,
+    "Road to 100": "23/100",
+    "Record": "10W\u201313L",
+    "Win rate": "43%",
+    "PnL": "$-4.40",
+    "Open": 1,
+    "Profit factor": "0.81"
    },
    "demerits": [
     "Bag Holder \u00d72",
-    "FOMO Chase \u00d71"
+    "FOMO Chase \u00d72"
    ]
   },
   {
