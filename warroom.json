@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T03:33:34-06:00",
+ "generated_at": "2026-12-03T03:38:34-06:00",
  "season": {
   "fleet_pnl": -2924.8,
   "closed_total": 857,
-  "open_total": 4,
+  "open_total": 5,
   "milestones": [
    {
     "name": "First Blood",
@@ -87,7 +87,7 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Listening for Reddit chatter spikes \u2014 quiet right now",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 16,
@@ -95,7 +95,7 @@
     "Record": "5W\u201311L",
     "Win rate": "31%",
     "PnL": "$-4.68",
-    "Open": 0,
+    "Open": 1,
     "Profit factor": "0.63"
    },
    "demerits": [
@@ -192,9 +192,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "On watch over the machine.",
+   "doing": "Review complete \u2014 chunk-34-done",
    "stats": {
-    "Jobs tracked on the board": 24,
+    "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 55,
     "Open decisions": 2,
