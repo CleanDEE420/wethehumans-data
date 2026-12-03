@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T03:53:36-06:00",
+ "generated_at": "2026-12-03T03:58:24-06:00",
  "season": {
-  "fleet_pnl": -2951.17,
-  "closed_total": 861,
+  "fleet_pnl": -2956.37,
+  "closed_total": 862,
   "open_total": 2,
   "milestones": [
    {
@@ -90,15 +90,16 @@
    "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 16,
-    "Road to 100": "16/100",
-    "Record": "5W\u201311L",
-    "Win rate": "31%",
-    "PnL": "$-4.68",
+    "Closed": 17,
+    "Road to 100": "17/100",
+    "Record": "5W\u201312L",
+    "Win rate": "29%",
+    "PnL": "$-9.88",
     "Open": 1,
-    "Profit factor": "0.63"
+    "Profit factor": "0.44"
    },
    "demerits": [
+    "Bag Holder \u00d71",
     "FOMO Chase \u00d71"
    ]
   },
@@ -107,7 +108,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 322, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 323, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 57,
@@ -115,7 +116,7 @@
     "Win rate": "21%",
     "PnL": "$-182.04",
     "Profit factor": "0.60",
-    "Watching": 322,
+    "Watching": 323,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -134,10 +135,10 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": true,
-   "doing": "Reviewing 2026-12-03-sc-pile right now.",
+   "alive": null,
+   "doing": "Last review filed: KRYPTON nightly review \u2014 rarity.js.",
    "stats": {
-    "Reviews done": "200/208",
+    "Reviews done": "201/208",
     "Reviews filed": 142,
     "Held in queue": 4,
     "Latest report": "2026-12-03-rarity.js.md",
