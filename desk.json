@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T01:28:27.897067+00:00",
+ "generated_at": "2026-12-03T01:33:36.255424+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-02 19:25 CST \u2014 51 new coins seen. \u00b7 141914 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-02 19:30 CST \u2014 25 new coins seen. \u00b7 141939 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-03T01:26:03.564221+00:00"
+   "detail": "journal last entry 2026-12-03T01:31:06.350582+00:00"
   },
   {
    "seat": "EQUITY",
@@ -198,17 +198,17 @@
    "crew": "recoil",
    "block_no": 1,
    "start": 500.0,
-   "now_worth": 506.51,
-   "open": 2,
-   "last_close": "2026-12-02T16:45:06.784000+00:00",
-   "last_activity": "2026-12-02T23:15:04.248588+00:00",
-   "closed": 55,
-   "wins": 38,
+   "now_worth": 506.98,
+   "open": 1,
+   "last_close": "2026-12-03T01:30:27.615000+00:00",
+   "last_activity": "2026-12-03T01:30:27.615000+00:00",
+   "closed": 56,
+   "wins": 39,
    "losses": 17,
-   "win_pct": 69.1,
-   "pf": 1.36,
+   "win_pct": 69.6,
+   "pf": 1.39,
    "pf_inf": false,
-   "pnl": 6.51,
+   "pnl": 6.98,
    "best_pct": 0.020488301526409444,
    "best_streak": 10
   },
@@ -218,17 +218,17 @@
    "crew": "governor",
    "block_no": 1,
    "start": 500.0,
-   "now_worth": 503.91,
-   "open": 2,
-   "last_close": "2026-12-02T16:45:20.332000+00:00",
-   "last_activity": "2026-12-02T23:15:04.263130+00:00",
-   "closed": 26,
-   "wins": 18,
+   "now_worth": 504.42,
+   "open": 1,
+   "last_close": "2026-12-03T01:30:27.614000+00:00",
+   "last_activity": "2026-12-03T01:30:27.614000+00:00",
+   "closed": 27,
+   "wins": 19,
    "losses": 8,
-   "win_pct": 69.2,
-   "pf": 1.74,
+   "win_pct": 70.4,
+   "pf": 1.83,
    "pf_inf": false,
-   "pnl": 3.91,
+   "pnl": 4.42,
    "best_pct": 0.020035098872480447,
    "best_streak": 9
   },
@@ -1763,7 +1763,7 @@
   },
   {
    "racer": "RECOIL",
-   "equity": 506.51,
+   "equity": 506.98,
    "basis": 500.0,
    "basis_source": "dry_run_wallet in user_data/config-dip.runtime.json",
    "dd_usd": 0.0,
@@ -1772,11 +1772,11 @@
   },
   {
    "racer": "GOVERNOR",
-   "equity": 503.91,
+   "equity": 504.42,
    "basis": 500.0,
    "basis_source": "dry_run_wallet in user_data/config-regime.runtime.json",
-   "dd_usd": 2.73,
-   "dd_pct": 0.5,
+   "dd_usd": 2.22,
+   "dd_pct": 0.4,
    "flagged": false
   },
   {
@@ -1799,6 +1799,22 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-03T01:30:27.615000+00:00",
+   "racer": "RECOIL",
+   "kind": "exit",
+   "symbol": "ETH/USD",
+   "pnl": 0.47,
+   "reason": "exit_signal"
+  },
+  {
+   "ts": "2026-12-03T01:30:27.614000+00:00",
+   "racer": "GOVERNOR",
+   "kind": "exit",
+   "symbol": "ETH/USD",
+   "pnl": 0.51,
+   "reason": "dip_reversion"
+  },
   {
    "ts": "2026-12-03T01:26:03.564221+00:00",
    "racer": "ORBIT",
@@ -2070,29 +2086,25 @@
    "reason": "unarmed_floor_-30%",
    "stake": null,
    "suspect": false
-  },
-  {
-   "ts": "2026-12-02T18:46:06.393584+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "GROKAMI",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-02T18:35:51.048376+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "SI",
-   "pnl": -4.09,
-   "reason": "trailing_-5%_from_peak",
-   "stake": null,
-   "suspect": false
   }
  ],
  "decision_log": [
+  {
+   "ts": "2026-12-03T01:30:27.615000+00:00",
+   "racer": "RECOIL",
+   "kind": "exit",
+   "symbol": "ETH/USD",
+   "pnl": 0.47,
+   "reason": "exit_signal"
+  },
+  {
+   "ts": "2026-12-03T01:30:27.614000+00:00",
+   "racer": "GOVERNOR",
+   "kind": "exit",
+   "symbol": "ETH/USD",
+   "pnl": 0.51,
+   "reason": "dip_reversion"
+  },
   {
    "ts": "2026-12-03T01:26:03.564221+00:00",
    "racer": "ORBIT",
@@ -2252,24 +2264,6 @@
    "reason": "trailing_-5%_from_peak",
    "stake": null,
    "suspect": false
-  },
-  {
-   "ts": "2026-12-02T16:45:43.946242+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "R.I.P-Buffett",
-   "pnl": 24.3,
-   "reason": "max_hold_60m",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-02T16:45:20.332000+00:00",
-   "racer": "GOVERNOR",
-   "kind": "exit",
-   "symbol": "BTC/USD",
-   "pnl": 0.51,
-   "reason": "dip_reversion"
   }
  ]
 }
