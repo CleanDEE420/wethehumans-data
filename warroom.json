@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:33:48-06:00",
+ "generated_at": "2026-12-02T19:38:52-06:00",
  "season": {
   "fleet_pnl": -2877.39,
   "closed_total": 848,
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 324, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 326, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 52,
@@ -113,7 +113,7 @@
     "Win rate": "21%",
     "PnL": "$-146.26",
     "Profit factor": "0.63",
-    "Watching": 324,
+    "Watching": 326,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -190,12 +190,12 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-14-done",
+   "doing": "Posting the evening pins \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 25,
+    "Jobs tracked on the board": 26,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 54,
-    "Open decisions": 1,
+    "Open decisions": 0,
     "Projects": 19
    },
    "demerits": []
@@ -328,13 +328,8 @@
    "next_gate": "Machine - sql/007 + sql/008 ran 2026-11-30 (founder's hands, done and verified). Only sql/009 remains, and it rides the toolkit deploy; then the deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-12-02 06:02 AM CT",
+ "projects_as_of": "2026-12-02 07:37 PM CT",
  "waiting": [
-  {
-   "title": "FH We The Humans feed refresh job has been OFF since Nov 27 \u2014 turn it back on?",
-   "detail": "FINDING (nightly sweep 2026-12-01): the fh-wth-feed-refresh-daily job \u2014 the daily job YOU ruled into existence 2026-11-20 to keep the ForeverHumans 'We The Humans Feed' shelf fresh \u2014 has been DISABLED since its last succ\u2026",
-   "link": null
-  },
   {
    "title": "Mail the DC Mechanical winding-up envelope",
    "detail": "Form LLC-13 + check to the Secretary of State \u00b7 the kit is filled out and ready Link: no link \u2014 it's a paper envelope. Steps: 1) The kit is filled out: Form LLC-13 + check. 2) Mail it to the Secretary of State. 3) Tell G\u2026 (due: when ready)",
@@ -368,6 +363,11 @@
   {
    "title": "Search Console: re-request the 2 validations",
    "detail": "Two taps \u2014 the wethehumans.cool fixes are live; Google just needs the re-check requests. \u2014 The /home-2/ cleanup shipped Nov 26 and the sitemap is clean; both validations wait on a human re-request inside the property (Gu\u2026 (due: 2 min)",
+   "link": null
+  },
+  {
+   "title": "Healthchecks \u2014 mint the 17 checks + hand over the UUIDs",
+   "detail": "Mint the 17 checks and hand the UUIDs via Secure Vault \u2014 the alert path is already proven; leave the lanes flap alone until you rule on grace vs split. \u2014 Healthchecks expansion adopted Nov 26 (board sitting: 'Adopt \u2014 run\u2026 (due: one sitting)",
    "link": null
   }
  ]
