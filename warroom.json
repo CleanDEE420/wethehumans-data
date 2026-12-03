@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T11:43:44-06:00",
+ "generated_at": "2026-12-03T11:48:43-06:00",
  "season": {
   "fleet_pnl": -2993.39,
   "closed_total": 873,
@@ -135,10 +135,10 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": true,
-   "doing": "Reviewing 2026-12-03-storefab-b16 right now.",
+   "alive": null,
+   "doing": "Last review filed: KRYPTON StoreFab locked-set deltas (B8, B10, B13\u2013B15, drip-wake split) \u2014 Gumby vet (FINAL).",
    "stats": {
-    "Reviews done": "204/212",
+    "Reviews done": "205/212",
     "Reviews filed": 145,
     "Held in queue": 4,
     "Latest report": "2026-12-03-storefab-locked-deltas-VET.md",
