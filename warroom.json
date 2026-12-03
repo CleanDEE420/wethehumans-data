@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T10:23:32-06:00",
+ "generated_at": "2026-12-03T10:28:32-06:00",
  "season": {
   "fleet_pnl": -2998.59,
   "closed_total": 869,
-  "open_total": 3,
+  "open_total": 4,
   "milestones": [
    {
     "name": "First Blood",
@@ -108,7 +108,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 328 fresh Solana launches.",
+   "doing": "Holding 2 snipes and tracking 330 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 60,
@@ -116,8 +116,8 @@
     "Win rate": "20%",
     "PnL": "$-229.71",
     "Profit factor": "0.54",
-    "Watching": 328,
-    "Open": 1,
+    "Watching": 330,
+    "Open": 2,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
@@ -125,7 +125,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "757 closed \u00b7 194W\u2013563L \u00b7 $-2967.56",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 25
+    "Entries (24h)": 26
    },
    "demerits": [
     "Bag Holder \u00d7225"
