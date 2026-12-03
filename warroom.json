@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T10:33:41-06:00",
+ "generated_at": "2026-12-03T10:38:51-06:00",
  "season": {
-  "fleet_pnl": -2998.59,
-  "closed_total": 869,
+  "fleet_pnl": -3004.39,
+  "closed_total": 870,
   "open_total": 4,
   "milestones": [
    {
@@ -111,11 +111,11 @@
    "doing": "Holding 2 snipes and tracking 332 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 60,
-    "Record": "12W\u201348L",
+    "Closed": 61,
+    "Record": "12W\u201349L",
     "Win rate": "20%",
-    "PnL": "$-229.71",
-    "Profit factor": "0.54",
+    "PnL": "$-235.51",
+    "Profit factor": "0.53",
     "Watching": 332,
     "Open": 2,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
@@ -123,9 +123,9 @@
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "757 closed \u00b7 194W\u2013563L \u00b7 $-2967.56",
+    "All-time": "758 closed \u00b7 194W\u2013564L \u00b7 $-2973.36",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 26
+    "Entries (24h)": 27
    },
    "demerits": [
     "Bag Holder \u00d7225"
@@ -136,12 +136,12 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": true,
-   "doing": "Reviewing 2026-12-03-storefab-locked-deltas right now.",
+   "doing": "Reviewing 2026-12-03-storefab-b16 right now.",
    "stats": {
-    "Reviews done": "203/212",
-    "Reviews filed": 144,
+    "Reviews done": "204/212",
+    "Reviews filed": 145,
     "Held in queue": 4,
-    "Latest report": "2026-12-03-wth-pile-VET.md",
+    "Latest report": "2026-12-03-storefab-locked-deltas-VET.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
