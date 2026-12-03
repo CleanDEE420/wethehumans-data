@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:13:28-06:00",
+ "generated_at": "2026-12-03T17:18:43-06:00",
  "season": {
   "fleet_pnl": -3069.47,
   "closed_total": 888,
@@ -136,12 +136,12 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": true,
-   "doing": "Reviewing 2026-12-03-wth-skins right now.",
+   "doing": "Reviewing 2026-12-03-dc-operator right now.",
    "stats": {
-    "Reviews done": "206/214",
-    "Reviews filed": 147,
+    "Reviews done": "207/214",
+    "Reviews filed": 148,
     "Held in queue": 4,
-    "Latest report": "2026-12-03-storefab-b17-VET.md",
+    "Latest report": "2026-12-03-wth-skins-VET.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
@@ -193,9 +193,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "On watch over the machine.",
+   "doing": "Review complete \u2014 chunk-30-done",
    "stats": {
-    "Jobs tracked on the board": 24,
+    "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 55,
     "Open decisions": 3,
@@ -211,7 +211,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 04:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 05:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
