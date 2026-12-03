@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T05:08:41-06:00",
+ "generated_at": "2026-12-03T05:13:33-06:00",
  "season": {
   "fleet_pnl": -2956.37,
   "closed_total": 862,
@@ -136,12 +136,12 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": null,
-   "doing": "Last review filed: KRYPTON StoreFab NEXT pile review \u2014 Gumby vet.",
+   "doing": "Last review filed: VET \u2014 2026-12-03-wth-pile (We The Humans: discount line / Wall copy labels / one count source / Deck Builder).",
    "stats": {
     "Reviews done": "203/208",
-    "Reviews filed": 143,
+    "Reviews filed": 144,
     "Held in queue": 4,
-    "Latest report": "2026-12-03-storefab-nextpile-VET.md",
+    "Latest report": "2026-12-03-wth-pile-VET.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
@@ -193,9 +193,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-25-done",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 25,
+    "Jobs tracked on the board": 24,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 55,
     "Open decisions": 2,
