@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T12:18:35-06:00",
+ "generated_at": "2026-12-03T12:23:37-06:00",
  "season": {
-  "fleet_pnl": -2993.39,
-  "closed_total": 873,
+  "fleet_pnl": -2998.65,
+  "closed_total": 874,
   "open_total": 4,
   "milestones": [
    {
@@ -90,13 +90,13 @@
    "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 19,
-    "Road to 100": "19/100",
-    "Record": "7W\u201312L",
-    "Win rate": "37%",
-    "PnL": "$-4.88",
+    "Closed": 20,
+    "Road to 100": "20/100",
+    "Record": "7W\u201313L",
+    "Win rate": "35%",
+    "PnL": "$-10.14",
     "Open": 2,
-    "Profit factor": "0.73"
+    "Profit factor": "0.56"
    },
    "demerits": [
     "Bag Holder \u00d71",
@@ -108,7 +108,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 2 snipes and tracking 338 fresh Solana launches.",
+   "doing": "Holding 2 snipes and tracking 337 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 63,
@@ -116,7 +116,7 @@
     "Win rate": "21%",
     "PnL": "$-226.18",
     "Profit factor": "0.55",
-    "Watching": 338,
+    "Watching": 337,
     "Open": 2,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -125,7 +125,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "760 closed \u00b7 195W\u2013565L \u00b7 $-2964.03",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 26
+    "Entries (24h)": 25
    },
    "demerits": [
     "Bag Holder \u00d7226"
@@ -193,9 +193,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "On watch over the machine.",
+   "doing": "Review complete \u2014 chunk-25-done",
    "stats": {
-    "Jobs tracked on the board": 24,
+    "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 55,
     "Open decisions": 3,
