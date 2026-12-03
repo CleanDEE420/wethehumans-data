@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:28:56-06:00",
+ "generated_at": "2026-12-03T17:34:02-06:00",
  "season": {
   "fleet_pnl": -3069.47,
   "closed_total": 888,
@@ -135,8 +135,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: VET \u2014 2026-12-03-wth-skins (We The Humans: /minecraft/skins/ free skin library + in-page painter).",
+   "alive": true,
+   "doing": "Reviewing 2026-12-03-dc-operator right now.",
    "stats": {
     "Reviews done": "207/214",
     "Reviews filed": 148,
