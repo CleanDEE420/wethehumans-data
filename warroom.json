@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:49:06-06:00",
+ "generated_at": "2026-12-02T19:53:45-06:00",
  "season": {
   "fleet_pnl": -2876.55,
   "closed_total": 850,
@@ -122,7 +122,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "749 closed \u00b7 193W\u2013556L \u00b7 $-2884.11",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 23
+    "Entries (24h)": 22
    },
    "demerits": [
     "Bag Holder \u00d7221"
@@ -192,7 +192,7 @@
    "alive": true,
    "doing": "Posting the evening pins \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 26,
+    "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 54,
     "Open decisions": 0,
