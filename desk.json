@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T20:18:24.537463+00:00",
+ "generated_at": "2026-12-03T20:23:33.070493+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-03 14:15 CST \u2014 37 new coins seen. \u00b7 150288 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-03 14:20 CST \u2014 30 new coins seen. \u00b7 150318 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-03T20:16:04.321372+00:00"
+   "detail": "journal last entry 2026-12-03T20:20:47.792672+00:00"
   },
   {
    "seat": "EQUITY",
@@ -45,7 +45,7 @@
   {
    "seat": "RISK GATE",
    "status": "shadow",
-   "detail": "767 verdicts logged \u00b7 224 would-block \u00b7 shadow only \u2014 blocks nothing \u00b7 last 2026-12-03T19:35:31.336902+00:00"
+   "detail": "768 verdicts logged \u00b7 224 would-block \u00b7 shadow only \u2014 blocks nothing \u00b7 last 2026-12-03T20:20:42.531969+00:00"
   }
  ],
  "crew": {
@@ -189,7 +189,7 @@
    }
   ],
   "open": 1,
-  "watching": 340
+  "watching": 337
  },
  "racers": [
   {
@@ -239,9 +239,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 491.45,
-   "open": 1,
+   "open": 2,
    "last_close": "2026-12-03T20:17:47.147000+00:00",
-   "last_activity": "2026-12-03T20:17:47.147000+00:00",
+   "last_activity": "2026-12-03T20:20:01.845534+00:00",
    "closed": 21,
    "wins": 8,
    "losses": 13,
@@ -1800,6 +1800,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-03T20:20:01.845534+00:00",
+   "racer": "AMP",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-03T20:17:47.147000+00:00",
    "racer": "AMP",
    "kind": "exit",
@@ -2028,14 +2036,6 @@
    "reason": null,
    "stake": 25.0,
    "suspect": false
-  },
-  {
-   "ts": "2026-12-03T16:00:01.819687+00:00",
-   "racer": "AMP",
-   "kind": "enter",
-   "symbol": "BTC/USD",
-   "pnl": null,
-   "reason": null
   },
   {
    "ts": "2026-12-03T15:51:15.807550+00:00",
