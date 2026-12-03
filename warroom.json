@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:38:32-06:00",
+ "generated_at": "2026-12-03T01:43:30-06:00",
  "season": {
   "fleet_pnl": -2912.33,
   "closed_total": 855,
@@ -136,9 +136,9 @@
    "doing": "Reviewing 2026-12-03-fh-pile right now.",
    "stats": {
     "Reviews done": "199/208",
-    "Reviews filed": 141,
+    "Reviews filed": 142,
     "Held in queue": 4,
-    "Latest report": "2026-12-02-storefab-b7-b9-VET.md",
+    "Latest report": "2026-12-03-rarity.js.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
@@ -190,9 +190,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "On watch over the machine.",
+   "doing": "Review complete \u2014 chunk-23-done",
    "stats": {
-    "Jobs tracked on the board": 24,
+    "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 55,
     "Open decisions": 2,
