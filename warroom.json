@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T07:43:43-06:00",
+ "generated_at": "2026-12-03T07:49:37-06:00",
  "season": {
-  "fleet_pnl": -2956.37,
-  "closed_total": 862,
-  "open_total": 4,
+  "fleet_pnl": -2952.62,
+  "closed_total": 864,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,16 +47,16 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 3 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 60,
-    "Road to 100": "60/100",
-    "Record": "40W\u201320L",
-    "Win rate": "67%",
-    "PnL": "$-12.01",
-    "Open": 3,
-    "Profit factor": "0.68"
+    "Closed": 62,
+    "Road to 100": "62/100",
+    "Record": "42W\u201320L",
+    "Win rate": "68%",
+    "PnL": "$-8.26",
+    "Open": 1,
+    "Profit factor": "0.78"
    },
    "demerits": [
     "Bag Holder \u00d74"
@@ -135,8 +135,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: VET \u2014 2026-12-03-wth-pile (We The Humans: discount line / Wall copy labels / one count source / Deck Builder).",
+   "alive": true,
+   "doing": "Reviewing 2026-12-03-storefab-locked-deltas right now.",
    "stats": {
     "Reviews done": "203/210",
     "Reviews filed": 144,
@@ -193,9 +193,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the morning quotes \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 25,
+    "Jobs tracked on the board": 24,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 55,
     "Open decisions": 3,
