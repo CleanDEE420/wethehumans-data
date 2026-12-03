@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T04:43:15.665275+00:00",
+ "generated_at": "2026-12-03T04:49:04.433089+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-02 22:40 CST \u2014 13 new coins seen. \u00b7 142886 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-02 22:45 CST \u2014 24 new coins seen. \u00b7 142910 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (23 coins)"
+     "status": "answered (22 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-03T04:40:47.362299+00:00"
+   "detail": "journal last entry 2026-12-03T04:45:53.085503+00:00"
   },
   {
    "seat": "EQUITY",
@@ -199,9 +199,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 507.4,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-12-03T01:45:12.634000+00:00",
-   "last_activity": "2026-12-03T01:45:12.634000+00:00",
+   "last_activity": "2026-12-03T04:45:02.020801+00:00",
    "closed": 57,
    "wins": 40,
    "losses": 17,
@@ -219,9 +219,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 504.84,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-12-03T01:45:12.640000+00:00",
-   "last_activity": "2026-12-03T01:45:12.640000+00:00",
+   "last_activity": "2026-12-03T04:45:02.273664+00:00",
    "closed": 28,
    "wins": 20,
    "losses": 8,
@@ -1800,6 +1800,22 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-03T04:45:02.273664+00:00",
+   "racer": "GOVERNOR",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
+   "ts": "2026-12-03T04:45:02.020801+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-03T02:31:22.991433+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2060,26 +2076,6 @@
    "symbol": "NSETUP",
    "pnl": -2.86,
    "reason": "max_hold_60m",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-02T21:30:57.029837+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "NSETUP",
-   "pnl": -2.86,
-   "reason": "max_hold_60m",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-02T21:00:48.264279+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "BFT's Legacy",
-   "pnl": -1.63,
-   "reason": "rugged",
    "stake": null,
    "suspect": false
   }
