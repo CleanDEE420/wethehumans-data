@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T09:59:17-06:00",
+ "generated_at": "2026-12-03T10:04:08-06:00",
  "season": {
-  "fleet_pnl": -3001.92,
-  "closed_total": 868,
+  "fleet_pnl": -2998.59,
+  "closed_total": 869,
   "open_total": 3,
   "milestones": [
    {
@@ -90,13 +90,13 @@
    "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 17,
-    "Road to 100": "17/100",
-    "Record": "5W\u201312L",
-    "Win rate": "29%",
-    "PnL": "$-9.88",
+    "Closed": 18,
+    "Road to 100": "18/100",
+    "Record": "6W\u201312L",
+    "Win rate": "33%",
+    "PnL": "$-6.55",
     "Open": 2,
-    "Profit factor": "0.44"
+    "Profit factor": "0.63"
    },
    "demerits": [
     "Bag Holder \u00d71",
