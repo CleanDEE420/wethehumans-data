@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T11:13:41-06:00",
+ "generated_at": "2026-12-03T11:18:41-06:00",
  "season": {
-  "fleet_pnl": -2993.83,
-  "closed_total": 871,
-  "open_total": 3,
+  "fleet_pnl": -2993.39,
+  "closed_total": 873,
+  "open_total": 1,
   "milestones": [
    {
     "name": "First Blood",
@@ -87,16 +87,16 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 18,
-    "Road to 100": "18/100",
-    "Record": "6W\u201312L",
-    "Win rate": "33%",
-    "PnL": "$-6.55",
-    "Open": 2,
-    "Profit factor": "0.63"
+    "Closed": 19,
+    "Road to 100": "19/100",
+    "Record": "7W\u201312L",
+    "Win rate": "37%",
+    "PnL": "$-4.88",
+    "Open": 1,
+    "Profit factor": "0.73"
    },
    "demerits": [
     "Bag Holder \u00d71",
@@ -108,22 +108,22 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 332 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 332, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 62,
-    "Record": "13W\u201349L",
+    "Closed": 63,
+    "Record": "13W\u201350L",
     "Win rate": "21%",
-    "PnL": "$-224.95",
+    "PnL": "$-226.18",
     "Profit factor": "0.55",
     "Watching": 332,
-    "Open": 1,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "759 closed \u00b7 195W\u2013564L \u00b7 $-2962.80",
+    "All-time": "760 closed \u00b7 195W\u2013565L \u00b7 $-2964.03",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 27
    },
@@ -211,7 +211,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 10:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 1 in a row (last 11:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
