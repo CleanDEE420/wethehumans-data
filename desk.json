@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T18:03:29.821574+00:00",
+ "generated_at": "2026-12-03T18:08:19.368863+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-03 12:00 CST \u2014 32 new coins seen. \u00b7 149252 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-03 12:05 CST \u2014 55 new coins seen. \u00b7 149307 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (21 coins)"
+     "status": "answered (20 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-03T18:01:26.899513+00:00"
+   "detail": "journal last entry 2026-12-03T18:06:30.602825+00:00"
   },
   {
    "seat": "EQUITY",
@@ -189,7 +189,7 @@
    }
   ],
   "open": 2,
-  "watching": 337
+  "watching": 338
  },
  "racers": [
   {
@@ -239,9 +239,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 495.12,
-   "open": 1,
+   "open": 2,
    "last_close": "2026-12-03T17:14:30.741000+00:00",
-   "last_activity": "2026-12-03T17:14:30.741000+00:00",
+   "last_activity": "2026-12-03T18:05:02.035571+00:00",
    "closed": 19,
    "wins": 7,
    "losses": 12,
@@ -1800,6 +1800,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-03T18:05:02.035571+00:00",
+   "racer": "AMP",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-03T17:36:12.110286+00:00",
    "racer": "ORBIT",
    "kind": "enter",
@@ -2030,14 +2038,6 @@
    "reason": null
   },
   {
-   "ts": "2026-12-03T09:54:51.033000+00:00",
-   "racer": "AMP",
-   "kind": "exit",
-   "symbol": "BTC/USD",
-   "pnl": -5.2,
-   "reason": "stop_loss"
-  },
-  {
    "ts": "2026-12-03T09:45:02.260514+00:00",
    "racer": "RECOIL",
    "kind": "enter",
@@ -2172,14 +2172,6 @@
    "reason": "roi"
   },
   {
-   "ts": "2026-12-03T09:54:51.033000+00:00",
-   "racer": "AMP",
-   "kind": "exit",
-   "symbol": "BTC/USD",
-   "pnl": -5.2,
-   "reason": "stop_loss"
-  },
-  {
    "ts": "2026-12-03T09:45:02.203000+00:00",
    "racer": "GOVERNOR",
    "kind": "exit",
@@ -2230,6 +2222,16 @@
    "symbol": "Epstein Files",
    "pnl": -2.09,
    "reason": "rugged",
+   "stake": null,
+   "suspect": false
+  },
+  {
+   "ts": "2026-12-03T02:11:13.541616+00:00",
+   "racer": "ORBIT",
+   "kind": "exit",
+   "symbol": "GROKLET",
+   "pnl": -10.2,
+   "reason": "unarmed_floor_-30%",
    "stake": null,
    "suspect": false
   }
