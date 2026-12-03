@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T19:28:39-06:00",
+ "generated_at": "2026-12-02T19:33:48-06:00",
  "season": {
-  "fleet_pnl": -2878.37,
-  "closed_total": 846,
-  "open_total": 4,
+  "fleet_pnl": -2877.39,
+  "closed_total": 848,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,16 +47,16 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 55,
-    "Road to 100": "55/100",
-    "Record": "38W\u201317L",
-    "Win rate": "69%",
-    "PnL": "$+6.51",
-    "Open": 2,
-    "Profit factor": "1.36"
+    "Closed": 56,
+    "Road to 100": "56/100",
+    "Record": "39W\u201317L",
+    "Win rate": "70%",
+    "PnL": "$+6.98",
+    "Open": 1,
+    "Profit factor": "1.39"
    },
    "demerits": [
     "Bag Holder \u00d71"
@@ -67,16 +67,16 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 26,
-    "Road to 100": "26/100",
-    "Record": "18W\u20138L",
-    "Win rate": "69%",
-    "PnL": "$+3.91",
-    "Open": 2,
-    "Profit factor": "1.74"
+    "Closed": 27,
+    "Road to 100": "27/100",
+    "Record": "19W\u20138L",
+    "Win rate": "70%",
+    "PnL": "$+4.42",
+    "Open": 1,
+    "Profit factor": "1.83"
    },
    "demerits": []
   },
@@ -132,10 +132,10 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: KRYPTON StoreFab founder-reconnect review \u2014 Gumby vet (r1, FINAL).",
+   "alive": true,
+   "doing": "Reviewing 2026-12-02-storefab-b7-b9 right now.",
    "stats": {
-    "Reviews done": "198/203",
+    "Reviews done": "198/204",
     "Reviews filed": 140,
     "Held in queue": 4,
     "Latest report": "2026-12-02-storefab-founder-reconnect-VET.md",
@@ -190,9 +190,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "On watch over the machine.",
+   "doing": "Review complete \u2014 chunk-14-done",
    "stats": {
-    "Jobs tracked on the board": 24,
+    "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 54,
     "Open decisions": 1,
