@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:43:35-06:00",
+ "generated_at": "2026-12-02T20:48:37-06:00",
  "season": {
   "fleet_pnl": -2866.53,
   "closed_total": 853,
@@ -105,7 +105,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 324, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 325, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 55,
@@ -113,7 +113,7 @@
     "Win rate": "22%",
     "PnL": "$-136.24",
     "Profit factor": "0.66",
-    "Watching": 324,
+    "Watching": 325,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -122,7 +122,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "752 closed \u00b7 194W\u2013558L \u00b7 $-2874.09",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 24
+    "Entries (24h)": 23
    },
    "demerits": [
     "Bag Holder \u00d7222"
@@ -133,12 +133,12 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": null,
-   "doing": "Last review filed: KRYPTON StoreFab founder-reconnect review \u2014 Gumby vet (r1, FINAL).",
+   "doing": "Last review filed: KRYPTON StoreFab B7 + B9 review \u2014 Gumby vet (FINAL).",
    "stats": {
     "Reviews done": "199/204",
-    "Reviews filed": 140,
+    "Reviews filed": 141,
     "Held in queue": 4,
-    "Latest report": "2026-12-02-storefab-founder-reconnect-VET.md",
+    "Latest report": "2026-12-02-storefab-b7-b9-VET.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
@@ -190,9 +190,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-13-done",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 25,
+    "Jobs tracked on the board": 24,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 54,
     "Open decisions": 0,
