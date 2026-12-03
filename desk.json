@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T09:33:19.580655+00:00",
+ "generated_at": "2026-12-03T09:38:20.403902+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-03 03:30 CST \u2014 22 new coins seen. \u00b7 145199 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-03 03:35 CST \u2014 26 new coins seen. \u00b7 145225 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -14,7 +14,7 @@
     },
     {
      "name": "dexscreener_profiles",
-     "status": "answered (21 coins)"
+     "status": "answered (20 coins)"
     },
     {
      "name": "dexscreener_boosts",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-03T09:30:58.922513+00:00"
+   "detail": "journal last entry 2026-12-03T09:36:08.751937+00:00"
   },
   {
    "seat": "EQUITY",
@@ -239,9 +239,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 495.32,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-12-01T22:10:46.649000+00:00",
-   "last_activity": "2026-12-01T22:10:46.649000+00:00",
+   "last_activity": "2026-12-03T09:35:02.041151+00:00",
    "closed": 16,
    "wins": 5,
    "losses": 11,
@@ -1800,6 +1800,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-03T09:35:02.041151+00:00",
+   "racer": "AMP",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-03T09:24:31.037000+00:00",
    "racer": "RECOIL",
    "kind": "exit",
@@ -2063,16 +2071,6 @@
    "pnl": -12.24,
    "reason": "unarmed_floor_-30%",
    "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-02T23:20:48.979661+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "CHUD",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
    "suspect": false
   }
  ],
