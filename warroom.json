@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:08:52-06:00",
+ "generated_at": "2026-12-03T17:13:28-06:00",
  "season": {
   "fleet_pnl": -3069.47,
   "closed_total": 888,
@@ -135,8 +135,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: KRYPTON StoreFab B17 (Fix by Group \u2014 the new-cards lane) \u2014 Gumby vet.",
+   "alive": true,
+   "doing": "Reviewing 2026-12-03-wth-skins right now.",
    "stats": {
     "Reviews done": "206/214",
     "Reviews filed": 147,
