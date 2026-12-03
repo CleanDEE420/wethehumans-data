@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T13:53:29-06:00",
+ "generated_at": "2026-12-03T14:03:41-06:00",
  "season": {
   "fleet_pnl": -3030.51,
   "closed_total": 880,
@@ -108,7 +108,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 336, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 337, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 69,
@@ -116,7 +116,7 @@
     "Win rate": "20%",
     "PnL": "$-258.04",
     "Profit factor": "0.53",
-    "Watching": 336,
+    "Watching": 337,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -125,7 +125,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "766 closed \u00b7 196W\u2013570L \u00b7 $-2995.89",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 26
+    "Entries (24h)": 25
    },
    "demerits": [
     "Bag Holder \u00d7227"
@@ -135,8 +135,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": true,
-   "doing": "Reviewing 2026-12-03-storefab-b17 right now.",
+   "alive": null,
+   "doing": "Last review filed: KRYPTON StoreFab B16 (scan voice learns STOPPED) \u2014 Gumby vet.",
    "stats": {
     "Reviews done": "205/212",
     "Reviews filed": 146,
