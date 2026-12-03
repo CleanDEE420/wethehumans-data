@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T09:43:44-06:00",
+ "generated_at": "2026-12-03T09:54:21-06:00",
  "season": {
-  "fleet_pnl": -2990.83,
-  "closed_total": 867,
+  "fleet_pnl": -3001.92,
+  "closed_total": 868,
   "open_total": 3,
   "milestones": [
    {
@@ -111,11 +111,11 @@
    "doing": "Holding 1 snipe and tracking 327 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 59,
-    "Record": "12W\u201347L",
+    "Closed": 60,
+    "Record": "12W\u201348L",
     "Win rate": "20%",
-    "PnL": "$-218.62",
-    "Profit factor": "0.55",
+    "PnL": "$-229.71",
+    "Profit factor": "0.54",
     "Watching": 327,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
@@ -123,9 +123,9 @@
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "756 closed \u00b7 194W\u2013562L \u00b7 $-2956.47",
+    "All-time": "757 closed \u00b7 194W\u2013563L \u00b7 $-2967.56",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 24
+    "Entries (24h)": 25
    },
    "demerits": [
     "Bag Holder \u00d7225"
@@ -193,9 +193,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-22-done",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 25,
+    "Jobs tracked on the board": 24,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 55,
     "Open decisions": 3,
