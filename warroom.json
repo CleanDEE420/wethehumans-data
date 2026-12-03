@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T03:43:29-06:00",
+ "generated_at": "2026-12-03T03:48:35-06:00",
  "season": {
-  "fleet_pnl": -2937.21,
-  "closed_total": 859,
-  "open_total": 3,
+  "fleet_pnl": -2951.17,
+  "closed_total": 861,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -50,16 +50,16 @@
    "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 59,
-    "Road to 100": "59/100",
-    "Record": "40W\u201319L",
-    "Win rate": "68%",
-    "PnL": "$-5.03",
+    "Closed": 60,
+    "Road to 100": "60/100",
+    "Record": "40W\u201320L",
+    "Win rate": "67%",
+    "PnL": "$-12.01",
     "Open": 1,
-    "Profit factor": "0.83"
+    "Profit factor": "0.68"
    },
    "demerits": [
-    "Bag Holder \u00d73"
+    "Bag Holder \u00d74"
    ]
   },
   {
@@ -67,19 +67,19 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 30,
-    "Road to 100": "30/100",
-    "Record": "20W\u201310L",
-    "Win rate": "67%",
-    "PnL": "$-7.61",
-    "Open": 1,
-    "Profit factor": "0.57"
+    "Closed": 31,
+    "Road to 100": "31/100",
+    "Record": "20W\u201311L",
+    "Win rate": "65%",
+    "PnL": "$-14.59",
+    "Open": 0,
+    "Profit factor": "0.41"
    },
    "demerits": [
-    "Bag Holder \u00d72"
+    "Bag Holder \u00d73"
    ]
   },
   {
@@ -107,7 +107,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 321, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 322, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 57,
@@ -115,7 +115,7 @@
     "Win rate": "21%",
     "PnL": "$-182.04",
     "Profit factor": "0.60",
-    "Watching": 321,
+    "Watching": 322,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
