@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T23:38:45.126028+00:00",
+ "generated_at": "2026-12-03T23:43:33.471279+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-03 17:35 CST \u2014 43 new coins seen. \u00b7 151941 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-03 17:40 CST \u2014 88 new coins seen. \u00b7 152029 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-03T23:36:12.132214+00:00"
+   "detail": "journal last entry 2026-12-03T23:41:00.920303+00:00"
   },
   {
    "seat": "EQUITY",
@@ -189,7 +189,7 @@
    }
   ],
   "open": 1,
-  "watching": 320
+  "watching": 321
  },
  "racers": [
   {
