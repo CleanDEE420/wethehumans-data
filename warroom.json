@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:48:32-06:00",
+ "generated_at": "2026-12-04T11:58:33-06:00",
  "season": {
   "fleet_pnl": -3103.14,
   "closed_total": 912,
@@ -108,7 +108,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 309 fresh Solana launches.",
+   "doing": "Holding 1 snipe and tracking 306 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 93,
@@ -116,7 +116,7 @@
     "Win rate": "25%",
     "PnL": "$-328.00",
     "Profit factor": "0.54",
-    "Watching": 309,
+    "Watching": 306,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -193,9 +193,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the morning pins \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 15,
+    "Jobs tracked on the board": 14,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 56,
     "Open decisions": 1,
@@ -231,7 +231,7 @@
   },
   {
    "label": "Quote card pool",
-   "value": "66 posted of 99 cards \u2014 33 fresh on the bench"
+   "value": "67 posted of 99 cards \u2014 32 fresh on the bench"
   }
  ],
  "projects": [
