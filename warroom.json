@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T17:18:57-06:00",
+ "generated_at": "2026-12-04T17:23:45-06:00",
  "season": {
-  "fleet_pnl": -3147.65,
-  "closed_total": 921,
-  "open_total": 5,
+  "fleet_pnl": -3197.79,
+  "closed_total": 929,
+  "open_total": 4,
   "milestones": [
    {
     "name": "First Blood",
@@ -50,16 +50,17 @@
    "doing": "Holding 3 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 64,
-    "Road to 100": "64/100",
-    "Record": "43W\u201321L",
-    "Win rate": "67%",
-    "PnL": "$-8.36",
+    "Closed": 69,
+    "Road to 100": "69/100",
+    "Record": "43W\u201326L",
+    "Win rate": "62%",
+    "PnL": "$-42.68",
     "Open": 3,
-    "Profit factor": "0.79"
+    "Profit factor": "0.42"
    },
    "demerits": [
-    "Bag Holder \u00d74"
+    "Bag Holder \u00d79",
+    "Whiff \u00d72"
    ]
   },
   {
@@ -87,19 +88,20 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 30,
-    "Road to 100": "30/100",
-    "Record": "10W\u201320L",
-    "Win rate": "33%",
-    "PnL": "$-27.87",
-    "Open": 2,
-    "Profit factor": "0.40"
+    "Closed": 33,
+    "Road to 100": "33/100",
+    "Record": "10W\u201323L",
+    "Win rate": "30%",
+    "PnL": "$-43.69",
+    "Open": 1,
+    "Profit factor": "0.30"
    },
    "demerits": [
-    "Bag Holder \u00d74",
+    "Bag Holder \u00d77",
+    "Whiff \u00d71",
     "FOMO Chase \u00d73"
    ]
   },
@@ -107,8 +109,8 @@
    "id": "orbit",
    "name": "ORBIT",
    "role": "Moonshot sniper",
-   "alive": false,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 294, no open snipes right now.",
+   "alive": true,
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 292, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 99,
@@ -116,7 +118,7 @@
     "Win rate": "24%",
     "PnL": "$-358.98",
     "Profit factor": "0.54",
-    "Watching": 294,
+    "Watching": 292,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -125,7 +127,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "796 closed \u00b7 206W\u2013590L \u00b7 $-3096.83",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 25
+    "Entries (24h)": 24
    },
    "demerits": [
     "Bag Holder \u00d7233"
