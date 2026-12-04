@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T09:33:15.601475+00:00",
+ "generated_at": "2026-12-04T09:38:23.887836+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-04 03:30 CST \u2014 10 new coins seen. \u00b7 156075 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-04 03:35 CST \u2014 20 new coins seen. \u00b7 156095 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -14,11 +14,11 @@
     },
     {
      "name": "dexscreener_profiles",
-     "status": "answered (26 coins)"
+     "status": "answered (25 coins)"
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (18 coins)"
+     "status": "answered (19 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-04T09:30:53.756198+00:00"
+   "detail": "journal last entry 2026-12-04T09:36:00.397461+00:00"
   },
   {
    "seat": "EQUITY",
@@ -238,17 +238,17 @@
    "crew": "amp",
    "block_no": 1,
    "start": 500.0,
-   "now_worth": 489.38,
-   "open": 1,
-   "last_close": "2026-12-04T05:20:11.011000+00:00",
-   "last_activity": "2026-12-04T05:20:11.011000+00:00",
-   "closed": 25,
+   "now_worth": 485.9,
+   "open": 0,
+   "last_close": "2026-12-04T09:35:16.011000+00:00",
+   "last_activity": "2026-12-04T09:35:16.011000+00:00",
+   "closed": 26,
    "wins": 10,
-   "losses": 15,
-   "win_pct": 40.0,
-   "pf": 0.64,
+   "losses": 16,
+   "win_pct": 38.5,
+   "pf": 0.57,
    "pf_inf": false,
-   "pnl": -10.62,
+   "pnl": -14.1,
    "best_pct": 0.049668867282672696,
    "best_streak": 3
   }
@@ -1781,11 +1781,11 @@
   },
   {
    "racer": "AMP",
-   "equity": 489.38,
+   "equity": 485.9,
    "basis": 500.0,
    "basis_source": "dry_run_wallet in user_data/config-chatter.runtime.json",
-   "dd_usd": 12.87,
-   "dd_pct": 2.6,
+   "dd_usd": 16.36,
+   "dd_pct": 3.3,
    "flagged": false
   },
   {
@@ -1799,6 +1799,14 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-04T09:35:16.011000+00:00",
+   "racer": "AMP",
+   "kind": "exit",
+   "symbol": "BTC/USD",
+   "pnl": -3.49,
+   "reason": "max_hold_6h"
+  },
   {
    "ts": "2026-12-04T08:11:02.570991+00:00",
    "racer": "ORBIT",
@@ -2080,19 +2088,17 @@
    "reason": null,
    "stake": 25.0,
    "suspect": false
-  },
-  {
-   "ts": "2026-12-03T23:46:18.970300+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "QLESS",
-   "pnl": -3.4,
-   "reason": "trailing_-5%_from_peak",
-   "stake": null,
-   "suspect": false
   }
  ],
  "decision_log": [
+  {
+   "ts": "2026-12-04T09:35:16.011000+00:00",
+   "racer": "AMP",
+   "kind": "exit",
+   "symbol": "BTC/USD",
+   "pnl": -3.49,
+   "reason": "max_hold_6h"
+  },
   {
    "ts": "2026-12-04T08:11:02.570991+00:00",
    "racer": "ORBIT",
@@ -2256,16 +2262,6 @@
    "symbol": "STANK",
    "pnl": -1.53,
    "reason": "max_hold_60m",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-03T22:40:52.381497+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "XCADE",
-   "pnl": -11.5,
-   "reason": "unarmed_floor_-30%",
    "stake": null,
    "suspect": false
   }
