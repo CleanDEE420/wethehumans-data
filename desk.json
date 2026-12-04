@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T17:58:21.786441+00:00",
+ "generated_at": "2026-12-04T18:03:18.123016+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-04 11:55 CST \u2014 22 new coins seen. \u00b7 157917 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-04 12:00 CST \u2014 29 new coins seen. \u00b7 157946 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (23 coins)"
+     "status": "answered (25 coins)"
     }
    ]
   },
@@ -35,12 +35,12 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-04T17:56:00.047012+00:00"
+   "detail": "journal last entry 2026-12-04T18:01:14.815776+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-2,565.85 of $500 start \u00b7 max drawdown $3,099.95 (620.0% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-2,551.41 of $500 start \u00b7 max drawdown $3,099.95 (620.0% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
@@ -189,7 +189,7 @@
    }
   ],
   "open": 1,
-  "watching": 306
+  "watching": 307
  },
  "racers": [
   {
@@ -1737,7 +1737,7 @@
  ],
  "equity_summary": {
   "start": 500.0,
-  "ending_equity": -2565.85,
+  "ending_equity": -2551.41,
   "max_dd_usd": 3099.95,
   "max_dd_pct": 620.0,
   "open_count": 1
@@ -1745,11 +1745,11 @@
  "equity_line": [
   {
    "racer": "ORBIT",
-   "equity": -2565.85,
+   "equity": -2551.41,
    "basis": 500.0,
    "basis_source": "shadow bankroll (report_card convention)",
-   "dd_usd": 3065.85,
-   "dd_pct": 613.2,
+   "dd_usd": 3051.41,
+   "dd_pct": 610.3,
    "flagged": true
   },
   {
@@ -1799,6 +1799,16 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-04T18:01:14.815776+00:00",
+   "racer": "ORBIT",
+   "kind": "double_out",
+   "symbol": "DAMIEN",
+   "pnl": null,
+   "reason": null,
+   "stake": null,
+   "suspect": false
+  },
   {
    "ts": "2026-12-04T17:45:45.791534+00:00",
    "racer": "ORBIT",
@@ -2069,16 +2079,6 @@
    "kind": "exit",
    "symbol": "Emmy",
    "pnl": 11.35,
-   "reason": "trailing_-5%_from_peak",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-04T04:20:59.612980+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "PYGME",
-   "pnl": -10.87,
    "reason": "trailing_-5%_from_peak",
    "stake": null,
    "suspect": false
