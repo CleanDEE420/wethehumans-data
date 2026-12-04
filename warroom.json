@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:18:19-06:00",
+ "generated_at": "2026-12-04T06:23:33-06:00",
  "season": {
   "fleet_pnl": -3101.73,
   "closed_total": 906,
@@ -128,7 +128,7 @@
     "Entries (24h)": 31
    },
    "demerits": [
-    "Bag Holder \u00d7230"
+    "Bag Holder \u00d7231"
    ]
   },
   {
@@ -193,7 +193,7 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Publishing today's approved batches \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
     "Jobs tracked on the board": 11,
     "Crew reporting in": "3 racers + ORBIT",
