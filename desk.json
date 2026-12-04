@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T02:28:36.479613+00:00",
+ "generated_at": "2026-12-04T02:33:30.471753+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-03 20:25 CST \u2014 26 new coins seen. \u00b7 153342 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-03 20:30 CST \u2014 25 new coins seen. \u00b7 153367 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,14 +18,14 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (24 coins)"
+     "status": "answered (25 coins)"
     }
    ]
   },
   {
    "seat": "SNIPER / EXECUTOR",
    "status": "live",
-   "detail": "ORBIT paper \u00b7 777 entered all time \u00b7 1 open now \u00b7 3 Freqtrade racers (all running)"
+   "detail": "ORBIT paper \u00b7 778 entered all time \u00b7 2 open now \u00b7 3 Freqtrade racers (all running)"
   },
   {
    "seat": "EXIT",
@@ -35,12 +35,12 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-04T02:25:44.311296+00:00"
+   "detail": "journal last entry 2026-12-04T02:31:14.766846+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-2,597.19 of $500 start \u00b7 max drawdown $3,097.19 (619.4% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-2,597.19 of $500 start \u00b7 max drawdown $3,097.19 (619.4% of bankroll) \u00b7 2 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
@@ -188,8 +188,8 @@
     "pnl": 182037.18
    }
   ],
-  "open": 1,
-  "watching": 329
+  "open": 2,
+  "watching": 330
  },
  "racers": [
   {
@@ -1740,7 +1740,7 @@
   "ending_equity": -2597.19,
   "max_dd_usd": 3097.19,
   "max_dd_pct": 619.4,
-  "open_count": 1
+  "open_count": 2
  },
  "equity_line": [
   {
@@ -1799,6 +1799,16 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-04T02:31:14.766846+00:00",
+   "racer": "ORBIT",
+   "kind": "enter",
+   "symbol": "Jordglob",
+   "pnl": null,
+   "reason": null,
+   "stake": 25.0,
+   "suspect": false
+  },
   {
    "ts": "2026-12-04T02:25:44.311296+00:00",
    "racer": "ORBIT",
@@ -2075,16 +2085,6 @@
    "pnl": -10.71,
    "reason": "unarmed_floor_-30%",
    "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-03T19:26:13.990805+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "QEPE",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
    "suspect": false
   }
  ],
