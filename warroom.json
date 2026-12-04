@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:58:48-06:00",
+ "generated_at": "2026-12-03T18:03:36-06:00",
  "season": {
   "fleet_pnl": -3083.54,
   "closed_total": 890,
@@ -108,7 +108,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 320, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 319, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 76,
@@ -116,7 +116,7 @@
     "Win rate": "18%",
     "PnL": "$-316.81",
     "Profit factor": "0.48",
-    "Watching": 320,
+    "Watching": 319,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -135,10 +135,10 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": true,
-   "doing": "Reviewing 2026-12-03-storefab-n3-scopefix right now.",
+   "alive": null,
+   "doing": "Last review filed: VET \u2014 2026-12-03-wth-skins (We The Humans: /minecraft/skins/ free skin library + in-page painter).",
    "stats": {
-    "Reviews done": "208/214",
+    "Reviews done": "209/214",
     "Reviews filed": 148,
     "Held in queue": 4,
     "Latest report": "2026-12-03-wth-skins-VET.md",
@@ -193,9 +193,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-20-done",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 25,
+    "Jobs tracked on the board": 24,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 55,
     "Open decisions": 3,
