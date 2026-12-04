@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:53:37-06:00",
+ "generated_at": "2026-12-04T06:03:27-06:00",
  "season": {
   "fleet_pnl": -3076.73,
   "closed_total": 905,
@@ -108,7 +108,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 322, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 323, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 87,
@@ -116,7 +116,7 @@
     "Win rate": "22%",
     "PnL": "$-301.83",
     "Profit factor": "0.56",
-    "Watching": 322,
+    "Watching": 323,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -195,7 +195,7 @@
    "alive": true,
    "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 5,
+    "Jobs tracked on the board": 9,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 56,
     "Open decisions": 1,
@@ -331,7 +331,7 @@
    "next_gate": "Machine - sql/007 + sql/008 ran 2026-11-30 (founder's hands, done and verified). Only sql/009 remains, and it rides the toolkit deploy; then the deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-12-04 05:23 AM CT",
+ "projects_as_of": "2026-12-04 06:03 AM CT",
  "waiting": [
   {
    "title": "Deploy sittings queueing up \u2014 5 site piles, each lands on your word when its review clears",
