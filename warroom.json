@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:18:31-06:00",
+ "generated_at": "2026-12-04T14:28:41-06:00",
  "season": {
   "fleet_pnl": -3144.51,
   "closed_total": 920,
@@ -108,7 +108,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 305, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 306, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 99,
@@ -116,7 +116,7 @@
     "Win rate": "24%",
     "PnL": "$-358.98",
     "Profit factor": "0.54",
-    "Watching": 305,
+    "Watching": 306,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -125,7 +125,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "796 closed \u00b7 206W\u2013590L \u00b7 $-3096.83",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 29
+    "Entries (24h)": 28
    },
    "demerits": [
     "Bag Holder \u00d7233"
