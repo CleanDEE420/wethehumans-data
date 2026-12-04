@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T18:43:27.489221+00:00",
+ "generated_at": "2026-12-04T18:48:17.544434+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-04 12:40 CST \u2014 41 new coins seen. \u00b7 158286 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-04 12:45 CST \u2014 37 new coins seen. \u00b7 158323 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -25,7 +25,7 @@
   {
    "seat": "SNIPER / EXECUTOR",
    "status": "live",
-   "detail": "ORBIT paper \u00b7 793 entered all time \u00b7 0 open now \u00b7 3 Freqtrade racers (all running)"
+   "detail": "ORBIT paper \u00b7 794 entered all time \u00b7 1 open now \u00b7 3 Freqtrade racers (all running)"
   },
   {
    "seat": "EXIT",
@@ -35,12 +35,12 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-04T18:41:12.965348+00:00"
+   "detail": "journal last entry 2026-12-04T18:45:45.514361+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-2,551.68 of $500 start \u00b7 max drawdown $3,099.95 (620.0% of bankroll) \u00b7 0 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-2,551.68 of $500 start \u00b7 max drawdown $3,099.95 (620.0% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
@@ -188,8 +188,8 @@
     "pnl": 182037.18
    }
   ],
-  "open": 0,
-  "watching": 310
+  "open": 1,
+  "watching": 312
  },
  "racers": [
   {
@@ -199,9 +199,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 491.64,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-12-04T10:22:11.103000+00:00",
-   "last_activity": "2026-12-04T10:22:11.103000+00:00",
+   "last_activity": "2026-12-04T18:45:03.977263+00:00",
    "closed": 64,
    "wins": 43,
    "losses": 21,
@@ -1740,7 +1740,7 @@
   "ending_equity": -2551.68,
   "max_dd_usd": 3099.95,
   "max_dd_pct": 620.0,
-  "open_count": 0
+  "open_count": 1
  },
  "equity_line": [
   {
@@ -1799,6 +1799,24 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-04T18:45:45.514361+00:00",
+   "racer": "ORBIT",
+   "kind": "enter",
+   "symbol": "HANUKKOIN",
+   "pnl": null,
+   "reason": null,
+   "stake": 25.0,
+   "suspect": false
+  },
+  {
+   "ts": "2026-12-04T18:45:03.977263+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "SOL/USD",
+   "pnl": null,
+   "reason": null
+  },
   {
    "ts": "2026-12-04T18:15:55.270018+00:00",
    "racer": "ORBIT",
@@ -2062,26 +2080,6 @@
    "symbol": "e\u02e3",
    "pnl": -10.81,
    "reason": "unarmed_floor_-30%",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-04T07:40:54.760241+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "e\u02e3",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-04T07:15:52.445456+00:00",
-   "racer": "ORBIT",
-   "kind": "double_out",
-   "symbol": "DCTY",
-   "pnl": null,
-   "reason": null,
    "stake": null,
    "suspect": false
   }
