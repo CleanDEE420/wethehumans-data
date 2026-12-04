@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T05:58:27.409479+00:00",
+ "generated_at": "2026-12-04T06:03:25.287837+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-03 23:55 CST \u2014 32 new coins seen. \u00b7 155211 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-04 00:00 CST \u2014 30 new coins seen. \u00b7 155241 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-04T05:56:11.794285+00:00"
+   "detail": "journal last entry 2026-12-04T06:01:12.421463+00:00"
   },
   {
    "seat": "EQUITY",
@@ -199,9 +199,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 490.11,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-12-03T14:15:06.693000+00:00",
-   "last_activity": "2026-12-03T14:15:06.693000+00:00",
+   "last_activity": "2026-12-04T06:00:02.386963+00:00",
    "closed": 63,
    "wins": 42,
    "losses": 21,
@@ -1800,6 +1800,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-04T06:00:02.386963+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-04T05:20:11.011000+00:00",
    "racer": "AMP",
    "kind": "exit",
@@ -2079,16 +2087,6 @@
    "pnl": null,
    "reason": null,
    "stake": 25.0,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-03T22:40:52.381497+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "XCADE",
-   "pnl": -11.5,
-   "reason": "unarmed_floor_-30%",
-   "stake": null,
    "suspect": false
   }
  ],
