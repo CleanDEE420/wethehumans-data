@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T16:03:28-06:00",
+ "generated_at": "2026-12-04T16:08:41-06:00",
  "season": {
   "fleet_pnl": -3147.65,
   "closed_total": 921,
-  "open_total": 4,
+  "open_total": 5,
   "milestones": [
    {
     "name": "First Blood",
@@ -87,7 +87,7 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 30,
@@ -95,7 +95,7 @@
     "Record": "10W\u201320L",
     "Win rate": "33%",
     "PnL": "$-27.87",
-    "Open": 1,
+    "Open": 2,
     "Profit factor": "0.40"
    },
    "demerits": [
@@ -108,7 +108,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 300, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 301, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 99,
@@ -116,7 +116,7 @@
     "Win rate": "24%",
     "PnL": "$-358.98",
     "Profit factor": "0.54",
-    "Watching": 300,
+    "Watching": 301,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -195,7 +195,7 @@
    "alive": true,
    "doing": "Posting the 4:00 PM profile post \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 18,
+    "Jobs tracked on the board": 17,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 56,
     "Open decisions": 1,
