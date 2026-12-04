@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T22:38:54-06:00",
+ "generated_at": "2026-12-03T22:43:58-06:00",
  "season": {
-  "fleet_pnl": -3096.87,
-  "closed_total": 898,
-  "open_total": 3,
+  "fleet_pnl": -3085.52,
+  "closed_total": 899,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -108,22 +108,22 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 323 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 322, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
-    "Closed": 83,
-    "Record": "17W\u201366L",
-    "Win rate": "20%",
-    "PnL": "$-327.05",
-    "Profit factor": "0.51",
-    "Watching": 323,
-    "Open": 1,
+    "Closed": 84,
+    "Record": "18W\u201366L",
+    "Win rate": "21%",
+    "PnL": "$-315.70",
+    "Profit factor": "0.52",
+    "Watching": 322,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
-    "All-time": "780 closed \u00b7 199W\u2013581L \u00b7 $-3064.90",
+    "All-time": "781 closed \u00b7 200W\u2013581L \u00b7 $-3053.55",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 29
    },
@@ -151,9 +151,9 @@
    "name": "FORGE",
    "role": "Image maker",
    "alive": null,
-   "doing": "Nightly stacker \u2014 last run 2026-12-02 22:37 CT (run 25, nightly stacker): 6 pieces made. Next run tonight.",
+   "doing": "Nightly stacker \u2014 last run 2026-12-03 22:37 CT (run 26, nightly stacker): 6 pieces made. Next run tonight.",
    "stats": {
-    "Last run": "2026-12-02 22:37 CT (run 25, nightly stacker)",
+    "Last run": "2026-12-03 22:37 CT (run 26, nightly stacker)",
     "Pieces last run": 6,
     "Lanes": "ComfyUI local + Cloudflare + draft",
     "Master index files": "12293"
