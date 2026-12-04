@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03T23:58:38-06:00",
+ "generated_at": "2026-12-04T00:03:35-06:00",
  "season": {
   "fleet_pnl": -3088.65,
   "closed_total": 900,
-  "open_total": 1,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,7 +47,7 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 63,
@@ -55,7 +55,7 @@
     "Record": "42W\u201321L",
     "Win rate": "67%",
     "PnL": "$-9.89",
-    "Open": 0,
+    "Open": 1,
     "Profit factor": "0.75"
    },
    "demerits": [
@@ -193,9 +193,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-26-done",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 25,
+    "Jobs tracked on the board": 24,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 55,
     "Open decisions": 1,
