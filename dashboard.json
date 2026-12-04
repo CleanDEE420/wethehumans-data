@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-03 05:44 CST",
- "generated_date": "2026-12-03",
+ "generated_at": "2026-12-04 05:41 CST",
+ "generated_date": "2026-12-04",
  "ebay": {
-  "listings_live": 8488,
-  "store_dex_species": 747,
-  "as_of": "2026-12-03"
+  "listings_live": 8536,
+  "store_dex_species": 751,
+  "as_of": "2026-12-04"
  },
  "site": {
   "pages": 161,
@@ -12,26 +12,26 @@
   "office_feed": 24,
   "projects_cards": 15,
   "fb_posts_shelf": 6,
-  "as_of": "2026-12-03"
+  "as_of": "2026-12-04"
  },
  "pinterest": {
   "followers": 4954,
-  "monthly_views": 30238,
-  "pins": 7907,
+  "monthly_views": 30324,
+  "pins": 7931,
   "boards": 28,
-  "as_of": "2026-12-03"
+  "as_of": "2026-12-04"
  },
  "youtube": {
   "subscribers": 148,
-  "views": 104742,
+  "views": 104743,
   "videos": 85,
-  "as_of": "2026-12-03"
+  "as_of": "2026-12-04"
  },
  "pinterest_pack": {
-  "engine_pins_total": 504,
+  "engine_pins_total": 520,
   "image_posted": 30,
   "image_total": 30,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "video_posted": 12,
   "video_total": 12
  },
@@ -44,14 +44,14 @@
  },
  "ebay_sales": {
   "last_7d": {
-   "orders": 9,
-   "gross": 44.71
+   "orders": 8,
+   "gross": 39.5
   },
   "last_30d": {
-   "orders": 20,
-   "gross": 81.57
+   "orders": 19,
+   "gross": 78.61
   },
-  "as_of": "2026-12-03"
+  "as_of": "2026-12-04"
  },
  "inspiration_lines": 2243,
  "manual": {
