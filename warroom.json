@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:23:41-06:00",
+ "generated_at": "2026-12-03T21:28:47-06:00",
  "season": {
   "fleet_pnl": -3120.43,
   "closed_total": 894,
@@ -135,8 +135,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: VET \u2014 2026-12-03-wth-skins (We The Humans: /minecraft/skins/ free skin library + in-page painter).",
+   "alive": true,
+   "doing": "Reviewing 2026-12-03-roblox-farmgame right now.",
    "stats": {
     "Reviews done": "209/215",
     "Reviews filed": 148,
@@ -193,9 +193,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "On watch over the machine.",
+   "doing": "Review complete \u2014 chunk-25-done",
    "stats": {
-    "Jobs tracked on the board": 24,
+    "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 55,
     "Open decisions": 3,
