@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:18:36-06:00",
+ "generated_at": "2026-12-04T05:23:32-06:00",
  "season": {
   "fleet_pnl": -3076.73,
   "closed_total": 905,
@@ -197,7 +197,7 @@
    "stats": {
     "Jobs tracked on the board": 24,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 55,
+    "Open tasks": 56,
     "Open decisions": 1,
     "Projects": 19
    },
@@ -238,7 +238,7 @@
   {
    "name": "StoreFab \u2014 seller tools",
    "status": "active",
-   "next_gate": "Machine - the repair deploy shipped Nov 28 (deployed, soaking; drip-wake proof not landing yet - flap alert ruled Nov 30, built + live). The next StoreFab pile waits on your deploy word in a sitting."
+   "next_gate": "Machine - the full review-cleared set DEPLOYED Dec 3 14:55 CT (drip-wake split, B7, B9, B8, B10, B13-B15, B16, B17; deployed, soaking - drip soak clock from Dec 3 20:55 UTC, ~48h of clean polls). The follow-on deploy (NEXT pile items 3+9 +\u2026"
   },
   {
    "name": "Gemini chatbot \u2014 wethehumans.cool",
@@ -308,7 +308,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Owed: Gumby's vet of the FH + Stay Curious pile reviews - Dec 1 fix.js gap re-run - Dec 3 rarity.js nightly re-run (bridge failed) - drip.js gap re-run (chunks 6-12) - nightly-driver watchdog-coverage build - sprite-picker vet - drip-wake s\u2026"
+   "next_gate": "Owed: Roblox review gap re-runs (chunks 2, 18, 19) then Gumby's vet - FH + SC pile deploy sittings - StoreFab follow-on deploy (NEXT 3+9 + N3 scope fix) - DC operator deploy word - Dec 1 fix.js gap re-run - Dec 3 rarity.js + Dec 4 batch_ful\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -331,7 +331,7 @@
    "next_gate": "Machine - sql/007 + sql/008 ran 2026-11-30 (founder's hands, done and verified). Only sql/009 remains, and it rides the toolkit deploy; then the deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-12-03 05:22 PM CT",
+ "projects_as_of": "2026-12-04 05:23 AM CT",
  "waiting": [
   {
    "title": "Deploy sittings queueing up \u2014 5 site piles, each lands on your word when its review clears",
