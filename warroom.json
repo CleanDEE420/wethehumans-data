@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:53:45-06:00",
+ "generated_at": "2026-12-04T16:58:45-06:00",
  "season": {
   "fleet_pnl": -3147.65,
   "closed_total": 921,
@@ -136,9 +136,9 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": true,
-   "doing": "Reviewing 2026-12-03-roblox-farmgame right now.",
+   "doing": "Reviewing 2026-12-04-storefab-outreach-wordingfix right now.",
    "stats": {
-    "Reviews done": "209/216",
+    "Reviews done": "210/216",
     "Reviews filed": 149,
     "Held in queue": 4,
     "Latest report": "2026-12-04-batch_full.py.md",
@@ -193,7 +193,7 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-22-done",
+   "doing": "Review complete \u2014 chunk-23-done",
    "stats": {
     "Jobs tracked on the board": 18,
     "Crew reporting in": "3 racers + ORBIT",
