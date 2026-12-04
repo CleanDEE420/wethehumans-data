@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T03:48:40.702650+00:00",
+ "generated_at": "2026-12-04T03:53:51.080623+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-03 21:45 CST \u2014 23 new coins seen. \u00b7 154214 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-03 21:50 CST \u2014 31 new coins seen. \u00b7 154245 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -14,11 +14,11 @@
     },
     {
      "name": "dexscreener_profiles",
-     "status": "answered (25 coins)"
+     "status": "answered (26 coins)"
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (25 coins)"
+     "status": "answered (24 coins)"
     }
    ]
   },
@@ -35,12 +35,12 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-04T03:45:52.601801+00:00"
+   "detail": "journal last entry 2026-12-04T03:50:51.405763+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-2,572.09 of $500 start \u00b7 max drawdown $3,099.95 (620.0% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-2,562.12 of $500 start \u00b7 max drawdown $3,099.95 (620.0% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
@@ -189,7 +189,7 @@
    }
   ],
   "open": 1,
-  "watching": 326
+  "watching": 327
  },
  "racers": [
   {
@@ -1737,7 +1737,7 @@
  ],
  "equity_summary": {
   "start": 500.0,
-  "ending_equity": -2572.09,
+  "ending_equity": -2562.12,
   "max_dd_usd": 3099.95,
   "max_dd_pct": 620.0,
   "open_count": 1
@@ -1745,11 +1745,11 @@
  "equity_line": [
   {
    "racer": "ORBIT",
-   "equity": -2572.09,
+   "equity": -2562.12,
    "basis": 500.0,
    "basis_source": "shadow bankroll (report_card convention)",
-   "dd_usd": 3072.09,
-   "dd_pct": 614.4,
+   "dd_usd": 3062.12,
+   "dd_pct": 612.4,
    "flagged": true
   },
   {
@@ -1799,6 +1799,16 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-04T03:50:51.405763+00:00",
+   "racer": "ORBIT",
+   "kind": "double_out",
+   "symbol": "Bob",
+   "pnl": null,
+   "reason": null,
+   "stake": null,
+   "suspect": false
+  },
   {
    "ts": "2026-12-04T03:35:43.006157+00:00",
    "racer": "ORBIT",
@@ -2074,16 +2084,6 @@
    "symbol": "QEPE",
    "pnl": -6.69,
    "reason": "trailing_-5%_from_peak",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-03T20:25:37.727749+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "PQC",
-   "pnl": -9.69,
-   "reason": "unarmed_floor_-30%",
    "stake": null,
    "suspect": false
   }
