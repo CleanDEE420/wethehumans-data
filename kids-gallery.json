@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "updated": "2026-12-03",
+  "renders": [
+    {
+      "id": "pet-chicken",
+      "title": "Chicken",
+      "kind": "pet",
+      "img": "kids-gallery/media-generation-pet-chicken-0-cc245b7f-c14e-457f-a50a-dc3cbe06ba92.webp",
+      "blurb": "The first pet to save up for",
+      "power": "Plants near the chicken sell for +10% more coins."
+    },
+    {
+      "id": "pet-collector-bee",
+      "title": "Collector Bee",
+      "kind": "pet",
+      "img": "kids-gallery/media-generation-pet-collector-bee-0-82262ee8-cc78-42e3-9450-3b2b7cdc791a.webp",
+      "blurb": "The flower hunter",
+      "power": "Pollinates the wild flowers on the map. Collect a pollinated flower and plant it on your farm! Very rare chance: it brings you a beehive."
+    },
+    {
+      "id": "pet-dragon",
+      "title": "Dragon",
+      "kind": "pet",
+      "img": "kids-gallery/media-generation-pet-dragon-0-d2e706b0-f737-4f2c-9af3-d2487135f21a.webp",
+      "blurb": "The fire-breathing gardener",
+      "power": "Breathes a little fire on your plants — they flash red and grow faster, so the fruit is ready sooner."
+    },
+    {
+      "id": "pet-eagle",
+      "title": "Eagle",
+      "kind": "pet",
+      "img": "kids-gallery/media-generation-pet-eagle-0-6fc0ffba-f51f-4024-8f02-865cf0cbef99.webp",
+      "blurb": "Colden's design!",
+      "power": "Flies over your plants and gives them effects: grow faster, worth more, and extra luck.",
+      "by": "Colden"
+    },
+    {
+      "id": "pet-farm-cat",
+      "title": "Farm Cat",
+      "kind": "pet",
+      "img": "kids-gallery/media-generation-pet-farm-cat-0-83a08c90-640f-4e84-b936-97351d15829a.webp",
+      "blurb": "The speedy gardener",
+      "power": "Crops near the cat grow 15% faster."
+    },
+    {
+      "id": "pet-farm-dog",
+      "title": "Farm Dog",
+      "kind": "pet",
+      "img": "kids-gallery/media-generation-pet-farm-dog-0-8b30c0de-6f07-483f-94b3-4cd9f4e6837c.webp",
+      "blurb": "The best buddy",
+      "power": "Crops near the dog grow 10% faster AND sell for +10% more."
+    },
+    {
+      "id": "pet-golden-fox",
+      "title": "Golden Fox",
+      "kind": "pet",
+      "img": "kids-gallery/media-generation-pet-golden-fox-0-912d1d88-300b-4157-8cdd-e76e534eb2a4.webp",
+      "blurb": "The rarest pet of all",
+      "power": "When your plants are ready, he grabs them and sells them for you — ka-ching! The sold plant is rung up and gone, just like a real sale."
+    },
+    {
+      "id": "pet-helper-bee",
+      "title": "Helper Bee",
+      "kind": "pet",
+      "img": "kids-gallery/media-generation-pet-helper-bee-0-dc64b3be-7fa0-4c11-8112-b5430a07d4ec.webp",
+      "blurb": "The flower booster",
+      "power": "Flies around your farm and gives boosts to your flower-type plants as it passes."
+    },
+    {
+      "id": "pet-opossum",
+      "title": "Opossum",
+      "kind": "pet",
+      "img": "kids-gallery/media-generation-pet-opossum-0-034d3363-a5db-4f13-acef-9fefa18a838e.webp",
+      "blurb": "Khyden's design!",
+      "power": "Hangs on tree-type plants and gives them a boost.",
+      "by": "Khyden"
+    },
+    {
+      "id": "pet-raccoon",
+      "title": "Raccoon",
+      "kind": "pet",
+      "img": "kids-gallery/media-generation-pet-raccoon-0-8a6edd5f-4d9b-4bce-aca0-44e6e1f615a7.webp",
+      "blurb": "The sneaky swiper",
+      "power": "After a sale, the Sell Guy drops the item in his drawer — the raccoon sneaks over, swipes it (a carrot!), then trots up and hands it to you. Pure show: nothing really gets stolen."
+    },
+    {
+      "id": "npc-egg-keeper",
+      "title": "The Egg Keeper",
+      "kind": "npc",
+      "img": "kids-gallery/media-generation-npc-egg-keeper-0-7297f23b-b650-43b6-98a2-91bd007b6e82.webp",
+      "blurb": "He keeps the eggs"
+    },
+    {
+      "id": "npc-seed-seller",
+      "title": "The Seed Seller",
+      "kind": "npc",
+      "img": "kids-gallery/media-generation-npc-seed-seller-0-25a86fd2-d755-410b-b97d-92dc3cd1dfcc.webp",
+      "blurb": "He runs the seed shop"
+    },
+    {
+      "id": "npc-sell-guy",
+      "title": "The Sell Guy",
+      "kind": "npc",
+      "img": "kids-gallery/media-generation-npc-sell-guy-0-06499aa5-bad9-4901-bec2-dcdfffccd3c4.webp",
+      "blurb": "He runs the sell stand"
+    },
+    {
+      "id": "egg-common",
+      "title": "Common Egg",
+      "kind": "egg",
+      "img": "kids-gallery/media-generation-egg-common-0-0916dcc1-7ca7-4654-a650-b6fec2c1f542.webp",
+      "blurb": "4 pets inside — even chances, friendly boosts"
+    },
+    {
+      "id": "egg-epic",
+      "title": "Epic Egg",
+      "kind": "egg",
+      "img": "kids-gallery/media-generation-egg-epic-0-a2f1ca26-ff83-41ab-9247-92fe9d79caab.webp",
+      "blurb": "More pets inside, stronger powers"
+    },
+    {
+      "id": "egg-rare",
+      "title": "Rare Egg",
+      "kind": "egg",
+      "img": "kids-gallery/media-generation-egg-rare-0-20acae27-58ec-447a-827d-89572baf0b67.webp",
+      "blurb": "Better pets, better boosts"
+    },
+    {
+      "id": "egg-super-rare",
+      "title": "Super-Rare Egg",
+      "kind": "egg",
+      "img": "kids-gallery/media-generation-egg-super-rare-0-0a94005c-c850-4337-bf18-337471274d1e.webp",
+      "blurb": "The dream egg — the Golden Fox hides in this one… rarely"
+    },
+    {
+      "id": "stand-egg",
+      "title": "The Egg Stand",
+      "kind": "stand",
+      "img": "kids-gallery/media-generation-stand-egg-0-0c1d71e8-460b-451b-8aec-6733f6b7c7f8.webp",
+      "blurb": "Buy eggs and hatch pets here"
+    },
+    {
+      "id": "stand-seed",
+      "title": "The Seed Shop",
+      "kind": "stand",
+      "img": "kids-gallery/media-generation-stand-seed-0-5e36d43d-7bd0-48de-861c-6ea3f9e13b5d.webp",
+      "blurb": "New seeds every 5 minutes — rare ones go fast!"
+    },
+    {
+      "id": "stand-sell",
+      "title": "The Sell Stand",
+      "kind": "stand",
+      "img": "kids-gallery/media-generation-stand-sell-0-fdf02928-3e56-46f7-91b1-9fa8746c1643.webp",
+      "blurb": "Sell your harvest here, in the middle of the map"
+    },
+    {
+      "id": "farm-map-layout-sample-v2-plot",
+      "title": "The Map — big plots",
+      "kind": "map",
+      "img": "kids-gallery/media-generation-farm-map-layout-sample-v2-plot-0-d35e99c1-f820-4086-9428-587f8ae3a0c4.webp",
+      "blurb": "One BIG plot per person, grass paths between — Lumber Tycoon style"
+    },
+    {
+      "id": "farm-map-layout-sample",
+      "title": "The Map — from the drawing",
+      "kind": "map",
+      "img": "kids-gallery/media-generation-farm-map-layout-sample-0-e2fcaddf-6fe4-4d8f-b1a6-9aed2918f7c8.webp",
+      "blurb": "Shops in the middle, farms all around — drawn from the paper map"
+    },
+    {
+      "id": "farm-pets-lineup-sample-v2-blo",
+      "title": "All the Pets — blocky!",
+      "kind": "world",
+      "img": "kids-gallery/media-generation-farm-pets-lineup-sample-v2-blo-0-b8c94b6c-6566-4345-9813-b2fc1de63c7f.webp",
+      "blurb": "The crew in the blocky style"
+    },
+    {
+      "id": "farm-pets-lineup-sample",
+      "title": "All the Pets — first look",
+      "kind": "world",
+      "img": "kids-gallery/media-generation-farm-pets-lineup-sample-0-aaf2c738-ca66-44e3-b2a2-1a48151fc39b.webp",
+      "blurb": "The whole pet crew in one picture"
+    },
+    {
+      "id": "farm-stand-world-sample-v2-blo",
+      "title": "The World — blocky!",
+      "kind": "world",
+      "img": "kids-gallery/media-generation-farm-stand-world-sample-v2-blo-0-9dbd8c9d-0ce1-417f-8c69-febb14ac62ac.webp",
+      "blurb": "The same world, rebuilt chunky and Roblox-y — the style Dad picked"
+    },
+    {
+      "id": "farm-stand-world-sample",
+      "title": "The World — first look",
+      "kind": "world",
+      "img": "kids-gallery/media-generation-farm-stand-world-sample-0-be1799ea-431b-4a37-a7d1-375857957b72.webp",
+      "blurb": "The very first picture of the farm world"
+    }
+  ]
+}
