@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:03:31-06:00",
+ "generated_at": "2026-12-04T15:13:44-06:00",
  "season": {
   "fleet_pnl": -3147.65,
   "closed_total": 921,
@@ -108,7 +108,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 302, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 299, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 99,
@@ -116,7 +116,7 @@
     "Win rate": "24%",
     "PnL": "$-358.98",
     "Profit factor": "0.54",
-    "Watching": 302,
+    "Watching": 299,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -135,8 +135,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: KRYPTON nightly review \u2014 batch_full.py.",
+   "alive": true,
+   "doing": "Reviewing 2026-12-03-roblox-farmgame right now.",
    "stats": {
     "Reviews done": "209/216",
     "Reviews filed": 149,
