@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T07:08:24.062006+00:00",
+ "generated_at": "2026-12-04T07:13:16.494113+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-04 01:05 CST \u2014 26 new coins seen. \u00b7 155479 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-04 01:10 CST \u2014 21 new coins seen. \u00b7 155500 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (25 coins)"
+     "status": "answered (24 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-04T07:05:56.936805+00:00"
+   "detail": "journal last entry 2026-12-04T07:10:46.521751+00:00"
   },
   {
    "seat": "EQUITY",
@@ -45,7 +45,7 @@
   {
    "seat": "RISK GATE",
    "status": "shadow",
-   "detail": "782 verdicts logged \u00b7 225 would-block \u00b7 shadow only \u2014 blocks nothing \u00b7 last 2026-12-04T04:15:49.998481+00:00"
+   "detail": "783 verdicts logged \u00b7 225 would-block \u00b7 shadow only \u2014 blocks nothing \u00b7 last 2026-12-04T07:10:33.835794+00:00"
   }
  ],
  "crew": {
