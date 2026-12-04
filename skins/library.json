@@ -1,0 +1,98 @@
+[
+ {
+  "id": "neon-runner",
+  "name": "Neon Runner",
+  "model": "Classic",
+  "file": "/assets/skins/neon-runner.png",
+  "preview": "/assets/skins/neon-runner-preview.png",
+  "blurb": "Black hoodie, signal-green stripe \u2014 the house colors, ready for the Realm."
+ },
+ {
+  "id": "farmhand",
+  "name": "Farmhand",
+  "model": "Classic",
+  "file": "/assets/skins/farmhand.png",
+  "preview": "/assets/skins/farmhand-preview.png",
+  "blurb": "Plaid shirt, denim overalls, straw hat. Built for farm-library energy."
+ },
+ {
+  "id": "meadow-knight",
+  "name": "Meadow Knight",
+  "model": "Classic",
+  "file": "/assets/skins/meadow-knight.png",
+  "preview": "/assets/skins/meadow-knight-preview.png",
+  "blurb": "Steel armor, gold trim, and a blue plume. For castle builds and dragon runs."
+ },
+ {
+  "id": "bolt-robot",
+  "name": "Bolt the Robot",
+  "model": "Classic",
+  "file": "/assets/skins/bolt-robot.png",
+  "preview": "/assets/skins/bolt-robot-preview.png",
+  "blurb": "Brushed metal, glowing screen face, one very serious antenna."
+ },
+ {
+  "id": "moon-walker",
+  "name": "Moon Walker",
+  "model": "Classic",
+  "file": "/assets/skins/moon-walker.png",
+  "preview": "/assets/skins/moon-walker-preview.png",
+  "blurb": "White suit, gold visor, backpack included. One small step for your avatar."
+ },
+ {
+  "id": "captain-patch",
+  "name": "Captain Patch",
+  "model": "Classic",
+  "file": "/assets/skins/captain-patch.png",
+  "preview": "/assets/skins/captain-patch-preview.png",
+  "blurb": "Striped shirt under a navy coat, red bandana, gold buckle. Seas not included."
+ },
+ {
+  "id": "star-wizard",
+  "name": "Star Wizard",
+  "model": "Classic",
+  "file": "/assets/skins/star-wizard.png",
+  "preview": "/assets/skins/star-wizard-preview.png",
+  "blurb": "Purple robe with gold stars and a tall hat. Beard game: strong."
+ },
+ {
+  "id": "lumberjack",
+  "name": "Lumberjack",
+  "model": "Classic",
+  "file": "/assets/skins/lumberjack.png",
+  "preview": "/assets/skins/lumberjack-preview.png",
+  "blurb": "Red flannel, full beard, jeans. Punches trees professionally."
+ },
+ {
+  "id": "teal-ninja",
+  "name": "Teal Ninja",
+  "model": "Classic",
+  "file": "/assets/skins/teal-ninja.png",
+  "preview": "/assets/skins/teal-ninja-preview.png",
+  "blurb": "Charcoal wrap, teal belt and headband. You will not see him coming."
+ },
+ {
+  "id": "bone-costume",
+  "name": "Bone Costume",
+  "model": "Classic",
+  "file": "/assets/skins/bone-costume.png",
+  "preview": "/assets/skins/bone-costume-preview.png",
+  "blurb": "A skeleton costume painted bone-white on black. Spooky season, any season."
+ },
+ {
+  "id": "bee-keeper",
+  "name": "Bee Keeper",
+  "model": "Classic",
+  "file": "/assets/skins/bee-keeper.png",
+  "preview": "/assets/skins/bee-keeper-preview.png",
+  "blurb": "Veil hat, striped sleeves, and zero fear of bees."
+ },
+ {
+  "id": "firefighter",
+  "name": "Firefighter",
+  "model": "Classic",
+  "file": "/assets/skins/firefighter.png",
+  "preview": "/assets/skins/firefighter-preview.png",
+  "blurb": "Turnout coat with reflective bands and a red helmet. Hero not included \u2014 that's you."
+ }
+]

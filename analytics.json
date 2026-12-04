@@ -1,22 +1,12 @@
 {
- "generated": "2026-12-02T11:40:18",
+ "generated": "2026-12-04T11:40:12",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 91,
-   "visits7d": 63,
+   "pageviews7d": 125,
+   "visits7d": 86,
    "by_day": [
-    {
-     "date": "2026-11-26",
-     "pageviews": 3,
-     "visits": 3
-    },
-    {
-     "date": "2026-11-27",
-     "pageviews": 19,
-     "visits": 4
-    },
     {
      "date": "2026-11-28",
      "pageviews": 21,
@@ -39,48 +29,48 @@
     },
     {
      "date": "2026-12-02",
-     "pageviews": 8,
-     "visits": 8
+     "pageviews": 20,
+     "visits": 14
+    },
+    {
+     "date": "2026-12-03",
+     "pageviews": 42,
+     "visits": 22
+    },
+    {
+     "date": "2026-12-04",
+     "pageviews": 2,
+     "visits": 2
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 24
+     "pageviews": 30
     },
     {
      "path": "/links/",
+     "pageviews": 9
+    },
+    {
+     "path": "/minecraft/skins/",
+     "pageviews": 9
+    },
+    {
+     "path": "/dex-tracker/",
      "pageviews": 8
     },
     {
      "path": "/minecraft/",
-     "pageviews": 7
-    },
-    {
-     "path": "/contact-us/",
-     "pageviews": 4
-    },
-    {
-     "path": "/dex-tracker/",
-     "pageviews": 4
+     "pageviews": 6
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 23,
-   "visits7d": 22,
+   "pageviews7d": 20,
+   "visits7d": 18,
    "by_day": [
-    {
-     "date": "2026-11-26",
-     "pageviews": 6,
-     "visits": 5
-    },
-    {
-     "date": "2026-11-27",
-     "pageviews": 6,
-     "visits": 6
-    },
     {
      "date": "2026-11-28",
      "pageviews": 3,
@@ -95,30 +85,25 @@
      "date": "2026-12-02",
      "pageviews": 5,
      "visits": 5
+    },
+    {
+     "date": "2026-12-03",
+     "pageviews": 9,
+     "visits": 7
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 23
+     "pageviews": 20
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 24,
-   "visits7d": 21,
+   "pageviews7d": 55,
+   "visits7d": 26,
    "by_day": [
-    {
-     "date": "2026-11-26",
-     "pageviews": 8,
-     "visits": 8
-    },
-    {
-     "date": "2026-11-27",
-     "pageviews": 3,
-     "visits": 3
-    },
     {
      "date": "2026-11-28",
      "pageviews": 4,
@@ -141,18 +126,35 @@
     },
     {
      "date": "2026-12-02",
-     "pageviews": 3,
-     "visits": 2
+     "pageviews": 13,
+     "visits": 5
+    },
+    {
+     "date": "2026-12-03",
+     "pageviews": 32,
+     "visits": 13
     }
    ],
    "top_pages": [
     {
      "path": "/app/",
-     "pageviews": 16
+     "pageviews": 38
     },
     {
      "path": "/",
-     "pageviews": 8
+     "pageviews": 14
+    },
+    {
+     "path": "/privacy/",
+     "pageviews": 1
+    },
+    {
+     "path": "/terms/",
+     "pageviews": 1
+    },
+    {
+     "path": "/grading/",
+     "pageviews": 1
     }
    ]
   }
