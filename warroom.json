@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:03:31-06:00",
+ "generated_at": "2026-12-04T17:08:56-06:00",
  "season": {
   "fleet_pnl": -3147.65,
   "closed_total": 921,
@@ -139,9 +139,9 @@
    "doing": "Reviewing 2026-12-04-storefab-outreach-wordingfix right now.",
    "stats": {
     "Reviews done": "210/216",
-    "Reviews filed": 149,
+    "Reviews filed": 150,
     "Held in queue": 4,
-    "Latest report": "2026-12-04-batch_full.py.md",
+    "Latest report": "2026-12-04-roblox-farmgame-VET.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
