@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:29:18-06:00",
+ "generated_at": "2026-12-04T22:49:05-06:00",
  "season": {
   "fleet_pnl": -3236.7,
   "closed_total": 939,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 284, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 285, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 106,
@@ -118,7 +118,7 @@
     "Win rate": "25%",
     "PnL": "$-400.49",
     "Profit factor": "0.51",
-    "Watching": 284,
+    "Watching": 285,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -153,10 +153,10 @@
    "name": "FORGE",
    "role": "Image maker",
    "alive": null,
-   "doing": "Nightly stacker \u2014 last run 2026-12-03 22:37 CT (run 26, nightly stacker): 6 pieces made. Next run tonight.",
+   "doing": "Nightly stacker \u2014 last run 2026-12-04 22:37 CT (run 27, nightly stacker): 9 pieces made. Next run tonight.",
    "stats": {
-    "Last run": "2026-12-03 22:37 CT (run 26, nightly stacker)",
-    "Pieces last run": 6,
+    "Last run": "2026-12-04 22:37 CT (run 27, nightly stacker)",
+    "Pieces last run": 9,
     "Lanes": "ComfyUI local + Cloudflare + draft",
     "Master index files": "12293"
    },
