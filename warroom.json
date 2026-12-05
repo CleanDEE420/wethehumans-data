@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T00:23:45-06:00",
+ "generated_at": "2026-12-05T00:38:37-06:00",
  "season": {
   "fleet_pnl": -3240.0,
   "closed_total": 942,
-  "open_total": 1,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -88,7 +88,7 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 34,
@@ -96,7 +96,7 @@
     "Record": "10W\u201324L",
     "Win rate": "29%",
     "PnL": "$-44.25",
-    "Open": 1,
+    "Open": 2,
     "Profit factor": "0.30"
    },
    "demerits": [
