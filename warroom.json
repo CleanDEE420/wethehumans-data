@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:48:53-06:00",
+ "generated_at": "2026-12-05T15:03:54-06:00",
  "season": {
   "fleet_pnl": -3253.29,
   "closed_total": 959,
@@ -137,8 +137,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": true,
-   "doing": "Reviewing 2026-12-05-storefab-vaultmerge right now.",
+   "alive": null,
+   "doing": "Last review filed: VET \u2014 2026-12-05-storefab-vaultmerge (StoreFab P1 vault-merge fix).",
    "stats": {
     "Reviews done": "215/222",
     "Reviews filed": 156,
@@ -195,9 +195,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-23-done",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 23,
+    "Jobs tracked on the board": 22,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 77,
     "Open decisions": 0,
