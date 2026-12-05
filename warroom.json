@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T17:34:07-06:00",
+ "generated_at": "2026-12-05T17:39:19-06:00",
  "season": {
-  "fleet_pnl": -3196.9,
-  "closed_total": 961,
-  "open_total": 3,
+  "fleet_pnl": -3200.6,
+  "closed_total": 962,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -88,16 +88,16 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 42,
-    "Road to 100": "42/100",
-    "Record": "14W\u201328L",
+    "Closed": 43,
+    "Road to 100": "43/100",
+    "Record": "14W\u201329L",
     "Win rate": "33%",
-    "PnL": "$-51.21",
-    "Open": 2,
-    "Profit factor": "0.35"
+    "PnL": "$-54.91",
+    "Open": 1,
+    "Profit factor": "0.34"
    },
    "demerits": [
     "Bag Holder \u00d710",
@@ -137,8 +137,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: VET \u2014 2026-12-05-storefab-vaultmerge (StoreFab P1 vault-merge fix).",
+   "alive": true,
+   "doing": "Reviewing 2026-12-05-storefab-vaultmerge right now.",
    "stats": {
     "Reviews done": "215/222",
     "Reviews filed": 156,
