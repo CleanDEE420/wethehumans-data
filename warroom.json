@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04T20:08:57-06:00",
+ "generated_at": "2026-12-04T20:13:50-06:00",
  "season": {
-  "fleet_pnl": -3213.26,
-  "closed_total": 931,
-  "open_total": 5,
+  "fleet_pnl": -3211.7,
+  "closed_total": 932,
+  "open_total": 4,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,16 +47,16 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 70,
-    "Road to 100": "70/100",
-    "Record": "44W\u201326L",
+    "Closed": 71,
+    "Road to 100": "71/100",
+    "Record": "45W\u201326L",
     "Win rate": "63%",
-    "PnL": "$-41.08",
-    "Open": 2,
-    "Profit factor": "0.44"
+    "PnL": "$-39.52",
+    "Open": 1,
+    "Profit factor": "0.46"
    },
    "demerits": [
     "Bag Holder \u00d79",
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 287 fresh Solana launches.",
+   "doing": "Holding 1 snipe and tracking 288 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 100,
@@ -118,7 +118,7 @@
     "Win rate": "24%",
     "PnL": "$-376.05",
     "Profit factor": "0.53",
-    "Watching": 287,
+    "Watching": 288,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -213,7 +213,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 07:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 08:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
