@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T05:18:29-06:00",
+ "generated_at": "2026-12-05T05:23:37-06:00",
  "season": {
   "fleet_pnl": -3220.46,
   "closed_total": 944,
@@ -199,8 +199,8 @@
    "stats": {
     "Jobs tracked on the board": 19,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 75,
-    "Open decisions": 4,
+    "Open tasks": 77,
+    "Open decisions": 0,
     "Projects": 19
    },
    "demerits": []
@@ -240,7 +240,7 @@
   {
    "name": "StoreFab \u2014 seller tools",
    "status": "active",
-   "next_gate": "Machine - the full review-cleared set DEPLOYED Dec 3 14:55 CT (drip-wake split, B7, B9, B8, B10, B13-B15, B16, B17; deployed, soaking - drip soak clock from Dec 3 20:55 UTC, ~48h of clean polls). The follow-on deploy (NEXT pile items 3+9 +\u2026"
+   "next_gate": "Machine - the follow-on deploy SHIPPED Dec 4 17:47 CT (deploy 6b134f504b2119ff7a09333d: N3 scope fix + N4 wording/shelf + N1 free-grade door + N2 founding sentence; pre-authorized Dec 4, no second word needed) and the KB Cardshack letter SE\u2026"
   },
   {
    "name": "Gemini chatbot \u2014 wethehumans.cool",
@@ -260,7 +260,7 @@
   {
    "name": "wethehumans.cool",
    "status": "live",
-   "next_gate": "You \u2014 re-request the 2 Search Console validations when you're in there."
+   "next_gate": "Machine first - Gumby reads the Search Console coverage state (task 1796448694318) before any Validate-fix tap is asked of you; the tap goes on your hands list only if the items still sit unvalidated."
   },
   {
    "name": "Facebook + Reels machine",
@@ -310,7 +310,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Owed: Roblox review gap re-runs (chunks 2, 18, 19) then Gumby's vet - FH + SC pile deploy sittings - StoreFab follow-on deploy (NEXT 3+9 + N3 scope fix) - DC operator deploy word - Dec 1 fix.js gap re-run - Dec 3 rarity.js + Dec 4 batch_ful\u2026"
+   "next_gate": "Owed: free-grade defect-#2 fix (build + KRYPTON review + deploy on readiness) - vault-merge fix (no eBay Connect tap until it ships) - nightly-driver watchdog-coverage build + Dec 1 fix.js / Dec 3 rarity.js gap re-runs - the Dec 4 audit's m\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -333,28 +333,8 @@
    "next_gate": "Machine - sql/007 + sql/008 ran 2026-11-30 (founder's hands, done and verified). Only sql/009 remains, and it rides the toolkit deploy; then the deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-12-04 11:40 PM CT",
+ "projects_as_of": "2026-12-05 05:22 AM CT",
  "waiting": [
-  {
-   "title": "What is the G: drive for, now that H: took the overflow job?",
-   "detail": "WHERE THINGS STAND: the Dec 3-4 PC work left the drive row in good shape \u2014 J: organized (329.83 GB free), H: 'Overflow' built and holding the moved shows (about 317 GB free), E: at 124.9 GB free. G: (1 TB, 'Spare') is he\u2026",
-   "link": null
-  },
-  {
-   "title": "Buy the 8 TB drive for the Plex merge () \u2014 or wait until F: actually blocks new TV?",
-   "detail": "WHERE THINGS STAND: the Plex merge is parked awaiting a big drive; the Seagate 8 TB Expansion at (B&H) is the standing lead and 8 TB is the floor. Today's pressure check: H: Overflow has about 317 GB free and E: 124.9 GB\u2026",
-   "link": null
-  },
-  {
-   "title": "Should the demo page and the AI-readable site file say the Crew is 'not open yet' next to its price?",
-   "detail": "WHERE THINGS STAND: two small copy spots from the Dec 3 ForeverHumans deploy were left as your open question: the demo page's structured data and the brand llms.txt both show the Crew price without saying the Crew isn't\u2026",
-   "link": null
-  },
-  {
-   "title": "Farm game server size: leave it at 50, or set a smaller family-test number before any public launch?",
-   "detail": "WHERE THINGS STAND: 'Grow a Farm Stand' is live and group-owned; the game page reads server size 50 (the default). The game is family-only today \u2014 you, Khyden (Builder), Colden still to join \u2014 and a public launch is its\u2026",
-   "link": null
-  },
   {
    "title": "Mail the DC Mechanical winding-up envelope",
    "detail": "Form LLC-13 + check to the Secretary of State \u00b7 the kit is filled out and ready Link: no link \u2014 it's a paper envelope. Steps: 1) The kit is filled out: Form LLC-13 + check. 2) Mail it to the Secretary of State. 3) Tell G\u2026 (due: when ready)",
@@ -366,14 +346,34 @@
    "link": "https://github.com/settings/billing/payment_information"
   },
   {
-   "title": "Check CLEANmachine if KRYPTON stalls",
-   "detail": "The review bridge went unreachable ~21:49 CT Nov 30 (chunk retries returning 0 bytes). If the PC is on the lock screen, log in and restart the Bionic server: lms server start --bind 0.0.0.0 --port 1235. The 2 pre-approve\u2026 (due: if KRYPTON reviews stall)",
-   "link": null
-  },
-  {
    "title": "Driver's license renewal",
    "detail": "Expires Dec 16, 2026 \u2014 make the appointment first, then a ~30-min license-office trip. \u2014 Expires Dec 16, 2026 \u2014 yours to handle (already on your list; shown here so the board carries it). Link: Missouri DOR license-offic\u2026 (due: Dec 16, 2026)",
    "link": "http://dor.mo.gov/offloc/"
+  },
+  {
+   "title": "Search Console: re-request the 2 validations",
+   "detail": "Two taps \u2014 the wethehumans.cool fixes are live; Google just needs the re-check requests. \u2014 The /home-2/ cleanup shipped Nov 26 and the sitemap is clean; both validations wait on a human re-request inside the property (Gu\u2026 (due: 2 min)",
+   "link": null
+  },
+  {
+   "title": "Healthchecks \u2014 mint the 17 checks + hand over the UUIDs",
+   "detail": "Mint the 17 checks and hand the UUIDs via Secure Vault \u2014 the alert path is already proven; leave the lanes flap alone until you rule on grace vs split. \u2014 Healthchecks expansion adopted Nov 26 (board sitting: 'Adopt \u2014 run\u2026 (due: one sitting)",
+   "link": null
+  },
+  {
+   "title": "Money map step 1 \u2014 Missouri fictitious-name registration ()",
+   "detail": "File it \u2014 one filing, and the money map's first domino falls. \u2014 Money map step 1 (big-dogs-money-map-2026-11-23.md, DO NOW): the Missouri fictitious-name registration, \u2014 then Bluevine, then the rest follows. Your hands:\u2026 (due: step 1 of the money map)",
+   "link": null
+  },
+  {
+   "title": "Joe Pace sitting: ask the 3 money-map questions",
+   "detail": "Fold it into the 2026 filing prep \u2014 one sitting answers all 4 together; where anything conflicts with Joe, Joe wins. \u2014 FOUNDER ASK 2026-11-23: set the money structure up right. 4 questions for Joe Pace (H&R Block), copy-\u2026 (due: one sitting)",
+   "link": null
+  },
+  {
+   "title": "Accounts sitting: the account map's 11 remaining gaps (your fact-check checklist)",
+   "detail": "Finish the checklist \u2014 gap #1 (Google ownership) is already ruled; the 11 left are fact-checks, 1 by 1. \u2014 The account map is BUILT (2026-11-23, ~/workspace/your_files/account-map-2026-11-23.md): 55 accounts, 12 conflicts\u2026 (due: one sitting)",
+   "link": null
   }
  ]
 }
