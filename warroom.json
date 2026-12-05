@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T07:03:37-06:00",
+ "generated_at": "2026-12-05T07:08:29-06:00",
  "season": {
-  "fleet_pnl": -3237.48,
-  "closed_total": 947,
-  "open_total": 4,
+  "fleet_pnl": -3242.7,
+  "closed_total": 948,
+  "open_total": 3,
   "milestones": [
    {
     "name": "First Blood",
@@ -59,7 +59,7 @@
     "Profit factor": "0.42"
    },
    "demerits": [
-    "Bag Holder \u00d79",
+    "Bag Holder \u00d710",
     "Whiff \u00d72"
    ]
   },
@@ -88,19 +88,19 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 37,
-    "Road to 100": "37/100",
-    "Record": "10W\u201327L",
-    "Win rate": "27%",
-    "PnL": "$-55.24",
-    "Open": 2,
-    "Profit factor": "0.25"
+    "Closed": 38,
+    "Road to 100": "38/100",
+    "Record": "10W\u201328L",
+    "Win rate": "26%",
+    "PnL": "$-60.46",
+    "Open": 1,
+    "Profit factor": "0.24"
    },
    "demerits": [
-    "Bag Holder \u00d79",
+    "Bag Holder \u00d710",
     "Whiff \u00d71",
     "FOMO Chase \u00d73"
    ]
