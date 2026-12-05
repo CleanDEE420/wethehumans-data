@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T06:18:32-06:00",
+ "generated_at": "2026-12-05T06:28:33-06:00",
  "season": {
-  "fleet_pnl": -3220.46,
-  "closed_total": 944,
+  "fleet_pnl": -3231.28,
+  "closed_total": 946,
   "open_total": 4,
   "milestones": [
    {
@@ -91,16 +91,16 @@
    "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 35,
-    "Road to 100": "35/100",
-    "Record": "10W\u201325L",
-    "Win rate": "29%",
-    "PnL": "$-44.42",
+    "Closed": 37,
+    "Road to 100": "37/100",
+    "Record": "10W\u201327L",
+    "Win rate": "27%",
+    "PnL": "$-55.24",
     "Open": 2,
-    "Profit factor": "0.30"
+    "Profit factor": "0.25"
    },
    "demerits": [
-    "Bag Holder \u00d77",
+    "Bag Holder \u00d79",
     "Whiff \u00d71",
     "FOMO Chase \u00d73"
    ]
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 279, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 278, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 109,
@@ -118,7 +118,7 @@
     "Win rate": "26%",
     "PnL": "$-383.52",
     "Profit factor": "0.54",
-    "Watching": 279,
+    "Watching": 278,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
