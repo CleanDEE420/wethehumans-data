@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T05:33:31.760302+00:00",
+ "generated_at": "2026-12-05T05:38:47.248599+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-04 23:30 CST \u2014 15 new coins seen. \u00b7 164530 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-04 23:35 CST \u2014 10 new coins seen. \u00b7 164540 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-05T05:30:47.909752+00:00"
+   "detail": "journal last entry 2026-12-05T05:35:42.037450+00:00"
   },
   {
    "seat": "EQUITY",
@@ -238,17 +238,17 @@
    "crew": "amp",
    "block_no": 1,
    "start": 500.0,
-   "now_worth": 456.31,
-   "open": 2,
-   "last_close": "2026-12-04T23:07:44.595000+00:00",
-   "last_activity": "2026-12-04T23:35:06.014057+00:00",
-   "closed": 33,
+   "now_worth": 455.75,
+   "open": 1,
+   "last_close": "2026-12-05T05:35:11.163000+00:00",
+   "last_activity": "2026-12-05T05:35:11.163000+00:00",
+   "closed": 34,
    "wins": 10,
-   "losses": 23,
-   "win_pct": 30.3,
+   "losses": 24,
+   "win_pct": 29.4,
    "pf": 0.3,
    "pf_inf": false,
-   "pnl": -43.69,
+   "pnl": -44.25,
    "best_pct": 0.049668867282672696,
    "best_streak": 3
   }
@@ -1781,11 +1781,11 @@
   },
   {
    "racer": "AMP",
-   "equity": 456.31,
+   "equity": 455.75,
    "basis": 500.0,
    "basis_source": "dry_run_wallet in user_data/config-chatter.runtime.json",
-   "dd_usd": 45.95,
-   "dd_pct": 9.2,
+   "dd_usd": 46.51,
+   "dd_pct": 9.3,
    "flagged": false
   },
   {
@@ -1799,6 +1799,14 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-05T05:35:11.163000+00:00",
+   "racer": "AMP",
+   "kind": "exit",
+   "symbol": "ETH/USD",
+   "pnl": -0.56,
+   "reason": "max_hold_6h"
+  },
   {
    "ts": "2026-12-05T04:17:40.330000+00:00",
    "racer": "RECOIL",
@@ -2028,14 +2036,6 @@
    "reason": "stop_loss"
   },
   {
-   "ts": "2026-12-04T22:46:39.164000+00:00",
-   "racer": "AMP",
-   "kind": "exit",
-   "symbol": "ETH/USD",
-   "pnl": -5.33,
-   "reason": "stop_loss"
-  },
-  {
    "ts": "2026-12-04T20:01:22.939795+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2077,6 +2077,14 @@
   }
  ],
  "decision_log": [
+  {
+   "ts": "2026-12-05T05:35:11.163000+00:00",
+   "racer": "AMP",
+   "kind": "exit",
+   "symbol": "ETH/USD",
+   "pnl": -0.56,
+   "reason": "max_hold_6h"
+  },
   {
    "ts": "2026-12-05T04:17:40.330000+00:00",
    "racer": "RECOIL",
@@ -2193,14 +2201,6 @@
    "kind": "exit",
    "symbol": "BTC/USD",
    "pnl": -5.28,
-   "reason": "stop_loss"
-  },
-  {
-   "ts": "2026-12-04T22:46:39.164000+00:00",
-   "racer": "AMP",
-   "kind": "exit",
-   "symbol": "ETH/USD",
-   "pnl": -5.33,
    "reason": "stop_loss"
   },
   {
