@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T09:38:47-06:00",
+ "generated_at": "2026-12-05T09:43:45-06:00",
  "season": {
   "fleet_pnl": -3234.38,
   "closed_total": 952,
@@ -137,13 +137,13 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": true,
-   "doing": "Reviewing 2026-12-05-storefab-scanfinish right now.",
+   "alive": null,
+   "doing": "Last review filed: VET \u2014 StoreFab scan-finish fix (KRYPTON run 2026-12-05-storefab-scanfinish).",
    "stats": {
-    "Reviews done": "211/217",
-    "Reviews filed": 151,
+    "Reviews done": "212/217",
+    "Reviews filed": 152,
     "Held in queue": 4,
-    "Latest report": "2026-12-05-batch_full.py.md",
+    "Latest report": "2026-12-05-storefab-scanfinish-VET.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
