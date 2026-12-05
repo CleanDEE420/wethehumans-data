@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T11:13:57-06:00",
+ "generated_at": "2026-12-05T11:44:31-06:00",
  "season": {
-  "fleet_pnl": -3230.73,
-  "closed_total": 953,
-  "open_total": 3,
+  "fleet_pnl": -3226.62,
+  "closed_total": 955,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -88,16 +88,16 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 3 open trades and watching the market.",
+   "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 39,
-    "Road to 100": "39/100",
-    "Record": "11W\u201328L",
-    "Win rate": "28%",
-    "PnL": "$-58.56",
-    "Open": 3,
-    "Profit factor": "0.26"
+    "Closed": 41,
+    "Road to 100": "41/100",
+    "Record": "13W\u201328L",
+    "Win rate": "32%",
+    "PnL": "$-54.45",
+    "Open": 2,
+    "Profit factor": "0.31"
    },
    "demerits": [
     "Bag Holder \u00d710",
@@ -137,10 +137,10 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: VET \u2014 StoreFab identity-complete delta (KRYPTON run 2026-12-05-storefab-identity-complete).",
+   "alive": true,
+   "doing": "Reviewing 2026-12-05-storefab-social-perf right now.",
    "stats": {
-    "Reviews done": "213/218",
+    "Reviews done": "213/219",
     "Reviews filed": 153,
     "Held in queue": 4,
     "Latest report": "2026-12-05-storefab-identity-complete-VET.md",
@@ -195,9 +195,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-24-done",
+   "doing": "Posting the morning pins \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 23,
+    "Jobs tracked on the board": 24,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 77,
     "Open decisions": 0,
@@ -213,7 +213,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 10:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 11:14 AM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
