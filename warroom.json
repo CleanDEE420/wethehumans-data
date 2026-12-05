@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:38:56-06:00",
+ "generated_at": "2026-12-05T15:48:42-06:00",
  "season": {
   "fleet_pnl": -3253.88,
   "closed_total": 960,
@@ -197,7 +197,7 @@
    "alive": true,
    "doing": "Posting the midday pins \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 23,
+    "Jobs tracked on the board": 24,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 77,
     "Open decisions": 0,
