@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T10:33:25.389115+00:00",
+ "generated_at": "2026-12-05T10:38:26.307073+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-05 04:30 CST \u2014 28 new coins seen. \u00b7 165862 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-05 04:35 CST \u2014 42 new coins seen. \u00b7 165904 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (16 coins)"
+     "status": "answered (17 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-05T10:31:01.021047+00:00"
+   "detail": "journal last entry 2026-12-05T10:35:50.739037+00:00"
   },
   {
    "seat": "EQUITY",
@@ -189,7 +189,7 @@
    }
   ],
   "open": 0,
-  "watching": 282
+  "watching": 281
  },
  "racers": [
   {
@@ -238,17 +238,17 @@
    "crew": "amp",
    "block_no": 1,
    "start": 500.0,
-   "now_worth": 455.75,
-   "open": 2,
-   "last_close": "2026-12-05T05:35:11.163000+00:00",
-   "last_activity": "2026-12-05T06:35:01.600057+00:00",
-   "closed": 34,
+   "now_worth": 455.58,
+   "open": 1,
+   "last_close": "2026-12-05T10:35:21.014000+00:00",
+   "last_activity": "2026-12-05T10:35:21.014000+00:00",
+   "closed": 35,
    "wins": 10,
-   "losses": 24,
-   "win_pct": 29.4,
+   "losses": 25,
+   "win_pct": 28.6,
    "pf": 0.3,
    "pf_inf": false,
-   "pnl": -44.25,
+   "pnl": -44.42,
    "best_pct": 0.049668867282672696,
    "best_streak": 3
   }
@@ -1781,10 +1781,10 @@
   },
   {
    "racer": "AMP",
-   "equity": 455.75,
+   "equity": 455.58,
    "basis": 500.0,
    "basis_source": "dry_run_wallet in user_data/config-chatter.runtime.json",
-   "dd_usd": 46.51,
+   "dd_usd": 46.68,
    "dd_pct": 9.3,
    "flagged": false
   },
@@ -1799,6 +1799,14 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-05T10:35:21.014000+00:00",
+   "racer": "AMP",
+   "kind": "exit",
+   "symbol": "BTC/USD",
+   "pnl": -0.17,
+   "reason": "max_hold_6h"
+  },
   {
    "ts": "2026-12-05T08:10:53.431855+00:00",
    "racer": "ORBIT",
@@ -2072,17 +2080,17 @@
    "symbol": "BTC/USD",
    "pnl": null,
    "reason": null
-  },
-  {
-   "ts": "2026-12-04T23:10:11.669000+00:00",
-   "racer": "RECOIL",
-   "kind": "exit",
-   "symbol": "BTC/USD",
-   "pnl": -6.59,
-   "reason": "stop_loss"
   }
  ],
  "decision_log": [
+  {
+   "ts": "2026-12-05T10:35:21.014000+00:00",
+   "racer": "AMP",
+   "kind": "exit",
+   "symbol": "BTC/USD",
+   "pnl": -0.17,
+   "reason": "max_hold_6h"
+  },
   {
    "ts": "2026-12-05T08:10:53.431855+00:00",
    "racer": "ORBIT",
@@ -2238,16 +2246,6 @@
    "symbol": "CYBERGEDDON",
    "pnl": -25.0,
    "reason": "rugged",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-04T19:16:01.565073+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "Jesusinu",
-   "pnl": -15.7,
-   "reason": "unarmed_floor_-30%",
    "stake": null,
    "suspect": false
   }
