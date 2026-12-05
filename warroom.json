@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:08:49-06:00",
+ "generated_at": "2026-12-04T22:13:49-06:00",
  "season": {
   "fleet_pnl": -3236.14,
   "closed_total": 938,
@@ -127,7 +127,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "803 closed \u00b7 208W\u2013595L \u00b7 $-3138.34",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 23
+    "Entries (24h)": 22
    },
    "demerits": [
     "Bag Holder \u00d7235"
@@ -213,7 +213,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 09:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 10:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
