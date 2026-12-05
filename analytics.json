@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-04T11:40:12",
+ "generated": "2026-12-05T11:41:37",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 125,
-   "visits7d": 86,
+   "pageviews7d": 144,
+   "visits7d": 92,
    "by_day": [
-    {
-     "date": "2026-11-28",
-     "pageviews": 21,
-     "visits": 16
-    },
     {
      "date": "2026-11-29",
      "pageviews": 11,
@@ -39,43 +34,43 @@
     },
     {
      "date": "2026-12-04",
-     "pageviews": 2,
-     "visits": 2
+     "pageviews": 31,
+     "visits": 17
+    },
+    {
+     "date": "2026-12-05",
+     "pageviews": 11,
+     "visits": 7
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 30
-    },
-    {
-     "path": "/links/",
-     "pageviews": 9
+     "pageviews": 27
     },
     {
      "path": "/minecraft/skins/",
-     "pageviews": 9
+     "pageviews": 20
     },
     {
-     "path": "/dex-tracker/",
-     "pageviews": 8
+     "path": "/search/",
+     "pageviews": 10
     },
     {
      "path": "/minecraft/",
-     "pageviews": 6
+     "pageviews": 8
+    },
+    {
+     "path": "/dex-tracker/",
+     "pageviews": 7
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 20,
-   "visits7d": 18,
+   "pageviews7d": 19,
+   "visits7d": 17,
    "by_day": [
-    {
-     "date": "2026-11-28",
-     "pageviews": 3,
-     "visits": 3
-    },
     {
      "date": "2026-12-01",
      "pageviews": 3,
@@ -90,25 +85,25 @@
      "date": "2026-12-03",
      "pageviews": 9,
      "visits": 7
+    },
+    {
+     "date": "2026-12-05",
+     "pageviews": 2,
+     "visits": 2
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 20
+     "pageviews": 19
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
    "pageviews7d": 55,
-   "visits7d": 26,
+   "visits7d": 27,
    "by_day": [
-    {
-     "date": "2026-11-28",
-     "pageviews": 4,
-     "visits": 2
-    },
     {
      "date": "2026-11-29",
      "pageviews": 1,
@@ -133,16 +128,21 @@
      "date": "2026-12-03",
      "pageviews": 32,
      "visits": 13
+    },
+    {
+     "date": "2026-12-04",
+     "pageviews": 4,
+     "visits": 3
     }
    ],
    "top_pages": [
     {
      "path": "/app/",
-     "pageviews": 38
+     "pageviews": 40
     },
     {
      "path": "/",
-     "pageviews": 14
+     "pageviews": 12
     },
     {
      "path": "/privacy/",
