@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:48:42-06:00",
+ "generated_at": "2026-12-05T15:54:03-06:00",
  "season": {
   "fleet_pnl": -3253.88,
   "closed_total": 960,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 266 fresh Solana launches.",
+   "doing": "Holding 1 snipe and tracking 265 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 114,
@@ -118,7 +118,7 @@
     "Win rate": "26%",
     "PnL": "$-410.37",
     "Profit factor": "0.52",
-    "Watching": 266,
+    "Watching": 265,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -137,8 +137,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: VET \u2014 2026-12-05-storefab-vaultmerge (StoreFab P1 vault-merge fix).",
+   "alive": true,
+   "doing": "Reviewing 2026-12-05-storefab-vaultmerge right now.",
    "stats": {
     "Reviews done": "215/222",
     "Reviews filed": 156,
@@ -195,9 +195,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the midday pins \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 24,
+    "Jobs tracked on the board": 22,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 77,
     "Open decisions": 0,
