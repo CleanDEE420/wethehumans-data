@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:59:04-06:00",
+ "generated_at": "2026-12-05T12:04:43-06:00",
  "season": {
   "fleet_pnl": -3251.62,
   "closed_total": 956,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 274, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 275, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 111,
@@ -118,7 +118,7 @@
     "Win rate": "26%",
     "PnL": "$-404.87",
     "Profit factor": "0.52",
-    "Watching": 274,
+    "Watching": 275,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -140,7 +140,7 @@
    "alive": true,
    "doing": "Reviewing 2026-12-05-storefab-social-perf right now.",
    "stats": {
-    "Reviews done": "213/219",
+    "Reviews done": "213/220",
     "Reviews filed": 153,
     "Held in queue": 4,
     "Latest report": "2026-12-05-storefab-identity-complete-VET.md",
@@ -197,7 +197,7 @@
    "alive": true,
    "doing": "Posting the morning pins \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 24,
+    "Jobs tracked on the board": 23,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 77,
     "Open decisions": 0,
