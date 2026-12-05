@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:09:27-06:00",
+ "generated_at": "2026-12-05T12:14:37-06:00",
  "season": {
   "fleet_pnl": -3251.62,
   "closed_total": 956,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 276, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 275, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 111,
@@ -118,7 +118,7 @@
     "Win rate": "26%",
     "PnL": "$-404.87",
     "Profit factor": "0.52",
-    "Watching": 276,
+    "Watching": 275,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -137,8 +137,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: VET \u2014 StoreFab identity-complete delta (KRYPTON run 2026-12-05-storefab-identity-complete).",
+   "alive": true,
+   "doing": "Reviewing 2026-12-05-storefab-vaultmerge right now.",
    "stats": {
     "Reviews done": "214/221",
     "Reviews filed": 153,
@@ -195,9 +195,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the morning pins \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 23,
+    "Jobs tracked on the board": 22,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 77,
     "Open decisions": 0,
@@ -213,7 +213,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 11:14 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 12:14 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
@@ -233,7 +233,7 @@
   },
   {
    "label": "Quote card pool",
-   "value": "68 posted of 99 cards \u2014 31 fresh on the bench"
+   "value": "69 posted of 99 cards \u2014 30 fresh on the bench"
   }
  ],
  "projects": [
