@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:54:03-06:00",
+ "generated_at": "2026-12-05T15:58:41-06:00",
  "season": {
   "fleet_pnl": -3253.88,
   "closed_total": 960,
@@ -137,8 +137,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": true,
-   "doing": "Reviewing 2026-12-05-storefab-vaultmerge right now.",
+   "alive": null,
+   "doing": "Last review filed: VET \u2014 2026-12-05-storefab-vaultmerge (StoreFab P1 vault-merge fix).",
    "stats": {
     "Reviews done": "215/222",
     "Reviews filed": 156,
