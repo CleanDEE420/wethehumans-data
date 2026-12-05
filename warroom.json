@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:49:04-06:00",
+ "generated_at": "2026-12-05T12:59:37-06:00",
  "season": {
   "fleet_pnl": -3258.0,
   "closed_total": 958,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 270, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 268, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 112,
@@ -118,7 +118,7 @@
     "Win rate": "26%",
     "PnL": "$-414.49",
     "Profit factor": "0.52",
-    "Watching": 270,
+    "Watching": 268,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -127,7 +127,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "809 closed \u00b7 211W\u2013598L \u00b7 $-3152.34",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 16
+    "Entries (24h)": 15
    },
    "demerits": [
     "Bag Holder \u00d7236"
@@ -138,9 +138,9 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": true,
-   "doing": "Reviewing 2026-12-05-storefab-vaultmerge right now.",
+   "doing": "Reviewing 2026-12-05-storefab-cantid right now.",
    "stats": {
-    "Reviews done": "214/221",
+    "Reviews done": "214/222",
     "Reviews filed": 153,
     "Held in queue": 4,
     "Latest report": "2026-12-05-storefab-identity-complete-VET.md",
@@ -195,9 +195,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-24-done",
+   "doing": "Posting the 1:00 PM profile post \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 23,
+    "Jobs tracked on the board": 24,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 77,
     "Open decisions": 0,
