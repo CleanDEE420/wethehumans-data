@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T06:33:40.059575+00:00",
+ "generated_at": "2026-12-05T06:38:26.371465+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-05 00:30 CST \u2014 11 new coins seen. \u00b7 164717 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-05 00:35 CST \u2014 15 new coins seen. \u00b7 164732 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-05T06:30:56.796586+00:00"
+   "detail": "journal last entry 2026-12-05T06:36:00.212536+00:00"
   },
   {
    "seat": "EQUITY",
@@ -239,9 +239,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 455.75,
-   "open": 1,
+   "open": 2,
    "last_close": "2026-12-05T05:35:11.163000+00:00",
-   "last_activity": "2026-12-05T05:35:11.163000+00:00",
+   "last_activity": "2026-12-05T06:35:01.600057+00:00",
    "closed": 34,
    "wins": 10,
    "losses": 24,
@@ -1800,6 +1800,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-05T06:35:01.600057+00:00",
+   "racer": "AMP",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-05T06:20:44.145352+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2066,14 +2074,6 @@
    "symbol": "BTC/USD",
    "pnl": null,
    "reason": null
-  },
-  {
-   "ts": "2026-12-04T22:51:30.536000+00:00",
-   "racer": "AMP",
-   "kind": "exit",
-   "symbol": "BTC/USD",
-   "pnl": -5.28,
-   "reason": "stop_loss"
   }
  ],
  "decision_log": [
@@ -2216,14 +2216,6 @@
    "reason": "stop_loss"
   },
   {
-   "ts": "2026-12-04T22:51:30.536000+00:00",
-   "racer": "AMP",
-   "kind": "exit",
-   "symbol": "BTC/USD",
-   "pnl": -5.28,
-   "reason": "stop_loss"
-  },
-  {
    "ts": "2026-12-04T20:01:22.939795+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2240,6 +2232,16 @@
    "symbol": "Jesusinu",
    "pnl": -15.7,
    "reason": "unarmed_floor_-30%",
+   "stake": null,
+   "suspect": false
+  },
+  {
+   "ts": "2026-12-04T19:05:51.358537+00:00",
+   "racer": "ORBIT",
+   "kind": "exit",
+   "symbol": "JESUSINU",
+   "pnl": -1.43,
+   "reason": "trailing_-5%_from_peak",
    "stake": null,
    "suspect": false
   }
