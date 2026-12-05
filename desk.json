@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T21:38:37.118602+00:00",
+ "generated_at": "2026-12-05T21:43:44.698141+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-05 15:35 CST \u2014 43 new coins seen. \u00b7 169569 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-05 15:40 CST \u2014 55 new coins seen. \u00b7 169624 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (24 coins)"
+     "status": "answered (23 coins)"
     }
    ]
   },
@@ -35,12 +35,12 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-05T21:35:46.917498+00:00"
+   "detail": "journal last entry 2026-12-05T21:41:02.118528+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-2,648.22 of $500 start \u00b7 max drawdown $3,152.34 (630.5% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-2,635.56 of $500 start \u00b7 max drawdown $3,152.34 (630.5% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
@@ -1737,7 +1737,7 @@
  ],
  "equity_summary": {
   "start": 500.0,
-  "ending_equity": -2648.22,
+  "ending_equity": -2635.56,
   "max_dd_usd": 3152.34,
   "max_dd_pct": 630.5,
   "open_count": 1
@@ -1745,11 +1745,11 @@
  "equity_line": [
   {
    "racer": "ORBIT",
-   "equity": -2648.22,
+   "equity": -2635.56,
    "basis": 500.0,
    "basis_source": "shadow bankroll (report_card convention)",
-   "dd_usd": 3148.22,
-   "dd_pct": 629.6,
+   "dd_usd": 3135.56,
+   "dd_pct": 627.1,
    "flagged": true
   },
   {
@@ -1799,6 +1799,16 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-05T21:41:02.118528+00:00",
+   "racer": "ORBIT",
+   "kind": "double_out",
+   "symbol": "MEMESTONK",
+   "pnl": null,
+   "reason": null,
+   "stake": null,
+   "suspect": false
+  },
   {
    "ts": "2026-12-05T21:16:04.672194+00:00",
    "racer": "ORBIT",
@@ -2060,16 +2070,6 @@
    "racer": "ORBIT",
    "kind": "enter",
    "symbol": "QPANIC",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-05T06:00:42.075447+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "KINDELIA",
    "pnl": null,
    "reason": null,
    "stake": 25.0,
