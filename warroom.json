@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:04:04-06:00",
+ "generated_at": "2026-12-05T17:08:57-06:00",
  "season": {
   "fleet_pnl": -3196.9,
   "closed_total": 961,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 262, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 261, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 115,
@@ -118,7 +118,7 @@
     "Win rate": "27%",
     "PnL": "$-353.39",
     "Profit factor": "0.59",
-    "Watching": 262,
+    "Watching": 261,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -137,8 +137,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: VET \u2014 2026-12-05-storefab-vaultmerge (StoreFab P1 vault-merge fix).",
+   "alive": true,
+   "doing": "Reviewing 2026-12-05-storefab-vaultmerge right now.",
    "stats": {
     "Reviews done": "215/222",
     "Reviews filed": 156,
@@ -195,9 +195,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-25-done",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 23,
+    "Jobs tracked on the board": 22,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 77,
     "Open decisions": 0,
