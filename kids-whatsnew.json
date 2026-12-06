@@ -1,1 +1,47 @@
-{"logs":{"plot-1":[{"date":"Dec 5, 2026","id":"v15-wood-shelf","lines":["8 new decorations that ONLY logs can buy — coins can't buy them: Birdhouse 12 logs · Log Planter 15 · Stump Table 18 · Log Bench 30 · Lantern Post 36 · Campfire 45 · Wooden Arch 90 · Carved Totem 120.","The campfire really glows and puffs smoke.","Birdhouse, Lantern Post, and Wooden Arch come in 3 colors each — pick your color in the preview before you buy.","Every wood piece carries aura too, same as the coin ones — and the Carved Totem is the strongest piece in the game."],"title":"The Wood Shelf","version":"v15"},{"date":"Dec 5, 2026","id":"v14-the-big-one","lines":["The map got dressed: trees, fences, a pond, a windmill, a barn — plus butterflies, bees, birds, drifting clouds, swaying trees, and sparkles on crops that are ready.","Selling feels better: coins spin and burst with sparkles, the +coins number floats up, and a big sale makes a big burst.","Look before you buy: tap any seed, egg, pet, or decoration to see it BIG and turning, with what it does and the price — then hit Buy.","Pet shop: bigger cards, and tapping a pet shows it big beside the list.","THE BACK WOODS: chop a tree 3 times and it falls — 3 logs per tree, and they stack on your back where everyone can see them. Trees grow back in 2 minutes. Logs have 3 doors: (1) Buck pays 2 coins per log, (2) the chipper by your farm turns 3 logs into 1 Boost Mix, (3) save them for Wood Shelf decorations. Boost Mix: use it on a plant that's growing — it cuts the wait left in half and doubles its chance of coming up special.","Decorations + AURA: 7 coin decorations sit on pads around your plots. Each one has a gold circle — plants growing inside it grow faster and turn special more often. Every decoration adds aura points; your points add up across the whole farm, and every 25 points is +1 Aura Level, which boosts EVERY plant on your farm (+2% growth, +10% special chance per level)."],"title":"The Big One","version":"v14"}],"plot-2":[]},"updated":"2026-12-05"}
+{
+ "logs": {
+  "plot-1": [
+   {
+    "date": "Dec 5, 2026",
+    "id": "v16-whole-farm-aura",
+    "lines": [
+     "The gold circles are gone — they were too small and barely reached any plants.",
+     "Now every decoration you put out helps EVERY plant on your farm, no matter where it stands.",
+     "The boosts add up: more decorations out = faster plants and better special chances for the whole farm (there is a top limit so it does not get silly).",
+     "Your Aura Levels work the same as before and stack on top.",
+     "Where you place things is now just about making your plot look like yours."
+    ],
+    "title": "Aura now covers your WHOLE farm",
+    "version": "v16"
+   },
+   {
+    "date": "Dec 5, 2026",
+    "id": "v15-wood-shelf",
+    "lines": [
+     "8 new decorations that ONLY logs can buy — coins can't buy them: Birdhouse 12 logs · Log Planter 15 · Stump Table 18 · Log Bench 30 · Lantern Post 36 · Campfire 45 · Wooden Arch 90 · Carved Totem 120.",
+     "The campfire really glows and puffs smoke.",
+     "Birdhouse, Lantern Post, and Wooden Arch come in 3 colors each — pick your color in the preview before you buy.",
+     "Every wood piece carries aura too, same as the coin ones — and the Carved Totem is the strongest piece in the game."
+    ],
+    "title": "The Wood Shelf",
+    "version": "v15"
+   },
+   {
+    "date": "Dec 5, 2026",
+    "id": "v14-the-big-one",
+    "lines": [
+     "The map got dressed: trees, fences, a pond, a windmill, a barn — plus butterflies, bees, birds, drifting clouds, swaying trees, and sparkles on crops that are ready.",
+     "Selling feels better: coins spin and burst with sparkles, the +coins number floats up, and a big sale makes a big burst.",
+     "Look before you buy: tap any seed, egg, pet, or decoration to see it BIG and turning, with what it does and the price — then hit Buy.",
+     "Pet shop: bigger cards, and tapping a pet shows it big beside the list.",
+     "THE BACK WOODS: chop a tree 3 times and it falls — 3 logs per tree, and they stack on your back where everyone can see them. Trees grow back in 2 minutes. Logs have 3 doors: (1) Buck pays 2 coins per log, (2) the chipper by your farm turns 3 logs into 1 Boost Mix, (3) save them for Wood Shelf decorations. Boost Mix: use it on a plant that's growing — it cuts the wait left in half and doubles its chance of coming up special.",
+     "Decorations + AURA: 7 coin decorations sit on pads around your plots. Each one has a gold circle — plants growing inside it grow faster and turn special more often. Every decoration adds aura points; your points add up across the whole farm, and every 25 points is +1 Aura Level, which boosts EVERY plant on your farm (+2% growth, +10% special chance per level)."
+    ],
+    "title": "The Big One",
+    "version": "v14"
+   }
+  ],
+  "plot-2": []
+ },
+ "updated": "2026-12-05"
+}
