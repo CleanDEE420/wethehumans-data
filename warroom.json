@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T20:13:56-06:00",
+ "generated_at": "2026-12-05T20:34:01-06:00",
  "season": {
   "fleet_pnl": -3217.56,
   "closed_total": 964,
@@ -137,10 +137,10 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": true,
-   "doing": "Reviewing 2026-12-05-storefab-consent-handoff right now.",
+   "alive": null,
+   "doing": "Last review filed: VET \u2014 2026-12-05-storefab-vaultmerge (StoreFab P1 vault-merge fix).",
    "stats": {
-    "Reviews done": "216/223",
+    "Reviews done": "217/223",
     "Reviews filed": 157,
     "Held in queue": 4,
     "Latest report": "2026-12-05-storefab-vaultmerge-VET.md",
