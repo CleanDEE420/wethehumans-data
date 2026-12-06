@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T05:18:47-06:00",
+ "generated_at": "2026-12-06T05:23:54-06:00",
  "season": {
   "fleet_pnl": -3187.48,
   "closed_total": 970,
@@ -199,7 +199,7 @@
    "stats": {
     "Jobs tracked on the board": 23,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 92,
+    "Open tasks": 89,
     "Open decisions": 1,
     "Projects": 19
    },
@@ -240,7 +240,7 @@
   {
    "name": "StoreFab \u2014 seller tools",
    "status": "active",
-   "next_gate": "Machine - the follow-on deploy SHIPPED Dec 4 17:47 CT (deploy 6b134f504b2119ff7a09333d: N3 scope fix + N4 wording/shelf + N1 free-grade door + N2 founding sentence; pre-authorized Dec 4, no second word needed) and the KB Cardshack letter SE\u2026"
+   "next_gate": "Machine - the all-8 StoreFab deploy SHIPPED Dec 5 on his word and was verified live piece by piece: free grade ON (8,625 listings graded, no error), vault-merge LIVE (reconnecting Bluesky/Discord/Mastodon in the app is safe now), new Home,\u2026"
   },
   {
    "name": "Gemini chatbot \u2014 wethehumans.cool",
@@ -310,7 +310,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Owed: free-grade defect-#2 fix (build + KRYPTON review + deploy on readiness) - vault-merge fix (no eBay Connect tap until it ships) - nightly-driver watchdog-coverage build + Dec 1 fix.js / Dec 3 rarity.js gap re-runs - the Dec 4 audit's m\u2026"
+   "next_gate": "Owed: can't-identify bucket build + reconciliation (1796532347135 / 1796532347136) - the council's 5-grade test (1796532347134, unblocked now the grade is live) - nightly bluesky_api.py gap re-run + watchdog-coverage build (1795496672237) -\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -333,7 +333,7 @@
    "next_gate": "Machine - sql/007 + sql/008 ran 2026-11-30 (founder's hands, done and verified). Only sql/009 remains, and it rides the toolkit deploy; then the deploy word ships the showdoor fix and alerts push live instead of polling."
   }
  ],
- "projects_as_of": "2026-12-05 11:29 PM CT",
+ "projects_as_of": "2026-12-06 05:23 AM CT",
  "waiting": [
   {
    "title": "Open the second Buffer account for ForeverHumans' X? (the current account has 2 spare slots)",
