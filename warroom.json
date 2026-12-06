@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:03:37-06:00",
+ "generated_at": "2026-12-06T07:18:41-06:00",
  "season": {
   "fleet_pnl": -3185.02,
   "closed_total": 971,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 260 fresh Solana launches.",
+   "doing": "Holding 1 snipe and tracking 259 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 121,
@@ -118,7 +118,7 @@
     "Win rate": "27%",
     "PnL": "$-341.73",
     "Profit factor": "0.62",
-    "Watching": 260,
+    "Watching": 259,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -213,7 +213,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 06:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 07:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
