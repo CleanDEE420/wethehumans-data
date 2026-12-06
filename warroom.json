@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T23:58:56-06:00",
+ "generated_at": "2026-12-06T00:04:01-06:00",
  "season": {
   "fleet_pnl": -3188.82,
   "closed_total": 969,
@@ -127,7 +127,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "818 closed \u00b7 215W\u2013603L \u00b7 $-3079.58",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 15
+    "Entries (24h)": 14
    },
    "demerits": [
     "Bag Holder \u00d7236"
@@ -137,8 +137,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": true,
-   "doing": "Reviewing 2026-12-05-storefab-freegrade-searchshape right now.",
+   "alive": null,
+   "doing": "Last review filed: VET \u2014 2026-12-05-storefab-consent-handoff (StoreFab B18 consent-handoff fix).",
    "stats": {
     "Reviews done": "217/224",
     "Reviews filed": 158,
