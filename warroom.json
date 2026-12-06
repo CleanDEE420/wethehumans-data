@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T22:08:51-06:00",
+ "generated_at": "2026-12-05T22:19:08-06:00",
  "season": {
   "fleet_pnl": -3233.52,
   "closed_total": 967,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 260, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 262, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 119,
@@ -118,7 +118,7 @@
     "Win rate": "26%",
     "PnL": "$-386.43",
     "Profit factor": "0.57",
-    "Watching": 260,
+    "Watching": 262,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -195,7 +195,7 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-25-done",
+   "doing": "Review complete \u2014 chunk-14-done",
    "stats": {
     "Jobs tracked on the board": 23,
     "Crew reporting in": "3 racers + ORBIT",
@@ -213,7 +213,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 09:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 10:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
