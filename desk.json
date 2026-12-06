@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T05:19:04.538613+00:00",
+ "generated_at": "2026-12-06T05:23:36.224342+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-05 23:15 CST \u2014 10 new coins seen. \u00b7 172550 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-05 23:20 CST \u2014 15 new coins seen. \u00b7 172565 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,17 +35,17 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-06T05:15:40.724356+00:00"
+   "detail": "journal last entry 2026-12-06T05:20:54.896135+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-2,601.82 of $500 start \u00b7 max drawdown $3,152.34 (630.5% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-2,590.92 of $500 start \u00b7 max drawdown $3,152.34 (630.5% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
    "status": "shadow",
-   "detail": "818 verdicts logged \u00b7 225 would-block \u00b7 shadow only \u2014 blocks nothing \u00b7 last 2026-12-06T04:25:39.136314+00:00"
+   "detail": "819 verdicts logged \u00b7 225 would-block \u00b7 shadow only \u2014 blocks nothing \u00b7 last 2026-12-06T05:20:28.936115+00:00"
   }
  ],
  "crew": {
@@ -189,7 +189,7 @@
    }
   ],
   "open": 1,
-  "watching": 261
+  "watching": 262
  },
  "racers": [
   {
@@ -1737,7 +1737,7 @@
  ],
  "equity_summary": {
   "start": 500.0,
-  "ending_equity": -2601.82,
+  "ending_equity": -2590.92,
   "max_dd_usd": 3152.34,
   "max_dd_pct": 630.5,
   "open_count": 1
@@ -1745,11 +1745,11 @@
  "equity_line": [
   {
    "racer": "ORBIT",
-   "equity": -2601.82,
+   "equity": -2590.92,
    "basis": 500.0,
    "basis_source": "shadow bankroll (report_card convention)",
-   "dd_usd": 3101.82,
-   "dd_pct": 620.4,
+   "dd_usd": 3090.92,
+   "dd_pct": 618.2,
    "flagged": true
   },
   {
@@ -1799,6 +1799,16 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-06T05:20:54.896135+00:00",
+   "racer": "ORBIT",
+   "kind": "double_out",
+   "symbol": "Pinu",
+   "pnl": null,
+   "reason": null,
+   "stake": null,
+   "suspect": false
+  },
   {
    "ts": "2026-12-06T05:15:40.723794+00:00",
    "racer": "ORBIT",
@@ -2076,16 +2086,6 @@
    "symbol": "BTC/USD",
    "pnl": null,
    "reason": null
-  },
-  {
-   "ts": "2026-12-05T17:06:14.743030+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "P=U55Y",
-   "pnl": 3.65,
-   "reason": "trailing_-5%_from_peak",
-   "stake": null,
-   "suspect": false
   }
  ],
  "decision_log": [
