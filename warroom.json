@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T21:03:46-06:00",
+ "generated_at": "2026-12-05T21:08:56-06:00",
  "season": {
-  "fleet_pnl": -3228.78,
-  "closed_total": 965,
-  "open_total": 2,
+  "fleet_pnl": -3228.66,
+  "closed_total": 966,
+  "open_total": 1,
   "milestones": [
    {
     "name": "First Blood",
@@ -88,15 +88,15 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 43,
-    "Road to 100": "43/100",
-    "Record": "14W\u201329L",
-    "Win rate": "33%",
-    "PnL": "$-54.91",
-    "Open": 2,
+    "Closed": 44,
+    "Road to 100": "44/100",
+    "Record": "15W\u201329L",
+    "Win rate": "34%",
+    "PnL": "$-54.79",
+    "Open": 1,
     "Profit factor": "0.34"
    },
    "demerits": [
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 263, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 262, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 118,
@@ -118,7 +118,7 @@
     "Win rate": "26%",
     "PnL": "$-381.57",
     "Profit factor": "0.57",
-    "Watching": 263,
+    "Watching": 262,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -137,8 +137,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: VET \u2014 2026-12-05-storefab-consent-handoff (StoreFab B18 consent-handoff fix).",
+   "alive": true,
+   "doing": "Reviewing 2026-12-05-storefab-freegrade-searchshape right now.",
    "stats": {
     "Reviews done": "217/224",
     "Reviews filed": 158,
@@ -195,7 +195,7 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-1-done",
+   "doing": "Review complete \u2014 chunk-25-done",
    "stats": {
     "Jobs tracked on the board": 23,
     "Crew reporting in": "3 racers + ORBIT",
