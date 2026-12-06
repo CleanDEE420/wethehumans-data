@@ -3,6 +3,20 @@
   "plot-1": [
    {
     "date": "Dec 5, 2026",
+    "id": "v17-map-polish",
+    "lines": [
+     "The barn's roof is FIXED. It used to sag down in the middle like a valley — now it peaks at the top like a real barn roof, with a ridge cap, filled-in ends, and a little cupola sitting on top.",
+     "The silo next to it got a dome cap too, and the barn door has the red X brace now.",
+     "Trees got a glow-up: fuller, layered tops instead of one ball on a stick, and there are 3 kinds now — round leafy trees, tall pines, and pink blossom trees. Every tree is a little different, even the ones in the Back Woods.",
+     "The paths have stone edges now, and the fences have a gate where the middle path crosses — no more fence running straight across the walkway.",
+     "Little stuff everywhere: grass has light and dark patches, worn dirt where you walk in front of your stand, lily pads on the pond, and hay bales by Lily's stand to match Buck's side.",
+     "Nothing about how the game plays changed — same prices, same boosts, same everything. It just looks more finished."
+    ],
+    "title": "The map got a polish",
+    "version": "v17"
+   },
+   {
+    "date": "Dec 5, 2026",
     "id": "v16-whole-farm-aura",
     "lines": [
      "The gold circles are gone — they were too small and barely reached any plants.",
