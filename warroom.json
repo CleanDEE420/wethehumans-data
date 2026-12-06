@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:49:09-06:00",
+ "generated_at": "2026-12-05T18:58:56-06:00",
  "season": {
   "fleet_pnl": -3217.56,
   "closed_total": 964,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 257, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 258, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 117,
@@ -118,7 +118,7 @@
     "Win rate": "26%",
     "PnL": "$-370.35",
     "Profit factor": "0.58",
-    "Watching": 257,
+    "Watching": 258,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -137,13 +137,13 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": true,
-   "doing": "Reviewing 2026-12-05-storefab-vaultmerge right now.",
+   "alive": null,
+   "doing": "Last review filed: VET \u2014 2026-12-05-storefab-vaultmerge (StoreFab P1 vault-merge fix).",
    "stats": {
     "Reviews done": "215/222",
     "Reviews filed": 157,
     "Held in queue": 4,
-    "Latest report": "2026-12-05-storefab-social-perf-VET.md",
+    "Latest report": "2026-12-05-storefab-vaultmerge-VET.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
@@ -195,9 +195,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "On watch over the machine.",
+   "doing": "Posting the 7:00 PM profile post \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 22,
+    "Jobs tracked on the board": 23,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 77,
     "Open decisions": 0,
