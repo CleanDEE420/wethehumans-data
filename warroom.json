@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:58:44-06:00",
+ "generated_at": "2026-12-06T13:03:55-06:00",
  "season": {
   "fleet_pnl": -3222.56,
   "closed_total": 973,
@@ -138,8 +138,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: KRYPTON nightly review \u2014 bluesky_api.py.",
+   "alive": true,
+   "doing": "Reviewing 2026-12-05-storefab-freegrade-searchshape right now.",
    "stats": {
     "Reviews done": "217/224",
     "Reviews filed": 159,
