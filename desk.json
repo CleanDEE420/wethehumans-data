@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T00:04:18.402987+00:00",
+ "generated_at": "2026-12-06T00:08:51.832005+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-05 18:00 CST \u2014 41 new coins seen. \u00b7 170504 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-05 18:05 CST \u2014 22 new coins seen. \u00b7 170526 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (22 coins)"
+     "status": "answered (23 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-06T00:00:49.912503+00:00"
+   "detail": "journal last entry 2026-12-06T00:06:02.932367+00:00"
   },
   {
    "seat": "EQUITY",
@@ -239,9 +239,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 445.09,
-   "open": 1,
+   "open": 2,
    "last_close": "2026-12-05T23:35:06.680000+00:00",
-   "last_activity": "2026-12-05T23:35:06.680000+00:00",
+   "last_activity": "2026-12-06T00:05:04.816093+00:00",
    "closed": 43,
    "wins": 14,
    "losses": 29,
@@ -1800,6 +1800,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-06T00:05:04.816093+00:00",
+   "racer": "AMP",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-05T23:51:03.576424+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -1990,14 +1998,6 @@
    "reason": "trailing_stop_loss"
   },
   {
-   "ts": "2026-12-05T17:16:12.880000+00:00",
-   "racer": "AMP",
-   "kind": "exit",
-   "symbol": "XRP/USD",
-   "pnl": 1.52,
-   "reason": "trailing_stop_loss"
-  },
-  {
    "ts": "2026-12-05T17:06:14.743030+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2172,14 +2172,6 @@
    "reason": "trailing_stop_loss"
   },
   {
-   "ts": "2026-12-05T17:16:12.880000+00:00",
-   "racer": "AMP",
-   "kind": "exit",
-   "symbol": "XRP/USD",
-   "pnl": 1.52,
-   "reason": "trailing_stop_loss"
-  },
-  {
    "ts": "2026-12-05T17:06:14.743030+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2237,6 +2229,16 @@
    "kind": "exit",
    "symbol": "QPANIC",
    "pnl": 0.35,
+   "reason": "trailing_-5%_from_peak",
+   "stake": null,
+   "suspect": false
+  },
+  {
+   "ts": "2026-12-05T06:20:44.145305+00:00",
+   "racer": "ORBIT",
+   "kind": "exit",
+   "symbol": "KINDELIA",
+   "pnl": -3.09,
    "reason": "trailing_-5%_from_peak",
    "stake": null,
    "suspect": false
