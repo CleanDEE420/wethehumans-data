@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T20:59:02-06:00",
+ "generated_at": "2026-12-05T21:03:46-06:00",
  "season": {
   "fleet_pnl": -3228.78,
   "closed_total": 965,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 261, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 263, no open snipes right now.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 118,
@@ -118,7 +118,7 @@
     "Win rate": "26%",
     "PnL": "$-381.57",
     "Profit factor": "0.57",
-    "Watching": 261,
+    "Watching": 263,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -127,7 +127,7 @@
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "All-time": "815 closed \u00b7 213W\u2013602L \u00b7 $-3119.42",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 14
+    "Entries (24h)": 13
    },
    "demerits": [
     "Bag Holder \u00d7236"
@@ -140,7 +140,7 @@
    "alive": null,
    "doing": "Last review filed: VET \u2014 2026-12-05-storefab-consent-handoff (StoreFab B18 consent-handoff fix).",
    "stats": {
-    "Reviews done": "217/223",
+    "Reviews done": "217/224",
     "Reviews filed": 158,
     "Held in queue": 4,
     "Latest report": "2026-12-05-storefab-consent-handoff-VET.md",
@@ -195,9 +195,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the 9:00 PM profile post \u2014 ",
+   "doing": "Review complete \u2014 chunk-1-done",
    "stats": {
-    "Jobs tracked on the board": 24,
+    "Jobs tracked on the board": 23,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 77,
     "Open decisions": 0,
