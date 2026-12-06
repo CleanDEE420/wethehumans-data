@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:28:29.623248+00:00",
+ "generated_at": "2026-12-06T17:31:45.653447+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
@@ -138,15 +138,28 @@
    {
     "no": 6,
     "lo": 699,
+    "hi": 798,
+    "n": 100,
+    "wins": 24,
+    "losses": 76,
+    "pnl": -376.05,
+    "pf": 0.53,
+    "final": true,
+    "start": 500.0,
+    "now_worth": 123.95
+   },
+   {
+    "no": 7,
+    "lo": 821,
     "hi": 820,
-    "n": 122,
-    "wins": 33,
-    "losses": 89,
-    "pnl": -366.73,
-    "pf": 0.6,
+    "n": 0,
+    "wins": 0,
+    "losses": 0,
+    "pnl": 0.0,
+    "pf": null,
     "final": false,
     "start": 500.0,
-    "now_worth": 133.27
+    "now_worth": 500.0
    }
   ],
   "quarantine": [
@@ -178,6 +191,16 @@
     "losses": 65,
     "pnl": -330.63,
     "pf": 0.59,
+    "pf_inf": false
+   },
+   {
+    "lo": 799,
+    "hi": 820,
+    "n": 22,
+    "wins": 9,
+    "losses": 13,
+    "pnl": 9.32,
+    "pf": 1.07,
     "pf_inf": false
    }
   ],
