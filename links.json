@@ -97,6 +97,36 @@
    "external": true
   },
   {
+   "label": "🎮 Grow a Farm Stand — our Roblox game",
+   "desc": "Clean Production Studio’s first game — grow crops, run your stand, hatch pets. In family testing now; public launch coming",
+   "url": "https://www.roblox.com/games/132071231129312",
+   "external": true
+  },
+  {
+   "label": "👨‍👩‍👦 The Farm Stand Family — Roblox group",
+   "desc": "Join the group and favorite the game — launch day finds members first",
+   "url": "https://www.roblox.com/communities/953608060",
+   "external": true
+  },
+  {
+   "label": "🎬 Clean Production Studio",
+   "desc": "The studio hub on this site: the game, the art, the stand-keepers, and what’s next",
+   "url": "/studio/",
+   "external": false
+  },
+  {
+   "label": "📚 The Books — Gumroad store",
+   "desc": "Every book & guide in one store — Don’t Get Played, the Money, Up Close poster pack & the rest",
+   "url": "https://wethehumans.gumroad.com/",
+   "external": true
+  },
+  {
+   "label": "🛍️ WeTheHumansPrints — Etsy",
+   "desc": "The guides & prints on Etsy — Don’t Get Played is there too",
+   "url": "https://www.etsy.com/shop/WeTheHumansPrints",
+   "external": true
+  },
+  {
    "label": "☕ Ko-fi — the tip jar",
    "desc": "We The Humans on Ko-fi — tips keep the free stuff free",
    "url": "https://ko-fi.com/wethehumans",
@@ -172,6 +202,42 @@
    "label": "🎨 Gumby's Stage — the art board",
    "desc": "Every Stage post's art, pinned — machine rooms, storm cruises & neon dystopia",
    "url": "https://www.pinterest.com/wethehumanscool/gumbys-stage/",
+   "external": true
+  },
+  {
+   "label": "🛠️ StoreFab — eBay Fixes, A Nickel a Change",
+   "desc": "Real eBay stores, graded free and fixed a nickel at a time — before & after grade cards",
+   "url": "https://www.pinterest.com/wethehumanscool/storefab-ebay-fixes-a-nickel-a-change/",
+   "external": true
+  },
+  {
+   "label": "🧢 ForeverHumans Toolkit — Stream Like a Human",
+   "desc": "Overlays, alerts, backdrops & brand art for streamers who’d rather look like themselves",
+   "url": "https://www.pinterest.com/wethehumanscool/foreverhumans-toolkit-stream-like-a-human/",
+   "external": true
+  },
+  {
+   "label": "🛡️ Don’t Get Played — Money Protection, Plain",
+   "desc": "Scams, sneaky fees & fine print — translated into plain words before they cost you",
+   "url": "https://www.pinterest.com/wethehumanscool/dont-get-played-money-protection-plain/",
+   "external": true
+  },
+  {
+   "label": "🎨 Money, Up Close — Posters That Teach",
+   "desc": "Money the way nobody showed you in school — one poster at a time, big print, plain words",
+   "url": "https://www.pinterest.com/wethehumanscool/money-up-close-posters-that-teach/",
+   "external": true
+  },
+  {
+   "label": "🧰 Ready for Anything — Household Emergency Skills",
+   "desc": "The emergency-skills book in the works — plates, progress & household know-how",
+   "url": "https://www.pinterest.com/wethehumanscool/ready-for-anything-household-emergency-skills/",
+   "external": true
+  },
+  {
+   "label": "🎬 Clean Production Studio",
+   "desc": "Grow a Farm Stand art, dev posts & launch pins from the studio",
+   "url": "https://www.pinterest.com/wethehumanscool/clean-production-studio/",
    "external": true
   },
   {

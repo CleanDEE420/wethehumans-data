@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-05T11:41:37",
+ "generated": "2026-12-06T11:40:18",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 144,
-   "visits7d": 92,
+   "pageviews7d": 151,
+   "visits7d": 96,
    "by_day": [
-    {
-     "date": "2026-11-29",
-     "pageviews": 11,
-     "visits": 11
-    },
     {
      "date": "2026-11-30",
      "pageviews": 18,
@@ -39,18 +34,27 @@
     },
     {
      "date": "2026-12-05",
-     "pageviews": 11,
-     "visits": 7
+     "pageviews": 20,
+     "visits": 13
+    },
+    {
+     "date": "2026-12-06",
+     "pageviews": 9,
+     "visits": 9
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 27
+     "pageviews": 28
     },
     {
      "path": "/minecraft/skins/",
-     "pageviews": 20
+     "pageviews": 21
+    },
+    {
+     "path": "/home/",
+     "pageviews": 12
     },
     {
      "path": "/search/",
@@ -58,18 +62,14 @@
     },
     {
      "path": "/minecraft/",
-     "pageviews": 8
-    },
-    {
-     "path": "/dex-tracker/",
-     "pageviews": 7
+     "pageviews": 9
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 19,
-   "visits7d": 17,
+   "pageviews7d": 22,
+   "visits7d": 19,
    "by_day": [
     {
      "date": "2026-12-01",
@@ -88,27 +88,22 @@
     },
     {
      "date": "2026-12-05",
-     "pageviews": 2,
-     "visits": 2
+     "pageviews": 5,
+     "visits": 4
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 19
+     "pageviews": 22
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 55,
-   "visits7d": 27,
+   "pageviews7d": 80,
+   "visits7d": 30,
    "by_day": [
-    {
-     "date": "2026-11-29",
-     "pageviews": 1,
-     "visits": 1
-    },
     {
      "date": "2026-11-30",
      "pageviews": 2,
@@ -133,12 +128,17 @@
      "date": "2026-12-04",
      "pageviews": 4,
      "visits": 3
+    },
+    {
+     "date": "2026-12-05",
+     "pageviews": 26,
+     "visits": 4
     }
    ],
    "top_pages": [
     {
      "path": "/app/",
-     "pageviews": 40
+     "pageviews": 65
     },
     {
      "path": "/",
