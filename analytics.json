@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-06T11:40:18",
+ "generated": "2026-12-06T14:39:12",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 151,
-   "visits7d": 96,
+   "pageviews7d": 196,
+   "visits7d": 141,
    "by_day": [
     {
      "date": "2026-11-30",
@@ -39,11 +39,15 @@
     },
     {
      "date": "2026-12-06",
-     "pageviews": 9,
-     "visits": 9
+     "pageviews": 54,
+     "visits": 54
     }
    ],
    "top_pages": [
+    {
+     "path": "/want-checker/",
+     "pageviews": 42
+    },
     {
      "path": "/",
      "pageviews": 28
@@ -59,10 +63,6 @@
     {
      "path": "/search/",
      "pageviews": 10
-    },
-    {
-     "path": "/minecraft/",
-     "pageviews": 9
     }
    ]
   },
