@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T09:03:17.574765+00:00",
+ "generated_at": "2026-12-06T09:08:20.088158+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-06 03:00 CST \u2014 14 new coins seen. \u00b7 173549 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-06 03:05 CST \u2014 16 new coins seen. \u00b7 173565 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-06T09:01:07.467362+00:00"
+   "detail": "journal last entry 2026-12-06T09:06:02.279036+00:00"
   },
   {
    "seat": "EQUITY",
@@ -239,9 +239,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 446.55,
-   "open": 1,
+   "open": 2,
    "last_close": "2026-12-06T06:05:06.534000+00:00",
-   "last_activity": "2026-12-06T07:35:02.054364+00:00",
+   "last_activity": "2026-12-06T09:05:02.105666+00:00",
    "closed": 45,
    "wins": 16,
    "losses": 29,
@@ -1800,6 +1800,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-06T09:05:02.105666+00:00",
+   "racer": "AMP",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-06T07:35:02.054364+00:00",
    "racer": "AMP",
    "kind": "enter",
@@ -2018,14 +2026,6 @@
    "reason": "trailing_-5%_from_peak",
    "stake": null,
    "suspect": false
-  },
-  {
-   "ts": "2026-12-05T21:05:02.061244+00:00",
-   "racer": "AMP",
-   "kind": "enter",
-   "symbol": "XRP/USD",
-   "pnl": null,
-   "reason": null
   },
   {
    "ts": "2026-12-05T20:26:06.912698+00:00",
