@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T23:23:50-06:00",
+ "generated_at": "2026-12-05T23:28:51-06:00",
  "season": {
   "fleet_pnl": -3211.06,
   "closed_total": 968,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 262 fresh Solana launches.",
+   "doing": "Holding 1 snipe and tracking 263 fresh Solana launches.",
    "stats": {
     "Block": "Block 6 \u00b7 current",
     "Closed": 120,
@@ -118,7 +118,7 @@
     "Win rate": "27%",
     "PnL": "$-363.97",
     "Profit factor": "0.59",
-    "Watching": 262,
+    "Watching": 263,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -137,8 +137,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": true,
-   "doing": "Reviewing 2026-12-05-storefab-freegrade-searchshape right now.",
+   "alive": null,
+   "doing": "Last review filed: VET \u2014 2026-12-05-storefab-consent-handoff (StoreFab B18 consent-handoff fix).",
    "stats": {
     "Reviews done": "217/224",
     "Reviews filed": 158,
