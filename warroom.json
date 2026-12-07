@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06T23:04:00-06:00",
+ "generated_at": "2026-12-06T23:13:43-06:00",
  "season": {
-  "fleet_pnl": -3215.05,
-  "closed_total": 977,
-  "open_total": 3,
+  "fleet_pnl": -3210.03,
+  "closed_total": 978,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -110,23 +110,23 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 264 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 265, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
-    "Closed": 4,
-    "Record": "1W\u20133L",
-    "Win rate": "25%",
-    "PnL": "$-6.65",
-    "Profit factor": "0.66",
-    "Watching": 264,
-    "Open": 1,
+    "Closed": 5,
+    "Record": "2W\u20133L",
+    "Win rate": "40%",
+    "PnL": "$-1.63",
+    "Profit factor": "0.92",
+    "Watching": 265,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "Block 6 (final)": "100 closed \u00b7 24W\u201376L \u00b7 $-376.05",
-    "All-time": "823 closed \u00b7 216W\u2013607L \u00b7 $-3111.23",
+    "All-time": "824 closed \u00b7 217W\u2013607L \u00b7 $-3106.21",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 7
    },
@@ -200,9 +200,9 @@
    "stats": {
     "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 91,
+    "Open tasks": 95,
     "Open decisions": 3,
-    "Projects": 19
+    "Projects": 20
    },
    "demerits": []
   }
@@ -332,9 +332,14 @@
    "name": "ForeverHumans toolkit \u2014 streamer tools",
    "status": "live",
    "next_gate": "Machine - the toolkit 10-item set DEPLOYED Dec 6, 19:40 CT on his word (brand 6b160de539d667170d0bbc78 + toolkit 6b160e0397e5b98a9e73ce0a, both ready; overlay stage-fit fix live, sitemaps 2->17 / 7->15, Crew lines read 'not open yet', Crew\u2026"
+  },
+  {
+   "name": "Machine consolidation \u2014 dial it in",
+   "status": "active",
+   "next_gate": "His ruling, part by part, in a sitting: Part 2 (the map \u2014 for his eyes), Part 3 (the efficiency proposals \u2014 the track split + 13 items, several need his word), Part 4 (free help as a standing cadence). Nothing in Parts 3-4 has been applied."
   }
  ],
- "projects_as_of": "2026-12-06 11:00 PM CT",
+ "projects_as_of": "2026-12-06 11:10 PM CT",
  "waiting": [
   {
    "title": "Open the second Buffer account for ForeverHumans' X? (the current account has 2 spare slots)",
