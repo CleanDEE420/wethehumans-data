@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:14:02-06:00",
+ "generated_at": "2026-12-07T05:23:30-06:00",
  "season": {
   "fleet_pnl": -3207.57,
   "closed_total": 979,
@@ -200,7 +200,7 @@
    "stats": {
     "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 103,
+    "Open tasks": 99,
     "Open decisions": 0,
     "Projects": 20
    },
@@ -311,7 +311,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Owed: can't-identify bucket build + reconciliation (1796532347135 / 1796532347136) \u2014 grade-proof finish Dec 7, 05:30 (9 stores) \u2014 DRAGNET first run under new rules Dec 7, 04:37 \u2014 the Dec 6 walkdown BUILD set (1796610780599) \u2014 SC daily-post\u2026"
+   "next_gate": "Owed: grade-proof finish Dec 7, 05:30 (9 stores, runs this morning) - can't-identify bucket build + reconciliation (1796532347135 / 1796532347136) - the Dec 6 walkdown BUILD set (1796610780599) - Bluesky store-session step (1796621217262, h\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -339,7 +339,7 @@
    "next_gate": "His ruling, part by part, in a sitting: Part 2 (the map \u2014 for his eyes), Part 3 (the efficiency proposals \u2014 the track split + 13 items, several need his word), Part 4 (free help as a standing cadence). Nothing in Parts 3-4 has been applied."
   }
  ],
- "projects_as_of": "2026-12-06 11:34 PM CT",
+ "projects_as_of": "2026-12-07 05:22 AM CT",
  "waiting": [
   {
    "title": "Mail the DC Mechanical winding-up envelope",
