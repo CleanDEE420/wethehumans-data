@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T23:28:48-06:00",
+ "generated_at": "2026-12-06T23:38:47-06:00",
  "season": {
   "fleet_pnl": -3210.03,
   "closed_total": 978,
@@ -200,7 +200,7 @@
    "stats": {
     "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 95,
+    "Open tasks": 103,
     "Open decisions": 0,
     "Projects": 20
    },
@@ -339,7 +339,7 @@
    "next_gate": "His ruling, part by part, in a sitting: Part 2 (the map \u2014 for his eyes), Part 3 (the efficiency proposals \u2014 the track split + 13 items, several need his word), Part 4 (free help as a standing cadence). Nothing in Parts 3-4 has been applied."
   }
  ],
- "projects_as_of": "2026-12-06 11:27 PM CT",
+ "projects_as_of": "2026-12-06 11:34 PM CT",
  "waiting": [
   {
    "title": "Mail the DC Mechanical winding-up envelope",
