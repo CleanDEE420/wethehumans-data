@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06T22:59:05-06:00",
+ "generated_at": "2026-12-06T23:04:00-06:00",
  "season": {
   "fleet_pnl": -3215.05,
   "closed_total": 977,
-  "open_total": 2,
+  "open_total": 3,
   "milestones": [
    {
     "name": "First Blood",
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 263, no open snipes right now.",
+   "doing": "Holding 1 snipe and tracking 264 fresh Solana launches.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 4,
@@ -118,8 +118,8 @@
     "Win rate": "25%",
     "PnL": "$-6.65",
     "Profit factor": "0.66",
-    "Watching": 263,
-    "Open": 0,
+    "Watching": 264,
+    "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
@@ -128,7 +128,7 @@
     "Block 6 (final)": "100 closed \u00b7 24W\u201376L \u00b7 $-376.05",
     "All-time": "823 closed \u00b7 216W\u2013607L \u00b7 $-3111.23",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 6
+    "Entries (24h)": 7
    },
    "demerits": [
     "Bag Holder \u00d7237"
@@ -334,7 +334,7 @@
    "next_gate": "Machine - the toolkit 10-item set DEPLOYED Dec 6, 19:40 CT on his word (brand 6b160de539d667170d0bbc78 + toolkit 6b160e0397e5b98a9e73ce0a, both ready; overlay stage-fit fix live, sitemaps 2->17 / 7->15, Crew lines read 'not open yet', Crew\u2026"
   }
  ],
- "projects_as_of": "2026-12-06 10:57 PM CT",
+ "projects_as_of": "2026-12-06 11:00 PM CT",
  "waiting": [
   {
    "title": "Open the second Buffer account for ForeverHumans' X? (the current account has 2 spare slots)",
