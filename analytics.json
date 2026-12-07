@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-06T14:39:12",
+ "generated": "2026-12-07T11:40:33",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 196,
-   "visits7d": 141,
+   "pageviews7d": 200,
+   "visits7d": 145,
    "by_day": [
-    {
-     "date": "2026-11-30",
-     "pageviews": 18,
-     "visits": 12
-    },
     {
      "date": "2026-12-01",
      "pageviews": 11,
@@ -39,8 +34,13 @@
     },
     {
      "date": "2026-12-06",
-     "pageviews": 54,
-     "visits": 54
+     "pageviews": 64,
+     "visits": 63
+    },
+    {
+     "date": "2026-12-07",
+     "pageviews": 12,
+     "visits": 7
     }
    ],
    "top_pages": [
@@ -50,26 +50,26 @@
     },
     {
      "path": "/",
-     "pageviews": 28
+     "pageviews": 31
     },
     {
      "path": "/minecraft/skins/",
-     "pageviews": 21
+     "pageviews": 19
     },
     {
      "path": "/home/",
-     "pageviews": 12
+     "pageviews": 13
     },
     {
      "path": "/search/",
-     "pageviews": 10
+     "pageviews": 11
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 22,
-   "visits7d": 19,
+   "pageviews7d": 25,
+   "visits7d": 22,
    "by_day": [
     {
      "date": "2026-12-01",
@@ -90,25 +90,25 @@
      "date": "2026-12-05",
      "pageviews": 5,
      "visits": 4
+    },
+    {
+     "date": "2026-12-07",
+     "pageviews": 3,
+     "visits": 3
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 22
+     "pageviews": 25
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 80,
-   "visits7d": 30,
+   "pageviews7d": 83,
+   "visits7d": 31,
    "by_day": [
-    {
-     "date": "2026-11-30",
-     "pageviews": 2,
-     "visits": 2
-    },
     {
      "date": "2026-12-01",
      "pageviews": 3,
@@ -133,27 +133,32 @@
      "date": "2026-12-05",
      "pageviews": 26,
      "visits": 4
+    },
+    {
+     "date": "2026-12-07",
+     "pageviews": 5,
+     "visits": 3
     }
    ],
    "top_pages": [
     {
      "path": "/app/",
-     "pageviews": 65
+     "pageviews": 66
     },
     {
      "path": "/",
      "pageviews": 12
     },
     {
+     "path": "/grading/",
+     "pageviews": 1
+    },
+    {
      "path": "/privacy/",
      "pageviews": 1
     },
     {
-     "path": "/terms/",
-     "pageviews": 1
-    },
-    {
-     "path": "/grading/",
+     "path": "/free-grade/",
      "pageviews": 1
     }
    ]
