@@ -2,6 +2,19 @@
  "logs": {
   "plot-1": [
    {
+    "id": "v21-kaegen-admin",
+    "version": "v21",
+    "title": "Kaegen is the game admin now!",
+    "date": "Dec 6, 2026",
+    "lines": [
+     "BIG NEWS: Kaegen (cleankaa) is now the ADMIN of Grow a Farm Stand - he helps test the game and keeps an eye on things.",
+     "Kaegen can TELEPORT: he can hop straight to the plaza, the shops, the Back Woods, or any of the 12 farms in a flash - no more long walks when he's checking the map.",
+     "He can also jump right to another player or bring a player to him - so if you find a bug, tell Kaegen and he can pop over and see it himself!",
+     "WATCH FOR THE RED BANNER: Kaegen can put a big announcement on everybody's screen at once. If you see one, it's really him.",
+     "Only Kaegen and Dad have these powers - they're locked to their accounts, so nobody else can pretend to be the admin."
+    ]
+   },
+   {
     "id": "v19-big-sky",
     "version": "v19",
     "title": "The Big Sky update - day, night, rain and a whole lot more",
@@ -39,12 +52,12 @@
     "date": "Dec 5, 2026",
     "id": "v17-map-polish",
     "lines": [
-     "The barn's roof is FIXED. It used to sag down in the middle like a valley — now it peaks at the top like a real barn roof, with a ridge cap, filled-in ends, and a little cupola sitting on top.",
+     "The barn's roof is FIXED. It used to sag down in the middle like a valley \u2014 now it peaks at the top like a real barn roof, with a ridge cap, filled-in ends, and a little cupola sitting on top.",
      "The silo next to it got a dome cap too, and the barn door has the red X brace now.",
-     "Trees got a glow-up: fuller, layered tops instead of one ball on a stick, and there are 3 kinds now — round leafy trees, tall pines, and pink blossom trees. Every tree is a little different, even the ones in the Back Woods.",
-     "The paths have stone edges now, and the fences have a gate where the middle path crosses — no more fence running straight across the walkway.",
+     "Trees got a glow-up: fuller, layered tops instead of one ball on a stick, and there are 3 kinds now \u2014 round leafy trees, tall pines, and pink blossom trees. Every tree is a little different, even the ones in the Back Woods.",
+     "The paths have stone edges now, and the fences have a gate where the middle path crosses \u2014 no more fence running straight across the walkway.",
      "Little stuff everywhere: grass has light and dark patches, worn dirt where you walk in front of your stand, lily pads on the pond, and hay bales by Lily's stand to match Buck's side.",
-     "Nothing about how the game plays changed — same prices, same boosts, same everything. It just looks more finished."
+     "Nothing about how the game plays changed \u2014 same prices, same boosts, same everything. It just looks more finished."
     ],
     "title": "The map got a polish",
     "version": "v17"
@@ -53,7 +66,7 @@
     "date": "Dec 5, 2026",
     "id": "v16-whole-farm-aura",
     "lines": [
-     "The gold circles are gone — they were too small and barely reached any plants.",
+     "The gold circles are gone \u2014 they were too small and barely reached any plants.",
      "Now every decoration you put out helps EVERY plant on your farm, no matter where it stands.",
      "The boosts add up: more decorations out = faster plants and better special chances for the whole farm (there is a top limit so it does not get silly).",
      "Your Aura Levels work the same as before and stack on top.",
@@ -66,10 +79,10 @@
     "date": "Dec 5, 2026",
     "id": "v15-wood-shelf",
     "lines": [
-     "8 new decorations that ONLY logs can buy — coins can't buy them: Birdhouse 12 logs · Log Planter 15 · Stump Table 18 · Log Bench 30 · Lantern Post 36 · Campfire 45 · Wooden Arch 90 · Carved Totem 120.",
+     "8 new decorations that ONLY logs can buy \u2014 coins can't buy them: Birdhouse 12 logs \u00b7 Log Planter 15 \u00b7 Stump Table 18 \u00b7 Log Bench 30 \u00b7 Lantern Post 36 \u00b7 Campfire 45 \u00b7 Wooden Arch 90 \u00b7 Carved Totem 120.",
      "The campfire really glows and puffs smoke.",
-     "Birdhouse, Lantern Post, and Wooden Arch come in 3 colors each — pick your color in the preview before you buy.",
-     "Every wood piece carries aura too, same as the coin ones — and the Carved Totem is the strongest piece in the game."
+     "Birdhouse, Lantern Post, and Wooden Arch come in 3 colors each \u2014 pick your color in the preview before you buy.",
+     "Every wood piece carries aura too, same as the coin ones \u2014 and the Carved Totem is the strongest piece in the game."
     ],
     "title": "The Wood Shelf",
     "version": "v15"
@@ -78,12 +91,12 @@
     "date": "Dec 5, 2026",
     "id": "v14-the-big-one",
     "lines": [
-     "The map got dressed: trees, fences, a pond, a windmill, a barn — plus butterflies, bees, birds, drifting clouds, swaying trees, and sparkles on crops that are ready.",
+     "The map got dressed: trees, fences, a pond, a windmill, a barn \u2014 plus butterflies, bees, birds, drifting clouds, swaying trees, and sparkles on crops that are ready.",
      "Selling feels better: coins spin and burst with sparkles, the +coins number floats up, and a big sale makes a big burst.",
-     "Look before you buy: tap any seed, egg, pet, or decoration to see it BIG and turning, with what it does and the price — then hit Buy.",
+     "Look before you buy: tap any seed, egg, pet, or decoration to see it BIG and turning, with what it does and the price \u2014 then hit Buy.",
      "Pet shop: bigger cards, and tapping a pet shows it big beside the list.",
-     "THE BACK WOODS: chop a tree 3 times and it falls — 3 logs per tree, and they stack on your back where everyone can see them. Trees grow back in 2 minutes. Logs have 3 doors: (1) Buck pays 2 coins per log, (2) the chipper by your farm turns 3 logs into 1 Boost Mix, (3) save them for Wood Shelf decorations. Boost Mix: use it on a plant that's growing — it cuts the wait left in half and doubles its chance of coming up special.",
-     "Decorations + AURA: 7 coin decorations sit on pads around your plots. Each one has a gold circle — plants growing inside it grow faster and turn special more often. Every decoration adds aura points; your points add up across the whole farm, and every 25 points is +1 Aura Level, which boosts EVERY plant on your farm (+2% growth, +10% special chance per level)."
+     "THE BACK WOODS: chop a tree 3 times and it falls \u2014 3 logs per tree, and they stack on your back where everyone can see them. Trees grow back in 2 minutes. Logs have 3 doors: (1) Buck pays 2 coins per log, (2) the chipper by your farm turns 3 logs into 1 Boost Mix, (3) save them for Wood Shelf decorations. Boost Mix: use it on a plant that's growing \u2014 it cuts the wait left in half and doubles its chance of coming up special.",
+     "Decorations + AURA: 7 coin decorations sit on pads around your plots. Each one has a gold circle \u2014 plants growing inside it grow faster and turn special more often. Every decoration adds aura points; your points add up across the whole farm, and every 25 points is +1 Aura Level, which boosts EVERY plant on your farm (+2% growth, +10% special chance per level)."
     ],
     "title": "The Big One",
     "version": "v14"
