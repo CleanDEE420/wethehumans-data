@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T16:58:33.586463+00:00",
+ "generated_at": "2026-12-07T17:03:38.735043+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-07 10:55 CST \u2014 62 new coins seen. \u00b7 186175 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-07 11:00 CST \u2014 38 new coins seen. \u00b7 186213 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -14,7 +14,7 @@
     },
     {
      "name": "dexscreener_profiles",
-     "status": "answered (24 coins)"
+     "status": "answered (23 coins)"
     },
     {
      "name": "dexscreener_boosts",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-07T16:56:23.869183+00:00"
+   "detail": "journal last entry 2026-12-07T17:01:40.387292+00:00"
   },
   {
    "seat": "EQUITY",
@@ -212,7 +212,7 @@
    }
   ],
   "open": 0,
-  "watching": 264
+  "watching": 265
  },
  "racers": [
   {
@@ -222,9 +222,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 463.09,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-12-07T15:15:02.426000+00:00",
-   "last_activity": "2026-12-07T15:15:02.426000+00:00",
+   "last_activity": "2026-12-07T17:00:02.308033+00:00",
    "closed": 78,
    "wins": 50,
    "losses": 28,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-07T17:00:02.308033+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "SOL/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-07T16:16:14.775211+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2090,16 +2098,6 @@
    "pnl": null,
    "reason": null,
    "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-06T04:20:55.024868+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "PMC",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
    "suspect": false
   }
  ],
