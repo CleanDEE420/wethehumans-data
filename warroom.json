@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T23:24:00-06:00",
+ "generated_at": "2026-12-06T23:28:48-06:00",
  "season": {
   "fleet_pnl": -3210.03,
   "closed_total": 978,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 264, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 263, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 5,
@@ -118,7 +118,7 @@
     "Win rate": "40%",
     "PnL": "$-1.63",
     "Profit factor": "0.92",
-    "Watching": 264,
+    "Watching": 263,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -201,7 +201,7 @@
     "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 95,
-    "Open decisions": 3,
+    "Open decisions": 0,
     "Projects": 20
    },
    "demerits": []
@@ -339,23 +339,8 @@
    "next_gate": "His ruling, part by part, in a sitting: Part 2 (the map \u2014 for his eyes), Part 3 (the efficiency proposals \u2014 the track split + 13 items, several need his word), Part 4 (free help as a standing cadence). Nothing in Parts 3-4 has been applied."
   }
  ],
- "projects_as_of": "2026-12-06 11:10 PM CT",
+ "projects_as_of": "2026-12-06 11:27 PM CT",
  "waiting": [
-  {
-   "title": "Open the second Buffer account for ForeverHumans' X? (the current account has 2 spare slots)",
-   "detail": "WHERE THINGS STAND: raised in the Dec 5 board sitting and left leaning-open, unruled. ForeverHumans has its own X account ('the next social to plug'), and the current Buffer account (cleandee3@gmail.com, free plan) alrea\u2026",
-   "link": null
-  },
-  {
-   "title": "Run the one-time Bluesky store-session step so the approved mirrors can flow?",
-   "detail": "Tonight's first mirror run (Dec 6, 21:15 CT) stopped at the door: the stored Bluesky session is revoked (the check came back ExpiredToken), so nothing mirrored. The posting set you approved at the cup walkdown \u2014 the 2 da\u2026",
-   "link": null
-  },
-  {
-   "title": "Build the cool-slot video for card 931 \u2014 'One Sentence Can Hold the Whole Alphabet'?",
-   "detail": "The Stay Curious cool slot is eligible (44 productions since the last cool video, none banked today \u2014 lane-runner status, Dec 6). The queue head's wonder candidate is card 931, 'One Sentence Can Hold the Whole Alphabet.'\u2026",
-   "link": null
-  },
   {
    "title": "Mail the DC Mechanical winding-up envelope",
    "detail": "Form LLC-13 + check to the Secretary of State \u00b7 the kit is filled out and ready Link: no link \u2014 it's a paper envelope. Steps: 1) The kit is filled out: Form LLC-13 + check. 2) Mail it to the Secretary of State. 3) Tell G\u2026 (due: when ready)",
@@ -379,6 +364,21 @@
   {
    "title": "Search Console: re-request the 2 validations",
    "detail": "Two taps \u2014 the wethehumans.cool fixes are live; Google just needs the re-check requests. \u2014 The /home-2/ cleanup shipped Nov 26 and the sitemap is clean; both validations wait on a human re-request inside the property (Gu\u2026 (due: 2 min)",
+   "link": null
+  },
+  {
+   "title": "Money map step 1 \u2014 Missouri fictitious-name registration ()",
+   "detail": "File it \u2014 one filing, and the money map's first domino falls. \u2014 Money map step 1 (big-dogs-money-map-2026-11-23.md, DO NOW): the Missouri fictitious-name registration, \u2014 then Bluevine, then the rest follows. Your hands:\u2026 (due: step 1 of the money map)",
+   "link": null
+  },
+  {
+   "title": "Joe Pace sitting: ask the 3 money-map questions",
+   "detail": "Fold it into the 2026 filing prep \u2014 one sitting answers all 4 together; where anything conflicts with Joe, Joe wins. \u2014 FOUNDER ASK 2026-11-23: set the money structure up right. 4 questions for Joe Pace (H&R Block), copy-\u2026 (due: one sitting)",
+   "link": null
+  },
+  {
+   "title": "Accounts sitting: the account map's 11 remaining gaps (your fact-check checklist)",
+   "detail": "Finish the checklist \u2014 gap #1 (Google ownership) is already ruled; the 11 left are fact-checks, 1 by 1. \u2014 The account map is BUILT (2026-11-23, ~/workspace/your_files/account-map-2026-11-23.md): 55 accounts, 12 conflicts\u2026 (due: one sitting)",
    "link": null
   }
  ]
