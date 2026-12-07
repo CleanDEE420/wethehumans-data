@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T13:14:55.108370+00:00",
+ "generated_at": "2026-12-07T13:19:03.700570+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-07 07:10 CST \u2014 24 new coins seen. \u00b7 184502 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-07 07:15 CST \u2014 34 new coins seen. \u00b7 184536 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-07T13:11:05.627117+00:00"
+   "detail": "journal last entry 2026-12-07T13:16:19.792722+00:00"
   },
   {
    "seat": "EQUITY",
@@ -212,7 +212,7 @@
    }
   ],
   "open": 0,
-  "watching": 260
+  "watching": 261
  },
  "racers": [
   {
@@ -222,9 +222,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 461.76,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-12-07T02:01:08.614000+00:00",
-   "last_activity": "2026-12-07T02:01:08.614000+00:00",
+   "last_activity": "2026-12-07T13:15:02.405744+00:00",
    "closed": 77,
    "wins": 49,
    "losses": 28,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-07T13:15:02.405744+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-07T07:05:21.224000+00:00",
    "racer": "AMP",
    "kind": "exit",
@@ -2094,16 +2102,6 @@
    "pnl": -11.22,
    "reason": "unarmed_floor_-30%",
    "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-06T02:36:00.799635+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "GBTC",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
    "suspect": false
   }
  ],
