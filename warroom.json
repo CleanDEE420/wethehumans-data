@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T22:54:10-06:00",
+ "generated_at": "2026-12-06T22:59:05-06:00",
  "season": {
   "fleet_pnl": -3215.05,
   "closed_total": 977,
@@ -200,8 +200,8 @@
    "stats": {
     "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 87,
-    "Open decisions": 1,
+    "Open tasks": 91,
+    "Open decisions": 3,
     "Projects": 19
    },
    "demerits": []
@@ -311,7 +311,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Owed: can't-identify bucket build + reconciliation (1796532347135 / 1796532347136) - grade-proof finish Dec 7, 05:30 (9 stores) - nightly bluesky_api.py gap re-run + watchdog-coverage build (1795496672237) - the Dec 6 walkdown BUILD set (do\u2026"
+   "next_gate": "Owed: can't-identify bucket build + reconciliation (1796532347135 / 1796532347136) \u2014 grade-proof finish Dec 7, 05:30 (9 stores) \u2014 DRAGNET first run under new rules Dec 7, 04:37 \u2014 the Dec 6 walkdown BUILD set (1796610780599) \u2014 SC daily-post\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -334,11 +334,21 @@
    "next_gate": "Machine - the toolkit 10-item set DEPLOYED Dec 6, 19:40 CT on his word (brand 6b160de539d667170d0bbc78 + toolkit 6b160e0397e5b98a9e73ce0a, both ready; overlay stage-fit fix live, sitemaps 2->17 / 7->15, Crew lines read 'not open yet', Crew\u2026"
   }
  ],
- "projects_as_of": "2026-12-06 08:33 PM CT",
+ "projects_as_of": "2026-12-06 10:57 PM CT",
  "waiting": [
   {
    "title": "Open the second Buffer account for ForeverHumans' X? (the current account has 2 spare slots)",
    "detail": "WHERE THINGS STAND: raised in the Dec 5 board sitting and left leaning-open, unruled. ForeverHumans has its own X account ('the next social to plug'), and the current Buffer account (cleandee3@gmail.com, free plan) alrea\u2026",
+   "link": null
+  },
+  {
+   "title": "Run the one-time Bluesky store-session step so the approved mirrors can flow?",
+   "detail": "Tonight's first mirror run (Dec 6, 21:15 CT) stopped at the door: the stored Bluesky session is revoked (the check came back ExpiredToken), so nothing mirrored. The posting set you approved at the cup walkdown \u2014 the 2 da\u2026",
+   "link": null
+  },
+  {
+   "title": "Build the cool-slot video for card 931 \u2014 'One Sentence Can Hold the Whole Alphabet'?",
+   "detail": "The Stay Curious cool slot is eligible (44 productions since the last cool video, none banked today \u2014 lane-runner status, Dec 6). The queue head's wonder candidate is card 931, 'One Sentence Can Hold the Whole Alphabet.'\u2026",
    "link": null
   },
   {
@@ -364,16 +374,6 @@
   {
    "title": "Search Console: re-request the 2 validations",
    "detail": "Two taps \u2014 the wethehumans.cool fixes are live; Google just needs the re-check requests. \u2014 The /home-2/ cleanup shipped Nov 26 and the sitemap is clean; both validations wait on a human re-request inside the property (Gu\u2026 (due: 2 min)",
-   "link": null
-  },
-  {
-   "title": "Money map step 1 \u2014 Missouri fictitious-name registration ()",
-   "detail": "File it \u2014 one filing, and the money map's first domino falls. \u2014 Money map step 1 (big-dogs-money-map-2026-11-23.md, DO NOW): the Missouri fictitious-name registration, \u2014 then Bluevine, then the rest follows. Your hands:\u2026 (due: step 1 of the money map)",
-   "link": null
-  },
-  {
-   "title": "Joe Pace sitting: ask the 3 money-map questions",
-   "detail": "Fold it into the 2026 filing prep \u2014 one sitting answers all 4 together; where anything conflicts with Joe, Joe wins. \u2014 FOUNDER ASK 2026-11-23: set the money structure up right. 4 questions for Joe Pace (H&R Block), copy-\u2026 (due: one sitting)",
    "link": null
   }
  ]
