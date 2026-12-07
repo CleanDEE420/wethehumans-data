@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T14:33:24.660433+00:00",
+ "generated_at": "2026-12-07T14:38:27.353189+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-07 08:30 CST \u2014 70 new coins seen. \u00b7 185136 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-07 08:35 CST \u2014 28 new coins seen. \u00b7 185164 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (15 coins)"
+     "status": "answered (14 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-07T14:31:35.003418+00:00"
+   "detail": "journal last entry 2026-12-07T14:36:08.915442+00:00"
   },
   {
    "seat": "EQUITY",
@@ -212,7 +212,7 @@
    }
   ],
   "open": 0,
-  "watching": 258
+  "watching": 259
  },
  "racers": [
   {
@@ -262,9 +262,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 451.47,
-   "open": 1,
+   "open": 2,
    "last_close": "2026-12-07T07:05:21.224000+00:00",
-   "last_activity": "2026-12-07T07:05:21.224000+00:00",
+   "last_activity": "2026-12-07T14:35:02.031027+00:00",
    "closed": 47,
    "wins": 18,
    "losses": 29,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-07T14:35:02.031027+00:00",
+   "racer": "AMP",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-07T13:15:02.405744+00:00",
    "racer": "RECOIL",
    "kind": "enter",
@@ -2007,14 +2015,6 @@
    "reason": null
   },
   {
-   "ts": "2026-12-06T06:05:06.534000+00:00",
-   "racer": "AMP",
-   "kind": "exit",
-   "symbol": "BTC/USD",
-   "pnl": 1.34,
-   "reason": "max_hold_6h"
-  },
-  {
    "ts": "2026-12-06T05:36:09.657125+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2191,14 +2191,6 @@
    "reason": "trailing_stop_loss"
   },
   {
-   "ts": "2026-12-06T06:05:06.534000+00:00",
-   "racer": "AMP",
-   "kind": "exit",
-   "symbol": "BTC/USD",
-   "pnl": 1.34,
-   "reason": "max_hold_6h"
-  },
-  {
    "ts": "2026-12-06T05:36:09.657125+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2274,6 +2266,16 @@
    "kind": "exit",
    "symbol": "QXM",
    "pnl": -0.59,
+   "reason": "trailing_-5%_from_peak",
+   "stake": null,
+   "suspect": false
+  },
+  {
+   "ts": "2026-12-05T19:51:19.300240+00:00",
+   "racer": "ORBIT",
+   "kind": "exit",
+   "symbol": "A=NUS",
+   "pnl": 4.71,
    "reason": "trailing_-5%_from_peak",
    "stake": null,
    "suspect": false
