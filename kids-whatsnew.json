@@ -2,6 +2,19 @@
  "logs": {
   "plot-1": [
    {
+    "id": "v27-pretty-plants",
+    "version": "v27",
+    "title": "Your plants LOOK like plants now - sprouts, buds and all",
+    "date": "Dec 6, 2026",
+    "lines": [
+     "NEW SPROUTS: plant a seed and you get a real little sprout now - a bump of dirt with a tiny green stem and two baby leaves, instead of a tiny copy of the grown-up plant.",
+     "HALFWAY LOOKS HALFWAY: while a crop is growing it stands taller with real leaves, and one little bud already shows in the crop's own color - yellow for corn, red for tomatoes, orange for pumpkins - so you can tell what's coming before it's ready.",
+     "CARROTS AND POTATOES GROW LIKE THE REAL THING: at first they're mostly underground - a fan of green tops with just one shoulder of the carrot or potato peeking out of the dirt.",
+     "YOUNG TREES TOO: apple, mango, coconut and the beanstalk start small now - thin trunk, little top - and grow into the big ones.",
+     "NOTHING ELSE CHANGED: same grow times, same prices, same harvests. Golden crops still turn shiny gold when they ripen, and evolved ones still turn violet."
+    ]
+   },
+   {
     "id": "v24-detail-pass",
     "version": "v24",
     "title": "The detail is BACK - fences, lamps, full trees and more",
