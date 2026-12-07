@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:28:41-06:00",
+ "generated_at": "2026-12-06T20:33:59-06:00",
  "season": {
   "fleet_pnl": -3208.2,
   "closed_total": 975,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 2 snipes and tracking 265 fresh Solana launches.",
+   "doing": "Holding 2 snipes and tracking 266 fresh Solana launches.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 2,
@@ -118,7 +118,7 @@
     "Win rate": "50%",
     "PnL": "$+0.20",
     "Profit factor": "1.02",
-    "Watching": 265,
+    "Watching": 266,
     "Open": 2,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -200,7 +200,7 @@
    "stats": {
     "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 90,
+    "Open tasks": 87,
     "Open decisions": 1,
     "Projects": 19
    },
@@ -256,7 +256,7 @@
   {
    "name": "eBay store \u2014 CleanDEE's CleanCards",
    "status": "active",
-   "next_gate": "CleanDEE \u2014 your ruling on Gumby's recommendation: run the remaining 21 with a 4-5h sale-badge verdict window (PKMNB1-013 rejoined by ~4h16; PKMNC17-030 was still out at the ~4h20 re-check on Nov 30). The word to run was already given Nov 30\u2026"
+   "next_gate": "Machine - the sale-badge verdict is IN: the test ran Dec 6, 19:34 CT and 21 of 21 republished listings show the sale badge (20 at , PKMNB4-025 at ; control PKMNB3-012 still ; record republish-run-2026-11-30/RUN-2026-12-06.md). The store ban\u2026"
   },
   {
    "name": "wethehumans.cool",
@@ -311,12 +311,12 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Owed: can't-identify bucket build + reconciliation (1796532347135 / 1796532347136) - the council's 5-grade test (1796532347134, unblocked now the grade is live) - nightly bluesky_api.py gap re-run + watchdog-coverage build (1795496672237) -\u2026"
+   "next_gate": "Owed: can't-identify bucket build + reconciliation (1796532347135 / 1796532347136) - grade-proof finish Dec 7, 05:30 (9 stores) - nightly bluesky_api.py gap re-run + watchdog-coverage build (1795496672237) - the Dec 6 walkdown BUILD set (do\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
    "status": "active",
-   "next_gate": "Machine \u2014 Block 6 floor ruled + applied 2026-11-30: the floor is now \u221230%. Nothing owed from you."
+   "next_gate": "Machine - Block 7 running under the ruled tweaks; nothing owed from you until Block 7's hundred closes land and the PF 1.0 verdict is due."
   },
   {
    "name": "StoreFab \u2014 outreach",
@@ -331,10 +331,10 @@
   {
    "name": "ForeverHumans toolkit \u2014 streamer tools",
    "status": "live",
-   "next_gate": "Machine - sql/007 + sql/008 ran 2026-11-30 (founder's hands, done and verified). Only sql/009 remains, and it rides the toolkit deploy; then the deploy word ships the showdoor fix and alerts push live instead of polling."
+   "next_gate": "Machine - the toolkit 10-item set DEPLOYED Dec 6, 19:40 CT on his word (brand 6b160de539d667170d0bbc78 + toolkit 6b160e0397e5b98a9e73ce0a, both ready; overlay stage-fit fix live, sitemaps 2->17 / 7->15, Crew lines read 'not open yet', Crew\u2026"
   }
  ],
- "projects_as_of": "2026-12-06 06:22 AM CT",
+ "projects_as_of": "2026-12-06 08:33 PM CT",
  "waiting": [
   {
    "title": "Open the second Buffer account for ForeverHumans' X? (the current account has 2 spare slots)",
