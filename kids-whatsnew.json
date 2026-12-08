@@ -15,6 +15,23 @@
   ],
   "plot-1": [
    {
+    "id": "v29-all-48-tiles-in-rows",
+    "version": "v29",
+    "title": "ALL 48 plots are real tiles now - in neat rows!",
+    "date": "Dec 7, 2026",
+    "lines": [
+     "THE BIG ONE: your farm used to draw 12 tiles and hide the rest. Now ALL 48 plots stand in the dirt in neat rows - 6 across, 8 back - smaller tiles, every single one you can walk up to. Locked ones look pale and dry with a little numbered plank on them, so you can see exactly what's next.",
+     "BUY WHERE YOU STAND: poke the next locked tile itself to buy it, or buy it at your farm stand - same tile, same price, both doors. If you don't have the coins yet, the game now TELLS you the price instead of saying nothing.",
+     "PRICES: the first 12 tiles cost exactly what they always did (the last one is still 6000). After that it climbs gentle, like Dad asked: tiles 13-24 are 500 each, 25-36 are 750 each, and 37-48 are 1000 each. Section 2 still opens at 1000 lifetime coins - it just guards the back 24 tiles now.",
+     "PETS WALK AROUND THE TILES NOW: no more pets strolling straight through your crops. Ground pets slide around the tile edges (the flying bees still cruise over the top, that's their job).",
+     "SHOP WINDOWS FIXED: Ben's store and the other menus are solid now - no more world signs ghosting through them - the seed store got taller so nothing crowds, and the controller highlight hugs the real buttons.",
+     "SEED BAR WALKS IN ORDER: the shoulder buttons step through the seed cards in the exact order you see them, left to right, and the bar scrolls just enough to keep your card on screen - no more jumping around.",
+     "THE BIG PRICE BOARD IS GONE: the giant Farmers Market menu board in the plaza is removed - Khyden's call. Prices still show at Buck's sell counter and in the seed shop, where you actually use them. The TODAY'S JOBS board did NOT move.",
+     "SIGN POLES FIXED: the job board's poles used to poke through its face - they sit behind it now, and the spot signs by every stand got the same fix.",
+     "YOUR SAVE IS SAFE: crops stay planted on their tile numbers (they just stand in the new rows now), and if you had free-planted crops from the spot days, every single one is still there - spots you bought turned into that many unlocked tiles."
+    ]
+   },
+   {
     "id": "v28-walk-fix-and-more-room",
     "version": "v28",
     "title": "Controller fixed - you can WALK again! Plus: the extra spots are easy to find now",
