@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T06:38:58-06:00",
+ "generated_at": "2026-12-08T06:44:06-06:00",
  "season": {
   "fleet_pnl": -3228.59,
   "closed_total": 990,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 291, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 290, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 12,
@@ -118,7 +118,7 @@
     "Win rate": "25%",
     "PnL": "$-23.09",
     "Profit factor": "0.57",
-    "Watching": 291,
+    "Watching": 290,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -201,7 +201,7 @@
     "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 104,
-    "Open decisions": 2,
+    "Open decisions": 0,
     "Projects": 21
    },
    "demerits": []
@@ -344,18 +344,8 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-08 06:22 AM CT",
+ "projects_as_of": "2026-12-08 06:43 AM CT",
  "waiting": [
-  {
-   "title": "Farm: Ben's seed shop shelf is empty most of the time \u2014 is that the game's pace, or should it be tuned fuller?",
-   "detail": "Asked in chat Dec 7, 20:08 CT during his v28 playtest and never answered \u2014 banked here so it isn't lost. His screenshot of Ben's Plant Store showed 4 of 5 seeds OUT OF STOCK with a restock timer running. The shop works a\u2026",
-   "link": null
-  },
-  {
-   "title": "Farm: the mutation multipliers (Golden x5, Fire x3...) lost their only sign when the big market board came out \u2014 give them a new home?",
-   "detail": "When the Farmers Market billboard came out in v29 (Khyden's call), the mutation multiplier list went with it \u2014 Golden x5, Fire x3, Ice x3, Storm x4, Void x4, Rainbow x10, EVOLVED x8, plus the 'Heavier = pricier' line. Th\u2026",
-   "link": null
-  },
   {
    "title": "Mail the DC Mechanical winding-up envelope",
    "detail": "Form LLC-13 + check to the Secretary of State \u00b7 the kit is filled out and ready Link: no link \u2014 it's a paper envelope. Steps: 1) The kit is filled out: Form LLC-13 + check. 2) Mail it to the Secretary of State. 3) Tell G\u2026 (due: when ready)",
@@ -384,6 +374,16 @@
   {
    "title": "Money map step 1 \u2014 Missouri fictitious-name registration ()",
    "detail": "File it \u2014 one filing, and the money map's first domino falls. \u2014 Money map step 1 (big-dogs-money-map-2026-11-23.md, DO NOW): the Missouri fictitious-name registration, \u2014 then Bluevine, then the rest follows. Your hands:\u2026 (due: step 1 of the money map)",
+   "link": null
+  },
+  {
+   "title": "Joe Pace sitting: ask the 3 money-map questions",
+   "detail": "Fold it into the 2026 filing prep \u2014 one sitting answers all 4 together; where anything conflicts with Joe, Joe wins. \u2014 FOUNDER ASK 2026-11-23: set the money structure up right. 4 questions for Joe Pace (H&R Block), copy-\u2026 (due: one sitting)",
+   "link": null
+  },
+  {
+   "title": "Accounts sitting: the account map's 11 remaining gaps (your fact-check checklist)",
+   "detail": "Finish the checklist \u2014 gap #1 (Google ownership) is already ruled; the 11 left are fact-checks, 1 by 1. \u2014 The account map is BUILT (2026-11-23, ~/workspace/your_files/account-map-2026-11-23.md): 55 accounts, 12 conflicts\u2026 (due: one sitting)",
    "link": null
   }
  ]
