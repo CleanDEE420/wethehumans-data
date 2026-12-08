@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T05:14:06-06:00",
+ "generated_at": "2026-12-08T05:24:01-06:00",
  "season": {
   "fleet_pnl": -3228.59,
   "closed_total": 990,
@@ -200,7 +200,7 @@
    "stats": {
     "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 107,
+    "Open tasks": 104,
     "Open decisions": 2,
     "Projects": 21
    },
@@ -311,7 +311,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Owed: grade-proof finish Dec 7, 05:30 (9 stores, runs this morning) - can't-identify bucket build + reconciliation (1796532347135 / 1796532347136) - the Dec 6 walkdown BUILD set (1796610780599) - Bluesky store-session step (1796621217262, h\u2026"
+   "next_gate": "Machine first: Bluesky store-session step (1796621217262, his 'Run it' ruling) - nightly bluesky_api.py gap re-run + watchdog-coverage build (1795496672237) - fh feed refresh repair (1796702870992) - SC video build-ahead (1796702870993). Fo\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-07 10:07 PM CT",
+ "projects_as_of": "2026-12-08 05:23 AM CT",
  "waiting": [
   {
    "title": "Farm: Ben's seed shop shelf is empty most of the time \u2014 is that the game's pace, or should it be tuned fuller?",
