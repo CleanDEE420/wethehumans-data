@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:54:59-06:00",
+ "generated_at": "2026-12-07T22:00:07-06:00",
  "season": {
   "fleet_pnl": -3233.42,
   "closed_total": 987,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 289, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 290, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 10,
@@ -118,7 +118,7 @@
     "Win rate": "20%",
     "PnL": "$-28.20",
     "Profit factor": "0.39",
-    "Watching": 289,
+    "Watching": 290,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -339,7 +339,7 @@
    "next_gate": "His ruling, part by part, in a sitting: Part 2 (the map \u2014 for his eyes), Part 3 (the efficiency proposals \u2014 the track split + 13 items, several need his word), Part 4 (free help as a standing cadence). Nothing in Parts 3-4 has been applied."
   }
  ],
- "projects_as_of": "2026-12-07 06:22 AM CT",
+ "projects_as_of": "2026-12-07 09:58 PM CT",
  "waiting": [
   {
    "title": "Mail the DC Mechanical winding-up envelope",
