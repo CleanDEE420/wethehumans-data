@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T04:34:03-06:00",
+ "generated_at": "2026-12-08T04:39:05-06:00",
  "season": {
   "fleet_pnl": -3228.59,
   "closed_total": 990,
-  "open_total": 1,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -88,7 +88,7 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 49,
@@ -96,7 +96,7 @@
     "Record": "19W\u201330L",
     "Win rate": "39%",
     "PnL": "$-48.30",
-    "Open": 1,
+    "Open": 2,
     "Profit factor": "0.42"
    },
    "demerits": [
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 290, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 289, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 12,
@@ -118,7 +118,7 @@
     "Win rate": "25%",
     "PnL": "$-23.09",
     "Profit factor": "0.57",
-    "Watching": 290,
+    "Watching": 289,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -167,7 +167,7 @@
    "id": "dragnet",
    "name": "DRAGNET",
    "role": "Lead hunter",
-   "alive": null,
+   "alive": true,
    "doing": "Banking card shops state by state and small streamers on the side \u2014 outreach on hold, zero sends.",
    "stats": {
     "Shops banked": 4692,
