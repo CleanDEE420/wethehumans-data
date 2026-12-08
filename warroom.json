@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T01:13:54-06:00",
+ "generated_at": "2026-12-08T01:44:30-06:00",
  "season": {
   "fleet_pnl": -3241.56,
   "closed_total": 989,
@@ -142,9 +142,9 @@
    "doing": "Last review filed: KRYPTON nightly review \u2014 bluesky_api.py.",
    "stats": {
     "Reviews done": "217/224",
-    "Reviews filed": 160,
+    "Reviews filed": 161,
     "Held in queue": 5,
-    "Latest report": "2026-12-07-bluesky_api.py.md",
+    "Latest report": "2026-12-08-bluesky_api.py.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
