@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T16:34:31-06:00",
+ "generated_at": "2026-12-08T16:56:18-06:00",
  "season": {
   "fleet_pnl": -3233.0,
   "closed_total": 995,
@@ -195,15 +195,9 @@
    "id": "gumby",
    "name": "GUMBY",
    "role": "Pit boss",
-   "alive": true,
-   "doing": "Posting the morning quotes \u2014 ",
-   "stats": {
-    "Jobs tracked on the board": 26,
-    "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 104,
-    "Open decisions": 0,
-    "Projects": 21
-   },
+   "alive": null,
+   "doing": "Quiet right now \u2014 no fresh word from his corner of the machine.",
+   "stats": {},
    "demerits": []
   }
  ],
