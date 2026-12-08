@@ -15,6 +15,18 @@
   ],
   "plot-1": [
    {
+    "id": "v30-specials-in-the-book-and-a-fuller-seed-shelf",
+    "version": "v30",
+    "title": "The lucky-harvest prices moved into your Crop Book - and Ben's shelf stays full!",
+    "date": "Dec 8, 2026",
+    "lines": [
+     "THE LUCKY LIST HAS A HOME AGAIN: when the big market board came out, the special-harvest prices lost their only sign. Open your Crop Book and scroll to the very bottom - there's a SPECIAL HARVESTS page now: Golden sells \u00d75, Fire \u00d73, Ice \u00d73, Storm \u00d74, Void \u00d74, Rainbow \u00d710, and Evolved \u00d78.",
+     "HEAVIER = PRICIER: the bottom of that page says it plain - a heavier crop pays more coins when you sell it. Big heavy + a lucky color is the jackpot combo.",
+     "BEN'S SHELF STAYS FULLER: Dad's call - the seed shop restocks every 2 minutes now (it was 5), 9 different crops sit on the shelf at once (it was 6), and each one lands with about twice as many seeds as before. When a seed you want sells out, the wait is short.",
+     "RARE STAYS RARE: how OFTEN the fancy seeds show up didn't change - a Mythic is still a lucky sighting. It just doesn't vanish the second one player buys a couple."
+    ]
+   },
+   {
     "id": "v29-all-48-tiles-in-rows",
     "version": "v29",
     "title": "ALL 48 plots are real tiles now - in neat rows!",
