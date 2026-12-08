@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07T22:04:19-06:00",
+ "generated_at": "2026-12-07T22:09:14-06:00",
  "season": {
-  "fleet_pnl": -3233.42,
-  "closed_total": 987,
-  "open_total": 3,
+  "fleet_pnl": -3233.7,
+  "closed_total": 988,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -88,15 +88,15 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 48,
-    "Road to 100": "48/100",
-    "Record": "19W\u201329L",
-    "Win rate": "40%",
-    "PnL": "$-48.02",
-    "Open": 2,
+    "Closed": 49,
+    "Road to 100": "49/100",
+    "Record": "19W\u201330L",
+    "Win rate": "39%",
+    "PnL": "$-48.30",
+    "Open": 1,
     "Profit factor": "0.42"
    },
    "demerits": [
@@ -200,9 +200,9 @@
    "stats": {
     "Jobs tracked on the board": 25,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 99,
-    "Open decisions": 0,
-    "Projects": 20
+    "Open tasks": 107,
+    "Open decisions": 2,
+    "Projects": 21
    },
    "demerits": []
   }
@@ -337,10 +337,25 @@
    "name": "Machine consolidation \u2014 dial it in",
    "status": "active",
    "next_gate": "His ruling, part by part, in a sitting: Part 2 (the map \u2014 for his eyes), Part 3 (the efficiency proposals \u2014 the track split + 13 items, several need his word), Part 4 (free help as a standing cadence). Nothing in Parts 3-4 has been applied."
+  },
+  {
+   "name": "Grow a Town \u2014 his city-builder game",
+   "status": "active",
+   "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-07 09:58 PM CT",
+ "projects_as_of": "2026-12-07 10:07 PM CT",
  "waiting": [
+  {
+   "title": "Farm: Ben's seed shop shelf is empty most of the time \u2014 is that the game's pace, or should it be tuned fuller?",
+   "detail": "Asked in chat Dec 7, 20:08 CT during his v28 playtest and never answered \u2014 banked here so it isn't lost. His screenshot of Ben's Plant Store showed 4 of 5 seeds OUT OF STOCK with a restock timer running. The shop works a\u2026",
+   "link": null
+  },
+  {
+   "title": "Farm: the mutation multipliers (Golden x5, Fire x3...) lost their only sign when the big market board came out \u2014 give them a new home?",
+   "detail": "When the Farmers Market billboard came out in v29 (Khyden's call), the mutation multiplier list went with it \u2014 Golden x5, Fire x3, Ice x3, Storm x4, Void x4, Rainbow x10, EVOLVED x8, plus the 'Heavier = pricier' line. Th\u2026",
+   "link": null
+  },
   {
    "title": "Mail the DC Mechanical winding-up envelope",
    "detail": "Form LLC-13 + check to the Secretary of State \u00b7 the kit is filled out and ready Link: no link \u2014 it's a paper envelope. Steps: 1) The kit is filled out: Form LLC-13 + check. 2) Mail it to the Secretary of State. 3) Tell G\u2026 (due: when ready)",
@@ -369,16 +384,6 @@
   {
    "title": "Money map step 1 \u2014 Missouri fictitious-name registration ()",
    "detail": "File it \u2014 one filing, and the money map's first domino falls. \u2014 Money map step 1 (big-dogs-money-map-2026-11-23.md, DO NOW): the Missouri fictitious-name registration, \u2014 then Bluevine, then the rest follows. Your hands:\u2026 (due: step 1 of the money map)",
-   "link": null
-  },
-  {
-   "title": "Joe Pace sitting: ask the 3 money-map questions",
-   "detail": "Fold it into the 2026 filing prep \u2014 one sitting answers all 4 together; where anything conflicts with Joe, Joe wins. \u2014 FOUNDER ASK 2026-11-23: set the money structure up right. 4 questions for Joe Pace (H&R Block), copy-\u2026 (due: one sitting)",
-   "link": null
-  },
-  {
-   "title": "Accounts sitting: the account map's 11 remaining gaps (your fact-check checklist)",
-   "detail": "Finish the checklist \u2014 gap #1 (Google ownership) is already ruled; the 11 left are fact-checks, 1 by 1. \u2014 The account map is BUILT (2026-11-23, ~/workspace/your_files/account-map-2026-11-23.md): 55 accounts, 12 conflicts\u2026 (due: one sitting)",
    "link": null
   }
  ]
