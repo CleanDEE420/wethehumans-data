@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-07T11:40:33",
+ "generated": "2026-12-08T11:40:43",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 200,
-   "visits7d": 145,
+   "pageviews7d": 414,
+   "visits7d": 359,
    "by_day": [
-    {
-     "date": "2026-12-01",
-     "pageviews": 11,
-     "visits": 9
-    },
     {
      "date": "2026-12-02",
      "pageviews": 20,
@@ -39,30 +34,35 @@
     },
     {
      "date": "2026-12-07",
-     "pageviews": 12,
-     "visits": 7
+     "pageviews": 19,
+     "visits": 14
+    },
+    {
+     "date": "2026-12-08",
+     "pageviews": 218,
+     "visits": 216
     }
    ],
    "top_pages": [
     {
      "path": "/want-checker/",
-     "pageviews": 42
+     "pageviews": 59
     },
     {
      "path": "/",
-     "pageviews": 31
+     "pageviews": 32
     },
     {
      "path": "/minecraft/skins/",
-     "pageviews": 19
+     "pageviews": 21
     },
     {
      "path": "/home/",
-     "pageviews": 13
+     "pageviews": 17
     },
     {
      "path": "/search/",
-     "pageviews": 11
+     "pageviews": 12
     }
    ]
   },
@@ -71,11 +71,6 @@
    "pageviews7d": 25,
    "visits7d": 22,
    "by_day": [
-    {
-     "date": "2026-12-01",
-     "pageviews": 3,
-     "visits": 3
-    },
     {
      "date": "2026-12-02",
      "pageviews": 5,
@@ -93,8 +88,13 @@
     },
     {
      "date": "2026-12-07",
-     "pageviews": 3,
-     "visits": 3
+     "pageviews": 4,
+     "visits": 4
+    },
+    {
+     "date": "2026-12-08",
+     "pageviews": 2,
+     "visits": 2
     }
    ],
    "top_pages": [
@@ -109,11 +109,6 @@
    "pageviews7d": 83,
    "visits7d": 31,
    "by_day": [
-    {
-     "date": "2026-12-01",
-     "pageviews": 3,
-     "visits": 3
-    },
     {
      "date": "2026-12-02",
      "pageviews": 13,
@@ -138,16 +133,21 @@
      "date": "2026-12-07",
      "pageviews": 5,
      "visits": 3
+    },
+    {
+     "date": "2026-12-08",
+     "pageviews": 3,
+     "visits": 3
     }
    ],
    "top_pages": [
     {
      "path": "/app/",
-     "pageviews": 66
+     "pageviews": 63
     },
     {
      "path": "/",
-     "pageviews": 12
+     "pageviews": 15
     },
     {
      "path": "/grading/",
