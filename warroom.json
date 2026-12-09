@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09T12:04:29-06:00",
+ "generated_at": "2026-12-09T12:14:29-06:00",
  "season": {
   "fleet_pnl": -3264.66,
   "closed_total": 999,
-  "open_total": 1,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -88,7 +88,7 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 50,
@@ -96,7 +96,7 @@
     "Record": "19W\u201331L",
     "Win rate": "38%",
     "PnL": "$-50.73",
-    "Open": 1,
+    "Open": 2,
     "Profit factor": "0.41"
    },
    "demerits": [
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 300, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 299, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 16,
@@ -118,7 +118,7 @@
     "Win rate": "19%",
     "PnL": "$-59.53",
     "Profit factor": "0.34",
-    "Watching": 300,
+    "Watching": 299,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -214,7 +214,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 11:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 12:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
