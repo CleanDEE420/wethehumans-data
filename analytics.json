@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-08T11:40:43",
+ "generated": "2026-12-09T11:40:44",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 414,
-   "visits7d": 359,
+   "pageviews7d": 423,
+   "visits7d": 366,
    "by_day": [
-    {
-     "date": "2026-12-02",
-     "pageviews": 20,
-     "visits": 14
-    },
     {
      "date": "2026-12-03",
      "pageviews": 42,
@@ -39,8 +34,13 @@
     },
     {
      "date": "2026-12-08",
-     "pageviews": 218,
-     "visits": 216
+     "pageviews": 230,
+     "visits": 221
+    },
+    {
+     "date": "2026-12-09",
+     "pageviews": 17,
+     "visits": 16
     }
    ],
    "top_pages": [
@@ -50,32 +50,27 @@
     },
     {
      "path": "/",
-     "pageviews": 32
+     "pageviews": 24
     },
     {
      "path": "/minecraft/skins/",
-     "pageviews": 21
+     "pageviews": 19
     },
     {
      "path": "/home/",
-     "pageviews": 17
+     "pageviews": 18
     },
     {
-     "path": "/search/",
+     "path": "/home-2/2016/2/3/utilitarian-centerpieces-r3bsk/",
      "pageviews": 12
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 25,
-   "visits7d": 22,
+   "pageviews7d": 20,
+   "visits7d": 17,
    "by_day": [
-    {
-     "date": "2026-12-02",
-     "pageviews": 5,
-     "visits": 5
-    },
     {
      "date": "2026-12-03",
      "pageviews": 9,
@@ -100,20 +95,15 @@
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 25
+     "pageviews": 20
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 83,
-   "visits7d": 31,
+   "pageviews7d": 71,
+   "visits7d": 27,
    "by_day": [
-    {
-     "date": "2026-12-02",
-     "pageviews": 13,
-     "visits": 5
-    },
     {
      "date": "2026-12-03",
      "pageviews": 32,
@@ -138,16 +128,21 @@
      "date": "2026-12-08",
      "pageviews": 3,
      "visits": 3
+    },
+    {
+     "date": "2026-12-09",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "top_pages": [
     {
      "path": "/app/",
-     "pageviews": 63
+     "pageviews": 53
     },
     {
      "path": "/",
-     "pageviews": 15
+     "pageviews": 13
     },
     {
      "path": "/grading/",
