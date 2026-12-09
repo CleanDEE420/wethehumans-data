@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T05:14:16-06:00",
+ "generated_at": "2026-12-09T05:24:22-06:00",
  "season": {
   "fleet_pnl": -3264.66,
   "closed_total": 999,
@@ -200,7 +200,7 @@
    "stats": {
     "Jobs tracked on the board": 9,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 111,
+    "Open tasks": 113,
     "Open decisions": 1,
     "Projects": 21
    },
@@ -311,7 +311,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Machine first: Bluesky store-session step (1796621217262, his 'Run it' ruling) - nightly bluesky_api.py gap re-run + watchdog-coverage build (1795496672237) - fh feed refresh repair (1796702870992) - SC video build-ahead (1796702870993). Fo\u2026"
+   "next_gate": "Machine first: nightly bluesky_api.py chunk-2 gap re-run + watchdog-coverage build (1795496672237) - FB profile poller-cap follow-up (1796791988332.2922) - SC video build-ahead (1796702870993, build parts only). Founder gates: DRAGNET Leg 2\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-08 11:35 PM CT",
+ "projects_as_of": "2026-12-09 05:23 AM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
