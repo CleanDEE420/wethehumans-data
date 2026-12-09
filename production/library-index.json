@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08",
- "count": 3551,
+ "generated": "2026-12-09",
+ "count": 3620,
  "items": [
   {
    "kind": "card",
@@ -12950,6 +12950,83 @@
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-5916b4bd9fb56f.webp"
   },
   {
+   "kind": "short",
+   "area": "Stay Curious",
+   "num": "958",
+   "title": "The First Smiley Was Three Plain Keyboard Characters",
+   "topic": "wonder",
+   "state": "BANKED",
+   "date": "2026-12-08",
+   "file": "~/workspace/your_files/stay-curious-videos/2026-12-08-card958-wonder.mp4",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-98d6fd969cd9a9.webp"
+  },
+  {
+   "kind": "short",
+   "area": "Stay Curious",
+   "num": "950",
+   "title": "Coast Redwoods Drink Fog Through Their Leaves",
+   "topic": "wonder",
+   "state": "BANKED",
+   "date": "2026-12-08",
+   "file": "~/workspace/your_files/stay-curious-videos/2026-12-08-card950-wonder.mp4",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-e8ff49a823d2c4.webp"
+  },
+  {
+   "kind": "short",
+   "area": "Stay Curious",
+   "num": "925",
+   "title": "A Whole Forest in Utah Is One Single Tree",
+   "topic": "wonder",
+   "state": "BANKED",
+   "date": "2026-12-08",
+   "file": "~/workspace/your_files/stay-curious-videos/2026-12-08-card925-wonder.mp4",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-9a5b08219d12fe.webp"
+  },
+  {
+   "kind": "short",
+   "area": "Stay Curious",
+   "num": "919",
+   "title": "Meeting the Other Group Really Does Shrink Prejudice",
+   "topic": "wonder",
+   "state": "UNVERIFIED",
+   "date": "2026-12-09",
+   "file": "~/workspace/your_files/stay-curious-videos/2026-12-09-card919-wonder.mp4",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-73fac19628363a.webp"
+  },
+  {
+   "kind": "short",
+   "area": "Stay Curious",
+   "num": "917",
+   "title": "The Kernel Trick Untangles Data Without Ever Moving It",
+   "topic": "wonder",
+   "state": "UNVERIFIED",
+   "date": "2026-12-09",
+   "file": "~/workspace/your_files/stay-curious-videos/2026-12-09-card917-wonder.mp4",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-31d3bd9cf3504f.webp"
+  },
+  {
+   "kind": "short",
+   "area": "Stay Curious",
+   "num": "011",
+   "title": "Footprints on the Moon Could Outlast Every Building on Earth",
+   "topic": "wonder",
+   "state": "UNVERIFIED",
+   "date": "2026-12-09",
+   "file": "~/workspace/your_files/stay-curious-videos/2026-12-09-card011-wonder.mp4",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-f0109172324d06.webp"
+  },
+  {
+   "kind": "short",
+   "area": "Stay Curious",
+   "num": "013",
+   "title": "Carrots Used to Be Purple",
+   "topic": "wonder",
+   "state": "UNVERIFIED",
+   "date": "2026-12-09",
+   "file": "~/workspace/your_files/stay-curious-videos/2026-12-09-card013-wonder.mp4",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-fb9c6cf9df70e3.webp"
+  },
+  {
    "kind": "card",
    "area": "Stay Curious",
    "num": 1000,
@@ -15344,6 +15421,406 @@
   {
    "kind": "card",
    "area": "Stay Curious",
+   "num": 1299,
+   "title": "The Honey Badger's Loose Skin Lets It Twist and Bite Back",
+   "topic": "Animals",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1300,
+   "title": "The Sundew Catches Insects on Sticky, Gland-Tipped Hairs",
+   "topic": "Nature",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1301,
+   "title": "Angel Falls Drops 3,212 Feet \u2014 the Highest Waterfall in the World",
+   "topic": "Earth & Ocean",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1302,
+   "title": "Graupel: The Soft Hail That Starts as a Snow Crystal",
+   "topic": "Weather",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1303,
+   "title": "Quinoa Is Not a True Cereal \u2014 and It Makes Complete Protein",
+   "topic": "Food",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1304,
+   "title": "The Sun Blows a Wind That Fills the Whole Solar System",
+   "topic": "Space",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1305,
+   "title": "You Can Get Up and Walk Around While Still Fast Asleep",
+   "topic": "The Body",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1306,
+   "title": "Sarcasm Is a Word Built to Cut",
+   "topic": "Words & Language",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1307,
+   "title": "The Hundred Years' War Actually Lasted 116 Years",
+   "topic": "History & Firsts",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1308,
+   "title": "A Laser Is Light Made to March in Step",
+   "topic": "Technology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1309,
+   "title": "Your Microwave and Your Wi-Fi Are Shouting on the Same Channel",
+   "topic": "How Everyday Things Work",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1310,
+   "title": "How an Alkaline Battery Is Built Inside Its Own Can",
+   "topic": "How It's Made",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1311,
+   "title": "The Deepest Railway on Earth Runs Under 2,300 Metres of Mountain",
+   "topic": "Engineering Wonders",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1312,
+   "title": "One Streetlight Color Is Really a Single Wavelength",
+   "topic": "Light & Color",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1313,
+   "title": "Your Months Are Uneven Because Rome Thought Even Numbers Were Unlucky",
+   "topic": "Time & Calendar",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1314,
+   "title": "Keep Your Card Balances Under a Third of Your Limit",
+   "topic": "Know-How \u2014 Money Basics",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1315,
+   "title": "Wipe Battery Corrosion Away \u2014 Never Pour the Cleaner On",
+   "topic": "Know-How \u2014 Car Tips",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1316,
+   "title": "How a Computer Builds a Voice From Your Words",
+   "topic": "AI & Tech",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1317,
+   "title": "A JPEG Keeps the Brightness and Skimps on the Color",
+   "topic": "AI & Tech",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1318,
+   "title": "A Small Yes Makes the Next, Bigger Yes a Little More Likely",
+   "topic": "Proven Psychology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1319,
+   "title": "The Forgetting Curve Held Up When Scientists Re-Ran It in 2015",
+   "topic": "Proven Psychology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1320,
+   "title": "Sleeping Beauty: One Coin Flip, Two Defensible Answers",
+   "topic": "Philosophy & Big Questions",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1321,
+   "title": "Maria Sibylla Merian Painted Insects Through Every Change",
+   "topic": "Biography & Lives",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1322,
+   "title": "Water Gilding: Gold Leaf Laid on Water, over Red Clay",
+   "topic": "Art & How It's Made",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1323,
+   "title": "Chad and Romania Fly Almost the Same Flag",
+   "topic": "Geography, Places & Peoples",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1324,
+   "title": "The Red Panda Was the Original Panda",
+   "topic": "Animals",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1325,
+   "title": "A Lotus Seed Can Wait a Thousand Years and Still Sprout",
+   "topic": "Nature",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1326,
+   "title": "A Fallen Whale Feeds the Deep Sea for a Century",
+   "topic": "Earth & Ocean",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1327,
+   "title": "Diamond Dust: Ice Crystals That Fall Through Bitter-Cold Air",
+   "topic": "Weather",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1328,
+   "title": "True Caviar Is Only Ever Salted Sturgeon Eggs",
+   "topic": "Food",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1329,
+   "title": "Neptune's Great Dark Spot Vanished Without a Trace",
+   "topic": "Space",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1330,
+   "title": "Your Nostrils Take Turns Breathing All Day Long",
+   "topic": "The Body",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1331,
+   "title": "Every Mentor Is Named After a Man in a Greek Poem",
+   "topic": "Words & Language",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1332,
+   "title": "The Fair That Launched Every World's Fair Was Made of Glass",
+   "topic": "History & Firsts",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1333,
+   "title": "The First 3D-Printed Object Was a Tiny Eyewash Cup",
+   "topic": "Technology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1334,
+   "title": "A Dehumidifier Wrings Water Out of Thin Air",
+   "topic": "How Everyday Things Work",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1335,
+   "title": "A Bowling Ball Is Not Solid \u2014 It Hides a Shaped Weight",
+   "topic": "How It's Made",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1336,
+   "title": "The Bridge Whose Piers Break the Ice Before It Can Push",
+   "topic": "Engineering Wonders",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1337,
+   "title": "Clouds Are White Because Their Droplets Share the Colors Evenly",
+   "topic": "Light & Color",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1338,
+   "title": "Computers Count Time From One Midnight in 1970",
+   "topic": "Time & Calendar",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1339,
+   "title": "You Can Stop an Automatic Payment \u2014 Even After You Said Yes",
+   "topic": "Know-How \u2014 Money Basics",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1340,
+   "title": "Set the Parking Brake Every Time \u2014 Before You Shift Into Park",
+   "topic": "Know-How \u2014 Car Tips",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1341,
+   "title": "One Dial Makes an AI Steadier \u2014 or Wilder",
+   "topic": "AI & Tech",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1342,
+   "title": "A Detection AI Answers With a Box, a Name, and a Score",
+   "topic": "AI & Tech",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1343,
+   "title": "A Weapon in View Makes the Face Harder to Remember",
+   "topic": "Proven Psychology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1344,
+   "title": "The Room You Learned In Quietly Helps You Remember",
+   "topic": "Proven Psychology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1345,
+   "title": "The Grandfather Paradox: Can a Time Traveller Kill Her Own Grandfather?",
+   "topic": "Philosophy & Big Questions",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1346,
+   "title": "Jeanne Baret Sailed Around the World Disguised as a Man",
+   "topic": "Biography & Lives",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1347,
+   "title": "Egyptian Blue: The First Pigment Cooked Up in a Furnace",
+   "topic": "Art & How It's Made",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1348,
+   "title": "Mauna Kea Is Taller Than Everest \u2014 If You Start at the Ocean Floor",
+   "topic": "Geography, Places & Peoples",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
    "num": 196,
    "title": "The 30% Credit Rule Is a Ceiling, Not a Target",
    "topic": "Know-How \u2014 Money Basics",
@@ -16833,7 +17310,7 @@
    "kind": "forge-folder",
    "area": "FORGE / Designs",
    "title": "asset-army-refined",
-   "count": 168,
+   "count": 171,
    "state": "banked files",
    "sample": [
     "asset-army-refined/MANIFEST.md",
@@ -16854,7 +17331,7 @@
    "kind": "forge-folder",
    "area": "FORGE / Designs",
    "title": "asset-army-seasonal",
-   "count": 379,
+   "count": 392,
    "state": "banked files",
    "sample": [
     "asset-army-seasonal/christmas/cf-xm-alert-burst-alt12.jpg",
@@ -16866,9 +17343,9 @@
     "asset-army-seasonal/christmas/cf-xm-alert-burst-alt17.png",
     "asset-army-seasonal/christmas/cf-xm-alert-burst-alt18-raw.jpg",
     "asset-army-seasonal/christmas/cf-xm-alert-burst-alt18.jpg",
-    "asset-army-seasonal/christmas/cf-xm-alert-burst-alt2.jpg",
-    "asset-army-seasonal/christmas/cf-xm-alert-burst-alt6.jpg",
-    "asset-army-seasonal/christmas/cf-xm-alert-burst-alt7.jpg"
+    "asset-army-seasonal/christmas/cf-xm-alert-burst-alt19-raw.jpg",
+    "asset-army-seasonal/christmas/cf-xm-alert-burst-alt19.png",
+    "asset-army-seasonal/christmas/cf-xm-alert-burst-alt2.jpg"
    ]
   },
   {
@@ -16908,7 +17385,7 @@
    "kind": "forge-folder",
    "area": "FORGE / Designs",
    "title": "design-day-drafts",
-   "count": 42,
+   "count": 51,
    "state": "banked files",
    "sample": [
     "design-day-drafts/dd-2026-11-18-pass-it-on.png",
@@ -26580,7 +27057,7 @@
    "topic": "asset-army-refined",
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-refined/seasonal/cf-xm-alert-burst-alt12.png",
-   "count": 9,
+   "count": 10,
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-cd48c3d6b92410.webp"
   },
   {
@@ -26590,7 +27067,7 @@
    "topic": "asset-army-refined",
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-refined/seasonal/cf-xm-badge-alt12.png",
-   "count": 8,
+   "count": 9,
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-eef0981a6f3aa6.webp"
   },
   {
@@ -26610,7 +27087,7 @@
    "topic": "asset-army-refined",
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-refined/seasonal/local-xm-badge-alt10.png",
-   "count": 6,
+   "count": 7,
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-35d47c42ad1c7d.webp"
   },
   {
@@ -27246,6 +27723,24 @@
   {
    "kind": "asset",
    "area": "FORGE / Designs",
+   "title": "cf xm alert burst alt19 raw",
+   "topic": "asset-army-seasonal",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/cf-xm-alert-burst-alt19-raw.jpg",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-3242a54d0e1add.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "cf xm alert burst alt19",
+   "topic": "asset-army-seasonal",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/cf-xm-alert-burst-alt19.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-9b09c387e6801b.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
    "title": "cf xm alert burst alt9 raw",
    "topic": "asset-army-seasonal",
    "state": "banked",
@@ -27287,6 +27782,24 @@
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/cf-xm-badge-alt17.png",
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-e22e7fd145e2aa.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "cf xm badge alt19 raw",
+   "topic": "asset-army-seasonal",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/cf-xm-badge-alt19-raw.jpg",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-264a90ccbc0f29.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "cf xm badge alt19",
+   "topic": "asset-army-seasonal",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/cf-xm-badge-alt19.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-d1eda6f38d8b7f.webp"
   },
   {
    "kind": "asset",
@@ -27615,6 +28128,15 @@
   {
    "kind": "asset",
    "area": "FORGE / Designs",
+   "title": "local xm badge alt18 raw",
+   "topic": "asset-army-seasonal",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/local-xm-badge-alt18-raw.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-9f62f454b84889.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
    "title": "local xm badge alt4 raw",
    "topic": "asset-army-seasonal",
    "state": "banked",
@@ -27845,7 +28367,7 @@
    "topic": "asset-army-seasonal",
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/cf-xm-backdrop-alt12.jpg",
-   "count": 7,
+   "count": 8,
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-790c2d14aa9d8b.webp"
   },
   {
@@ -27865,7 +28387,7 @@
    "topic": "asset-army-seasonal",
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/cf-xm-brb-alt12.jpg",
-   "count": 7,
+   "count": 8,
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-0ec651ece9cc57.webp"
   },
   {
@@ -27875,7 +28397,7 @@
    "topic": "asset-army-seasonal",
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/cf-xm-ending-alt12.jpg",
-   "count": 7,
+   "count": 9,
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-93f0381ed1ef54.webp"
   },
   {
@@ -27885,7 +28407,7 @@
    "topic": "asset-army-seasonal",
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/cf-xm-starting-soon-alt12.jpg",
-   "count": 9,
+   "count": 10,
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-7f8ec7538f094d.webp"
   },
   {
@@ -27905,7 +28427,7 @@
    "topic": "asset-army-seasonal",
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/local-xm-backdrop-alt10.png",
-   "count": 6,
+   "count": 7,
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-4f60e92fed827b.webp"
   },
   {
@@ -27915,7 +28437,7 @@
    "topic": "asset-army-seasonal",
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/local-xm-badge-alt10.png",
-   "count": 6,
+   "count": 7,
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-4c2aadad07e5a4.webp"
   },
   {
@@ -28190,6 +28712,15 @@
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/new-year/cf-ny-ending-alt4.jpg",
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-4777c32b75add2.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "cf ny ending alt5",
+   "topic": "asset-army-seasonal",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/new-year/cf-ny-ending-alt5.jpg",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-827356a4fb6fc4.webp"
   },
   {
    "kind": "asset",
@@ -31083,6 +31614,33 @@
   {
    "kind": "asset",
    "area": "FORGE / Designs",
+   "title": "dd 2026 12 30 golem pine carry",
+   "topic": "design-day-drafts",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/design-day-drafts/dd-2026-12-30-golem-pine-carry.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-2cb647f542478f.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "dd 2026 12 30 sprout lantern snowfall",
+   "topic": "design-day-drafts",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/design-day-drafts/dd-2026-12-30-sprout-lantern-snowfall.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-0223f8d43576d0.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "dd 2026 12 30 sprouts baubles",
+   "topic": "design-day-drafts",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/design-day-drafts/dd-2026-12-30-sprouts-baubles.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-14da25b5988653.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
    "title": "media generation dd 2026 12 02 golem thumbs up 0 b7daadb3 3179 4603 acfa 9b64c35114c4",
    "topic": "design-day-drafts",
    "state": "banked",
@@ -31133,6 +31691,33 @@
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/design-day-drafts/media-generation-dd-2026-12-09-sprouts-decorate-0-c229447e-e663-43b1-85ce-9d46a4827a3a.webp",
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-78a8665935c00b.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "media generation dd 2026 12 30 golem pine carry 0 94677e69 d96c 4d5f 8f58 ab2a3db4f7e7",
+   "topic": "design-day-drafts",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/design-day-drafts/media-generation-dd-2026-12-30-golem-pine-carry-0-94677e69-d96c-4d5f-8f58-ab2a3db4f7e7.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-9e55685df93ae1.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "media generation dd 2026 12 30 sprout lantern s 0 406c83fd 3dee 437d ab79 bd64b21ef42a",
+   "topic": "design-day-drafts",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/design-day-drafts/media-generation-dd-2026-12-30-sprout-lantern-s-0-406c83fd-3dee-437d-ab79-bd64b21ef42a.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-c6c5d290bd07bd.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "media generation dd 2026 12 30 sprouts baubles 0 01293103 b15f 4e79 a504 8e976bf8d0bc",
+   "topic": "design-day-drafts",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/design-day-drafts/media-generation-dd-2026-12-30-sprouts-baubles-0-01293103-b15f-4e79-a504-8e976bf8d0bc.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-29eab3fa8b254d.webp"
   },
   {
    "kind": "asset",
