@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T21:29:35-06:00",
+ "generated_at": "2026-12-08T21:34:50-06:00",
  "season": {
   "fleet_pnl": -3261.32,
   "closed_total": 997,
-  "open_total": 1,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,7 +47,7 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 82,
@@ -55,7 +55,7 @@
     "Record": "53W\u201329L",
     "Win rate": "65%",
     "PnL": "$-36.78",
-    "Open": 0,
+    "Open": 1,
     "Profit factor": "0.55"
    },
    "demerits": [
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 281, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 279, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 15,
@@ -118,7 +118,7 @@
     "Win rate": "20%",
     "PnL": "$-54.64",
     "Profit factor": "0.36",
-    "Watching": 281,
+    "Watching": 279,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
