@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T05:24:27-06:00",
+ "generated_at": "2026-12-10T06:59:36-06:00",
  "season": {
-  "fleet_pnl": -3327.22,
-  "closed_total": 1011,
-  "open_total": 3,
+  "fleet_pnl": -3328.39,
+  "closed_total": 1013,
+  "open_total": 1,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,15 +47,15 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 87,
-    "Road to 100": "87/100",
-    "Record": "57W\u201330L",
-    "Win rate": "66%",
-    "PnL": "$-36.52",
-    "Open": 1,
+    "Closed": 88,
+    "Road to 100": "88/100",
+    "Record": "57W\u201331L",
+    "Win rate": "65%",
+    "PnL": "$-37.11",
+    "Open": 0,
     "Profit factor": "0.56"
    },
    "demerits": [
@@ -68,16 +68,16 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 33,
-    "Road to 100": "33/100",
-    "Record": "21W\u201312L",
-    "Win rate": "64%",
-    "PnL": "$-14.37",
-    "Open": 1,
-    "Profit factor": "0.42"
+    "Closed": 34,
+    "Road to 100": "34/100",
+    "Record": "21W\u201313L",
+    "Win rate": "62%",
+    "PnL": "$-14.95",
+    "Open": 0,
+    "Profit factor": "0.41"
    },
    "demerits": [
     "Bag Holder \u00d73"
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 311, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 303, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 21,
@@ -118,7 +118,7 @@
     "Win rate": "14%",
     "PnL": "$-121.04",
     "Profit factor": "0.20",
-    "Watching": 311,
+    "Watching": 303,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -198,7 +198,7 @@
    "alive": true,
    "doing": "Posting the 9:00 PM profile post \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 17,
+    "Jobs tracked on the board": 19,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 112,
     "Open decisions": 1,
@@ -214,7 +214,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 05:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 06:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-10 05:22 AM CT",
+ "projects_as_of": "2026-12-10 06:03 AM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
