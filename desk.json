@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-10T18:04:22.038990+00:00",
+ "generated_at": "2026-12-10T18:09:35.538017+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-10 12:00 CST \u2014 44 new coins seen. \u00b7 217797 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-10 12:05 CST \u2014 34 new coins seen. \u00b7 217831 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (22 coins)"
+     "status": "answered (21 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-10T18:00:53.000947+00:00"
+   "detail": "journal last entry 2026-12-10T18:05:50.566408+00:00"
   },
   {
    "seat": "EQUITY",
@@ -262,9 +262,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 449.29,
-   "open": 1,
+   "open": 2,
    "last_close": "2026-12-10T00:05:06.201000+00:00",
-   "last_activity": "2026-12-10T00:05:06.201000+00:00",
+   "last_activity": "2026-12-10T18:05:02.485456+00:00",
    "closed": 51,
    "wins": 20,
    "losses": 31,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-10T18:05:02.485456+00:00",
+   "racer": "AMP",
+   "kind": "enter",
+   "symbol": "SOL/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-10T17:45:48.675409+00:00",
    "racer": "ORBIT",
    "kind": "enter",
@@ -2082,16 +2090,6 @@
    "pnl": null,
    "reason": null,
    "stake": 25.0,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-09T00:41:02.933975+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "MAX",
-   "pnl": -21.42,
-   "reason": "unarmed_floor_-30%",
-   "stake": null,
    "suspect": false
   }
  ],
