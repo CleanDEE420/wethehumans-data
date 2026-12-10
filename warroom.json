@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T02:29:16-06:00",
+ "generated_at": "2026-12-10T02:34:57-06:00",
  "season": {
   "fleet_pnl": -3317.08,
   "closed_total": 1006,
@@ -139,12 +139,12 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": null,
-   "doing": "Last review filed: KRYPTON nightly review \u2014 bluesky_api.py.",
+   "doing": "Last review filed: KRYPTON nightly review \u2014 drip.js.",
    "stats": {
     "Reviews done": "217/224",
-    "Reviews filed": 162,
+    "Reviews filed": 163,
     "Held in queue": 5,
-    "Latest report": "2026-12-09-bluesky_api.py.md",
+    "Latest report": "2026-12-10-drip.js.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
