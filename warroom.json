@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T13:44:42-06:00",
+ "generated_at": "2026-12-10T13:49:28-06:00",
  "season": {
-  "fleet_pnl": -3336.79,
-  "closed_total": 1015,
-  "open_total": 5,
+  "fleet_pnl": -3337.0,
+  "closed_total": 1017,
+  "open_total": 3,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,15 +47,15 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 88,
-    "Road to 100": "88/100",
-    "Record": "57W\u201331L",
-    "Win rate": "65%",
-    "PnL": "$-37.11",
-    "Open": 2,
+    "Closed": 89,
+    "Road to 100": "89/100",
+    "Record": "57W\u201332L",
+    "Win rate": "64%",
+    "PnL": "$-37.21",
+    "Open": 1,
     "Profit factor": "0.56"
    },
    "demerits": [
@@ -68,15 +68,15 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 34,
-    "Road to 100": "34/100",
-    "Record": "21W\u201313L",
-    "Win rate": "62%",
-    "PnL": "$-14.95",
-    "Open": 1,
+    "Closed": 35,
+    "Road to 100": "35/100",
+    "Record": "21W\u201314L",
+    "Win rate": "60%",
+    "PnL": "$-15.06",
+    "Open": 0,
     "Profit factor": "0.41"
    },
    "demerits": [
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 316, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 315, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 23,
@@ -118,7 +118,7 @@
     "Win rate": "13%",
     "PnL": "$-129.44",
     "Profit factor": "0.19",
-    "Watching": 316,
+    "Watching": 315,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
