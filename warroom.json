@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T00:14:43-06:00",
+ "generated_at": "2026-12-10T00:19:27-06:00",
  "season": {
-  "fleet_pnl": -3317.64,
-  "closed_total": 1004,
-  "open_total": 4,
+  "fleet_pnl": -3317.31,
+  "closed_total": 1005,
+  "open_total": 3,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,15 +47,15 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 3 open trades and watching the market.",
+   "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 83,
-    "Road to 100": "83/100",
-    "Record": "54W\u201329L",
+    "Closed": 84,
+    "Road to 100": "84/100",
+    "Record": "55W\u201329L",
     "Win rate": "65%",
-    "PnL": "$-35.23",
-    "Open": 3,
+    "PnL": "$-34.90",
+    "Open": 2,
     "Profit factor": "0.57"
    },
    "demerits": [
