@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-10T05:34:22.334910+00:00",
+ "generated_at": "2026-12-10T05:39:24.501743+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-09 23:30 CST \u2014 18 new coins seen. \u00b7 213363 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-09 23:35 CST \u2014 14 new coins seen. \u00b7 213377 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -25,7 +25,7 @@
   {
    "seat": "SNIPER / EXECUTOR",
    "status": "live",
-   "detail": "ORBIT paper \u00b7 839 entered all time \u00b7 0 open now \u00b7 3 Freqtrade racers (all running)"
+   "detail": "ORBIT paper \u00b7 840 entered all time \u00b7 1 open now \u00b7 3 Freqtrade racers (all running)"
   },
   {
    "seat": "EXIT",
@@ -35,12 +35,12 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-10T05:30:47.084835+00:00"
+   "detail": "journal last entry 2026-12-10T05:35:56.579807+00:00"
   },
   {
    "seat": "EQUITY",
    "status": "measure-only",
-   "detail": "shadow bankroll $-2,711.06 of $500 start \u00b7 max drawdown $3,211.06 (642.2% of bankroll) \u00b7 0 open \u00b7 guards nothing \u2014 measurement only"
+   "detail": "shadow bankroll $-2,711.06 of $500 start \u00b7 max drawdown $3,211.06 (642.2% of bankroll) \u00b7 1 open \u00b7 guards nothing \u2014 measurement only"
   },
   {
    "seat": "RISK GATE",
@@ -211,7 +211,7 @@
     "pnl": 182037.18
    }
   ],
-  "open": 0,
+  "open": 1,
   "watching": 315
  },
  "racers": [
@@ -1763,7 +1763,7 @@
   "ending_equity": -2711.06,
   "max_dd_usd": 3211.06,
   "max_dd_pct": 642.2,
-  "open_count": 0
+  "open_count": 1
  },
  "equity_line": [
   {
@@ -1822,6 +1822,16 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-10T05:35:56.579366+00:00",
+   "racer": "ORBIT",
+   "kind": "enter",
+   "symbol": "QOGE",
+   "pnl": null,
+   "reason": null,
+   "stake": 25.0,
+   "suspect": false
+  },
   {
    "ts": "2026-12-10T05:16:05.233022+00:00",
    "racer": "ORBIT",
@@ -2088,16 +2098,6 @@
    "pnl": null,
    "reason": null,
    "stake": 25.0,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-08T03:01:25.925602+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "MEMELESS",
-   "pnl": -4.89,
-   "reason": "trailing_-5%_from_peak",
-   "stake": null,
    "suspect": false
   }
  ],
