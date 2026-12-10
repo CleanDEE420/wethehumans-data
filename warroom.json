@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T19:34:42-06:00",
+ "generated_at": "2026-12-09T19:39:16-06:00",
  "season": {
   "fleet_pnl": -3270.98,
   "closed_total": 1001,
@@ -196,9 +196,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the 7:00 PM profile post \u2014 ",
+   "doing": "Posting the evening pins \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 16,
+    "Jobs tracked on the board": 18,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 113,
     "Open decisions": 1,
