@@ -49,6 +49,12 @@
    "external": true
   },
   {
+   "label": "📸 Stay Curious — Instagram",
+   "desc": "@staycurioushumans — the daily facts as posts & reels",
+   "url": "https://www.instagram.com/staycurioushumans",
+   "external": true
+  },
+  {
    "label": "🕹️ ForeverHumans Toolkit — free streamer tools",
    "desc": "Overlays, alerts, stream buddies & a chatbot — the toolkit I run my own streams with",
    "url": "https://live.foreverhumans.com/",
@@ -103,6 +109,12 @@
    "external": true
   },
   {
+   "label": "🏠 The Kids' Corners",
+   "desc": "Dad's corner plus a corner for each of the boys — their Grow a Farm Stand plots, posts & progress",
+   "url": "https://dcmechanicalcontractors.com/kids/plot-0/",
+   "external": true
+  },
+  {
    "label": "🎬 Clean Production Studio",
    "desc": "The studio hub on this site: the game, the art, the stand-keepers, and what’s next",
    "url": "/studio/",
@@ -124,6 +136,12 @@
    "label": "☕ Ko-fi — the tip jar",
    "desc": "We The Humans on Ko-fi — tips keep the free stuff free",
    "url": "https://ko-fi.com/wethehumans",
+   "external": true
+  },
+  {
+   "label": "💵 Cash App — $CleanDee1",
+   "desc": "Tip straight from Cash App — $CleanDee1",
+   "url": "https://cash.app/$CleanDee1",
    "external": true
   },
   {
@@ -178,6 +196,12 @@
    "label": "𝕏 X / Twitter",
    "desc": "@CleanDEE420",
    "url": "https://x.com/CleanDEE420",
+   "external": true
+  },
+  {
+   "label": "𝕏 We The Humans on X",
+   "desc": "@WeTheHumansCOOL — the brand account: quote cards, drops & machine news",
+   "url": "https://x.com/WeTheHumansCOOL",
    "external": true
   },
   {
