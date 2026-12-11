@@ -229,6 +229,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "deco-scarecrow",
+      "name": "The Scarecrow",
+      "img": "kids-assetids/deco-scarecrow.jpg",
+      "fbx": "deco-scarecrow.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
