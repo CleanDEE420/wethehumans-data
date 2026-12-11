@@ -159,6 +159,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "pet-opossum",
+      "name": "The Opossum",
+      "img": "kids-assetids/pet-opossum.jpg",
+      "fbx": "pet-opossum.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
