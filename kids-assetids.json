@@ -279,6 +279,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "deco-log-planter",
+      "name": "The Log Planter",
+      "img": "kids-assetids/deco-log-planter.jpg",
+      "fbx": "deco-log-planter.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
