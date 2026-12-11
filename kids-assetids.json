@@ -299,6 +299,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "deco-log-bench",
+      "name": "The Log Bench",
+      "img": "kids-assetids/deco-log-bench.jpg",
+      "fbx": "deco-log-bench.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
