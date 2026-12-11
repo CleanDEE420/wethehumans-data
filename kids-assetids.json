@@ -319,6 +319,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "deco-campfire",
+      "name": "The Campfire",
+      "img": "kids-assetids/deco-campfire.jpg",
+      "fbx": "deco-campfire.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
