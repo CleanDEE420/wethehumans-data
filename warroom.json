@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:30:02-06:00",
+ "generated_at": "2026-12-10T19:39:44-06:00",
  "season": {
   "fleet_pnl": -3344.76,
   "closed_total": 1022,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 324, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 325, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 24,
@@ -118,7 +118,7 @@
     "Win rate": "12%",
     "PnL": "$-135.35",
     "Profit factor": "0.19",
-    "Watching": 324,
+    "Watching": 325,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -196,11 +196,11 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "On watch over the machine.",
+   "doing": "Posting the evening pins \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 18,
+    "Jobs tracked on the board": 19,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 112,
+    "Open tasks": 120,
     "Open decisions": 1,
     "Projects": 21
    },
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-10 06:03 AM CT",
+ "projects_as_of": "2026-12-10 07:35 PM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
