@@ -139,6 +139,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "pet-collector-bee",
+      "name": "The Collector Bee",
+      "img": "kids-assetids/pet-collector-bee.jpg",
+      "fbx": "pet-collector-bee.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
