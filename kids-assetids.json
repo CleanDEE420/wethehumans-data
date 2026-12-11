@@ -219,6 +219,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "deco-farm-banner",
+      "name": "The Farm Banner",
+      "img": "kids-assetids/deco-farm-banner.jpg",
+      "fbx": "deco-farm-banner.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
