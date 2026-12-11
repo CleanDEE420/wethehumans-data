@@ -109,6 +109,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "pet-cat",
+      "name": "The Cat",
+      "img": "kids-assetids/pet-cat.jpg",
+      "fbx": "pet-cat.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
