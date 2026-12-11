@@ -339,6 +339,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "deco-carved-totem",
+      "name": "The Carved Totem",
+      "img": "kids-assetids/deco-carved-totem.jpg",
+      "fbx": "deco-carved-totem.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
