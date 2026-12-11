@@ -119,6 +119,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "pet-chicken",
+      "name": "The Chicken",
+      "img": "kids-assetids/pet-chicken.jpg",
+      "fbx": "pet-chicken.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
