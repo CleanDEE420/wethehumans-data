@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11T09:59:38-06:00",
+ "generated_at": "2026-12-11T10:04:58-06:00",
  "season": {
-  "fleet_pnl": -3374.97,
-  "closed_total": 1029,
-  "open_total": 6,
+  "fleet_pnl": -3372.0,
+  "closed_total": 1031,
+  "open_total": 4,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,16 +47,16 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 3 open trades and watching the market.",
+   "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 94,
-    "Road to 100": "94/100",
-    "Record": "61W\u201333L",
+    "Closed": 95,
+    "Road to 100": "95/100",
+    "Record": "62W\u201333L",
     "Win rate": "65%",
-    "PnL": "$-36.01",
-    "Open": 3,
-    "Profit factor": "0.57"
+    "PnL": "$-34.51",
+    "Open": 2,
+    "Profit factor": "0.59"
    },
    "demerits": [
     "Bag Holder \u00d710",
@@ -68,16 +68,16 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 35,
-    "Road to 100": "35/100",
-    "Record": "21W\u201314L",
-    "Win rate": "60%",
-    "PnL": "$-15.06",
-    "Open": 2,
-    "Profit factor": "0.41"
+    "Closed": 36,
+    "Road to 100": "36/100",
+    "Record": "22W\u201314L",
+    "Win rate": "61%",
+    "PnL": "$-13.59",
+    "Open": 1,
+    "Profit factor": "0.47"
    },
    "demerits": [
     "Bag Holder \u00d73"
@@ -196,9 +196,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the 9:00 PM profile post \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 21,
+    "Jobs tracked on the board": 20,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 117,
     "Open decisions": 1,
