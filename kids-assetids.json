@@ -329,6 +329,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "deco-wooden-arch",
+      "name": "The Wooden Arch",
+      "img": "kids-assetids/deco-wooden-arch.jpg",
+      "fbx": "deco-wooden-arch.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
