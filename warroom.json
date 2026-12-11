@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T05:19:46-06:00",
+ "generated_at": "2026-12-11T05:24:41-06:00",
  "season": {
   "fleet_pnl": -3369.94,
   "closed_total": 1028,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 322, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 321, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 28,
@@ -118,7 +118,7 @@
     "Win rate": "11%",
     "PnL": "$-161.51",
     "Profit factor": "0.16",
-    "Watching": 322,
+    "Watching": 321,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -200,7 +200,7 @@
    "stats": {
     "Jobs tracked on the board": 19,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 120,
+    "Open tasks": 117,
     "Open decisions": 1,
     "Projects": 21
    },
@@ -311,7 +311,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Machine first: nightly gap re-runs (drip.js chunks 4-14 + bluesky_api.py chunk 2) + watchdog-coverage build (1795496672237) - FB profile poller-cap follow-up (1796791988332.2922) - Dec 6 walkdown builds (1796610780599). Founder gates: DRAGN\u2026"
+   "next_gate": "Machine first: nightly gap re-runs (fix.js chunks 13, 15, 16, 18-28 + drip.js chunks 4-14 + bluesky_api.py chunk 2) + watchdog-coverage build (1795496672237) - FB profile poller-cap follow-up (1796791988332.2922) - Dec 6 walkdown builds (17\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-10 07:35 PM CT",
+ "projects_as_of": "2026-12-11 05:22 AM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
