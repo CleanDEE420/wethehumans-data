@@ -49,6 +49,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "egg-epic",
+      "name": "The Epic Egg",
+      "img": "kids-assetids/egg-epic.jpg",
+      "fbx": "egg-epic.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
