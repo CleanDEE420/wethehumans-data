@@ -359,6 +359,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "tree-leafy",
+      "name": "The Leafy Tree",
+      "img": "kids-assetids/tree-leafy.jpg",
+      "fbx": "tree-leafy.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
