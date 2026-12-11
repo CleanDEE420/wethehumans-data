@@ -179,6 +179,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "npc-ben",
+      "name": "Ben",
+      "img": "kids-assetids/npc-ben.jpg",
+      "fbx": "npc-ben.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
