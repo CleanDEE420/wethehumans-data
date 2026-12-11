@@ -9,6 +9,16 @@
       "img": "kids-assetids/sell-stand.jpg",
       "name": "The Sell Stand",
       "status": "waiting"
+    },
+    {
+      "id": "seed-stand",
+      "name": "The Seed Stand",
+      "img": "kids-assetids/seed-stand.jpg",
+      "fbx": "seed-stand.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
