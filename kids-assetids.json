@@ -89,6 +89,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "pet-dragon",
+      "name": "The Dragon",
+      "img": "kids-assetids/pet-dragon.jpg",
+      "fbx": "pet-dragon.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
