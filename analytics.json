@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-10T11:42:45",
+ "generated": "2026-12-11T11:40:00",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 396,
-   "visits7d": 358,
+   "pageviews7d": 385,
+   "visits7d": 361,
    "by_day": [
-    {
-     "date": "2026-12-04",
-     "pageviews": 31,
-     "visits": 17
-    },
     {
      "date": "2026-12-05",
      "pageviews": 20,
@@ -39,37 +34,42 @@
     },
     {
      "date": "2026-12-10",
-     "pageviews": 7,
-     "visits": 6
+     "pageviews": 16,
+     "visits": 15
+    },
+    {
+     "date": "2026-12-11",
+     "pageviews": 11,
+     "visits": 11
     }
    ],
    "top_pages": [
     {
      "path": "/want-checker/",
-     "pageviews": 61
+     "pageviews": 65
     },
     {
      "path": "/home/",
-     "pageviews": 21
+     "pageviews": 20
     },
     {
      "path": "/",
-     "pageviews": 19
-    },
-    {
-     "path": "/minecraft/skins/",
-     "pageviews": 18
+     "pageviews": 20
     },
     {
      "path": "/home-2/2016/2/3/utilitarian-centerpieces-r3bsk/",
      "pageviews": 12
+    },
+    {
+     "path": "/minecraft/skins/",
+     "pageviews": 11
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 12,
-   "visits7d": 11,
+   "pageviews7d": 13,
+   "visits7d": 12,
    "by_day": [
     {
      "date": "2026-12-05",
@@ -88,27 +88,22 @@
     },
     {
      "date": "2026-12-10",
-     "pageviews": 1,
-     "visits": 1
+     "pageviews": 2,
+     "visits": 2
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 12
+     "pageviews": 13
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 41,
-   "visits7d": 16,
+   "pageviews7d": 38,
+   "visits7d": 14,
    "by_day": [
-    {
-     "date": "2026-12-04",
-     "pageviews": 4,
-     "visits": 3
-    },
     {
      "date": "2026-12-05",
      "pageviews": 26,
@@ -133,16 +128,25 @@
      "date": "2026-12-10",
      "pageviews": 2,
      "visits": 2
+    },
+    {
+     "date": "2026-12-11",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "top_pages": [
     {
      "path": "/app/",
-     "pageviews": 30
+     "pageviews": 26
     },
     {
      "path": "/",
      "pageviews": 9
+    },
+    {
+     "path": "/privacy/",
+     "pageviews": 1
     },
     {
      "path": "/sample-report/",
