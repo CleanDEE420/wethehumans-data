@@ -189,6 +189,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "npc-lily",
+      "name": "Lily",
+      "img": "kids-assetids/npc-lily.jpg",
+      "fbx": "npc-lily.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
