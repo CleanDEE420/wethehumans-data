@@ -29,6 +29,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "egg-common",
+      "name": "The Common Egg",
+      "img": "kids-assetids/egg-common.jpg",
+      "fbx": "egg-common.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
