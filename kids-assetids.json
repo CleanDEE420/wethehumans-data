@@ -199,6 +199,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "deco-flower-fence",
+      "name": "The Flower Fence",
+      "img": "kids-assetids/deco-flower-fence.jpg",
+      "fbx": "deco-flower-fence.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
