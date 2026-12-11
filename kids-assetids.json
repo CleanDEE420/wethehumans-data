@@ -259,6 +259,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "deco-fountain",
+      "name": "The Fountain",
+      "img": "kids-assetids/deco-fountain.jpg",
+      "fbx": "deco-fountain.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
