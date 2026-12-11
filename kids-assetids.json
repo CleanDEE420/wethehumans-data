@@ -69,6 +69,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "pet-golden-fox",
+      "name": "The Golden Fox",
+      "img": "kids-assetids/pet-golden-fox.jpg",
+      "fbx": "pet-golden-fox.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
