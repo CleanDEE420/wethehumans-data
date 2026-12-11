@@ -309,6 +309,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "deco-lantern-post",
+      "name": "The Lantern Post",
+      "img": "kids-assetids/deco-lantern-post.jpg",
+      "fbx": "deco-lantern-post.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
