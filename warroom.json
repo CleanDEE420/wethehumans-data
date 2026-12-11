@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11T10:29:41-06:00",
+ "generated_at": "2026-12-11T10:34:42-06:00",
  "season": {
-  "fleet_pnl": -3370.67,
-  "closed_total": 1032,
-  "open_total": 3,
+  "fleet_pnl": -3367.93,
+  "closed_total": 1034,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,16 +47,16 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 96,
-    "Road to 100": "96/100",
-    "Record": "63W\u201333L",
+    "Closed": 97,
+    "Road to 100": "97/100",
+    "Record": "64W\u201333L",
     "Win rate": "66%",
-    "PnL": "$-33.18",
-    "Open": 1,
-    "Profit factor": "0.61"
+    "PnL": "$-31.81",
+    "Open": 0,
+    "Profit factor": "0.62"
    },
    "demerits": [
     "Bag Holder \u00d710",
@@ -68,16 +68,16 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 36,
-    "Road to 100": "36/100",
-    "Record": "22W\u201314L",
-    "Win rate": "61%",
-    "PnL": "$-13.59",
-    "Open": 1,
-    "Profit factor": "0.47"
+    "Closed": 37,
+    "Road to 100": "37/100",
+    "Record": "23W\u201314L",
+    "Win rate": "62%",
+    "PnL": "$-12.22",
+    "Open": 0,
+    "Profit factor": "0.52"
    },
    "demerits": [
     "Bag Holder \u00d73"
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 335, no open snipes right now.",
+   "doing": "Holding 1 snipe and tracking 335 fresh Solana launches.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 29,
@@ -119,7 +119,7 @@
     "PnL": "$-166.54",
     "Profit factor": "0.16",
     "Watching": 335,
-    "Open": 0,
+    "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
@@ -128,7 +128,7 @@
     "Block 6 (final)": "100 closed \u00b7 24W\u201376L \u00b7 $-376.05",
     "All-time": "848 closed \u00b7 218W\u2013630L \u00b7 $-3271.12",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 7
+    "Entries (24h)": 8
    },
    "demerits": [
     "Bag Holder \u00d7240"
