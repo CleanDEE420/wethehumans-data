@@ -269,6 +269,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "deco-birdhouse",
+      "name": "The Birdhouse",
+      "img": "kids-assetids/deco-birdhouse.jpg",
+      "fbx": "deco-birdhouse.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
