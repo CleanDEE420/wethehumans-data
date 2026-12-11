@@ -239,6 +239,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "deco-garden-lamp",
+      "name": "The Garden Lamp",
+      "img": "kids-assetids/deco-garden-lamp.jpg",
+      "fbx": "deco-garden-lamp.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
