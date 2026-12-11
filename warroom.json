@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T02:54:51-06:00",
+ "generated_at": "2026-12-11T03:14:52-06:00",
  "season": {
-  "fleet_pnl": -3357.97,
-  "closed_total": 1026,
+  "fleet_pnl": -3370.6,
+  "closed_total": 1027,
   "open_total": 2,
   "milestones": [
    {
@@ -113,11 +113,11 @@
    "doing": "Scanning brand-new Solana coins \u2014 tracking 321, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
-    "Closed": 27,
-    "Record": "3W\u201324L",
+    "Closed": 28,
+    "Record": "3W\u201325L",
     "Win rate": "11%",
-    "PnL": "$-148.88",
-    "Profit factor": "0.17",
+    "PnL": "$-161.51",
+    "Profit factor": "0.16",
     "Watching": 321,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
@@ -126,9 +126,9 @@
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "Block 6 (final)": "100 closed \u00b7 24W\u201376L \u00b7 $-376.05",
-    "All-time": "846 closed \u00b7 218W\u2013628L \u00b7 $-3253.46",
+    "All-time": "847 closed \u00b7 218W\u2013629L \u00b7 $-3266.09",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 6
+    "Entries (24h)": 7
    },
    "demerits": [
     "Bag Holder \u00d7240"
@@ -139,12 +139,12 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": null,
-   "doing": "Last review filed: KRYPTON nightly review \u2014 drip.js.",
+   "doing": "Last review filed: KRYPTON nightly review \u2014 fix.js.",
    "stats": {
     "Reviews done": "217/224",
-    "Reviews filed": 163,
+    "Reviews filed": 164,
     "Held in queue": 5,
-    "Latest report": "2026-12-10-drip.js.md",
+    "Latest report": "2026-12-11-fix.js.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
@@ -214,7 +214,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 02:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 03:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
