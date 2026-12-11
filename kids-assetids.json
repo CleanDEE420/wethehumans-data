@@ -149,6 +149,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "pet-helper-bee",
+      "name": "The Helper Bee",
+      "img": "kids-assetids/pet-helper-bee.jpg",
+      "fbx": "pet-helper-bee.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
