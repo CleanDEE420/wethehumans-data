@@ -289,6 +289,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "deco-stump-table",
+      "name": "The Stump Table",
+      "img": "kids-assetids/deco-stump-table.jpg",
+      "fbx": "deco-stump-table.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
