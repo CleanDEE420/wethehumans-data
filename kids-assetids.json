@@ -379,6 +379,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "tree-blossom",
+      "name": "The Blossom Tree",
+      "img": "kids-assetids/tree-blossom.jpg",
+      "fbx": "tree-blossom.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
