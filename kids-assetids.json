@@ -79,6 +79,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "pet-raccoon",
+      "name": "The Raccoon",
+      "img": "kids-assetids/pet-raccoon.jpg",
+      "fbx": "pet-raccoon.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
