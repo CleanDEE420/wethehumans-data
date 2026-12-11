@@ -249,6 +249,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "deco-garden-gnome",
+      "name": "The Garden Gnome",
+      "img": "kids-assetids/deco-garden-gnome.jpg",
+      "fbx": "deco-garden-gnome.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
