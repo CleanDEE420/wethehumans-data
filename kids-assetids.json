@@ -349,6 +349,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "farm-stand",
+      "name": "The Farm Stand",
+      "img": "kids-assetids/farm-stand.jpg",
+      "fbx": "farm-stand.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
