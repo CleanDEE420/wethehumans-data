@@ -129,6 +129,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "pet-eagle",
+      "name": "The Eagle",
+      "img": "kids-assetids/pet-eagle.jpg",
+      "fbx": "pet-eagle.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
