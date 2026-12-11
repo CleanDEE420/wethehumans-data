@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-11T03:15:11.882533+00:00",
+ "generated_at": "2026-12-11T03:19:46.058050+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-10 21:10 CST \u2014 25 new coins seen. \u00b7 222383 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-10 21:15 CST \u2014 13 new coins seen. \u00b7 222396 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-11T03:10:38.811492+00:00"
+   "detail": "journal last entry 2026-12-11T03:15:46.269314+00:00"
   },
   {
    "seat": "EQUITY",
@@ -212,7 +212,7 @@
    }
   ],
   "open": 0,
-  "watching": 328
+  "watching": 327
  },
  "racers": [
   {
@@ -222,9 +222,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 463.01,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-12-11T01:00:28.450000+00:00",
-   "last_activity": "2026-12-11T01:00:28.450000+00:00",
+   "last_activity": "2026-12-11T03:15:02.293013+00:00",
    "closed": 92,
    "wins": 59,
    "losses": 33,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-11T03:15:02.293013+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-11T02:45:56.833449+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -1937,14 +1945,6 @@
    "symbol": "SOL/USD",
    "pnl": -0.12,
    "reason": "dip_reversion"
-  },
-  {
-   "ts": "2026-12-10T19:45:18.007000+00:00",
-   "racer": "RECOIL",
-   "kind": "exit",
-   "symbol": "SOL/USD",
-   "pnl": -0.1,
-   "reason": "exit_signal"
   },
   {
    "ts": "2026-12-10T18:10:48.818852+00:00",
@@ -2167,14 +2167,6 @@
    "reason": "dip_reversion"
   },
   {
-   "ts": "2026-12-10T19:45:18.007000+00:00",
-   "racer": "RECOIL",
-   "kind": "exit",
-   "symbol": "SOL/USD",
-   "pnl": -0.1,
-   "reason": "exit_signal"
-  },
-  {
    "ts": "2026-12-10T18:10:48.818852+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2255,6 +2247,16 @@
    "symbol": "krakla",
    "pnl": -25.0,
    "reason": "rugged",
+   "stake": null,
+   "suspect": false
+  },
+  {
+   "ts": "2026-12-10T01:01:19.107310+00:00",
+   "racer": "ORBIT",
+   "kind": "exit",
+   "symbol": "RUNES",
+   "pnl": -6.34,
+   "reason": "trailing_-5%_from_peak",
    "stake": null,
    "suspect": false
   }
