@@ -19,6 +19,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "egg-stand",
+      "name": "The Egg Stand",
+      "img": "kids-assetids/egg-stand.jpg",
+      "fbx": "egg-stand.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
