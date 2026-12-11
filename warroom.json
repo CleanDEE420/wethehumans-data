@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T19:39:44-06:00",
+ "generated_at": "2026-12-10T19:44:44-06:00",
  "season": {
   "fleet_pnl": -3344.76,
   "closed_total": 1022,
-  "open_total": 1,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 325, no open snipes right now.",
+   "doing": "Holding 1 snipe and tracking 328 fresh Solana launches.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 24,
@@ -118,8 +118,8 @@
     "Win rate": "12%",
     "PnL": "$-135.35",
     "Profit factor": "0.19",
-    "Watching": 325,
-    "Open": 0,
+    "Watching": 328,
+    "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
