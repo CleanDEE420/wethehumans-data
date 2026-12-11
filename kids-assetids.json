@@ -169,6 +169,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "npc-buck",
+      "name": "Buck",
+      "img": "kids-assetids/npc-buck.jpg",
+      "fbx": "npc-buck.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
