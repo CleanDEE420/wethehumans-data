@@ -59,6 +59,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "egg-super-rare",
+      "name": "The Super Rare Egg",
+      "img": "kids-assetids/egg-super-rare.jpg",
+      "fbx": "egg-super-rare.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
