@@ -99,6 +99,16 @@
       "assetId": "",
       "added": "2026-12-11",
       "got": ""
+    },
+    {
+      "id": "pet-dog",
+      "name": "The Dog",
+      "img": "kids-assetids/pet-dog.jpg",
+      "fbx": "pet-dog.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-11",
+      "got": ""
     }
   ]
 }
