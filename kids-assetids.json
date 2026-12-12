@@ -145,10 +145,10 @@
       "name": "The Collector Bee",
       "img": "kids-assetids/pet-collector-bee.jpg",
       "fbx": "pet-collector-bee.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "89965996685585",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "pet-helper-bee",
