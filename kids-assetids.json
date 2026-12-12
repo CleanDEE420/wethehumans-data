@@ -419,6 +419,16 @@
       "assetId": "",
       "added": "2026-12-12",
       "got": ""
+    },
+    {
+      "id": "border-corner",
+      "name": "The Border Corner Peak",
+      "img": "kids-assetids/border-corner.jpg",
+      "fbx": "border-corner.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-12",
+      "got": ""
     }
   ]
 }
