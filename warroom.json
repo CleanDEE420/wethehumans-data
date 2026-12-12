@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:44:54-06:00",
+ "generated_at": "2026-12-12T11:55:05-06:00",
  "season": {
   "fleet_pnl": -3389.59,
   "closed_total": 1048,
@@ -196,7 +196,7 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the morning pins \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
     "Jobs tracked on the board": 6,
     "Crew reporting in": "3 racers + ORBIT",
@@ -234,7 +234,7 @@
   },
   {
    "label": "Quote card pool",
-   "value": "83 posted of 113 cards \u2014 30 fresh on the bench"
+   "value": "84 posted of 113 cards \u2014 29 fresh on the bench"
   }
  ],
  "projects": [
