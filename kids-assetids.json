@@ -105,10 +105,10 @@
       "name": "The Dog",
       "img": "kids-assetids/pet-dog.jpg",
       "fbx": "pet-dog.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "129010797484257",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "pet-cat",
