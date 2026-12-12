@@ -389,6 +389,16 @@
       "assetId": "87702181912047",
       "added": "2026-12-11",
       "got": "2026-12-12"
+    },
+    {
+      "id": "border-mountain-a",
+      "name": "The Tall Border Mountain",
+      "img": "kids-assetids/border-mountain-a.jpg",
+      "fbx": "border-mountain-a.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-12",
+      "got": ""
     }
   ]
 }
