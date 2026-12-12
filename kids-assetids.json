@@ -15,10 +15,10 @@
       "name": "The Seed Stand",
       "img": "kids-assetids/seed-stand.jpg",
       "fbx": "seed-stand.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "102423929036815",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "egg-stand",
