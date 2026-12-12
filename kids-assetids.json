@@ -335,10 +335,10 @@
       "name": "The Wooden Arch",
       "img": "kids-assetids/deco-wooden-arch.jpg",
       "fbx": "deco-wooden-arch.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "125715976895485",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "deco-carved-totem",
