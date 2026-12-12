@@ -165,10 +165,10 @@
       "name": "The Opossum",
       "img": "kids-assetids/pet-opossum.jpg",
       "fbx": "pet-opossum.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "118218931773016",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "npc-buck",
