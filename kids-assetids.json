@@ -255,10 +255,10 @@
       "name": "The Garden Gnome",
       "img": "kids-assetids/deco-garden-gnome.jpg",
       "fbx": "deco-garden-gnome.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "103232260666464",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "deco-fountain",
