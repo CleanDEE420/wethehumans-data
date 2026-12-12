@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:00:19-06:00",
+ "generated_at": "2026-12-12T16:05:17-06:00",
  "season": {
   "fleet_pnl": -3389.59,
   "closed_total": 1048,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 284, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 285, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 41,
@@ -118,7 +118,7 @@
     "Win rate": "17%",
     "PnL": "$-187.77",
     "Profit factor": "0.29",
-    "Watching": 284,
+    "Watching": 285,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -141,7 +141,7 @@
    "alive": null,
    "doing": "Last review filed: KRYPTON nightly review \u2014 batch_full.py.",
    "stats": {
-    "Reviews done": "218/225",
+    "Reviews done": "218/226",
     "Reviews filed": 166,
     "Held in queue": 5,
     "Latest report": "2026-12-12-batch_full.py.md",
@@ -196,9 +196,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the 1:00 PM profile post \u2014 ",
+   "doing": "Review complete \u2014 chunk-12-done",
    "stats": {
-    "Jobs tracked on the board": 12,
+    "Jobs tracked on the board": 13,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 101,
     "Open decisions": 2,
