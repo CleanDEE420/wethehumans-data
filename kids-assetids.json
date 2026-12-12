@@ -235,10 +235,10 @@
       "name": "The Scarecrow",
       "img": "kids-assetids/deco-scarecrow.jpg",
       "fbx": "deco-scarecrow.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "85656580374514",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "deco-garden-lamp",
