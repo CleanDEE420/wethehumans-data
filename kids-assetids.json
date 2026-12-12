@@ -55,10 +55,10 @@
       "name": "The Epic Egg",
       "img": "kids-assetids/egg-epic.jpg",
       "fbx": "egg-epic.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "102706070699561",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "egg-super-rare",
