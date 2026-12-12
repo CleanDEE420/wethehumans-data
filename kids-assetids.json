@@ -65,10 +65,10 @@
       "name": "The Super Rare Egg",
       "img": "kids-assetids/egg-super-rare.jpg",
       "fbx": "egg-super-rare.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "81354517027559",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "pet-golden-fox",
