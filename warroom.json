@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11T22:24:55-06:00",
+ "generated_at": "2026-12-11T22:30:39-06:00",
  "season": {
-  "fleet_pnl": -3366.1,
-  "closed_total": 1044,
-  "open_total": 2,
+  "fleet_pnl": -3364.16,
+  "closed_total": 1045,
+  "open_total": 1,
   "milestones": [
    {
     "name": "First Blood",
@@ -110,23 +110,23 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 303 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 302, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
-    "Closed": 39,
-    "Record": "6W\u201333L",
-    "Win rate": "15%",
-    "PnL": "$-164.71",
-    "Profit factor": "0.31",
-    "Watching": 303,
-    "Open": 1,
+    "Closed": 40,
+    "Record": "7W\u201333L",
+    "Win rate": "18%",
+    "PnL": "$-162.77",
+    "Profit factor": "0.32",
+    "Watching": 302,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "Block 6 (final)": "100 closed \u00b7 24W\u201376L \u00b7 $-376.05",
-    "All-time": "858 closed \u00b7 221W\u2013637L \u00b7 $-3269.29",
+    "All-time": "859 closed \u00b7 222W\u2013637L \u00b7 $-3267.35",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 13
    },
@@ -200,7 +200,7 @@
    "stats": {
     "Jobs tracked on the board": 20,
     "Crew reporting in": "3 racers + ORBIT",
-    "Open tasks": 122,
+    "Open tasks": 100,
     "Open decisions": 1,
     "Projects": 21
    },
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-11 05:34 PM CT",
+ "projects_as_of": "2026-12-11 10:30 PM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
