@@ -435,10 +435,10 @@
       "name": "The Grassy Border Hill",
       "img": "kids-assetids/border-hill.jpg",
       "fbx": "border-hill.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "85200284923496",
       "added": "2026-12-12",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "border-pine-big",
