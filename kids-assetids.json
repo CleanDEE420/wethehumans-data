@@ -415,10 +415,10 @@
       "name": "The Low Border Ridge",
       "img": "kids-assetids/border-mountain-c.jpg",
       "fbx": "border-mountain-c.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "122093757489194",
       "added": "2026-12-12",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "border-corner",
