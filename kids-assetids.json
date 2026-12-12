@@ -95,10 +95,10 @@
       "name": "The Dragon",
       "img": "kids-assetids/pet-dragon.jpg",
       "fbx": "pet-dragon.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "105575356488249",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "pet-dog",
