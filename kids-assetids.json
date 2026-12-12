@@ -195,10 +195,10 @@
       "name": "Lily",
       "img": "kids-assetids/npc-lily.jpg",
       "fbx": "npc-lily.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "113169968695060",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "deco-flower-fence",
