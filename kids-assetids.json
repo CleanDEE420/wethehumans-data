@@ -125,10 +125,10 @@
       "name": "The Chicken",
       "img": "kids-assetids/pet-chicken.jpg",
       "fbx": "pet-chicken.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "105013048736291",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "pet-eagle",
