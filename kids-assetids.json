@@ -115,10 +115,10 @@
       "name": "The Cat",
       "img": "kids-assetids/pet-cat.jpg",
       "fbx": "pet-cat.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "73118064362311",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "pet-chicken",
