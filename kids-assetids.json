@@ -245,10 +245,10 @@
       "name": "The Garden Lamp",
       "img": "kids-assetids/deco-garden-lamp.jpg",
       "fbx": "deco-garden-lamp.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "119552484095639",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "deco-garden-gnome",
