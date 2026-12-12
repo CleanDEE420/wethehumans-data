@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T12:20:04-06:00",
+ "generated_at": "2026-12-12T12:35:15-06:00",
  "season": {
   "fleet_pnl": -3389.59,
   "closed_total": 1048,
-  "open_total": 1,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,7 +47,7 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 97,
@@ -55,7 +55,7 @@
     "Record": "64W\u201333L",
     "Win rate": "66%",
     "PnL": "$-31.81",
-    "Open": 0,
+    "Open": 1,
     "Profit factor": "0.62"
    },
    "demerits": [
