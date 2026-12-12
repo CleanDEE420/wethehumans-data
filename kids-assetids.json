@@ -425,10 +425,10 @@
       "name": "The Border Corner Peak",
       "img": "kids-assetids/border-corner.jpg",
       "fbx": "border-corner.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "109201524010738",
       "added": "2026-12-12",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "border-hill",
