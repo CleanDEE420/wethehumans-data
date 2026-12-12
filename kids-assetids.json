@@ -429,6 +429,16 @@
       "assetId": "",
       "added": "2026-12-12",
       "got": ""
+    },
+    {
+      "id": "border-hill",
+      "name": "The Grassy Border Hill",
+      "img": "kids-assetids/border-hill.jpg",
+      "fbx": "border-hill.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-12",
+      "got": ""
     }
   ]
 }
