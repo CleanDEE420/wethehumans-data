@@ -285,10 +285,10 @@
       "name": "The Log Planter",
       "img": "kids-assetids/deco-log-planter.jpg",
       "fbx": "deco-log-planter.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "136732829728300",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "deco-stump-table",
