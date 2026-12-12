@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11T21:25:27-06:00",
+ "generated_at": "2026-12-11T21:30:38-06:00",
  "season": {
-  "fleet_pnl": -3358.05,
-  "closed_total": 1041,
-  "open_total": 2,
+  "fleet_pnl": -3366.39,
+  "closed_total": 1042,
+  "open_total": 1,
   "milestones": [
    {
     "name": "First Blood",
@@ -110,25 +110,25 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 301 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 301, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
-    "Closed": 36,
-    "Record": "5W\u201331L",
+    "Closed": 37,
+    "Record": "5W\u201332L",
     "Win rate": "14%",
-    "PnL": "$-156.66",
-    "Profit factor": "0.31",
+    "PnL": "$-165.00",
+    "Profit factor": "0.30",
     "Watching": 301,
-    "Open": 1,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "Block 6 (final)": "100 closed \u00b7 24W\u201376L \u00b7 $-376.05",
-    "All-time": "855 closed \u00b7 220W\u2013635L \u00b7 $-3261.24",
+    "All-time": "856 closed \u00b7 220W\u2013636L \u00b7 $-3269.58",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 11
+    "Entries (24h)": 10
    },
    "demerits": [
     "Bag Holder \u00d7240"
