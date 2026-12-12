@@ -275,10 +275,10 @@
       "name": "The Birdhouse",
       "img": "kids-assetids/deco-birdhouse.jpg",
       "fbx": "deco-birdhouse.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "120835652122699",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "deco-log-planter",
