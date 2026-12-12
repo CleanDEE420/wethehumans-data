@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T04:34:38-06:00",
+ "generated_at": "2026-12-12T04:39:33-06:00",
  "season": {
   "fleet_pnl": -3389.16,
   "closed_total": 1046,
-  "open_total": 2,
+  "open_total": 3,
   "milestones": [
    {
     "name": "First Blood",
@@ -88,7 +88,7 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 3 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 52,
@@ -96,7 +96,7 @@
     "Record": "20W\u201332L",
     "Win rate": "38%",
     "PnL": "$-52.78",
-    "Open": 2,
+    "Open": 3,
     "Profit factor": "0.40"
    },
    "demerits": [
@@ -167,7 +167,7 @@
    "id": "dragnet",
    "name": "DRAGNET",
    "role": "Lead hunter",
-   "alive": null,
+   "alive": true,
    "doing": "Banking card shops state by state and small streamers on the side \u2014 outreach on hold, zero sends.",
    "stats": {
     "Shops banked": 4692,
