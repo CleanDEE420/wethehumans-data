@@ -205,10 +205,10 @@
       "name": "The Flower Fence",
       "img": "kids-assetids/deco-flower-fence.jpg",
       "fbx": "deco-flower-fence.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "96549171539229",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "deco-flower-pots",
