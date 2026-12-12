@@ -135,10 +135,10 @@
       "name": "The Eagle",
       "img": "kids-assetids/pet-eagle.jpg",
       "fbx": "pet-eagle.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "118748887827371",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "pet-collector-bee",
