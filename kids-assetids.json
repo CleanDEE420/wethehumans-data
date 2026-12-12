@@ -325,10 +325,10 @@
       "name": "The Campfire",
       "img": "kids-assetids/deco-campfire.jpg",
       "fbx": "deco-campfire.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "76622951044193",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "deco-wooden-arch",
