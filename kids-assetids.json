@@ -315,10 +315,10 @@
       "name": "The Lantern Post",
       "img": "kids-assetids/deco-lantern-post.jpg",
       "fbx": "deco-lantern-post.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "115818160420634",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "deco-campfire",
