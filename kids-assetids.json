@@ -365,10 +365,10 @@
       "name": "The Leafy Tree",
       "img": "kids-assetids/tree-leafy.jpg",
       "fbx": "tree-leafy.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "83425056684791",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "tree-pine",
