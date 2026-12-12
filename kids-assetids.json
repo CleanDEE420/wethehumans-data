@@ -185,10 +185,10 @@
       "name": "Ben",
       "img": "kids-assetids/npc-ben.jpg",
       "fbx": "npc-ben.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "96217830954800",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "npc-lily",
