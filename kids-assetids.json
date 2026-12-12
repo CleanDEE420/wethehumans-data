@@ -155,10 +155,10 @@
       "name": "The Helper Bee",
       "img": "kids-assetids/pet-helper-bee.jpg",
       "fbx": "pet-helper-bee.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "72950938234359",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "pet-opossum",
