@@ -45,10 +45,10 @@
       "name": "The Rare Egg",
       "img": "kids-assetids/egg-rare.jpg",
       "fbx": "egg-rare.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "82129605181510",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "egg-epic",
