@@ -7,20 +7,34 @@
     "title": "Your corner is open, Dad",
     "date": "Dec 6, 2026",
     "lines": [
-     "This is the owner's seat: every question, idea and picture verdict the boys send from their corners lands on this page, read live \u2014 nothing copied, nothing stale.",
+     "This is the owner's seat: every question, idea and picture verdict the boys send from their corners lands on this page, read live — nothing copied, nothing stale.",
      "Up top is the build record: v19 Big Sky through v27 Pretty Plants, one line each, with what's still staged (family playtest next, public launch on the family's word).",
-     "The note box at the bottom is yours \u2014 a farm note from the couch lands in Gumby's inbox labeled as yours."
+     "The note box at the bottom is yours — a farm note from the couch lands in Gumby's inbox labeled as yours."
     ]
    }
   ],
   "plot-1": [
+   {
+    "id": "v31-the-market-makeover-and-the-menu-wheel",
+    "version": "v31",
+    "title": "The market got a makeover - and your buttons are on a wheel now!",
+    "date": "Dec 12, 2026",
+    "lines": [
+     "KAEGEN'S MODELS ARE IN THE GAME: the stands Buck, Ben and Lily work at, your own farm stand, every pet, every egg, the trees and most decorations are real 3D models now - the ones Kaegen built and sent in today. Same farm, brand-new look!",
+     "CHECK THE SIZES: every model was measured against the old blocky versions before it went in, so nothing came out giant or tiny. The raccoon is the ruler - everything matches its chunky style.",
+     "NEW MENU WHEEL: the stack of buttons down the right side of the screen is GONE. Tap the wooden MENU button (top right) and a wheel pops up in the middle of the screen: Sell, Seeds, Pets, Decorate, Crop Book, Jobs and Settings. Tap one, the wheel closes, done. Nothing is lost - every button you had is on the wheel.",
+     "SIGNS BEHAVE NOW: floating signs only show when you are close to them, and they float up above the thing they name instead of sitting on it. No more wall of text across the whole map.",
+     "JOBS BOARD FIXED: the posts on the TODAY'S JOBS board were standing in front of the words and hiding the first and last letters. The board is turned the right way now - every word fits.",
+     "COMING NEXT - THE WORLD BORDER: Kaegen's mountain idea is next. The border will be real Blender models (mountains and big trees) that Kaegen makes and imports, not quick blocks - so it lands in the next update, as soon as the models come in. The edge of the map stays plain until then - that's on purpose, not a bug!"
+    ]
+   },
    {
     "id": "v30-specials-in-the-book-and-a-fuller-seed-shelf",
     "version": "v30",
     "title": "The lucky-harvest prices moved into your Crop Book - and Ben's shelf stays full!",
     "date": "Dec 8, 2026",
     "lines": [
-     "THE LUCKY LIST HAS A HOME AGAIN: when the big market board came out, the special-harvest prices lost their only sign. Open your Crop Book and scroll to the very bottom - there's a SPECIAL HARVESTS page now: Golden sells \u00d75, Fire \u00d73, Ice \u00d73, Storm \u00d74, Void \u00d74, Rainbow \u00d710, and Evolved \u00d78.",
+     "THE LUCKY LIST HAS A HOME AGAIN: when the big market board came out, the special-harvest prices lost their only sign. Open your Crop Book and scroll to the very bottom - there's a SPECIAL HARVESTS page now: Golden sells ×5, Fire ×3, Ice ×3, Storm ×4, Void ×4, Rainbow ×10, and Evolved ×8.",
      "HEAVIER = PRICIER: the bottom of that page says it plain - a heavier crop pays more coins when you sell it. Big heavy + a lucky color is the jackpot combo.",
      "BEN'S SHELF STAYS FULLER: Dad's call - the seed shop restocks every 2 minutes now (it was 5), 9 different crops sit on the shelf at once (it was 6), and each one lands with about twice as many seeds as before. When a seed you want sells out, the wait is short.",
      "RARE STAYS RARE: how OFTEN the fancy seeds show up didn't change - a Mythic is still a lucky sighting. It just doesn't vanish the second one player buys a couple."
@@ -134,12 +148,12 @@
     "date": "Dec 5, 2026",
     "id": "v17-map-polish",
     "lines": [
-     "The barn's roof is FIXED. It used to sag down in the middle like a valley \u2014 now it peaks at the top like a real barn roof, with a ridge cap, filled-in ends, and a little cupola sitting on top.",
+     "The barn's roof is FIXED. It used to sag down in the middle like a valley — now it peaks at the top like a real barn roof, with a ridge cap, filled-in ends, and a little cupola sitting on top.",
      "The silo next to it got a dome cap too, and the barn door has the red X brace now.",
-     "Trees got a glow-up: fuller, layered tops instead of one ball on a stick, and there are 3 kinds now \u2014 round leafy trees, tall pines, and pink blossom trees. Every tree is a little different, even the ones in the Back Woods.",
-     "The paths have stone edges now, and the fences have a gate where the middle path crosses \u2014 no more fence running straight across the walkway.",
+     "Trees got a glow-up: fuller, layered tops instead of one ball on a stick, and there are 3 kinds now — round leafy trees, tall pines, and pink blossom trees. Every tree is a little different, even the ones in the Back Woods.",
+     "The paths have stone edges now, and the fences have a gate where the middle path crosses — no more fence running straight across the walkway.",
      "Little stuff everywhere: grass has light and dark patches, worn dirt where you walk in front of your stand, lily pads on the pond, and hay bales by Lily's stand to match Buck's side.",
-     "Nothing about how the game plays changed \u2014 same prices, same boosts, same everything. It just looks more finished."
+     "Nothing about how the game plays changed — same prices, same boosts, same everything. It just looks more finished."
     ],
     "title": "The map got a polish",
     "version": "v17"
@@ -148,7 +162,7 @@
     "date": "Dec 5, 2026",
     "id": "v16-whole-farm-aura",
     "lines": [
-     "The gold circles are gone \u2014 they were too small and barely reached any plants.",
+     "The gold circles are gone — they were too small and barely reached any plants.",
      "Now every decoration you put out helps EVERY plant on your farm, no matter where it stands.",
      "The boosts add up: more decorations out = faster plants and better special chances for the whole farm (there is a top limit so it does not get silly).",
      "Your Aura Levels work the same as before and stack on top.",
@@ -161,10 +175,10 @@
     "date": "Dec 5, 2026",
     "id": "v15-wood-shelf",
     "lines": [
-     "8 new decorations that ONLY logs can buy \u2014 coins can't buy them: Birdhouse 12 logs \u00b7 Log Planter 15 \u00b7 Stump Table 18 \u00b7 Log Bench 30 \u00b7 Lantern Post 36 \u00b7 Campfire 45 \u00b7 Wooden Arch 90 \u00b7 Carved Totem 120.",
+     "8 new decorations that ONLY logs can buy — coins can't buy them: Birdhouse 12 logs · Log Planter 15 · Stump Table 18 · Log Bench 30 · Lantern Post 36 · Campfire 45 · Wooden Arch 90 · Carved Totem 120.",
      "The campfire really glows and puffs smoke.",
-     "Birdhouse, Lantern Post, and Wooden Arch come in 3 colors each \u2014 pick your color in the preview before you buy.",
-     "Every wood piece carries aura too, same as the coin ones \u2014 and the Carved Totem is the strongest piece in the game."
+     "Birdhouse, Lantern Post, and Wooden Arch come in 3 colors each — pick your color in the preview before you buy.",
+     "Every wood piece carries aura too, same as the coin ones — and the Carved Totem is the strongest piece in the game."
     ],
     "title": "The Wood Shelf",
     "version": "v15"
@@ -173,12 +187,12 @@
     "date": "Dec 5, 2026",
     "id": "v14-the-big-one",
     "lines": [
-     "The map got dressed: trees, fences, a pond, a windmill, a barn \u2014 plus butterflies, bees, birds, drifting clouds, swaying trees, and sparkles on crops that are ready.",
+     "The map got dressed: trees, fences, a pond, a windmill, a barn — plus butterflies, bees, birds, drifting clouds, swaying trees, and sparkles on crops that are ready.",
      "Selling feels better: coins spin and burst with sparkles, the +coins number floats up, and a big sale makes a big burst.",
-     "Look before you buy: tap any seed, egg, pet, or decoration to see it BIG and turning, with what it does and the price \u2014 then hit Buy.",
+     "Look before you buy: tap any seed, egg, pet, or decoration to see it BIG and turning, with what it does and the price — then hit Buy.",
      "Pet shop: bigger cards, and tapping a pet shows it big beside the list.",
-     "THE BACK WOODS: chop a tree 3 times and it falls \u2014 3 logs per tree, and they stack on your back where everyone can see them. Trees grow back in 2 minutes. Logs have 3 doors: (1) Buck pays 2 coins per log, (2) the chipper by your farm turns 3 logs into 1 Boost Mix, (3) save them for Wood Shelf decorations. Boost Mix: use it on a plant that's growing \u2014 it cuts the wait left in half and doubles its chance of coming up special.",
-     "Decorations + AURA: 7 coin decorations sit on pads around your plots. Each one has a gold circle \u2014 plants growing inside it grow faster and turn special more often. Every decoration adds aura points; your points add up across the whole farm, and every 25 points is +1 Aura Level, which boosts EVERY plant on your farm (+2% growth, +10% special chance per level)."
+     "THE BACK WOODS: chop a tree 3 times and it falls — 3 logs per tree, and they stack on your back where everyone can see them. Trees grow back in 2 minutes. Logs have 3 doors: (1) Buck pays 2 coins per log, (2) the chipper by your farm turns 3 logs into 1 Boost Mix, (3) save them for Wood Shelf decorations. Boost Mix: use it on a plant that's growing — it cuts the wait left in half and doubles its chance of coming up special.",
+     "Decorations + AURA: 7 coin decorations sit on pads around your plots. Each one has a gold circle — plants growing inside it grow faster and turn special more often. Every decoration adds aura points; your points add up across the whole farm, and every 25 points is +1 Aura Level, which boosts EVERY plant on your farm (+2% growth, +10% special chance per level)."
     ],
     "title": "The Big One",
     "version": "v14"
@@ -192,9 +206,9 @@
     "title": "Your corner is open",
     "date": "Dec 6, 2026",
     "lines": [
-     "This page is yours \u2014 same setup as your brothers' corners, built at your level: your role, your admin commands, and the Studio bench are all on it.",
+     "This page is yours — same setup as your brothers' corners, built at your level: your role, your admin commands, and the Studio bench are all on it.",
      "What's New (this feed) carries every game update from here on. Questions for Gumby works the same way as theirs: ask on the page, the answer lands on the page.",
-     "The picture wall takes verdicts \u2014 \ud83d\udc9a love it or \ud83d\udd27 change it \u2014 and the note box at the bottom takes text, a picture, or a voice clip."
+     "The picture wall takes verdicts — 💚 love it or 🔧 change it — and the note box at the bottom takes text, a picture, or a voice clip."
     ]
    },
    {
@@ -203,8 +217,8 @@
     "title": "You're the game admin now",
     "date": "Dec 6, 2026",
     "lines": [
-     "v21 put you inside the game as admin: !tp (plaza, shops, woods, farm1\u2013farm12), !goto and !bring for jumping to players or pulling them to you, and !announce \u2014 the red banner every player sees for 6 seconds.",
-     "The gate is your UserId (154099702) plus Dad's (354598110) \u2014 the check was tested against a display-name impostor with a different UserId, and it got nothing.",
+     "v21 put you inside the game as admin: !tp (plaza, shops, woods, farm1–farm12), !goto and !bring for jumping to players or pulling them to you, and !announce — the red banner every player sees for 6 seconds.",
+     "The gate is your UserId (154099702) plus Dad's (354598110) — the check was tested against a display-name impostor with a different UserId, and it got nothing.",
      "Publish proof: versionNumber 21, Dec 6, 2026. The full command list and the Studio bench live on this page, right under your name."
     ]
    }
