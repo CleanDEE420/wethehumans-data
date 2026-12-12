@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-11T11:40:00",
+ "generated": "2026-12-12T11:40:03",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 385,
-   "visits7d": 361,
+   "pageviews7d": 395,
+   "visits7d": 377,
    "by_day": [
-    {
-     "date": "2026-12-05",
-     "pageviews": 20,
-     "visits": 13
-    },
     {
      "date": "2026-12-06",
      "pageviews": 64,
@@ -39,8 +34,13 @@
     },
     {
      "date": "2026-12-11",
-     "pageviews": 11,
-     "visits": 11
+     "pageviews": 24,
+     "visits": 23
+    },
+    {
+     "date": "2026-12-12",
+     "pageviews": 17,
+     "visits": 17
     }
    ],
    "top_pages": [
@@ -50,32 +50,27 @@
     },
     {
      "path": "/home/",
-     "pageviews": 20
+     "pageviews": 23
     },
     {
      "path": "/",
-     "pageviews": 20
+     "pageviews": 22
+    },
+    {
+     "path": "/studio/",
+     "pageviews": 13
     },
     {
      "path": "/home-2/2016/2/3/utilitarian-centerpieces-r3bsk/",
      "pageviews": 12
-    },
-    {
-     "path": "/minecraft/skins/",
-     "pageviews": 11
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 13,
-   "visits7d": 12,
+   "pageviews7d": 8,
+   "visits7d": 8,
    "by_day": [
-    {
-     "date": "2026-12-05",
-     "pageviews": 5,
-     "visits": 4
-    },
     {
      "date": "2026-12-07",
      "pageviews": 4,
@@ -95,20 +90,15 @@
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 13
+     "pageviews": 8
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 38,
-   "visits7d": 14,
+   "pageviews7d": 12,
+   "visits7d": 10,
    "by_day": [
-    {
-     "date": "2026-12-05",
-     "pageviews": 26,
-     "visits": 4
-    },
     {
      "date": "2026-12-07",
      "pageviews": 5,
@@ -137,12 +127,8 @@
    ],
    "top_pages": [
     {
-     "path": "/app/",
-     "pageviews": 26
-    },
-    {
      "path": "/",
-     "pageviews": 9
+     "pageviews": 8
     },
     {
      "path": "/privacy/",
@@ -154,6 +140,10 @@
     },
     {
      "path": "/free-grade/",
+     "pageviews": 1
+    },
+    {
+     "path": "/app/",
      "pageviews": 1
     }
    ]
