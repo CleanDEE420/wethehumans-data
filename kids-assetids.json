@@ -75,10 +75,10 @@
       "name": "The Golden Fox",
       "img": "kids-assetids/pet-golden-fox.jpg",
       "fbx": "pet-golden-fox.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "91391468906615",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "pet-raccoon",
