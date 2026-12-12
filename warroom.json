@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:40:19-06:00",
+ "generated_at": "2026-12-12T16:55:27-06:00",
  "season": {
   "fleet_pnl": -3389.59,
   "closed_total": 1048,
@@ -138,8 +138,8 @@
    "id": "krypton",
    "name": "KRYPTON",
    "role": "Code reviewer",
-   "alive": null,
-   "doing": "Last review filed: KRYPTON nightly review \u2014 batch_full.py.",
+   "alive": true,
+   "doing": "Reviewing 2026-12-12-storefab-scanfixes right now.",
    "stats": {
     "Reviews done": "218/226",
     "Reviews filed": 166,
@@ -196,7 +196,7 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Review complete \u2014 chunk-12-done",
+   "doing": "Review complete \u2014 chunk-25-done",
    "stats": {
     "Jobs tracked on the board": 13,
     "Crew reporting in": "3 racers + ORBIT",
