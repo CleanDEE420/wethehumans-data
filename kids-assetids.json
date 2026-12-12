@@ -305,10 +305,10 @@
       "name": "The Log Bench",
       "img": "kids-assetids/deco-log-bench.jpg",
       "fbx": "deco-log-bench.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "98204714086831",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "deco-lantern-post",
