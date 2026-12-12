@@ -399,6 +399,16 @@
       "assetId": "",
       "added": "2026-12-12",
       "got": ""
+    },
+    {
+      "id": "border-mountain-b",
+      "name": "The Twin Border Peaks",
+      "img": "kids-assetids/border-mountain-b.jpg",
+      "fbx": "border-mountain-b.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-12",
+      "got": ""
     }
   ]
 }
