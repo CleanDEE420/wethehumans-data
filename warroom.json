@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:55:04-06:00",
+ "generated_at": "2026-12-11T20:00:07-06:00",
  "season": {
   "fleet_pnl": -3358.35,
   "closed_total": 1038,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 302 fresh Solana launches.",
+   "doing": "Holding 1 snipe and tracking 303 fresh Solana launches.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 33,
@@ -118,7 +118,7 @@
     "Win rate": "12%",
     "PnL": "$-156.96",
     "Profit factor": "0.28",
-    "Watching": 302,
+    "Watching": 303,
     "Open": 1,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
