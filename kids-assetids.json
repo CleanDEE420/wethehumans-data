@@ -355,10 +355,10 @@
       "name": "The Farm Stand",
       "img": "kids-assetids/farm-stand.jpg",
       "fbx": "farm-stand.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "118559296348833",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-12"
     },
     {
       "id": "tree-leafy",
