@@ -449,6 +449,16 @@
       "assetId": "",
       "added": "2026-12-12",
       "got": ""
+    },
+    {
+      "id": "border-leafy-big",
+      "name": "The Giant Border Leafy Tree",
+      "img": "kids-assetids/border-leafy-big.jpg",
+      "fbx": "border-leafy-big.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-12",
+      "got": ""
     }
   ]
 }
