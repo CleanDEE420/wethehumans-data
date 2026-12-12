@@ -409,6 +409,16 @@
       "assetId": "",
       "added": "2026-12-12",
       "got": ""
+    },
+    {
+      "id": "border-mountain-c",
+      "name": "The Low Border Ridge",
+      "img": "kids-assetids/border-mountain-c.jpg",
+      "fbx": "border-mountain-c.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-12",
+      "got": ""
     }
   ]
 }
