@@ -2,463 +2,463 @@
   "meshes": [
     {
       "added": "2026-12-11",
-      "assetId": "134898578745745",
+      "assetId": "",
       "fbx": "sell-stand.fbx",
-      "got": "2026-12-12",
+      "got": "",
       "id": "sell-stand",
       "img": "kids-assetids/sell-stand.jpg",
       "name": "The Sell Stand",
-      "status": "done"
+      "status": "waiting"
     },
     {
       "id": "seed-stand",
       "name": "The Seed Stand",
       "img": "kids-assetids/seed-stand.jpg",
       "fbx": "seed-stand.fbx",
-      "status": "done",
-      "assetId": "102423929036815",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "egg-stand",
       "name": "The Egg Stand",
       "img": "kids-assetids/egg-stand.jpg",
       "fbx": "egg-stand.fbx",
-      "status": "done",
-      "assetId": "116592062499064",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "egg-common",
       "name": "The Common Egg",
       "img": "kids-assetids/egg-common.jpg",
       "fbx": "egg-common.fbx",
-      "status": "done",
-      "assetId": "119115085823238",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "egg-rare",
       "name": "The Rare Egg",
       "img": "kids-assetids/egg-rare.jpg",
       "fbx": "egg-rare.fbx",
-      "status": "done",
-      "assetId": "82129605181510",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "egg-epic",
       "name": "The Epic Egg",
       "img": "kids-assetids/egg-epic.jpg",
       "fbx": "egg-epic.fbx",
-      "status": "done",
-      "assetId": "102706070699561",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "egg-super-rare",
       "name": "The Super Rare Egg",
       "img": "kids-assetids/egg-super-rare.jpg",
       "fbx": "egg-super-rare.fbx",
-      "status": "done",
-      "assetId": "81354517027559",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "pet-golden-fox",
       "name": "The Golden Fox",
       "img": "kids-assetids/pet-golden-fox.jpg",
       "fbx": "pet-golden-fox.fbx",
-      "status": "done",
-      "assetId": "91391468906615",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "pet-raccoon",
       "name": "The Raccoon",
       "img": "kids-assetids/pet-raccoon.jpg",
       "fbx": "pet-raccoon.fbx",
-      "status": "done",
-      "assetId": "132116208055843",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "pet-dragon",
       "name": "The Dragon",
       "img": "kids-assetids/pet-dragon.jpg",
       "fbx": "pet-dragon.fbx",
-      "status": "done",
-      "assetId": "105575356488249",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "pet-dog",
       "name": "The Dog",
       "img": "kids-assetids/pet-dog.jpg",
       "fbx": "pet-dog.fbx",
-      "status": "done",
-      "assetId": "129010797484257",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "pet-cat",
       "name": "The Cat",
       "img": "kids-assetids/pet-cat.jpg",
       "fbx": "pet-cat.fbx",
-      "status": "done",
-      "assetId": "73118064362311",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "pet-chicken",
       "name": "The Chicken",
       "img": "kids-assetids/pet-chicken.jpg",
       "fbx": "pet-chicken.fbx",
-      "status": "done",
-      "assetId": "105013048736291",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "pet-eagle",
       "name": "The Eagle",
       "img": "kids-assetids/pet-eagle.jpg",
       "fbx": "pet-eagle.fbx",
-      "status": "done",
-      "assetId": "118748887827371",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "pet-collector-bee",
       "name": "The Collector Bee",
       "img": "kids-assetids/pet-collector-bee.jpg",
       "fbx": "pet-collector-bee.fbx",
-      "status": "done",
-      "assetId": "89965996685585",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "pet-helper-bee",
       "name": "The Helper Bee",
       "img": "kids-assetids/pet-helper-bee.jpg",
       "fbx": "pet-helper-bee.fbx",
-      "status": "done",
-      "assetId": "72950938234359",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "pet-opossum",
       "name": "The Opossum",
       "img": "kids-assetids/pet-opossum.jpg",
       "fbx": "pet-opossum.fbx",
-      "status": "done",
-      "assetId": "118218931773016",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "npc-buck",
       "name": "Buck",
       "img": "kids-assetids/npc-buck.jpg",
       "fbx": "npc-buck.fbx",
-      "status": "done",
-      "assetId": "91251088382784",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "npc-ben",
       "name": "Ben",
       "img": "kids-assetids/npc-ben.jpg",
       "fbx": "npc-ben.fbx",
-      "status": "done",
-      "assetId": "96217830954800",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "npc-lily",
       "name": "Lily",
       "img": "kids-assetids/npc-lily.jpg",
       "fbx": "npc-lily.fbx",
-      "status": "done",
-      "assetId": "113169968695060",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-flower-fence",
       "name": "The Flower Fence",
       "img": "kids-assetids/deco-flower-fence.jpg",
       "fbx": "deco-flower-fence.fbx",
-      "status": "done",
-      "assetId": "96549171539229",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-flower-pots",
       "name": "The Flower Pots",
       "img": "kids-assetids/deco-flower-pots.jpg",
       "fbx": "deco-flower-pots.fbx",
-      "status": "done",
-      "assetId": "110790022817383",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-farm-banner",
       "name": "The Farm Banner",
       "img": "kids-assetids/deco-farm-banner.jpg",
       "fbx": "deco-farm-banner.fbx",
-      "status": "done",
-      "assetId": "114824588910766",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-scarecrow",
       "name": "The Scarecrow",
       "img": "kids-assetids/deco-scarecrow.jpg",
       "fbx": "deco-scarecrow.fbx",
-      "status": "done",
-      "assetId": "85656580374514",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-garden-lamp",
       "name": "The Garden Lamp",
       "img": "kids-assetids/deco-garden-lamp.jpg",
       "fbx": "deco-garden-lamp.fbx",
-      "status": "done",
-      "assetId": "119552484095639",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-garden-gnome",
       "name": "The Garden Gnome",
       "img": "kids-assetids/deco-garden-gnome.jpg",
       "fbx": "deco-garden-gnome.fbx",
-      "status": "done",
-      "assetId": "103232260666464",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-fountain",
       "name": "The Fountain",
       "img": "kids-assetids/deco-fountain.jpg",
       "fbx": "deco-fountain.fbx",
-      "status": "done",
-      "assetId": "129259150443126",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-birdhouse",
       "name": "The Birdhouse",
       "img": "kids-assetids/deco-birdhouse.jpg",
       "fbx": "deco-birdhouse.fbx",
-      "status": "done",
-      "assetId": "120835652122699",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-log-planter",
       "name": "The Log Planter",
       "img": "kids-assetids/deco-log-planter.jpg",
       "fbx": "deco-log-planter.fbx",
-      "status": "done",
-      "assetId": "136732829728300",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-stump-table",
       "name": "The Stump Table",
       "img": "kids-assetids/deco-stump-table.jpg",
       "fbx": "deco-stump-table.fbx",
-      "status": "done",
-      "assetId": "93796611307249",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-log-bench",
       "name": "The Log Bench",
       "img": "kids-assetids/deco-log-bench.jpg",
       "fbx": "deco-log-bench.fbx",
-      "status": "done",
-      "assetId": "98204714086831",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-lantern-post",
       "name": "The Lantern Post",
       "img": "kids-assetids/deco-lantern-post.jpg",
       "fbx": "deco-lantern-post.fbx",
-      "status": "done",
-      "assetId": "115818160420634",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-campfire",
       "name": "The Campfire",
       "img": "kids-assetids/deco-campfire.jpg",
       "fbx": "deco-campfire.fbx",
-      "status": "done",
-      "assetId": "76622951044193",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-wooden-arch",
       "name": "The Wooden Arch",
       "img": "kids-assetids/deco-wooden-arch.jpg",
       "fbx": "deco-wooden-arch.fbx",
-      "status": "done",
-      "assetId": "125715976895485",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "deco-carved-totem",
       "name": "The Carved Totem",
       "img": "kids-assetids/deco-carved-totem.jpg",
       "fbx": "deco-carved-totem.fbx",
-      "status": "done",
-      "assetId": "106117016793971",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "farm-stand",
       "name": "The Farm Stand",
       "img": "kids-assetids/farm-stand.jpg",
       "fbx": "farm-stand.fbx",
-      "status": "done",
-      "assetId": "118559296348833",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "tree-leafy",
       "name": "The Leafy Tree",
       "img": "kids-assetids/tree-leafy.jpg",
       "fbx": "tree-leafy.fbx",
-      "status": "done",
-      "assetId": "83425056684791",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "tree-pine",
       "name": "The Pine Tree",
       "img": "kids-assetids/tree-pine.jpg",
       "fbx": "tree-pine.fbx",
-      "status": "done",
-      "assetId": "72843107869016",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "tree-blossom",
       "name": "The Blossom Tree",
       "img": "kids-assetids/tree-blossom.jpg",
       "fbx": "tree-blossom.fbx",
-      "status": "done",
-      "assetId": "87702181912047",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-11",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "border-mountain-a",
       "name": "The Tall Border Mountain",
       "img": "kids-assetids/border-mountain-a.jpg",
       "fbx": "border-mountain-a.fbx",
-      "status": "done",
-      "assetId": "116445169972212",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-12",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "border-mountain-b",
       "name": "The Twin Border Peaks",
       "img": "kids-assetids/border-mountain-b.jpg",
       "fbx": "border-mountain-b.fbx",
-      "status": "done",
-      "assetId": "120009378133013",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-12",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "border-mountain-c",
       "name": "The Low Border Ridge",
       "img": "kids-assetids/border-mountain-c.jpg",
       "fbx": "border-mountain-c.fbx",
-      "status": "done",
-      "assetId": "122093757489194",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-12",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "border-corner",
       "name": "The Border Corner Peak",
       "img": "kids-assetids/border-corner.jpg",
       "fbx": "border-corner.fbx",
-      "status": "done",
-      "assetId": "109201524010738",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-12",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "border-hill",
       "name": "The Grassy Border Hill",
       "img": "kids-assetids/border-hill.jpg",
       "fbx": "border-hill.fbx",
-      "status": "done",
-      "assetId": "85200284923496",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-12",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "border-pine-big",
       "name": "The Giant Border Pine",
       "img": "kids-assetids/border-pine-big.jpg",
       "fbx": "border-pine-big.fbx",
-      "status": "done",
-      "assetId": "124505343500069",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-12",
-      "got": "2026-12-12"
+      "got": ""
     },
     {
       "id": "border-leafy-big",
       "name": "The Giant Border Leafy Tree",
       "img": "kids-assetids/border-leafy-big.jpg",
       "fbx": "border-leafy-big.fbx",
-      "status": "done",
-      "assetId": "92197796488633",
+      "status": "waiting",
+      "assetId": "",
       "added": "2026-12-12",
-      "got": "2026-12-12"
+      "got": ""
     }
   ]
 }
