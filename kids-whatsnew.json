@@ -15,6 +15,20 @@
   ],
   "plot-1": [
    {
+    "id": "meshid-fix-the-pieces-need-a-different-number",
+    "version": "fix",
+    "title": "The new pieces went in invisible - we need a different number!",
+    "date": "Dec 12, 2026",
+    "lines": [
+     "WHAT HAPPENED: the stands, pets, trees and eggs went into the game INVISIBLE. The words and the ground show fine - the pieces don't. Dad loaded in and saw it too.",
+     "WHY: every piece has TWO numbers. The one we used is the MODEL's number. The game needs the number of the MeshPart INSIDE the model - that one is called MeshId.",
+     "THE TILES: all 46 piece tiles are back to WAITING. They need the MeshId number this time.",
+     "KAEGEN - HOW TO GET IT (Studio): 1) Open Asset Manager and insert the piece's model. 2) In Explorer, click the MeshPart INSIDE the model (not the model itself). 3) In Properties, find MeshId - paste THAT number into the piece's tile. 4) If TextureID has a number too, send that in the tile note as well. 5) Delete the inserted model and close Studio with DON'T SAVE.",
+     "SELL STAND FIRST: do The Sell Stand before the rest - Gumby will put just that one in and check it shows up in the real game. Once it works, the rest can roll.",
+     "Nobody did anything wrong - the importer hands out the model's number first, and it looks just like the right one. Now we know."
+    ]
+   },
+   {
     "id": "v31-the-market-makeover-and-the-menu-wheel",
     "version": "v31",
     "title": "The market got a makeover - and your buttons are on a wheel now!",
@@ -200,6 +214,20 @@
   ],
   "plot-2": [
    {
+    "id": "meshid-fix-the-pieces-need-a-different-number",
+    "version": "fix",
+    "title": "The new pieces went in invisible - we need a different number!",
+    "date": "Dec 12, 2026",
+    "lines": [
+     "WHAT HAPPENED: the stands, pets, trees and eggs went into the game INVISIBLE. The words and the ground show fine - the pieces don't. Dad loaded in and saw it too.",
+     "WHY: every piece has TWO numbers. The one we used is the MODEL's number. The game needs the number of the MeshPart INSIDE the model - that one is called MeshId.",
+     "THE TILES: all 46 piece tiles are back to WAITING. They need the MeshId number this time.",
+     "KAEGEN - HOW TO GET IT (Studio): 1) Open Asset Manager and insert the piece's model. 2) In Explorer, click the MeshPart INSIDE the model (not the model itself). 3) In Properties, find MeshId - paste THAT number into the piece's tile. 4) If TextureID has a number too, send that in the tile note as well. 5) Delete the inserted model and close Studio with DON'T SAVE.",
+     "SELL STAND FIRST: do The Sell Stand before the rest - Gumby will put just that one in and check it shows up in the real game. Once it works, the rest can roll.",
+     "Nobody did anything wrong - the importer hands out the model's number first, and it looks just like the right one. Now we know."
+    ]
+   },
+   {
     "id": "v31-the-market-makeover-and-the-menu-wheel",
     "version": "v31",
     "title": "The market got a makeover - and your buttons are on a wheel now!",
@@ -384,6 +412,20 @@
    }
   ],
   "plot-3": [
+   {
+    "id": "meshid-fix-the-pieces-need-a-different-number",
+    "version": "fix",
+    "title": "The new pieces went in invisible - we need a different number!",
+    "date": "Dec 12, 2026",
+    "lines": [
+     "WHAT HAPPENED: the stands, pets, trees and eggs went into the game INVISIBLE. The words and the ground show fine - the pieces don't. Dad loaded in and saw it too.",
+     "WHY: every piece has TWO numbers. The one we used is the MODEL's number. The game needs the number of the MeshPart INSIDE the model - that one is called MeshId.",
+     "THE TILES: all 46 piece tiles are back to WAITING. They need the MeshId number this time.",
+     "KAEGEN - HOW TO GET IT (Studio): 1) Open Asset Manager and insert the piece's model. 2) In Explorer, click the MeshPart INSIDE the model (not the model itself). 3) In Properties, find MeshId - paste THAT number into the piece's tile. 4) If TextureID has a number too, send that in the tile note as well. 5) Delete the inserted model and close Studio with DON'T SAVE.",
+     "SELL STAND FIRST: do The Sell Stand before the rest - Gumby will put just that one in and check it shows up in the real game. Once it works, the rest can roll.",
+     "Nobody did anything wrong - the importer hands out the model's number first, and it looks just like the right one. Now we know."
+    ]
+   },
    {
     "id": "v31-the-market-makeover-and-the-menu-wheel",
     "version": "v31",
