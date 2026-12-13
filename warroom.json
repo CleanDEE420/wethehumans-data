@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:10:26-06:00",
+ "generated_at": "2026-12-13T16:20:34-06:00",
  "season": {
   "fleet_pnl": -3389.89,
   "closed_total": 1057,
@@ -196,9 +196,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the 4:00 PM profile post \u2014 ",
+   "doing": "Review complete \u2014 chunk-49-done",
    "stats": {
-    "Jobs tracked on the board": 20,
+    "Jobs tracked on the board": 19,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 102,
     "Open decisions": 1,
@@ -214,7 +214,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 03:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 04:13 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
