@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-13T11:40:12",
+ "generated": "2026-12-13T14:38:42",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 342,
-   "visits7d": 324,
+   "pageviews7d": 345,
+   "visits7d": 327,
    "by_day": [
     {
      "date": "2026-12-07",
@@ -39,14 +39,14 @@
     },
     {
      "date": "2026-12-13",
-     "pageviews": 7,
-     "visits": 7
+     "pageviews": 10,
+     "visits": 10
     }
    ],
    "top_pages": [
     {
      "path": "/want-checker/",
-     "pageviews": 25
+     "pageviews": 28
     },
     {
      "path": "/home/",
@@ -68,8 +68,8 @@
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 10,
-   "visits7d": 9,
+   "pageviews7d": 11,
+   "visits7d": 10,
    "by_day": [
     {
      "date": "2026-12-07",
@@ -90,12 +90,17 @@
      "date": "2026-12-12",
      "pageviews": 2,
      "visits": 1
+    },
+    {
+     "date": "2026-12-13",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 10
+     "pageviews": 11
     }
    ]
   },
