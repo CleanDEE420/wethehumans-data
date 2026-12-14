@@ -569,6 +569,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "farm-stand-03-yellow",
+      "name": "Farm Stand 3 \u2014 Yellow Awning",
+      "img": "kids-assetids/farm-stand-03-yellow.jpg",
+      "fbx": "farm-stand-03-yellow.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
