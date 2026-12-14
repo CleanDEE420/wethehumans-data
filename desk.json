@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14T22:43:09.463752+00:00",
+ "generated_at": "2026-12-14T22:48:01.839839+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-14 16:40 CST \u2014 37 new coins seen. \u00b7 264729 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-14 16:45 CST \u2014 43 new coins seen. \u00b7 264772 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-14T22:40:49.916168+00:00"
+   "detail": "journal last entry 2026-12-14T22:46:05.274566+00:00"
   },
   {
    "seat": "EQUITY",
@@ -212,7 +212,7 @@
    }
   ],
   "open": 0,
-  "watching": 348
+  "watching": 349
  },
  "racers": [
   {
@@ -222,9 +222,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 469.25,
-   "open": 1,
+   "open": 3,
    "last_close": "2026-12-14T14:15:06.014000+00:00",
-   "last_activity": "2026-12-14T21:15:01.996645+00:00",
+   "last_activity": "2026-12-14T22:45:02.390729+00:00",
    "closed": 100,
    "wins": 66,
    "losses": 34,
@@ -242,9 +242,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 488.77,
-   "open": 1,
+   "open": 3,
    "last_close": "2026-12-14T14:15:06.007000+00:00",
-   "last_activity": "2026-12-14T21:15:02.371840+00:00",
+   "last_activity": "2026-12-14T22:45:02.767732+00:00",
    "closed": 39,
    "wins": 24,
    "losses": 15,
@@ -1823,6 +1823,38 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-14T22:45:02.767732+00:00",
+   "racer": "GOVERNOR",
+   "kind": "enter",
+   "symbol": "SOL/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
+   "ts": "2026-12-14T22:45:02.390729+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "SOL/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
+   "ts": "2026-12-14T22:45:02.320736+00:00",
+   "racer": "GOVERNOR",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
+   "ts": "2026-12-14T22:45:01.962636+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-14T21:15:02.371840+00:00",
    "racer": "GOVERNOR",
    "kind": "enter",
@@ -1981,22 +2013,6 @@
    "suspect": false
   },
   {
-   "ts": "2026-12-14T02:00:02.071645+00:00",
-   "racer": "GOVERNOR",
-   "kind": "enter",
-   "symbol": "BTC/USD",
-   "pnl": null,
-   "reason": null
-  },
-  {
-   "ts": "2026-12-14T02:00:01.703111+00:00",
-   "racer": "RECOIL",
-   "kind": "enter",
-   "symbol": "BTC/USD",
-   "pnl": null,
-   "reason": null
-  },
-  {
    "ts": "2026-12-14T00:25:39.751739+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2071,26 +2087,6 @@
    "racer": "ORBIT",
    "kind": "enter",
    "symbol": "Vibed",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-13T03:21:00.637425+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "CTO",
-   "pnl": -5.99,
-   "reason": "trailing_-5%_from_peak",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-13T03:15:58.232596+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "CTO",
    "pnl": null,
    "reason": null,
    "stake": 25.0,
@@ -2219,14 +2215,6 @@
    "suspect": false
   },
   {
-   "ts": "2026-12-13T02:00:32.621000+00:00",
-   "racer": "RECOIL",
-   "kind": "exit",
-   "symbol": "SOL/USD",
-   "pnl": 0.08,
-   "reason": "exit_signal"
-  },
-  {
    "ts": "2026-12-13T01:05:48.178684+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2265,6 +2253,14 @@
    "reason": "trailing_-5%_from_peak",
    "stake": null,
    "suspect": false
+  },
+  {
+   "ts": "2026-12-12T16:35:15.369000+00:00",
+   "racer": "AMP",
+   "kind": "exit",
+   "symbol": "SOL/USD",
+   "pnl": -0.22,
+   "reason": "max_hold_6h"
   }
  ]
 }
