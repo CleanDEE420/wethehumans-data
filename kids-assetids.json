@@ -599,6 +599,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "farm-stand-06-blue",
+      "name": "Farm Stand 6 \u2014 Blue Awning",
+      "img": "kids-assetids/farm-stand-06-blue.jpg",
+      "fbx": "farm-stand-06-blue.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
