@@ -345,10 +345,10 @@
       "name": "The Carved Totem",
       "img": "kids-assetids/deco-carved-totem.jpg",
       "fbx": "deco-carved-totem.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "86789102061216",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-13"
     },
     {
       "id": "farm-stand",
