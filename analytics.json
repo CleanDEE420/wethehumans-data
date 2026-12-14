@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T03:00:15",
+ "generated": "2026-12-14T03:05:10",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
@@ -138,7 +138,15 @@
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 10
+     "pageviews": 8
+    },
+    {
+     "path": "/app/",
+     "pageviews": 3
+    },
+    {
+     "path": "/privacy/",
+     "pageviews": 1
     }
    ]
   }
