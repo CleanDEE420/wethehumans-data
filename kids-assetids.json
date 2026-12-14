@@ -295,10 +295,10 @@
       "name": "The Stump Table",
       "img": "kids-assetids/deco-stump-table.jpg",
       "fbx": "deco-stump-table.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "99882511777763",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-13"
     },
     {
       "id": "deco-log-bench",
