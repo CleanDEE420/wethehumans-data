@@ -619,6 +619,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "farm-stand-08-pink",
+      "name": "Farm Stand 8 \u2014 Pink Awning",
+      "img": "kids-assetids/farm-stand-08-pink.jpg",
+      "fbx": "farm-stand-08-pink.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
