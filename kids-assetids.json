@@ -405,10 +405,10 @@
       "name": "The Twin Border Peaks",
       "img": "kids-assetids/border-mountain-b.jpg",
       "fbx": "border-mountain-b.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "135699028538420",
       "added": "2026-12-12",
-      "got": ""
+      "got": "2026-12-13"
     },
     {
       "id": "border-mountain-c",
