@@ -499,6 +499,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "deco-lantern-post-ember-orange",
+      "name": "Lantern Post \u2014 Ember Orange",
+      "img": "kids-assetids/deco-lantern-post-ember-orange.jpg",
+      "fbx": "deco-lantern-post-ember-orange.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
