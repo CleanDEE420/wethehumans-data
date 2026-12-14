@@ -649,6 +649,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "farm-stand-11-sky",
+      "name": "Farm Stand 11 \u2014 Sky Awning",
+      "img": "kids-assetids/farm-stand-11-sky.jpg",
+      "fbx": "farm-stand-11-sky.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
