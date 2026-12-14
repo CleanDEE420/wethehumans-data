@@ -549,6 +549,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "farm-stand-01-red",
+      "name": "Farm Stand 1 \u2014 Red Awning",
+      "img": "kids-assetids/farm-stand-01-red.jpg",
+      "fbx": "farm-stand-01-red.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
