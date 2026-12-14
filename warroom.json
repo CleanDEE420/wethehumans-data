@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14T07:57:27-06:00",
+ "generated_at": "2026-12-14T08:17:34-06:00",
  "season": {
-  "fleet_pnl": -3405.27,
-  "closed_total": 1063,
-  "open_total": 3,
+  "fleet_pnl": -3405.59,
+  "closed_total": 1065,
+  "open_total": 1,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,15 +47,15 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 99,
-    "Road to 100": "99/100",
-    "Record": "66W\u201333L",
-    "Win rate": "67%",
-    "PnL": "$-30.59",
-    "Open": 1,
+    "Closed": 100,
+    "Road to 100": "100/100",
+    "Record": "66W\u201334L",
+    "Win rate": "66%",
+    "PnL": "$-30.75",
+    "Open": 0,
     "Profit factor": "0.64"
    },
    "demerits": [
@@ -68,16 +68,16 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 38,
-    "Road to 100": "38/100",
-    "Record": "24W\u201314L",
-    "Win rate": "63%",
-    "PnL": "$-11.07",
-    "Open": 1,
-    "Profit factor": "0.57"
+    "Closed": 39,
+    "Road to 100": "39/100",
+    "Record": "24W\u201315L",
+    "Win rate": "62%",
+    "PnL": "$-11.23",
+    "Open": 0,
+    "Profit factor": "0.56"
    },
    "demerits": [
     "Bag Holder \u00d73"
@@ -214,7 +214,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 07:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 08:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
