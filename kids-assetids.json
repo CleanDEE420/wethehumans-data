@@ -445,10 +445,10 @@
       "name": "The Giant Border Pine",
       "img": "kids-assetids/border-pine-big.jpg",
       "fbx": "border-pine-big.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "81653841527354",
       "added": "2026-12-12",
-      "got": ""
+      "got": "2026-12-13"
     },
     {
       "id": "border-leafy-big",
