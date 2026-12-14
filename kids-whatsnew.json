@@ -15,6 +15,19 @@
   ],
   "plot-1": [
    {
+    "id": "v32-the-great-fix-everything-shows",
+    "version": "v32",
+    "title": "The great fix is IN - everything shows, and the world got a border!",
+    "date": "Dec 13, 2026",
+    "lines": [
+     "THE FIX IS IN: Kaegen read the real MeshId numbers off all 46 pieces in Studio and sent them in - every single one. Gumby wired them all into the game tonight.",
+     "WHAT SHOWS NOW: Buck, Ben and Lily and their stands, your farm stand, every pet, every egg, the trees and every decoration - the real meshes, in the game at last.",
+     "NEW AROUND THE EDGE: a ring of mountains and giant trees now runs all the way around the farm world - that was Kaegen's border idea. No more sudden edge!",
+     "THE SEED STAND TOO: its number landed last and went in with all the rest - all 46 piece tiles are DONE, none left waiting.",
+     "Kaegen - this fix is yours. The importer handed out the wrong number the first time, and you dug out the right one 46 times."
+    ]
+   },
+   {
     "id": "meshid-fix-the-pieces-need-a-different-number",
     "version": "fix",
     "title": "The new pieces went in invisible - we need a different number!",
@@ -214,6 +227,19 @@
   ],
   "plot-2": [
    {
+    "id": "v32-the-great-fix-everything-shows",
+    "version": "v32",
+    "title": "The great fix is IN - everything shows, and the world got a border!",
+    "date": "Dec 13, 2026",
+    "lines": [
+     "THE FIX IS IN: Kaegen read the real MeshId numbers off all 46 pieces in Studio and sent them in - every single one. Gumby wired them all into the game tonight.",
+     "WHAT SHOWS NOW: Buck, Ben and Lily and their stands, your farm stand, every pet, every egg, the trees and every decoration - the real meshes, in the game at last.",
+     "NEW AROUND THE EDGE: a ring of mountains and giant trees now runs all the way around the farm world - that was Kaegen's border idea. No more sudden edge!",
+     "THE SEED STAND TOO: its number landed last and went in with all the rest - all 46 piece tiles are DONE, none left waiting.",
+     "Kaegen - this fix is yours. The importer handed out the wrong number the first time, and you dug out the right one 46 times."
+    ]
+   },
+   {
     "id": "meshid-fix-the-pieces-need-a-different-number",
     "version": "fix",
     "title": "The new pieces went in invisible - we need a different number!",
@@ -412,6 +438,19 @@
    }
   ],
   "plot-3": [
+   {
+    "id": "v32-the-great-fix-everything-shows",
+    "version": "v32",
+    "title": "The great fix is IN - everything shows, and the world got a border!",
+    "date": "Dec 13, 2026",
+    "lines": [
+     "THE FIX IS IN: Kaegen read the real MeshId numbers off all 46 pieces in Studio and sent them in - every single one. Gumby wired them all into the game tonight.",
+     "WHAT SHOWS NOW: Buck, Ben and Lily and their stands, your farm stand, every pet, every egg, the trees and every decoration - the real meshes, in the game at last.",
+     "NEW AROUND THE EDGE: a ring of mountains and giant trees now runs all the way around the farm world - that was Kaegen's border idea. No more sudden edge!",
+     "THE SEED STAND TOO: its number landed last and went in with all the rest - all 46 piece tiles are DONE, none left waiting.",
+     "Kaegen - this fix is yours. The importer handed out the wrong number the first time, and you dug out the right one 46 times."
+    ]
+   },
    {
     "id": "meshid-fix-the-pieces-need-a-different-number",
     "version": "fix",
