@@ -3,7 +3,14 @@
     "plot-0": [],
     "plot-1": [],
     "plot-2": [],
-    "plot-3": []
+    "plot-3": [
+      {
+        "date": "Dec 13, 2026",
+        "question": "what id do you need for the blender models",
+        "answer": "The Roblox asset ID — the long number Roblox gives each model after you import its .fbx file in Studio. Paste that number into that piece's tile on your corner, one number per piece. You nailed it: the 12 numbers you sent right after this (Border Corner Peak, Grassy Border Hill, Giant Border Leafy Tree, the 3 border mountains, Giant Border Pine, Campfire, Egg Stand, Sell Stand, Carved Totem, and Pine Tree) are all recorded and marked done.",
+        "status": "answered"
+      }
+    ]
   },
   "updated": "2026-12-06"
 }
