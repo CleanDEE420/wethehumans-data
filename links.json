@@ -205,6 +205,12 @@
    "external": true
   },
   {
+   "label": "🐘 Mastodon",
+   "desc": "@CleanDEE — the human stuff, mirrored on the fediverse",
+   "url": "https://mastodon.social/@CleanDEE",
+   "external": true
+  },
+  {
    "label": "📌 Pinterest",
    "desc": "wethehumanscool",
    "url": "https://www.pinterest.com/wethehumanscool/",
@@ -255,7 +261,7 @@
   {
    "label": "💬 Discord — the cleandee server",
    "desc": "Gaming, brand & community in one server — #drops channel for CleanCards",
-   "url": "https://discord.gg/ZxS2GpPkVu",
+   "url": "https://discord.gg/KXXX2Q4dBM",
    "external": true
   },
   {
@@ -284,7 +290,7 @@
   },
   {
    "label": "🎴 The Pokédex Chase",
-   "desc": "980 of 1,025 — scroll the binder, see the WANTED pockets",
+   "desc": "982 of 1,025 — scroll the binder, see the WANTED pockets",
    "url": "/pokedex/",
    "external": false
   },

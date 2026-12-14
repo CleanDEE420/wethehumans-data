@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-14T01:50:22",
+ "generated": "2026-12-14T03:00:15",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 369,
-   "visits7d": 353,
+   "pageviews7d": 370,
+   "visits7d": 354,
    "by_day": [
     {
      "date": "2026-12-08",
@@ -39,14 +39,14 @@
     },
     {
      "date": "2026-12-14",
-     "pageviews": 36,
-     "visits": 33
+     "pageviews": 37,
+     "visits": 34
     }
    ],
    "top_pages": [
     {
      "path": "/want-checker/",
-     "pageviews": 33
+     "pageviews": 34
     },
     {
      "path": "/",
@@ -138,15 +138,7 @@
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 8
-    },
-    {
-     "path": "/app/",
-     "pageviews": 3
-    },
-    {
-     "path": "/privacy/",
-     "pageviews": 1
+     "pageviews": 10
     }
    ]
   }
