@@ -519,6 +519,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "deco-wooden-arch-festival-red",
+      "name": "Wooden Arch \u2014 Festival Red",
+      "img": "kids-assetids/deco-wooden-arch-festival-red.jpg",
+      "fbx": "deco-wooden-arch-festival-red.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
