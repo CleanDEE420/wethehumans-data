@@ -609,6 +609,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "farm-stand-07-purple",
+      "name": "Farm Stand 7 \u2014 Purple Awning",
+      "img": "kids-assetids/farm-stand-07-purple.jpg",
+      "fbx": "farm-stand-07-purple.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
