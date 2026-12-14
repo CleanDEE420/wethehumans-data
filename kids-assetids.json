@@ -589,6 +589,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "farm-stand-05-teal",
+      "name": "Farm Stand 5 \u2014 Teal Awning",
+      "img": "kids-assetids/farm-stand-05-teal.jpg",
+      "fbx": "farm-stand-05-teal.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
