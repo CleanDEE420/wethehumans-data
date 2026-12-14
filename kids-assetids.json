@@ -375,10 +375,10 @@
       "name": "The Pine Tree",
       "img": "kids-assetids/tree-pine.jpg",
       "fbx": "tree-pine.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "81283314717425",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-13"
     },
     {
       "id": "tree-blossom",
