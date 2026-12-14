@@ -479,6 +479,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "deco-birdhouse-sunny-yellow",
+      "name": "Birdhouse \u2014 Sunny Yellow",
+      "img": "kids-assetids/deco-birdhouse-sunny-yellow.jpg",
+      "fbx": "deco-birdhouse-sunny-yellow.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
