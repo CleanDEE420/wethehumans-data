@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-14T03:05:10",
+ "generated": "2026-12-14T11:39:40",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 370,
-   "visits7d": 354,
+   "pageviews7d": 384,
+   "visits7d": 368,
    "by_day": [
     {
      "date": "2026-12-08",
@@ -39,18 +39,18 @@
     },
     {
      "date": "2026-12-14",
-     "pageviews": 37,
-     "visits": 34
+     "pageviews": 51,
+     "visits": 48
     }
    ],
    "top_pages": [
     {
      "path": "/want-checker/",
-     "pageviews": 34
+     "pageviews": 39
     },
     {
      "path": "/",
-     "pageviews": 18
+     "pageviews": 20
     },
     {
      "path": "/home/",
@@ -58,7 +58,7 @@
     },
     {
      "path": "/links/",
-     "pageviews": 13
+     "pageviews": 14
     },
     {
      "path": "/home-2/2016/2/3/utilitarian-centerpieces-r3bsk/",
@@ -68,8 +68,8 @@
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 8,
-   "visits7d": 7,
+   "pageviews7d": 18,
+   "visits7d": 10,
    "by_day": [
     {
      "date": "2026-12-08",
@@ -93,21 +93,21 @@
     },
     {
      "date": "2026-12-14",
-     "pageviews": 1,
-     "visits": 1
+     "pageviews": 11,
+     "visits": 4
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 8
+     "pageviews": 18
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 12,
-   "visits7d": 10,
+   "pageviews7d": 13,
+   "visits7d": 11,
    "by_day": [
     {
      "date": "2026-12-08",
@@ -133,12 +133,17 @@
      "date": "2026-12-12",
      "pageviews": 5,
      "visits": 3
+    },
+    {
+     "date": "2026-12-14",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 8
+     "pageviews": 9
     },
     {
      "path": "/app/",
