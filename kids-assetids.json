@@ -2,13 +2,13 @@
   "meshes": [
     {
       "added": "2026-12-11",
-      "assetId": "",
+      "assetId": "101952086125413",
       "fbx": "sell-stand.fbx",
-      "got": "",
+      "got": "2026-12-13",
       "id": "sell-stand",
       "img": "kids-assetids/sell-stand.jpg",
       "name": "The Sell Stand",
-      "status": "waiting"
+      "status": "done"
     },
     {
       "id": "seed-stand",
