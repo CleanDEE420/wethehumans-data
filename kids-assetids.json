@@ -215,10 +215,10 @@
       "name": "The Flower Pots",
       "img": "kids-assetids/deco-flower-pots.jpg",
       "fbx": "deco-flower-pots.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "109684516379548",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-13"
     },
     {
       "id": "deco-farm-banner",
