@@ -225,10 +225,10 @@
       "name": "The Farm Banner",
       "img": "kids-assetids/deco-farm-banner.jpg",
       "fbx": "deco-farm-banner.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "85765159160680",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-13"
     },
     {
       "id": "deco-scarecrow",
