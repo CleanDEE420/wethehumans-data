@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14T16:43:21-06:00",
+ "generated_at": "2026-12-14T16:48:13-06:00",
  "season": {
   "fleet_pnl": -3389.03,
   "closed_total": 1066,
-  "open_total": 4,
+  "open_total": 8,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,7 +47,7 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Holding 3 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 100,
@@ -55,7 +55,7 @@
     "Record": "66W\u201334L",
     "Win rate": "66%",
     "PnL": "$-30.75",
-    "Open": 1,
+    "Open": 3,
     "Profit factor": "0.64"
    },
    "demerits": [
@@ -68,7 +68,7 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Holding 3 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 39,
@@ -76,7 +76,7 @@
     "Record": "24W\u201315L",
     "Win rate": "62%",
     "PnL": "$-11.23",
-    "Open": 1,
+    "Open": 3,
     "Profit factor": "0.56"
    },
    "demerits": [
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 348, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 349, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 53,
@@ -118,7 +118,7 @@
     "Win rate": "17%",
     "PnL": "$-188.52",
     "Profit factor": "0.39",
-    "Watching": 348,
+    "Watching": 349,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
