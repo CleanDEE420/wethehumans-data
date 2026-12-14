@@ -509,6 +509,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "deco-lantern-post-moon-white",
+      "name": "Lantern Post \u2014 Moon White",
+      "img": "kids-assetids/deco-lantern-post-moon-white.jpg",
+      "fbx": "deco-lantern-post-moon-white.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
