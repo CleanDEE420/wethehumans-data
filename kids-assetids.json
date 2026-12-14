@@ -639,6 +639,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "farm-stand-10-lime",
+      "name": "Farm Stand 10 \u2014 Lime Awning",
+      "img": "kids-assetids/farm-stand-10-lime.jpg",
+      "fbx": "farm-stand-10-lime.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
