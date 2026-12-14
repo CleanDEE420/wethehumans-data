@@ -265,10 +265,10 @@
       "name": "The Fountain",
       "img": "kids-assetids/deco-fountain.jpg",
       "fbx": "deco-fountain.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "70865386959029",
       "added": "2026-12-11",
-      "got": ""
+      "got": "2026-12-13"
     },
     {
       "id": "deco-birdhouse",
