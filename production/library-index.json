@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13",
- "count": 3894,
+ "generated": "2026-12-14",
+ "count": 3948,
  "items": [
   {
    "kind": "card",
@@ -1201,6 +1201,90 @@
    "state": "live",
    "url": "https://eximioushuman.com/card/100/",
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-bb179f757b60c0.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1000,
+   "title": "One Desert Plant Lives on Just Two Leaves",
+   "topic": "Nature",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/1000/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-95c0640330ea2c.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1001,
+   "title": "The World's Largest Salt Flat Is a Dried-Up Lake",
+   "topic": "Earth & Ocean",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/1001/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-64fb855c9e8235.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1002,
+   "title": "A Derecho Is a Windstorm That Runs Straight",
+   "topic": "Weather",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/1002/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-960bed845e2461.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1003,
+   "title": "One Fruit Gives You Two Spices",
+   "topic": "Food",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/1003/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-af60d24fb40f89.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1004,
+   "title": "Pluto Has a Heart, and It Is a Glacier",
+   "topic": "Space",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/1004/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-88dfeb4cbfff03.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1005,
+   "title": "The Hardest Thing in Your Body Caps Your Teeth",
+   "topic": "The Body",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/1005/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-d303a0b548f4dc.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1006,
+   "title": "\"Hazard\" Started as a Dice Game",
+   "topic": "Words & Language",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/1006/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-76c529e4cce2fb.webp"
   },
   {
    "kind": "card",
@@ -10299,6 +10383,1065 @@
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-c4d778107c7193.webp"
   },
   {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 899,
+   "title": "The Narwhal's Horn Is Really a Tooth",
+   "topic": "Animals",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/899/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 900,
+   "title": "The Baobab Carries Its Water Inside Its Trunk",
+   "topic": "Nature",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/900/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-247044619b9583.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 901,
+   "title": "Mangroves Are Trees That Grow in Salt Water",
+   "topic": "Earth & Ocean",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/901/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 902,
+   "title": "Virga Is Rain That Never Reaches the Ground",
+   "topic": "Weather",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/902/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 903,
+   "title": "Fresh Pineapple Keeps Gelatin From Setting",
+   "topic": "Food",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/903/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 904,
+   "title": "The Moon Is Always Half-Lit, Even When It Looks Like a Sliver",
+   "topic": "Space",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/904/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 905,
+   "title": "You Make About One to Two Liters of Saliva Every Day",
+   "topic": "The Body",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/905/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-9fecc5c6ff12de.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 906,
+   "title": "The Ampersand Once Stood Right After Z in the Alphabet",
+   "topic": "Words & Language",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/906/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-13b12c441cf5ae.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 907,
+   "title": "One Decree in Three Scripts Unlocked Egypt's Hieroglyphs",
+   "topic": "History & Firsts",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/907/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-04c71c60d291a0.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 908,
+   "title": "An SSD Stores Your Files With No Moving Parts at All",
+   "topic": "Technology",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/908/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-c4f29398d7da76.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 909,
+   "title": "A GFCI Outlet Watches the Current Like a Balance",
+   "topic": "How Everyday Things Work",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/909/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-1a94d6033e3c76.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 910,
+   "title": "Instant Coffee Is Real Coffee With the Water Taken Out",
+   "topic": "How It's Made",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/910/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-346de9f57bea0b.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 911,
+   "title": "Three Gorges Dam Turned a River Into a Powerhouse",
+   "topic": "Engineering Wonders",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/911/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-370073cc360557.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 912,
+   "title": "The Green Flash Is the Sun's Last Color to Set",
+   "topic": "Light & Color",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/912/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 913,
+   "title": "The Water Clock Stole Time One Drip at a Time",
+   "topic": "Time & Calendar",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/913/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 916,
+   "title": "A Giant AI Model Can Answer Using Only a Few of Its Experts",
+   "topic": "AI & Tech",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/916/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-f7f51a9a9c051a.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 917,
+   "title": "The Kernel Trick Untangles Data Without Ever Moving It",
+   "topic": "AI & Tech",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/917/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 918,
+   "title": "MYTH-BUST: A Forced Smile Barely Nudges Your Mood",
+   "topic": "Proven Psychology",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/918/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-7d01273a50de5e.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 919,
+   "title": "Meeting the Other Group Really Does Shrink Prejudice",
+   "topic": "Proven Psychology",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/919/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 920,
+   "title": "If God Can End All Evil, Why Is There Any?",
+   "topic": "Philosophy & Big Questions",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/920/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 921,
+   "title": "Ada Yonath Mapped the \"Impossible\" Ribosome",
+   "topic": "Biography & Lives",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/921/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-06eeb541f5ee84.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 922,
+   "title": "The Blue Pigment That Slowly Turns Green",
+   "topic": "Art & How It's Made",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/922/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-23468cc29bd884.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 923,
+   "title": "Suriname: One of South America's Smallest Countries, Mostly Rainforest",
+   "topic": "Geography, Places & Peoples",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/923/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-c7ac922bd8ccfb.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 924,
+   "title": "A Beaver's Front Teeth Are Orange Because of Iron",
+   "topic": "Animals",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/924/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 925,
+   "title": "A Whole Forest in Utah Is One Single Tree",
+   "topic": "Nature",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/925/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 926,
+   "title": "Glacier Ice Is Blue Because the Air Got Squeezed Out",
+   "topic": "Earth & Ocean",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/926/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 927,
+   "title": "An Icicle Grows Longer at Its Tip, One Thin Film at a Time",
+   "topic": "Weather",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/927/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 928,
+   "title": "Green, Black, and Oolong Tea All Come From One Plant",
+   "topic": "Food",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/928/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 929,
+   "title": "The Asteroid Belt Is Mostly Empty Space",
+   "topic": "Space",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/929/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 930,
+   "title": "Tiny Crystals in Your Inner Ear Tell You Which Way Is Down",
+   "topic": "The Body",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/930/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 931,
+   "title": "One Sentence Can Hold the Whole Alphabet",
+   "topic": "Words & Language",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/931/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-71af62ba03fd25.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 932,
+   "title": "The First Vending Machine Sold Holy Water",
+   "topic": "History & Firsts",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/932/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-3c0e491c5bf94b.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 933,
+   "title": "Deleted Files Are Not Really Gone",
+   "topic": "Technology",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/933/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-35f10e0b2a0358.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 934,
+   "title": "Silicone Bakeware Bends, So the Cake Lets Go",
+   "topic": "How Everyday Things Work",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/934/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 935,
+   "title": "A Solar Panel Starts as Sand and Ends Under Glass",
+   "topic": "How It's Made",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/935/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 936,
+   "title": "The Longest Railway Tunnel Runs Flat Under the Alps",
+   "topic": "Engineering Wonders",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/936/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 937,
+   "title": "Some Rocks Stay Plain Until Ultraviolet Light Arrives",
+   "topic": "Light & Color",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/937/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 938,
+   "title": "A Sundial and a Clock Can Honestly Disagree",
+   "topic": "Time & Calendar",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/938/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-a08c89f1a02f9a.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 941,
+   "title": "An AI Assistant Waits for Orders. An AI Agent Makes a Plan.",
+   "topic": "AI & Tech",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/941/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 942,
+   "title": "A Small AI Can Learn by Copying a Big One's Answers",
+   "topic": "AI & Tech",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/942/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-bc166bda510f0c.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 943,
+   "title": "Even Experts Miss What's Right in Front of Them",
+   "topic": "Proven Psychology",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/943/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-f86a7b24127bdb.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 944,
+   "title": "Venting Your Anger Doesn't Blow Off Steam",
+   "topic": "Proven Psychology",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/944/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 945,
+   "title": "The Hard Problem: Why Does Brain Activity Feel Like Anything?",
+   "topic": "Philosophy & Big Questions",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/945/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 946,
+   "title": "Norman Borlaug Bred a Shorter Wheat, and Harvests Leapt",
+   "topic": "Biography & Lives",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/946/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 947,
+   "title": "Pointillism: Painting an Image Out of Separate Dots",
+   "topic": "Art & How It's Made",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/947/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 948,
+   "title": "Borneo: One Island, Three Countries, the World's Third Largest",
+   "topic": "Geography, Places & Peoples",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/948/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 949,
+   "title": "A Horseshoe Crab's Blue Blood Tests Our Medicines",
+   "topic": "Animals",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/949/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 950,
+   "title": "Coast Redwoods Drink Fog Through Their Leaves",
+   "topic": "Nature",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/950/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 951,
+   "title": "An Atoll Is a Volcano That Sank Beneath Its Own Coral Ring",
+   "topic": "Earth & Ocean",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/951/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 952,
+   "title": "A Green Sky Does Not Mean a Tornado Is Coming",
+   "topic": "Weather",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/952/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-dedab15867b4e9.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 953,
+   "title": "Cinnamon Sticks Are Bark, Rolled Into Quills",
+   "topic": "Food",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/953/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 954,
+   "title": "Halley's Comet Keeps an Appointment It Made in 1758",
+   "topic": "Space",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/954/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-08a26e60bdc60c.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 955,
+   "title": "One Tiny Letter of DNA Decides Whether Your Earwax Is Wet or Dry",
+   "topic": "The Body",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/955/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 956,
+   "title": "Dord: The Dictionary Word That Never Existed",
+   "topic": "Words & Language",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/956/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-32569e4d4eba92.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 957,
+   "title": "The World's First Novel Was Finished Around 1010 in Japan",
+   "topic": "History & Firsts",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/957/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-00ab8af1487ed2.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 958,
+   "title": "The First Smiley Was Three Plain Keyboard Characters",
+   "topic": "Technology",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/958/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 959,
+   "title": "One Wire, Three Jobs: The Safety Pin That Hides Its Own Point",
+   "topic": "How Everyday Things Work",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/959/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-a0cd71d34180cb.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 960,
+   "title": "A Safety Match Keeps Its Fire Split in Two",
+   "topic": "How It's Made",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/960/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 961,
+   "title": "The Tallest Tower Stands on a Y",
+   "topic": "Engineering Wonders",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/961/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 962,
+   "title": "An Aurora's Color Is a Gas, Caught at a Height",
+   "topic": "Light & Color",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/962/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 963,
+   "title": "A Blue Moon Is Not Blue. It Is a Second One.",
+   "topic": "Time & Calendar",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/963/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-24548bb18a371b.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 966,
+   "title": "How a Scanner Turns a Page Into Editable Text",
+   "topic": "AI & Tech",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/966/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-0acf3a29c03d8e.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 967,
+   "title": "A Translator Program Reads the Whole Sentence First",
+   "topic": "AI & Tech",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/967/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-b1437755928bc6.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 968,
+   "title": "You Remember What You Produce Better Than What You Read",
+   "topic": "Proven Psychology",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/968/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-ceb5a21c741140.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 969,
+   "title": "Being Cut Off From People Carries a Measurable Risk of Early Death",
+   "topic": "Proven Psychology",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/969/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 970,
+   "title": "Twin Earth: Two Identical People, Two Different Meanings for Water",
+   "topic": "Philosophy & Big Questions",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/970/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-52ac6768ce5bb8.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 971,
+   "title": "Barbara McClintock Saw Genes Move in Corn \u2014 and Waited Decades for Belief",
+   "topic": "Biography & Lives",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/971/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-57d5333b69ee82.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 972,
+   "title": "Lost Wax: The Bronze Copy Starts by Destroying the Wax Original",
+   "topic": "Art & How It's Made",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/972/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 973,
+   "title": "Bhutan: A Landlocked Kingdom Stacked in Three Bands of Mountains",
+   "topic": "Geography, Places & Peoples",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/973/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 974,
+   "title": "Koalas Have Fingerprints Just Like Yours",
+   "topic": "Animals",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/974/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 975,
+   "title": "Giant Kelp Can Grow Two Feet in a Single Day",
+   "topic": "Nature",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/975/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 976,
+   "title": "The Gulf Stream Is a River of Warm Water in the Ocean",
+   "topic": "Earth & Ocean",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/976/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 977,
+   "title": "Lenticular Clouds Hover in Place While Wind Blows Through Them",
+   "topic": "Weather",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/977/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 978,
+   "title": "Cashews Are Not True Nuts \u2014 and Their Shells Can Blister Skin",
+   "topic": "Food",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/978/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 979,
+   "title": "Olympus Mons: The Volcano That Towers Over Everest",
+   "topic": "Space",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/979/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 980,
+   "title": "Your Heart Beats About 100,000 Times Every Day",
+   "topic": "The Body",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/980/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 981,
+   "title": "\"Candidate\" Comes From a White Toga",
+   "topic": "Words & Language",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/981/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 982,
+   "title": "The First Olympic Games Had Exactly One Event",
+   "topic": "History & Firsts",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/982/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-67e107d93025a1.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 983,
+   "title": "QR Codes Were Built to Track Car Parts",
+   "topic": "Technology",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/983/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-20e05f00aec15f.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 984,
+   "title": "Your Seat Belt Locks Itself With a Swinging Pendulum",
+   "topic": "How Everyday Things Work",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/984/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 985,
+   "title": "Soap Is What Happens When Fat Meets a Strong Alkali",
+   "topic": "How It's Made",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/985/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 986,
+   "title": "The Golden Gate Bridge Is Orange on Purpose \u2014 and the Orange Came First",
+   "topic": "Engineering Wonders",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/986/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-2e3e2b9de9e082.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 987,
+   "title": "The Ring Around the Sun Is Always 22 Degrees Wide",
+   "topic": "Light & Color",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/987/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 988,
+   "title": "The Pendulum Clock Cut the Day's Error to Under a Minute",
+   "topic": "Time & Calendar",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/988/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-b4348878901666.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 991,
+   "title": "AI Learns by Walking Downhill Toward Less Error",
+   "topic": "AI & Tech",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/991/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 992,
+   "title": "AI's Error Travels Backward to Assign the Blame",
+   "topic": "AI & Tech",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/992/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 993,
+   "title": "MYTH-BUST: Being Firstborn Doesn't Build Your Personality",
+   "topic": "Proven Psychology",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/993/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 994,
+   "title": "Exercise Lifted Depression in Trial After Trial",
+   "topic": "Proven Psychology",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/994/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 995,
+   "title": "Pascal's Wager: A Bet, Not a Proof",
+   "topic": "Philosophy & Big Questions",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/995/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-861417b2bce7ac.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 996,
+   "title": "Mercator Put the World on a Grid for Sailors",
+   "topic": "Biography & Lives",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/996/",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-6ac3be86990cc8.webp"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 997,
+   "title": "Impasto: Paint Thick Enough to Catch the Light",
+   "topic": "Art & How It's Made",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/997/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 998,
+   "title": "Iceland Sits Astride Two Tectonic Plates",
+   "topic": "Geography, Places & Peoples",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/998/"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 999,
+   "title": "The Pangolin Wears Armor Made of Fingernail",
+   "topic": "Animals",
+   "lane": "wonder",
+   "accent": "#F08A24",
+   "state": "live",
+   "url": "https://eximioushuman.com/card/999/"
+  },
+  {
    "kind": "short",
    "area": "Stay Curious",
    "num": "087",
@@ -13351,66 +14494,43 @@
    "num": "828",
    "title": "The Suez Canal Sails Flat, at Sea Level",
    "topic": "wonder",
-   "state": "UNVERIFIED",
+   "state": "BANKED",
    "date": "2026-12-13",
    "file": "~/workspace/your_files/stay-curious-videos/2026-12-13-card828-wonder.mp4",
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-762cd281db6a60.webp"
   },
   {
-   "kind": "card",
+   "kind": "short",
    "area": "Stay Curious",
-   "num": 1000,
-   "title": "One Desert Plant Lives on Just Two Leaves",
-   "topic": "Nature",
-   "state": "banked"
+   "num": "824",
+   "title": "Your Phone's GPS Works With No Cell Signal",
+   "topic": "wonder",
+   "state": "BANKED",
+   "date": "2026-12-13",
+   "file": "~/workspace/your_files/stay-curious-videos/2026-12-13-card824-wonder.mp4",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-eb2e7e05bc6c34.webp"
   },
   {
-   "kind": "card",
+   "kind": "short",
    "area": "Stay Curious",
-   "num": 1001,
-   "title": "The World's Largest Salt Flat Is a Dried-Up Lake",
-   "topic": "Earth & Ocean",
-   "state": "banked"
+   "num": "822",
+   "title": "A Quarter-Turn of Steel Is What Holds a Ship's Cargo Stack Together",
+   "topic": "wonder",
+   "state": "BANKED",
+   "date": "2026-12-14",
+   "file": "~/workspace/your_files/stay-curious-videos/2026-12-14-card822-wonder.mp4",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-aa670e126f763a.webp"
   },
   {
-   "kind": "card",
+   "kind": "short",
    "area": "Stay Curious",
-   "num": 1002,
-   "title": "A Derecho Is a Windstorm That Runs Straight",
-   "topic": "Weather",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 1003,
-   "title": "One Fruit Gives You Two Spices",
-   "topic": "Food",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 1004,
-   "title": "Pluto Has a Heart, and It Is a Glacier",
-   "topic": "Space",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 1005,
-   "title": "The Hardest Thing in Your Body Caps Your Teeth",
-   "topic": "The Body",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 1006,
-   "title": "\"Hazard\" Started as a Dice Game",
-   "topic": "Words & Language",
-   "state": "banked"
+   "num": "035",
+   "title": "Reindeer Eyes Change Color With the Seasons",
+   "topic": "wonder",
+   "state": "UNVERIFIED",
+   "date": "2026-12-14",
+   "file": "~/workspace/your_files/stay-curious-videos/2026-12-14-card035-wonder.mp4",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-17b897620caeca.webp"
   },
   {
    "kind": "card",
@@ -17751,6 +18871,406 @@
   {
    "kind": "card",
    "area": "Stay Curious",
+   "num": 1549,
+   "title": "The Echidna Is a Mammal That Lays Eggs and Hunts by Electricity",
+   "topic": "Animals",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1550,
+   "title": "The Largest Living Thing on Earth Is a Fungus Hiding Underground",
+   "topic": "Nature",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1551,
+   "title": "A Fjord Is a Glacier's Valley That the Sea Moved Into",
+   "topic": "Earth & Ocean",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1552,
+   "title": "A Snow Squall Can White Out a Highway in Minutes \u2014 Then Vanish",
+   "topic": "Weather",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1553,
+   "title": "The Quince Smells Wonderful \u2014 and Fights Back Raw",
+   "topic": "Food",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1554,
+   "title": "From 3.7 Billion Miles Away, Earth Is One Pale Pixel",
+   "topic": "Space",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1555,
+   "title": "Sleepwalkers Get Up in Deep Sleep \u2014 and Forget It by Morning",
+   "topic": "The Body",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1556,
+   "title": "\"Kangaroo\" Does Not Mean \"I Don't Know\" \u2014 That's a Myth",
+   "topic": "Words & Language",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1557,
+   "title": "The First Channel Swim Took 21 Hours \u2014 and Covered 39 Miles",
+   "topic": "History & Firsts",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1558,
+   "title": "Noise-Cancelling Headphones Erase Sound With Sound",
+   "topic": "Technology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1559,
+   "title": "Your Bathroom Mirror Fogs Because It Is the Coldest Wall in the Room",
+   "topic": "How Everyday Things Work",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1560,
+   "title": "A Crayon Is Melted Wax and Color, Solid in Seven Minutes",
+   "topic": "How It's Made",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1561,
+   "title": "A Dam Fights Water With Weight \u2014 or With Shape",
+   "topic": "Engineering Wonders",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1562,
+   "title": "A Double Rainbow's Second Bow Wears Its Colors Backwards",
+   "topic": "Light & Color",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1563,
+   "title": "Clock Hands Turn That Way Because Sundial Shadows Did",
+   "topic": "Time & Calendar",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1564,
+   "title": "\"Charged Off\" Sounds Like Forgiven \u2014 the Debt Is Still Owed",
+   "topic": "Know-How \u2014 Money Basics",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1565,
+   "title": "The Battery Light Is Really About the Alternator",
+   "topic": "Know-How \u2014 Car Tips",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1566,
+   "title": "CORS: One Header Is a Server Saying \"This Site May Read Me\"",
+   "topic": "AI & Tech",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1567,
+   "title": "Cryptography Is Bigger Than Secret Messages",
+   "topic": "AI & Tech",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1568,
+   "title": "Pictures Stick in Memory Better Than Words",
+   "topic": "Proven Psychology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1569,
+   "title": "Do the Action, Remember the Action",
+   "topic": "Proven Psychology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1570,
+   "title": "A Lightning-Made Copy of You \u2014 With None of Your Past",
+   "topic": "Philosophy & Big Questions",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1571,
+   "title": "The Leaking Tank That Gave Percy Julian a Mountain of Hormone",
+   "topic": "Biography & Lives",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1572,
+   "title": "Gold That Floats On Water \u2014 Then Gets Polished Like Stone",
+   "topic": "Art & How It's Made",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1573,
+   "title": "Sri Lanka: One Island, Two Capitals",
+   "topic": "Geography, Places & Peoples",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1574,
+   "title": "Hoatzin Chicks Are Born With Claws on Their Wings",
+   "topic": "Animals",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1575,
+   "title": "Kudzu Can Grow a Foot in a Single Day",
+   "topic": "Nature",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1576,
+   "title": "A Tombolo Is a Sandbar That Ties an Island to the Mainland",
+   "topic": "Earth & Ocean",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1577,
+   "title": "Rime Ice Is Frost Built From Droplets That Freeze on Impact",
+   "topic": "Weather",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1578,
+   "title": "Capers Are Flower Buds That Never Got to Bloom",
+   "topic": "Food",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1579,
+   "title": "A Spacecraft Flew 2.2 Billion Miles to Bring Home a Handful of Asteroid",
+   "topic": "Space",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1580,
+   "title": "Some Brains Hear Colors and Taste Shapes",
+   "topic": "The Body",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1581,
+   "title": "The Tuxedo Is Named After a Place in New York",
+   "topic": "Words & Language",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1582,
+   "title": "A Whole Ship Was Buried in a Field \u2014 Treasure and All",
+   "topic": "History & Firsts",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1583,
+   "title": "Kevlar Began as a Cloudy Liquid That Poured Like Water",
+   "topic": "Technology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1584,
+   "title": "Inside a Hair Dryer, the Heater Is a Coil That Refuses to Rust",
+   "topic": "How Everyday Things Work",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1585,
+   "title": "A Rope Is Twisted Three Times, and Every Twist Turns the Other Way",
+   "topic": "How It's Made",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1586,
+   "title": "The Colosseum Stood Without a Hillside, on Vaults Stacked Like Rings",
+   "topic": "Engineering Wonders",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1587,
+   "title": "Crepuscular Rays Are Sunlight Sneaking Through Gaps in the Clouds",
+   "topic": "Light & Color",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1588,
+   "title": "AM Means Before Midday, PM Means After, and Noon Is Neither",
+   "topic": "Time & Calendar",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1589,
+   "title": "Closing a Card Can Raise the Share of Your Limit You're Using",
+   "topic": "Know-How \u2014 Money Basics",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1590,
+   "title": "Premium Gas Is Higher Octane, Not a Better Fuel for a Regular Car",
+   "topic": "Know-How \u2014 Car Tips",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1591,
+   "title": "Your Browser Keeps a Copy, Then Asks: Still Fresh?",
+   "topic": "AI & Tech",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1592,
+   "title": "Every Device on a Network Gets a Number of Its Own",
+   "topic": "AI & Tech",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1593,
+   "title": "Money Already Spent Still Pulls the Next Decision",
+   "topic": "Proven Psychology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1594,
+   "title": "Thinking About Meaning Sticks \u2014 Thinking About Sound Doesn't",
+   "topic": "Proven Psychology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1595,
+   "title": "What Is It Like to Be a Bat? Nobody Can Say",
+   "topic": "Philosophy & Big Questions",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1596,
+   "title": "Emmy Noether: The Mathematician Who Lectured Under Someone Else's Name",
+   "topic": "Biography & Lives",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1597,
+   "title": "Mummy Brown: The Paint Ground From Real Egyptian Mummies",
+   "topic": "Art & How It's Made",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1598,
+   "title": "Naoero: One Small Island That Took Its Old Name Back",
+   "topic": "Geography, Places & Peoples",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
    "num": 196,
    "title": "The 30% Credit Rule Is a Ceiling, Not a Target",
    "topic": "Know-How \u2014 Money Basics",
@@ -18095,126 +19615,6 @@
   {
    "kind": "card",
    "area": "Stay Curious",
-   "num": 899,
-   "title": "The Narwhal's Horn Is Really a Tooth",
-   "topic": "Animals",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 900,
-   "title": "The Baobab Carries Its Water Inside Its Trunk",
-   "topic": "Nature",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 901,
-   "title": "Mangroves Are Trees That Grow in Salt Water",
-   "topic": "Earth & Ocean",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 902,
-   "title": "Virga Is Rain That Never Reaches the Ground",
-   "topic": "Weather",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 903,
-   "title": "Fresh Pineapple Keeps Gelatin From Setting",
-   "topic": "Food",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 904,
-   "title": "The Moon Is Always Half-Lit, Even When It Looks Like a Sliver",
-   "topic": "Space",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 905,
-   "title": "You Make About One to Two Liters of Saliva Every Day",
-   "topic": "The Body",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 906,
-   "title": "The Ampersand Once Stood Right After Z in the Alphabet",
-   "topic": "Words & Language",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 907,
-   "title": "One Decree in Three Scripts Unlocked Egypt's Hieroglyphs",
-   "topic": "History & Firsts",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 908,
-   "title": "An SSD Stores Your Files With No Moving Parts at All",
-   "topic": "Technology",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 909,
-   "title": "A GFCI Outlet Watches the Current Like a Balance",
-   "topic": "How Everyday Things Work",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 910,
-   "title": "Instant Coffee Is Real Coffee With the Water Taken Out",
-   "topic": "How It's Made",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 911,
-   "title": "Three Gorges Dam Turned a River Into a Powerhouse",
-   "topic": "Engineering Wonders",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 912,
-   "title": "The Green Flash Is the Sun's Last Color to Set",
-   "topic": "Light & Color",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 913,
-   "title": "The Water Clock Stole Time One Drip at a Time",
-   "topic": "Time & Calendar",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
    "num": 914,
    "title": "Closing Costs Add 2 to 5 Percent on Top of Your Down Payment",
    "topic": "Know-How \u2014 Money Basics",
@@ -18226,190 +19626,6 @@
    "num": 915,
    "title": "Check the PIN Cover Before You Buy That Gift Card",
    "topic": "Know-How \u2014 Scams",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 916,
-   "title": "A Giant AI Model Can Answer Using Only a Few of Its Experts",
-   "topic": "AI & Tech",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 917,
-   "title": "The Kernel Trick Untangles Data Without Ever Moving It",
-   "topic": "AI & Tech",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 918,
-   "title": "MYTH-BUST: A Forced Smile Barely Nudges Your Mood",
-   "topic": "Proven Psychology",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 919,
-   "title": "Meeting the Other Group Really Does Shrink Prejudice",
-   "topic": "Proven Psychology",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 920,
-   "title": "If God Can End All Evil, Why Is There Any?",
-   "topic": "Philosophy & Big Questions",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 921,
-   "title": "Ada Yonath Mapped the \"Impossible\" Ribosome",
-   "topic": "Biography & Lives",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 922,
-   "title": "The Blue Pigment That Slowly Turns Green",
-   "topic": "Art & How It's Made",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 923,
-   "title": "Suriname: One of South America's Smallest Countries, Mostly Rainforest",
-   "topic": "Geography, Places & Peoples",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 924,
-   "title": "A Beaver's Front Teeth Are Orange Because of Iron",
-   "topic": "Animals",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 925,
-   "title": "A Whole Forest in Utah Is One Single Tree",
-   "topic": "Nature",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 926,
-   "title": "Glacier Ice Is Blue Because the Air Got Squeezed Out",
-   "topic": "Earth & Ocean",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 927,
-   "title": "An Icicle Grows Longer at Its Tip, One Thin Film at a Time",
-   "topic": "Weather",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 928,
-   "title": "Green, Black, and Oolong Tea All Come From One Plant",
-   "topic": "Food",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 929,
-   "title": "The Asteroid Belt Is Mostly Empty Space",
-   "topic": "Space",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 930,
-   "title": "Tiny Crystals in Your Inner Ear Tell You Which Way Is Down",
-   "topic": "The Body",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 931,
-   "title": "One Sentence Can Hold the Whole Alphabet",
-   "topic": "Words & Language",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 932,
-   "title": "The First Vending Machine Sold Holy Water",
-   "topic": "History & Firsts",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 933,
-   "title": "Deleted Files Are Not Really Gone",
-   "topic": "Technology",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 934,
-   "title": "Silicone Bakeware Bends, So the Cake Lets Go",
-   "topic": "How Everyday Things Work",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 935,
-   "title": "A Solar Panel Starts as Sand and Ends Under Glass",
-   "topic": "How It's Made",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 936,
-   "title": "The Longest Railway Tunnel Runs Flat Under the Alps",
-   "topic": "Engineering Wonders",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 937,
-   "title": "Some Rocks Stay Plain Until Ultraviolet Light Arrives",
-   "topic": "Light & Color",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 938,
-   "title": "A Sundial and a Clock Can Honestly Disagree",
-   "topic": "Time & Calendar",
    "state": "banked"
   },
   {
@@ -18431,190 +19647,6 @@
   {
    "kind": "card",
    "area": "Stay Curious",
-   "num": 941,
-   "title": "An AI Assistant Waits for Orders. An AI Agent Makes a Plan.",
-   "topic": "AI & Tech",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 942,
-   "title": "A Small AI Can Learn by Copying a Big One's Answers",
-   "topic": "AI & Tech",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 943,
-   "title": "Even Experts Miss What's Right in Front of Them",
-   "topic": "Proven Psychology",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 944,
-   "title": "Venting Your Anger Doesn't Blow Off Steam",
-   "topic": "Proven Psychology",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 945,
-   "title": "The Hard Problem: Why Does Brain Activity Feel Like Anything?",
-   "topic": "Philosophy & Big Questions",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 946,
-   "title": "Norman Borlaug Bred a Shorter Wheat, and Harvests Leapt",
-   "topic": "Biography & Lives",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 947,
-   "title": "Pointillism: Painting an Image Out of Separate Dots",
-   "topic": "Art & How It's Made",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 948,
-   "title": "Borneo: One Island, Three Countries, the World's Third Largest",
-   "topic": "Geography, Places & Peoples",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 949,
-   "title": "A Horseshoe Crab's Blue Blood Tests Our Medicines",
-   "topic": "Animals",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 950,
-   "title": "Coast Redwoods Drink Fog Through Their Leaves",
-   "topic": "Nature",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 951,
-   "title": "An Atoll Is a Volcano That Sank Beneath Its Own Coral Ring",
-   "topic": "Earth & Ocean",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 952,
-   "title": "A Green Sky Does Not Mean a Tornado Is Coming",
-   "topic": "Weather",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 953,
-   "title": "Cinnamon Sticks Are Bark, Rolled Into Quills",
-   "topic": "Food",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 954,
-   "title": "Halley's Comet Keeps an Appointment It Made in 1758",
-   "topic": "Space",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 955,
-   "title": "One Tiny Letter of DNA Decides Whether Your Earwax Is Wet or Dry",
-   "topic": "The Body",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 956,
-   "title": "Dord: The Dictionary Word That Never Existed",
-   "topic": "Words & Language",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 957,
-   "title": "The World's First Novel Was Finished Around 1010 in Japan",
-   "topic": "History & Firsts",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 958,
-   "title": "The First Smiley Was Three Plain Keyboard Characters",
-   "topic": "Technology",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 959,
-   "title": "One Wire, Three Jobs: The Safety Pin That Hides Its Own Point",
-   "topic": "How Everyday Things Work",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 960,
-   "title": "A Safety Match Keeps Its Fire Split in Two",
-   "topic": "How It's Made",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 961,
-   "title": "The Tallest Tower Stands on a Y",
-   "topic": "Engineering Wonders",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 962,
-   "title": "An Aurora's Color Is a Gas, Caught at a Height",
-   "topic": "Light & Color",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 963,
-   "title": "A Blue Moon Is Not Blue. It Is a Second One.",
-   "topic": "Time & Calendar",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
    "num": 964,
    "title": "Buy Now, Pay Later Is Still a Loan",
    "topic": "Know-How \u2014 Money Basics",
@@ -18631,190 +19663,6 @@
   {
    "kind": "card",
    "area": "Stay Curious",
-   "num": 966,
-   "title": "How a Scanner Turns a Page Into Editable Text",
-   "topic": "AI & Tech",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 967,
-   "title": "A Translator Program Reads the Whole Sentence First",
-   "topic": "AI & Tech",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 968,
-   "title": "You Remember What You Produce Better Than What You Read",
-   "topic": "Proven Psychology",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 969,
-   "title": "Being Cut Off From People Carries a Measurable Risk of Early Death",
-   "topic": "Proven Psychology",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 970,
-   "title": "Twin Earth: Two Identical People, Two Different Meanings for Water",
-   "topic": "Philosophy & Big Questions",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 971,
-   "title": "Barbara McClintock Saw Genes Move in Corn \u2014 and Waited Decades for Belief",
-   "topic": "Biography & Lives",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 972,
-   "title": "Lost Wax: The Bronze Copy Starts by Destroying the Wax Original",
-   "topic": "Art & How It's Made",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 973,
-   "title": "Bhutan: A Landlocked Kingdom Stacked in Three Bands of Mountains",
-   "topic": "Geography, Places & Peoples",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 974,
-   "title": "Koalas Have Fingerprints Just Like Yours",
-   "topic": "Animals",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 975,
-   "title": "Giant Kelp Can Grow Two Feet in a Single Day",
-   "topic": "Nature",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 976,
-   "title": "The Gulf Stream Is a River of Warm Water in the Ocean",
-   "topic": "Earth & Ocean",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 977,
-   "title": "Lenticular Clouds Hover in Place While Wind Blows Through Them",
-   "topic": "Weather",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 978,
-   "title": "Cashews Are Not True Nuts \u2014 and Their Shells Can Blister Skin",
-   "topic": "Food",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 979,
-   "title": "Olympus Mons: The Volcano That Towers Over Everest",
-   "topic": "Space",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 980,
-   "title": "Your Heart Beats About 100,000 Times Every Day",
-   "topic": "The Body",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 981,
-   "title": "\"Candidate\" Comes From a White Toga",
-   "topic": "Words & Language",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 982,
-   "title": "The First Olympic Games Had Exactly One Event",
-   "topic": "History & Firsts",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 983,
-   "title": "QR Codes Were Built to Track Car Parts",
-   "topic": "Technology",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 984,
-   "title": "Your Seat Belt Locks Itself With a Swinging Pendulum",
-   "topic": "How Everyday Things Work",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 985,
-   "title": "Soap Is What Happens When Fat Meets a Strong Alkali",
-   "topic": "How It's Made",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 986,
-   "title": "The Golden Gate Bridge Is Orange on Purpose \u2014 and the Orange Came First",
-   "topic": "Engineering Wonders",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 987,
-   "title": "The Ring Around the Sun Is Always 22 Degrees Wide",
-   "topic": "Light & Color",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 988,
-   "title": "The Pendulum Clock Cut the Day's Error to Under a Minute",
-   "topic": "Time & Calendar",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
    "num": 989,
    "title": "Cash Sitting Still Is Quietly Shrinking",
    "topic": "Know-How \u2014 Money Basics",
@@ -18826,78 +19674,6 @@
    "num": 990,
    "title": "Your Headlights Can Be Bright \u2014 and Aimed Wrong",
    "topic": "Know-How \u2014 Car Tips",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 991,
-   "title": "AI Learns by Walking Downhill Toward Less Error",
-   "topic": "AI & Tech",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 992,
-   "title": "AI's Error Travels Backward to Assign the Blame",
-   "topic": "AI & Tech",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 993,
-   "title": "MYTH-BUST: Being Firstborn Doesn't Build Your Personality",
-   "topic": "Proven Psychology",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 994,
-   "title": "Exercise Lifted Depression in Trial After Trial",
-   "topic": "Proven Psychology",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 995,
-   "title": "Pascal's Wager: A Bet, Not a Proof",
-   "topic": "Philosophy & Big Questions",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 996,
-   "title": "Mercator Put the World on a Grid for Sailors",
-   "topic": "Biography & Lives",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 997,
-   "title": "Impasto: Paint Thick Enough to Catch the Light",
-   "topic": "Art & How It's Made",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 998,
-   "title": "Iceland Sits Astride Two Tectonic Plates",
-   "topic": "Geography, Places & Peoples",
-   "state": "banked"
-  },
-  {
-   "kind": "card",
-   "area": "Stay Curious",
-   "num": 999,
-   "title": "The Pangolin Wears Armor Made of Fingernail",
-   "topic": "Animals",
    "state": "banked"
   },
   {
@@ -19240,7 +20016,7 @@
    "kind": "forge-folder",
    "area": "FORGE / Designs",
    "title": "asset-army-refined",
-   "count": 184,
+   "count": 185,
    "state": "banked files",
    "sample": [
     "asset-army-refined/MANIFEST.md",
@@ -19261,7 +20037,7 @@
    "kind": "forge-folder",
    "area": "FORGE / Designs",
    "title": "asset-army-seasonal",
-   "count": 460,
+   "count": 474,
    "state": "banked files",
    "sample": [
     "asset-army-seasonal/christmas/cf-xm-alert-burst-alt12.jpg",
@@ -28768,6 +29544,15 @@
   {
    "kind": "asset",
    "area": "FORGE / Designs",
+   "title": "draft ny badge alt7",
+   "topic": "asset-army-refined",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-refined/seasonal/draft-ny-badge-alt7.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-a4b612d5d71a44.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
    "title": "draft xm alert burst alt15",
    "topic": "asset-army-refined",
    "state": "banked",
@@ -29835,42 +30620,6 @@
   {
    "kind": "asset",
    "area": "FORGE / Designs",
-   "title": "draft xm backdrop alt15",
-   "topic": "asset-army-seasonal",
-   "state": "banked",
-   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/draft-xm-backdrop-alt15.png",
-   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-6140bd60093530.webp"
-  },
-  {
-   "kind": "asset",
-   "area": "FORGE / Designs",
-   "title": "draft xm backdrop alt3",
-   "topic": "asset-army-seasonal",
-   "state": "banked",
-   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/draft-xm-backdrop-alt3.png",
-   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-675d9bf157f763.webp"
-  },
-  {
-   "kind": "asset",
-   "area": "FORGE / Designs",
-   "title": "draft xm backdrop alt5",
-   "topic": "asset-army-seasonal",
-   "state": "banked",
-   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/draft-xm-backdrop-alt5.png",
-   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-c6acc064658303.webp"
-  },
-  {
-   "kind": "asset",
-   "area": "FORGE / Designs",
-   "title": "draft xm backdrop alt7",
-   "topic": "asset-army-seasonal",
-   "state": "banked",
-   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/draft-xm-backdrop-alt7.png",
-   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-94f4aaa23473e9.webp"
-  },
-  {
-   "kind": "asset",
-   "area": "FORGE / Designs",
    "title": "draft xm badge alt15 raw",
    "topic": "asset-army-seasonal",
    "state": "banked",
@@ -29916,6 +30665,15 @@
   {
    "kind": "asset",
    "area": "FORGE / Designs",
+   "title": "draft xm brb alt24",
+   "topic": "asset-army-seasonal",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/draft-xm-brb-alt24.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-e490f9aa3d84d0.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
    "title": "draft xm brb alt3",
    "topic": "asset-army-seasonal",
    "state": "banked",
@@ -29925,47 +30683,20 @@
   {
    "kind": "asset",
    "area": "FORGE / Designs",
-   "title": "draft xm ending alt10",
-   "topic": "asset-army-seasonal",
-   "state": "banked",
-   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/draft-xm-ending-alt10.png",
-   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-efd69a4f0864cc.webp"
-  },
-  {
-   "kind": "asset",
-   "area": "FORGE / Designs",
-   "title": "draft xm ending alt15",
-   "topic": "asset-army-seasonal",
-   "state": "banked",
-   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/draft-xm-ending-alt15.png",
-   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-5f67777035abdf.webp"
-  },
-  {
-   "kind": "asset",
-   "area": "FORGE / Designs",
-   "title": "draft xm ending alt3",
-   "topic": "asset-army-seasonal",
-   "state": "banked",
-   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/draft-xm-ending-alt3.png",
-   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-8b753910461cb0.webp"
-  },
-  {
-   "kind": "asset",
-   "area": "FORGE / Designs",
-   "title": "draft xm ending alt5",
-   "topic": "asset-army-seasonal",
-   "state": "banked",
-   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/draft-xm-ending-alt5.png",
-   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-f45aa60021b4c0.webp"
-  },
-  {
-   "kind": "asset",
-   "area": "FORGE / Designs",
    "title": "draft xm starting soon alt15",
    "topic": "asset-army-seasonal",
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/draft-xm-starting-soon-alt15.png",
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-502a44e5be295e.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "draft xm starting soon alt24",
+   "topic": "asset-army-seasonal",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/draft-xm-starting-soon-alt24.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-9b873b95ce5424.webp"
   },
   {
    "kind": "asset",
@@ -30408,12 +31139,32 @@
   {
    "kind": "asset",
    "area": "FORGE / Designs",
+   "title": "draft xm backdrop alt \u2014 set",
+   "topic": "asset-army-seasonal",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/draft-xm-backdrop-alt15.png",
+   "count": 5,
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-6140bd60093530.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
    "title": "draft xm badge alt \u2014 set",
    "topic": "asset-army-seasonal",
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/draft-xm-badge-alt15.png",
    "count": 5,
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-e68a4780fbfec7.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "draft xm ending alt \u2014 set",
+   "topic": "asset-army-seasonal",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/draft-xm-ending-alt10.png",
+   "count": 5,
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-efd69a4f0864cc.webp"
   },
   {
    "kind": "asset",
@@ -30892,6 +31643,24 @@
   {
    "kind": "asset",
    "area": "FORGE / Designs",
+   "title": "draft ny badge alt7 raw",
+   "topic": "asset-army-seasonal",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/new-year/draft-ny-badge-alt7-raw.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-0964be34b86d13.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "draft ny badge alt7",
+   "topic": "asset-army-seasonal",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/new-year/draft-ny-badge-alt7.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-8c69ee476756e6.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
    "title": "draft ny brb alt4",
    "topic": "asset-army-seasonal",
    "state": "banked",
@@ -30924,6 +31693,15 @@
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/new-year/draft-ny-ending-alt5.png",
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-54d348eb910404.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "draft ny ending alt7",
+   "topic": "asset-army-seasonal",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/new-year/draft-ny-ending-alt7.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-1b9b97ac07852f.webp"
   },
   {
    "kind": "asset",
@@ -31068,6 +31846,15 @@
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/new-year/local-ny-brb-alt3.png",
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-40e4336ece0b36.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "local ny brb alt7",
+   "topic": "asset-army-seasonal",
+   "state": "banked",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/new-year/local-ny-brb-alt7.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-46f0e501555962.webp"
   },
   {
    "kind": "asset",
