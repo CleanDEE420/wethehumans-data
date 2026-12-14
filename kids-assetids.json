@@ -659,6 +659,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "farm-stand-12-maroon",
+      "name": "Farm Stand 12 \u2014 Maroon Awning",
+      "img": "kids-assetids/farm-stand-12-maroon.jpg",
+      "fbx": "farm-stand-12-maroon.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
