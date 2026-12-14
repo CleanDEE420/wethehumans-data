@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:37:26-06:00",
+ "generated_at": "2026-12-14T07:42:31-06:00",
  "season": {
   "fleet_pnl": -3405.27,
   "closed_total": 1063,
@@ -196,9 +196,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "On watch over the machine.",
+   "doing": "Posting the morning quotes \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 20,
+    "Jobs tracked on the board": 21,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 99,
     "Open decisions": 1,
@@ -218,7 +218,7 @@
   },
   {
    "label": "Netlify credits",
-   "value": "~54.2 left (range 54.2\u201354.2) \u00b7 44 deploys this cycle \u00b7 pool resets Nov 27"
+   "value": "~-20.8 left (range -20.8\u2013-20.8) \u00b7 48 deploys this cycle \u00b7 pool resets Nov 27"
   },
   {
    "label": "Big Fix \u2014 Waves C + D (queued behind B)",
