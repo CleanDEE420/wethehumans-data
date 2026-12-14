@@ -539,6 +539,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "deco-wooden-arch-twilight-purple",
+      "name": "Wooden Arch \u2014 Twilight Purple",
+      "img": "kids-assetids/deco-wooden-arch-twilight-purple.jpg",
+      "fbx": "deco-wooden-arch-twilight-purple.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
