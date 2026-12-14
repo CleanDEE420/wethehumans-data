@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13T20:15:18-06:00",
+ "generated_at": "2026-12-13T20:20:31-06:00",
  "season": {
-  "fleet_pnl": -3395.46,
-  "closed_total": 1058,
-  "open_total": 4,
+  "fleet_pnl": -3404.6,
+  "closed_total": 1059,
+  "open_total": 3,
   "milestones": [
    {
     "name": "First Blood",
@@ -110,23 +110,23 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 270 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 269, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
-    "Closed": 50,
-    "Record": "8W\u201342L",
+    "Closed": 51,
+    "Record": "8W\u201343L",
     "Win rate": "16%",
-    "PnL": "$-193.72",
-    "Profit factor": "0.35",
-    "Watching": 270,
-    "Open": 1,
+    "PnL": "$-202.86",
+    "Profit factor": "0.34",
+    "Watching": 269,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "Block 6 (final)": "100 closed \u00b7 24W\u201376L \u00b7 $-376.05",
-    "All-time": "869 closed \u00b7 223W\u2013646L \u00b7 $-3298.30",
+    "All-time": "870 closed \u00b7 223W\u2013647L \u00b7 $-3307.44",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 6
    },
@@ -196,7 +196,7 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the evening quotes \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
     "Jobs tracked on the board": 19,
     "Crew reporting in": "3 racers + ORBIT",
@@ -234,7 +234,7 @@
   },
   {
    "label": "Quote card pool",
-   "value": "87 posted of 127 cards \u2014 40 fresh on the bench"
+   "value": "88 posted of 127 cards \u2014 39 fresh on the bench"
   }
  ],
  "projects": [
