@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T20:25:12-06:00",
+ "generated_at": "2026-12-13T20:35:18-06:00",
  "season": {
   "fleet_pnl": -3404.6,
   "closed_total": 1059,
@@ -311,7 +311,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Machine first: Photo Fixer resume (fresh seat read of listing 227375051848, then --resume from slot 115) - TrueProfit importer-delta re-review + corrupt-ledger fix (staged) - Supply Run KRYPTON review - nightly gap re-runs (fix.js / drip.js\u2026"
+   "next_gate": "Machine first: Supply Run KRYPTON review (running) -> Gumby's vet - Photo Fixer fresh seat read of listing 227375051848, then --resume from slot 115 - parked-scan safe resume path - TrueProfit importer-delta re-review + corrupt-ledger fix (\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-13 07:37 PM CT",
+ "projects_as_of": "2026-12-13 08:31 PM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
