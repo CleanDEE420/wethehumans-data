@@ -469,6 +469,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "deco-birdhouse-sky-blue",
+      "name": "Birdhouse \u2014 Sky Blue",
+      "img": "kids-assetids/deco-birdhouse-sky-blue.jpg",
+      "fbx": "deco-birdhouse-sky-blue.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
