@@ -489,6 +489,16 @@
       "assetId": "",
       "added": "2026-12-14",
       "got": ""
+    },
+    {
+      "id": "deco-lantern-post-warm-gold",
+      "name": "Lantern Post \u2014 Warm Gold",
+      "img": "kids-assetids/deco-lantern-post-warm-gold.jpg",
+      "fbx": "deco-lantern-post-warm-gold.fbx",
+      "status": "waiting",
+      "assetId": "",
+      "added": "2026-12-14",
+      "got": ""
     }
   ]
 }
