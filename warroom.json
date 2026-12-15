@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T06:12:44-06:00",
+ "generated_at": "2026-12-15T06:17:19-06:00",
  "season": {
   "fleet_pnl": -3411.92,
   "closed_total": 1076,
@@ -196,7 +196,7 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Drafting today's batches \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
     "Jobs tracked on the board": 21,
     "Crew reporting in": "3 racers + ORBIT",
@@ -214,7 +214,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 05:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 06:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
