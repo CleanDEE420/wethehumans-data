@@ -585,10 +585,10 @@
       "name": "Farm Stand 4 \u2014 Green Awning",
       "img": "kids-assetids/farm-stand-04-green.jpg",
       "fbx": "farm-stand-04-green.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "87909434123503",
       "added": "2026-12-14",
-      "got": ""
+      "got": "2026-12-14"
     },
     {
       "id": "farm-stand-05-teal",
