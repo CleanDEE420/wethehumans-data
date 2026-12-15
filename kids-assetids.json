@@ -565,10 +565,10 @@
       "name": "Farm Stand 2 \u2014 Orange Awning",
       "img": "kids-assetids/farm-stand-02-orange.jpg",
       "fbx": "farm-stand-02-orange.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "84560965401000",
       "added": "2026-12-14",
-      "got": ""
+      "got": "2026-12-14"
     },
     {
       "id": "farm-stand-03-yellow",
