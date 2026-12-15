@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15T18:32:27.263509+00:00",
+ "generated_at": "2026-12-15T18:37:56.413036+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-15 12:30 CST \u2014 127 new coins seen. \u00b7 281183 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-15 12:35 CST \u2014 149 new coins seen. \u00b7 281332 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-15T18:31:03.545106+00:00"
+   "detail": "journal last entry 2026-12-15T18:35:58.267571+00:00"
   },
   {
    "seat": "EQUITY",
@@ -212,7 +212,7 @@
    }
   ],
   "open": 0,
-  "watching": 287
+  "watching": 285
  },
  "racers": [
   {
@@ -262,9 +262,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 442.88,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-12-15T06:41:39.767000+00:00",
-   "last_activity": "2026-12-15T06:41:39.767000+00:00",
+   "last_activity": "2026-12-15T18:35:01.845792+00:00",
    "closed": 57,
    "wins": 20,
    "losses": 37,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-15T18:35:01.845792+00:00",
+   "racer": "AMP",
+   "kind": "enter",
+   "symbol": "SOL/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-15T18:05:02.333000+00:00",
    "racer": "RECOIL",
    "kind": "exit",
@@ -2076,16 +2084,6 @@
    "pnl": -5.57,
    "reason": "trailing_-5%_from_peak",
    "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-14T00:10:48.856559+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "BitDog",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
    "suspect": false
   }
  ],
