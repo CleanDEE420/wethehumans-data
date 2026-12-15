@@ -635,10 +635,10 @@
       "name": "Farm Stand 9 \u2014 Brown Awning",
       "img": "kids-assetids/farm-stand-09-brown.jpg",
       "fbx": "farm-stand-09-brown.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "99689710897038",
       "added": "2026-12-14",
-      "got": ""
+      "got": "2026-12-14"
     },
     {
       "id": "farm-stand-10-lime",
