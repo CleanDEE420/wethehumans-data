@@ -15,6 +15,19 @@
   ],
   "plot-1": [
    {
+    "id": "v34-the-plaza-is-back",
+    "version": "v34",
+    "title": "THE PLAZA IS BACK - stands, trees and pets are in the game!",
+    "date": "Dec 14, 2026",
+    "lines": [
+     "THE STANDS ARE HERE: the market stands and their keepers, the pets, the giant trees and the ring of mountains around the map edge are in the game now. Go stand in the plaza and look around.",
+     "WHAT WAS WRONG: a build bug on Gumby's side - not Kaegen's uploads. The game was placing every mesh a way Roblox does not allow, so each one quietly failed and only the plain ground and paths ever loaded. Kaegen's numbers were right all along.",
+     "THE FIX: Gumby rebuilt how the game places meshes, the way Roblox says to do it - and every farm stand wears Kaegen's awning colors, all 12, just like they were supposed to.",
+     "STILL ON KAEGEN'S BOARD: the last 6 tiles - the birdhouse, lantern post and wooden arch in their other 2 colors each. When those numbers land, those pieces flip to their colors too.",
+     "First one in: check the plaza stands, find a pet at the pen, then look at the map edge - mountains and giant trees all the way around."
+    ]
+   },
+   {
     "id": "v33-awning-colors-and-clearer-signs",
     "version": "v33",
     "title": "Awning colors are LIVE - and the signs are clear now!",
@@ -239,6 +252,19 @@
   ],
   "plot-2": [
    {
+    "id": "v34-the-plaza-is-back",
+    "version": "v34",
+    "title": "THE PLAZA IS BACK - stands, trees and pets are in the game!",
+    "date": "Dec 14, 2026",
+    "lines": [
+     "THE STANDS ARE HERE: the market stands and their keepers, the pets, the giant trees and the ring of mountains around the map edge are in the game now. Go stand in the plaza and look around.",
+     "WHAT WAS WRONG: a build bug on Gumby's side - not Kaegen's uploads. The game was placing every mesh a way Roblox does not allow, so each one quietly failed and only the plain ground and paths ever loaded. Kaegen's numbers were right all along.",
+     "THE FIX: Gumby rebuilt how the game places meshes, the way Roblox says to do it - and every farm stand wears Kaegen's awning colors, all 12, just like they were supposed to.",
+     "STILL ON KAEGEN'S BOARD: the last 6 tiles - the birdhouse, lantern post and wooden arch in their other 2 colors each. When those numbers land, those pieces flip to their colors too.",
+     "First one in: check the plaza stands, find a pet at the pen, then look at the map edge - mountains and giant trees all the way around."
+    ]
+   },
+   {
     "id": "v33-awning-colors-and-clearer-signs",
     "version": "v33",
     "title": "Awning colors are LIVE - and the signs are clear now!",
@@ -462,6 +488,19 @@
    }
   ],
   "plot-3": [
+   {
+    "id": "v34-the-plaza-is-back",
+    "version": "v34",
+    "title": "THE PLAZA IS BACK - stands, trees and pets are in the game!",
+    "date": "Dec 14, 2026",
+    "lines": [
+     "THE STANDS ARE HERE: the market stands and their keepers, the pets, the giant trees and the ring of mountains around the map edge are in the game now. Go stand in the plaza and look around.",
+     "WHAT WAS WRONG: a build bug on Gumby's side - not Kaegen's uploads. The game was placing every mesh a way Roblox does not allow, so each one quietly failed and only the plain ground and paths ever loaded. Kaegen's numbers were right all along.",
+     "THE FIX: Gumby rebuilt how the game places meshes, the way Roblox says to do it - and every farm stand wears Kaegen's awning colors, all 12, just like they were supposed to.",
+     "STILL ON KAEGEN'S BOARD: the last 6 tiles - the birdhouse, lantern post and wooden arch in their other 2 colors each. When those numbers land, those pieces flip to their colors too.",
+     "First one in: check the plaza stands, find a pet at the pen, then look at the map edge - mountains and giant trees all the way around."
+    ]
+   },
    {
     "id": "v33-awning-colors-and-clearer-signs",
     "version": "v33",
