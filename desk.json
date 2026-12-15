@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15T06:42:40.284224+00:00",
+ "generated_at": "2026-12-15T06:47:34.382637+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-15 00:40 CST \u2014 16 new coins seen. \u00b7 270743 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-15 00:45 CST \u2014 16 new coins seen. \u00b7 270759 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-15T06:40:42.421283+00:00"
+   "detail": "journal last entry 2026-12-15T06:45:44.486549+00:00"
   },
   {
    "seat": "EQUITY",
@@ -212,7 +212,7 @@
    }
   ],
   "open": 0,
-  "watching": 317
+  "watching": 318
  },
  "racers": [
   {
@@ -261,17 +261,17 @@
    "crew": "amp",
    "block_no": 1,
    "start": 500.0,
-   "now_worth": 443.12,
-   "open": 1,
-   "last_close": "2026-12-14T23:36:07.438000+00:00",
-   "last_activity": "2026-12-14T23:36:07.438000+00:00",
-   "closed": 56,
+   "now_worth": 442.88,
+   "open": 0,
+   "last_close": "2026-12-15T06:41:39.767000+00:00",
+   "last_activity": "2026-12-15T06:41:39.767000+00:00",
+   "closed": 57,
    "wins": 20,
-   "losses": 36,
-   "win_pct": 35.7,
+   "losses": 37,
+   "win_pct": 35.1,
    "pf": 0.38,
    "pf_inf": false,
-   "pnl": -56.88,
+   "pnl": -57.12,
    "best_pct": 0.049668867282672696,
    "best_streak": 5
   }
@@ -1804,11 +1804,11 @@
   },
   {
    "racer": "AMP",
-   "equity": 443.12,
+   "equity": 442.88,
    "basis": 500.0,
    "basis_source": "dry_run_wallet in user_data/config-chatter.runtime.json",
-   "dd_usd": 59.14,
-   "dd_pct": 11.8,
+   "dd_usd": 59.38,
+   "dd_pct": 11.9,
    "flagged": true
   },
   {
@@ -1822,6 +1822,14 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-15T06:41:39.767000+00:00",
+   "racer": "AMP",
+   "kind": "exit",
+   "symbol": "BTC/USD",
+   "pnl": -0.24,
+   "reason": "max_hold_6h"
+  },
   {
    "ts": "2026-12-15T04:40:55.545389+00:00",
    "racer": "ORBIT",
@@ -2079,19 +2087,17 @@
    "reason": null,
    "stake": 25.0,
    "suspect": false
-  },
-  {
-   "ts": "2026-12-13T17:50:58.326311+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "BEATCAT",
-   "pnl": -1.12,
-   "reason": "trailing_-5%_from_peak",
-   "stake": null,
-   "suspect": false
   }
  ],
  "decision_log": [
+  {
+   "ts": "2026-12-15T06:41:39.767000+00:00",
+   "racer": "AMP",
+   "kind": "exit",
+   "symbol": "BTC/USD",
+   "pnl": -0.24,
+   "reason": "max_hold_6h"
+  },
   {
    "ts": "2026-12-15T04:40:55.545389+00:00",
    "racer": "ORBIT",
@@ -2246,16 +2252,6 @@
    "kind": "exit",
    "symbol": "BTC",
    "pnl": -5.54,
-   "reason": "trailing_-5%_from_peak",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-13T01:00:51.865618+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "crack",
-   "pnl": 28.72,
    "reason": "trailing_-5%_from_peak",
    "stake": null,
    "suspect": false
