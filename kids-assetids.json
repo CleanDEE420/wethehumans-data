@@ -605,10 +605,10 @@
       "name": "Farm Stand 6 \u2014 Blue Awning",
       "img": "kids-assetids/farm-stand-06-blue.jpg",
       "fbx": "farm-stand-06-blue.fbx",
-      "status": "waiting",
-      "assetId": "",
+      "status": "done",
+      "assetId": "107160187314113",
       "added": "2026-12-14",
-      "got": ""
+      "got": "2026-12-14"
     },
     {
       "id": "farm-stand-07-purple",
