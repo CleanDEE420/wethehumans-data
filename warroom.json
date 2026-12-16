@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T12:52:52-06:00",
+ "generated_at": "2026-12-16T13:02:43-06:00",
  "season": {
-  "fleet_pnl": -3445.08,
-  "closed_total": 1086,
-  "open_total": 2,
+  "fleet_pnl": -3446.38,
+  "closed_total": 1088,
+  "open_total": 0,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,16 +47,16 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 108,
-    "Road to 100": "108/100",
-    "Record": "70W\u201338L",
-    "Win rate": "65%",
-    "PnL": "$-35.60",
-    "Open": 2,
-    "Profit factor": "0.62"
+    "Closed": 110,
+    "Road to 100": "110/100",
+    "Record": "70W\u201340L",
+    "Win rate": "64%",
+    "PnL": "$-36.90",
+    "Open": 0,
+    "Profit factor": "0.61"
    },
    "demerits": [
     "Bag Holder \u00d710",
@@ -196,9 +196,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "On watch over the machine.",
+   "doing": "Posting the 1:00 PM profile post \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 21,
+    "Jobs tracked on the board": 22,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 99,
     "Open decisions": 1,
