@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-01T02:11:21.497807+00:00",
- "generated_ct": "2026-11-30 20:11 CT",
+ "generated_at": "2026-12-16T16:43:18.547859+00:00",
+ "generated_ct": "2026-12-16 10:43 CT",
  "totals": {
-  "records": 4691,
-  "with_email": 1288,
-  "selling_on_ebay": 1477,
-  "with_socials": 1897,
+  "records": 4692,
+  "with_email": 1289,
+  "selling_on_ebay": 1473,
+  "with_socials": 1899,
   "on_tcgplayer": 190,
   "listings_counted": 21751014,
   "seeds_unchecked": 22
@@ -48,8 +48,8 @@
    "emails": 105,
    "ebay_confirmed": 22,
    "targets": 75,
-   "crawled": null,
-   "status": "banked"
+   "crawled": 75,
+   "status": "drag complete"
   },
   {
    "state": "TN",
@@ -94,9 +94,9 @@
   {
    "state": "MO",
    "name": "Missouri",
-   "records": 142,
+   "records": 143,
    "emails": 50,
-   "ebay_confirmed": 13,
+   "ebay_confirmed": 14,
    "targets": null,
    "crawled": null,
    "status": "banked"
@@ -255,8 +255,8 @@
    "state": null,
    "name": "Online sellers \u2014 no state",
    "records": 1227,
-   "emails": 10,
-   "ebay_confirmed": 1218,
+   "emails": 11,
+   "ebay_confirmed": 1213,
    "targets": null,
    "crawled": null,
    "status": "seller lane \u2014 no state"
@@ -292,9 +292,23 @@
    "pending_allow": "see the 2026-11-26 crawl-resume sitting",
    "source": "RUN-dragnet-nc-wide.md + bank state table"
   },
-  "daily_drag_resumes": "crawl resume DONE 2026-11-26 (founder Allow-all ruling 11:19 CT); daily drag runs Leg 1 only \u2014 Leg 2 held, no next state named",
-  "next_state": "\u2014",
-  "next_state_gate": "waiting on the founder's word \u2014 no next state named in the ring after North Carolina; DRAGNET loosening scope choice still awaiting his pick"
+  "georgia_crawl": {
+   "date": "2026-11-26",
+   "verified": "2026-12-16",
+   "records": 263,
+   "emails": 105,
+   "ebay_confirmed": 22,
+   "target_domains": 62,
+   "target_records": 66,
+   "crawled_ok": 49,
+   "crawled_no_email": 49,
+   "still_unread": 13,
+   "emails_patched": 11,
+   "source": "RUN-dragnet-ga-leg2-dig-2026-12-16.md + bank state table"
+  },
+  "daily_drag_resumes": "crawl resume DONE 2026-11-26 (founder Allow-all ruling 11:19 CT); daily drag runs Leg 1 only \u2014 Leg 2 = Georgia, named by the founder 2026-12-16; Georgia's banked dig verified complete 2026-12-16 (see georgia_crawl)",
+  "next_state": "Georgia (Leg 2) \u2014 named by the founder 2026-12-16",
+  "next_state_gate": "Georgia named 2026-12-16 and its banked dig verified complete the same day; no state named after Georgia yet \u2014 the next ring state waits on the founder's word"
  },
  "verification": {
   "verified": 1126,
@@ -312,20 +326,20 @@
  },
  "outreach": {
   "status": "live \u2014 waves 1\u20133 sent; the full outreach picture (local, carries emails) is outreach-dashboard.html, rebuilt by outreach_feed.py",
-  "generated_ct": "2026-11-30 19:04 CT",
-  "sends": 17,
+  "generated_ct": "2026-12-16 06:00 CT",
+  "sends": 24,
   "followups": 4,
   "replies": 0,
   "ready_to_send": 0,
-  "held_clean": 10,
-  "sample_due": 12,
+  "held_clean": 24,
+  "sample_due": 2,
   "bar_fitters_300plus": 558,
   "bar_fitters_with_email": 41,
   "founding_10_filled": 0,
   "campaign": {
    "start": "2026-11-25",
-   "day_index": 6,
-   "cap_today": 20,
+   "day_index": 22,
+   "cap_today": 50,
    "sent_today": 0,
    "cap_table": "days 1\u20132: 5/day \u00b7 days 3\u20134: 10/day \u00b7 days 5\u20136: 20/day \u00b7 day 7+: 50/day",
    "note": "Warm-up cap is a hard stop enforced by the send function itself (it refused the 4th wave-3 letter on day 2). Follow-ups and tests have their own counters and never eat the prospect cap."
@@ -497,6 +511,76 @@
     "wave": 5,
     "variant": "B (sports/branding-led)",
     "sent_at_ct": "2026-11-28 08:08",
+    "clicks": 0,
+    "reply": "none",
+    "followup": false
+   },
+   {
+    "seller": "Steel City Collectibles",
+    "ebay_username": "steelcitycollectibles1",
+    "wave": 6,
+    "variant": "B (sports/branding-led)",
+    "sent_at_ct": "2026-12-01 06:50",
+    "clicks": 0,
+    "reply": "none",
+    "followup": false
+   },
+   {
+    "seller": "KB Cardshack",
+    "ebay_username": "kbcardshack",
+    "wave": 9,
+    "variant": "B (sports/branding-led)",
+    "sent_at_ct": "2026-12-04 17:45",
+    "clicks": 0,
+    "reply": "none",
+    "followup": false
+   },
+   {
+    "seller": "Toads Collectibles",
+    "ebay_username": "toadscollectibles",
+    "wave": 10,
+    "variant": "B (sports/branding-led)",
+    "sent_at_ct": "2026-12-05 22:33",
+    "clicks": 0,
+    "reply": "none",
+    "followup": false
+   },
+   {
+    "seller": "The Cardboard Jungle",
+    "ebay_username": "thecardboardjungle",
+    "wave": 10,
+    "variant": "B (sports/branding-led)",
+    "sent_at_ct": "2026-12-05 22:33",
+    "clicks": 0,
+    "reply": "none",
+    "followup": false
+   },
+   {
+    "seller": "Kit Young Cards",
+    "ebay_username": "kityoungcards",
+    "wave": 13,
+    "variant": "B (sports/branding-led)",
+    "sent_at_ct": "2026-12-11 07:58",
+    "clicks": 0,
+    "reply": "none",
+    "followup": false
+   },
+   {
+    "seller": "4 Sharp Corners",
+    "ebay_username": "4_sharp_corners",
+    "wave": 13,
+    "variant": "B (sports/branding-led)",
+    "sent_at_ct": "2026-12-11 07:58",
+    "clicks": 0,
+    "reply": "none",
+    "followup": false
+   },
+   {
+    "seller": "Evolve Card Shop",
+    "ebay_username": "evolvecardshop",
+    "wave": 13,
+    "variant": "A (TCG-led)",
+    "sent_at_ct": "2026-12-11 07:58",
     "clicks": 0,
     "reply": "none",
     "followup": false
