@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:27:40-06:00",
+ "generated_at": "2026-12-16T05:37:42-06:00",
  "season": {
   "fleet_pnl": -3418.7,
   "closed_total": 1081,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 251, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 250, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 57,
@@ -118,7 +118,7 @@
     "Win rate": "18%",
     "PnL": "$-204.10",
     "Profit factor": "0.37",
-    "Watching": 251,
+    "Watching": 250,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -261,7 +261,7 @@
   {
    "name": "wethehumans.cool",
    "status": "live",
-   "next_gate": "Machine first - Gumby reads the Search Console coverage state (task 1796448694318) before any Validate-fix tap is asked of you; the tap goes on your hands list only if the items still sit unvalidated."
+   "next_gate": "waiting on: Google's validation results (validation started Dec 14) - Gumby watches the reports; no tap is owed from you unless Google asks for more."
   },
   {
    "name": "Facebook + Reels machine",
@@ -311,7 +311,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Machine first: grandma photo proof batch (GPU free now Supply Run review is done) - Photo Fixer fresh seat read of listing 227375051848, then --resume from slot 115 - parked-scan safe resume path - TrueProfit importer-delta re-review + corr\u2026"
+   "next_gate": "Machine first: grandma photo matcher (running now, head of the GPU line) \u2014 KRYPTON nightly clean re-runs of drip.js + fix.js, rotation-advance guard fix, watchdog-coverage build (1795496672237) \u2014 Photo Fixer fresh seat read of listing 22737\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-16 05:26 AM CT",
+ "projects_as_of": "2026-12-16 05:29 AM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
