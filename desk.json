@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T00:12:50.307223+00:00",
+ "generated_at": "2026-12-16T00:17:37.833999+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-15 18:10 CST \u2014 110 new coins seen. \u00b7 289982 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-15 18:15 CST \u2014 89 new coins seen. \u00b7 290071 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (24 coins)"
+     "status": "answered (23 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-16T00:11:20.396237+00:00"
+   "detail": "journal last entry 2026-12-16T00:15:59.453281+00:00"
   },
   {
    "seat": "EQUITY",
@@ -222,9 +222,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 464.82,
-   "open": 1,
+   "open": 2,
    "last_close": "2026-12-15T18:05:02.333000+00:00",
-   "last_activity": "2026-12-15T23:30:02.364156+00:00",
+   "last_activity": "2026-12-16T00:15:03.662106+00:00",
    "closed": 104,
    "wins": 68,
    "losses": 36,
@@ -242,9 +242,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 482.67,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-12-15T09:15:27.518000+00:00",
-   "last_activity": "2026-12-15T09:15:27.518000+00:00",
+   "last_activity": "2026-12-16T00:15:03.676945+00:00",
    "closed": 42,
    "wins": 25,
    "losses": 17,
@@ -1823,6 +1823,22 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-16T00:15:03.676945+00:00",
+   "racer": "GOVERNOR",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
+   "ts": "2026-12-16T00:15:03.662106+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-15T23:30:02.364156+00:00",
    "racer": "RECOIL",
    "kind": "enter",
@@ -1895,14 +1911,6 @@
    "reason": "dip_reversion"
   },
   {
-   "ts": "2026-12-15T07:15:06.006000+00:00",
-   "racer": "RECOIL",
-   "kind": "exit",
-   "symbol": "SOL/USD",
-   "pnl": 0.13,
-   "reason": "exit_signal"
-  },
-  {
    "ts": "2026-12-15T06:41:39.767000+00:00",
    "racer": "AMP",
    "kind": "exit",
@@ -1971,14 +1979,6 @@
    "racer": "GOVERNOR",
    "kind": "enter",
    "symbol": "BTC/USD",
-   "pnl": null,
-   "reason": null
-  },
-  {
-   "ts": "2026-12-14T21:15:02.371840+00:00",
-   "racer": "GOVERNOR",
-   "kind": "enter",
-   "symbol": "ETH/USD",
    "pnl": null,
    "reason": null
   },
@@ -2137,14 +2137,6 @@
    "reason": "dip_reversion"
   },
   {
-   "ts": "2026-12-15T07:15:06.006000+00:00",
-   "racer": "RECOIL",
-   "kind": "exit",
-   "symbol": "SOL/USD",
-   "pnl": 0.13,
-   "reason": "exit_signal"
-  },
-  {
    "ts": "2026-12-15T06:41:39.767000+00:00",
    "racer": "AMP",
    "kind": "exit",
@@ -2245,6 +2237,16 @@
    "symbol": "MERKLE",
    "pnl": -2.86,
    "reason": "max_hold_60m",
+   "stake": null,
+   "suspect": false
+  },
+  {
+   "ts": "2026-12-13T15:30:48.942945+00:00",
+   "racer": "ORBIT",
+   "kind": "exit",
+   "symbol": "Vibed",
+   "pnl": -5.51,
+   "reason": "trailing_-5%_from_peak",
    "stake": null,
    "suspect": false
   }
