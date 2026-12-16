@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:37:55-06:00",
+ "generated_at": "2026-12-16T13:42:46-06:00",
  "season": {
   "fleet_pnl": -3446.38,
   "closed_total": 1088,
@@ -139,12 +139,12 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": null,
-   "doing": "Last review filed: KRYPTON nightly review \u2014 fix.js.",
+   "doing": "Last review filed: KRYPTON nightly review \u2014 drip.js.",
    "stats": {
     "Reviews done": "222/230",
-    "Reviews filed": 172,
+    "Reviews filed": 173,
     "Held in queue": 5,
-    "Latest report": "2026-12-15-fix.js.md",
+    "Latest report": "2026-12-16-drip.js.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
