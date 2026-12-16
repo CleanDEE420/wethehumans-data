@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T07:12:46.505348+00:00",
+ "generated_at": "2026-12-16T07:17:26.378596+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-16 01:10 CST \u2014 32 new coins seen. \u00b7 295318 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-16 01:15 CST \u2014 37 new coins seen. \u00b7 295355 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-16T07:10:59.399793+00:00"
+   "detail": "journal last entry 2026-12-16T07:16:11.583236+00:00"
   },
   {
    "seat": "EQUITY",
@@ -222,9 +222,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 465.56,
-   "open": 1,
+   "open": 2,
    "last_close": "2026-12-16T02:45:26.704000+00:00",
-   "last_activity": "2026-12-16T02:45:26.704000+00:00",
+   "last_activity": "2026-12-16T07:15:01.788950+00:00",
    "closed": 105,
    "wins": 69,
    "losses": 36,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-16T07:15:01.788950+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-16T04:10:58.576268+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -1913,14 +1921,6 @@
    "symbol": "ETH/USD",
    "pnl": -3.67,
    "reason": "dip_reversion"
-  },
-  {
-   "ts": "2026-12-15T09:15:27.515000+00:00",
-   "racer": "RECOIL",
-   "kind": "exit",
-   "symbol": "ETH/USD",
-   "pnl": -3.67,
-   "reason": "exit_signal"
   },
   {
    "ts": "2026-12-15T09:00:01.759000+00:00",
@@ -2131,14 +2131,6 @@
    "reason": "dip_reversion"
   },
   {
-   "ts": "2026-12-15T09:15:27.515000+00:00",
-   "racer": "RECOIL",
-   "kind": "exit",
-   "symbol": "ETH/USD",
-   "pnl": -3.67,
-   "reason": "exit_signal"
-  },
-  {
    "ts": "2026-12-15T09:00:01.759000+00:00",
    "racer": "GOVERNOR",
    "kind": "exit",
@@ -2245,6 +2237,16 @@
    "symbol": "BEATCAT",
    "pnl": -1.12,
    "reason": "trailing_-5%_from_peak",
+   "stake": null,
+   "suspect": false
+  },
+  {
+   "ts": "2026-12-13T17:10:55.083308+00:00",
+   "racer": "ORBIT",
+   "kind": "exit",
+   "symbol": "MERKLE",
+   "pnl": -2.86,
+   "reason": "max_hold_60m",
    "stake": null,
    "suspect": false
   }
