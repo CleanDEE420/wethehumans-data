@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:17:33-06:00",
+ "generated_at": "2026-12-16T05:27:40-06:00",
  "season": {
   "fleet_pnl": -3418.7,
   "closed_total": 1081,
@@ -261,7 +261,7 @@
   {
    "name": "wethehumans.cool",
    "status": "live",
-   "next_gate": "waiting on: Google's validation results (validation started Dec 14) - Gumby watches the reports; no tap is owed from you unless Google asks for more."
+   "next_gate": "Machine first - Gumby reads the Search Console coverage state (task 1796448694318) before any Validate-fix tap is asked of you; the tap goes on your hands list only if the items still sit unvalidated."
   },
   {
    "name": "Facebook + Reels machine",
@@ -311,7 +311,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Machine first: grandma photo matcher (running now, head of the GPU line) - Photo Fixer fresh seat read of listing 227375051848, then --resume from slot 115 - TrueProfit importer-delta re-review + corrupt-ledger fix (staged) - nightly drip.j\u2026"
+   "next_gate": "Machine first: grandma photo proof batch (GPU free now Supply Run review is done) - Photo Fixer fresh seat read of listing 227375051848, then --resume from slot 115 - parked-scan safe resume path - TrueProfit importer-delta re-review + corr\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-15 05:29 AM CT",
+ "projects_as_of": "2026-12-16 05:26 AM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
@@ -360,11 +360,6 @@
    "title": "Check CLEANmachine if KRYPTON stalls",
    "detail": "The review bridge went unreachable ~21:49 CT Nov 30 (chunk retries returning 0 bytes). If the PC is on the lock screen, log in and restart the Bionic server: lms server start --bind 0.0.0.0 --port 1235. The 2 pre-approve\u2026 (due: if KRYPTON reviews stall)",
    "link": null
-  },
-  {
-   "title": "Driver's license renewal",
-   "detail": "Expires Dec 16, 2026 \u2014 make the appointment first, then a ~30-min license-office trip. \u2014 Expires Dec 16, 2026 \u2014 yours to handle (already on your list; shown here so the board carries it). Link: Missouri DOR license-offic\u2026 (due: Dec 16, 2026)",
-   "link": "http://dor.mo.gov/offloc/"
   },
   {
    "title": "Search Console: re-request the 2 validations",
@@ -384,6 +379,11 @@
   {
    "title": "Accounts sitting: the account map's 11 remaining gaps (your fact-check checklist)",
    "detail": "Finish the checklist \u2014 gap #1 (Google ownership) is already ruled; the 11 left are fact-checks, 1 by 1. \u2014 The account map is BUILT (2026-11-23, ~/workspace/your_files/account-map-2026-11-23.md): 55 accounts, 12 conflicts\u2026 (due: one sitting)",
+   "link": null
+  },
+  {
+   "title": "Meta login map \u2014 which login runs the portfolio?",
+   "detail": "One sitting at the PC \u2014 we map it once and the login shell game ends. \u2014 The Fourthwall IG/FB Shop connect stays blocked until the login holding full control of the wethehumans.cool business portfolio is identified. The m\u2026 (due: one PC sitting to map which Meta login runs the portfolio (~15 min))",
    "link": null
   }
  ]
