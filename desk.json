@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17T12:02:42.914784+00:00",
+ "generated_at": "2026-12-17T12:12:32.390878+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-17 06:00 CST \u2014 51 new coins seen. \u00b7 311727 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-17 06:10 CST \u2014 34 new coins seen. \u00b7 311799 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-17T12:01:28.562509+00:00"
+   "detail": "journal last entry 2026-12-17T12:10:42.999250+00:00"
   },
   {
    "seat": "EQUITY",
@@ -262,9 +262,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 441.75,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-12-16T00:38:31.178000+00:00",
-   "last_activity": "2026-12-16T00:38:31.178000+00:00",
+   "last_activity": "2026-12-17T12:05:02.395859+00:00",
    "closed": 58,
    "wins": 20,
    "losses": 38,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-17T12:05:02.395859+00:00",
+   "racer": "AMP",
+   "kind": "enter",
+   "symbol": "SOL/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-17T07:56:26.820367+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2047,14 +2055,6 @@
    "reason": "dip_reversion"
   },
   {
-   "ts": "2026-12-15T06:41:39.767000+00:00",
-   "racer": "AMP",
-   "kind": "exit",
-   "symbol": "BTC/USD",
-   "pnl": -0.24,
-   "reason": "max_hold_6h"
-  },
-  {
    "ts": "2026-12-15T04:40:55.545389+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2221,14 +2221,6 @@
    "reason": "dip_reversion"
   },
   {
-   "ts": "2026-12-15T06:41:39.767000+00:00",
-   "racer": "AMP",
-   "kind": "exit",
-   "symbol": "BTC/USD",
-   "pnl": -0.24,
-   "reason": "max_hold_6h"
-  },
-  {
    "ts": "2026-12-15T04:40:55.545389+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2255,6 +2247,16 @@
    "symbol": "SOL/USD",
    "pnl": -2.93,
    "reason": "max_hold_6h"
+  },
+  {
+   "ts": "2026-12-14T15:40:47.766520+00:00",
+   "racer": "ORBIT",
+   "kind": "exit",
+   "symbol": "BDOG",
+   "pnl": 16.56,
+   "reason": "trailing_-5%_from_peak",
+   "stake": null,
+   "suspect": false
   }
  ]
 }
