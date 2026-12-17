@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17T23:43:06.383683+00:00",
+ "generated_at": "2026-12-17T23:47:50.057582+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-17 17:40 CST \u2014 72 new coins seen. \u00b7 322738 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-17 17:45 CST \u2014 77 new coins seen. \u00b7 322815 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (18 coins)"
+     "status": "answered (19 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-17T23:41:14.655778+00:00"
+   "detail": "journal last entry 2026-12-17T23:46:02.663888+00:00"
   },
   {
    "seat": "EQUITY",
@@ -212,7 +212,7 @@
    }
   ],
   "open": 0,
-  "watching": 303
+  "watching": 304
  },
  "racers": [
   {
@@ -222,9 +222,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 463.1,
-   "open": 2,
+   "open": 3,
    "last_close": "2026-12-16T19:00:11.009000+00:00",
-   "last_activity": "2026-12-17T23:30:02.752610+00:00",
+   "last_activity": "2026-12-17T23:45:02.147856+00:00",
    "closed": 110,
    "wins": 70,
    "losses": 40,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-17T23:45:02.147856+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-17T23:30:02.752610+00:00",
    "racer": "RECOIL",
    "kind": "enter",
@@ -1981,14 +1989,6 @@
    "reason": null,
    "stake": 25.0,
    "suspect": false
-  },
-  {
-   "ts": "2026-12-16T14:30:02.978296+00:00",
-   "racer": "RECOIL",
-   "kind": "enter",
-   "symbol": "SOL/USD",
-   "pnl": null,
-   "reason": null
   },
   {
    "ts": "2026-12-16T13:00:01.888000+00:00",
