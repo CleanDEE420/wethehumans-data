@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:43:10-06:00",
+ "generated_at": "2026-12-17T10:52:53-06:00",
  "season": {
   "fleet_pnl": -3456.97,
   "closed_total": 1091,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 321, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 320, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 61,
@@ -118,7 +118,7 @@
     "Win rate": "18%",
     "PnL": "$-239.69",
     "Profit factor": "0.34",
-    "Watching": 321,
+    "Watching": 320,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -128,7 +128,7 @@
     "Block 6 (final)": "100 closed \u00b7 24W\u201376L \u00b7 $-376.05",
     "All-time": "880 closed \u00b7 226W\u2013654L \u00b7 $-3344.27",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 4
+    "Entries (24h)": 3
    },
    "demerits": [
     "Bag Holder \u00d7242"
@@ -153,11 +153,11 @@
    "id": "forge",
    "name": "FORGE",
    "role": "Image maker",
-   "alive": true,
-   "doing": "Nightly stacker \u2014 last run 2026-12-15 10:37 CT (run 38, daytime stacker): 7 pieces made. Next run tonight.",
+   "alive": null,
+   "doing": "Nightly stacker \u2014 last run 2026-12-17 10:37 CT (run 40, daytime stacker): 14 pieces made. Next run tonight.",
    "stats": {
-    "Last run": "2026-12-15 10:37 CT (run 38, daytime stacker)",
-    "Pieces last run": 7,
+    "Last run": "2026-12-17 10:37 CT (run 40, daytime stacker)",
+    "Pieces last run": 14,
     "Lanes": "ComfyUI local + Cloudflare + draft",
     "Master index files": "12293"
    },
