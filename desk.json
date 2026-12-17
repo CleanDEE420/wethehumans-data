@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17T17:03:03.575628+00:00",
+ "generated_at": "2026-12-17T17:08:18.327739+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-17 11:00 CST \u2014 84 new coins seen. \u00b7 315619 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-17 11:05 CST \u2014 99 new coins seen. \u00b7 315718 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-17T17:00:51.090082+00:00"
+   "detail": "journal last entry 2026-12-17T17:06:10.117404+00:00"
   },
   {
    "seat": "EQUITY",
@@ -212,7 +212,7 @@
    }
   ],
   "open": 0,
-  "watching": 319
+  "watching": 318
  },
  "racers": [
   {
@@ -262,9 +262,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 441.75,
-   "open": 1,
+   "open": 2,
    "last_close": "2026-12-16T00:38:31.178000+00:00",
-   "last_activity": "2026-12-17T12:05:02.395859+00:00",
+   "last_activity": "2026-12-17T17:05:02.018410+00:00",
    "closed": 58,
    "wins": 20,
    "losses": 38,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-17T17:05:02.018410+00:00",
+   "racer": "AMP",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-17T12:05:02.395859+00:00",
    "racer": "AMP",
    "kind": "enter",
@@ -2082,16 +2090,6 @@
    "pnl": 0.41,
    "reason": "trailing_-5%_from_peak",
    "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-15T04:01:18.000511+00:00",
-   "racer": "ORBIT",
-   "kind": "enter",
-   "symbol": "BASILISK",
-   "pnl": null,
-   "reason": null,
-   "stake": 25.0,
    "suspect": false
   }
  ],
