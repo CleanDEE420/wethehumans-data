@@ -15,6 +15,20 @@
   ],
   "plot-1": [
    {
+    "id": "v35-pets-forward-chipper-moved",
+    "version": "v35",
+    "title": "PETS FACE FORWARD - and the chipper moved out of your rows!",
+    "date": "Dec 16, 2026",
+    "lines": [
+     "PETS FACE THE WAY THEY WALK: Dad played the game himself and caught the bees flying BACKWARDS and the cat SIDE-STEPPING. Both are fixed - pets now face the way they are going. If any pet still looks turned wrong, tell Gumby which one and which way it faces.",
+     "THE CHICKEN STEPS NOW: it used to slide along the ground like it was on ice. Now it hops and scurries in little steps when it walks.",
+     "THE CHIPPER MOVED: it was a plain gray box standing right in the middle of the planting rows. Now it stands at the edge of your farm by the fence - and it looks like a real log chipper, with a hopper, a chute that shoots the chips up, wheels and a tow bar. Same deal as always: 3 logs = 1 Boost Mix.",
+     "KAEGEN'S BORDER IS IN: the mountain ring around the map grew bigger, and your camera does not zoom out as far, so the empty sky past the edge of the world stays hidden behind the mountains.",
+     "WHITE LABELS: the floating words over the farms are white now, so they are easy to read against the trees.",
+     "FASTER LOADING: the trees, the mountain border and the menu models now load all at once instead of one by one, so the world shows up sooner when you join."
+    ]
+   },
+   {
     "id": "v34-the-plaza-is-back",
     "version": "v34",
     "title": "THE PLAZA IS BACK - stands, trees and pets are in the game!",
@@ -252,6 +266,20 @@
   ],
   "plot-2": [
    {
+    "id": "v35-pets-forward-chipper-moved",
+    "version": "v35",
+    "title": "PETS FACE FORWARD - and the chipper moved out of your rows!",
+    "date": "Dec 16, 2026",
+    "lines": [
+     "PETS FACE THE WAY THEY WALK: Dad played the game himself and caught the bees flying BACKWARDS and the cat SIDE-STEPPING. Both are fixed - pets now face the way they are going. If any pet still looks turned wrong, tell Gumby which one and which way it faces.",
+     "THE CHICKEN STEPS NOW: it used to slide along the ground like it was on ice. Now it hops and scurries in little steps when it walks.",
+     "THE CHIPPER MOVED: it was a plain gray box standing right in the middle of the planting rows. Now it stands at the edge of your farm by the fence - and it looks like a real log chipper, with a hopper, a chute that shoots the chips up, wheels and a tow bar. Same deal as always: 3 logs = 1 Boost Mix.",
+     "KAEGEN'S BORDER IS IN: the mountain ring around the map grew bigger, and your camera does not zoom out as far, so the empty sky past the edge of the world stays hidden behind the mountains.",
+     "WHITE LABELS: the floating words over the farms are white now, so they are easy to read against the trees.",
+     "FASTER LOADING: the trees, the mountain border and the menu models now load all at once instead of one by one, so the world shows up sooner when you join."
+    ]
+   },
+   {
     "id": "v34-the-plaza-is-back",
     "version": "v34",
     "title": "THE PLAZA IS BACK - stands, trees and pets are in the game!",
@@ -488,6 +516,20 @@
    }
   ],
   "plot-3": [
+   {
+    "id": "v35-pets-forward-chipper-moved",
+    "version": "v35",
+    "title": "PETS FACE FORWARD - and the chipper moved out of your rows!",
+    "date": "Dec 16, 2026",
+    "lines": [
+     "PETS FACE THE WAY THEY WALK: Dad played the game himself and caught the bees flying BACKWARDS and the cat SIDE-STEPPING. Both are fixed - pets now face the way they are going. If any pet still looks turned wrong, tell Gumby which one and which way it faces.",
+     "THE CHICKEN STEPS NOW: it used to slide along the ground like it was on ice. Now it hops and scurries in little steps when it walks.",
+     "THE CHIPPER MOVED: it was a plain gray box standing right in the middle of the planting rows. Now it stands at the edge of your farm by the fence - and it looks like a real log chipper, with a hopper, a chute that shoots the chips up, wheels and a tow bar. Same deal as always: 3 logs = 1 Boost Mix.",
+     "KAEGEN'S BORDER IS IN: the mountain ring around the map grew bigger, and your camera does not zoom out as far, so the empty sky past the edge of the world stays hidden behind the mountains.",
+     "WHITE LABELS: the floating words over the farms are white now, so they are easy to read against the trees.",
+     "FASTER LOADING: the trees, the mountain border and the menu models now load all at once instead of one by one, so the world shows up sooner when you join."
+    ]
+   },
    {
     "id": "v34-the-plaza-is-back",
     "version": "v34",
