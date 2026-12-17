@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16",
- "count": 4057,
+ "generated": "2026-12-17",
+ "count": 4116,
  "items": [
   {
    "kind": "card",
@@ -20071,6 +20071,406 @@
   {
    "kind": "card",
    "area": "Stay Curious",
+   "num": 1714,
+   "title": "A Pinball Machine's Tilt Guard Is a Hanging Weight in a Ring",
+   "topic": "How Everyday Things Work",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1715,
+   "title": "A Nail Is Born From One Continuous Wire",
+   "topic": "How It's Made",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1716,
+   "title": "The Bridge So Long the Far Shore Drops Out of Sight",
+   "topic": "Engineering Wonders",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1717,
+   "title": "One Day on Mercury Lasts Two Mercury Years",
+   "topic": "Space",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1718,
+   "title": "The Hardest Thing You Make Can't Repair Itself",
+   "topic": "The Body",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1719,
+   "title": "A Blacklight Shines Light You Can't See \u2014 and Some Things Shine It Back",
+   "topic": "Light & Color",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1720,
+   "title": "A Crowd Can Slow Help \u2014 Unless the Danger Is Obvious",
+   "topic": "Proven Psychology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1721,
+   "title": "A Jiffy Is a Real Unit of Time \u2014 Three Different Ones",
+   "topic": "Words & Language",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1722,
+   "title": "Burning the Old Tax Sticks Burned Down Parliament",
+   "topic": "History & Firsts",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1723,
+   "title": "Parrotfish Poop Builds White-Sand Beaches",
+   "topic": "Animals",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1724,
+   "title": "Why Is There Something Rather Than Nothing?",
+   "topic": "Philosophy & Big Questions",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1725,
+   "title": "The Moon's Month Is 29\u00bd Days \u2014 and No Calendar Month Matches It",
+   "topic": "Time & Calendar",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1726,
+   "title": "Every European Eel Was Born in a Sea With No Shores",
+   "topic": "Nature",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1727,
+   "title": "He Measured the Stars With Nothing But His Eyes",
+   "topic": "Biography & Lives",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1728,
+   "title": "The Mediterranean Once Dried Into a Salt Desert",
+   "topic": "Earth & Ocean",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1729,
+   "title": "Fog Is a Cloud That Never Left the Ground",
+   "topic": "Weather",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1730,
+   "title": "A Settlement Offer Means One Payment Settles the Debt for Less",
+   "topic": "Know-How \u2014 Money Basics",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1731,
+   "title": "Fiber Optics First Went to Work Inside the Body",
+   "topic": "Technology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1732,
+   "title": "Microwaving Does Not Zap the Nutrients Out of Food",
+   "topic": "Food",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1733,
+   "title": "The Two Numbers on an Oil Bottle Grade How It Flows, Cold and Hot",
+   "topic": "Know-How \u2014 Car Tips",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1734,
+   "title": "The Yellow Over Old Paintings Is a Coat, Not the Paint",
+   "topic": "Art & How It's Made",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1735,
+   "title": "Secure Boot Trusts Each Firmware Image Only After the Last One Checks It",
+   "topic": "AI & Tech",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1736,
+   "title": "A Border Runs Through This Library \u2014 in Black Tape",
+   "topic": "Geography, Places & Peoples",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1737,
+   "title": "Inference Is the Forward Pass Only \u2014 Training Adds the Backward One",
+   "topic": "AI & Tech",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1738,
+   "title": "Gain-Framed Messages Nudge Prevention \u2014 a Little",
+   "topic": "Proven Psychology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1739,
+   "title": "The Arctic Tern Flies From Pole to Pole",
+   "topic": "Animals",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1740,
+   "title": "This Desert Bush Ring Is About 11,700 Years Old",
+   "topic": "Nature",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1741,
+   "title": "K\u012blauea Is Not Mauna Loa's Sidekick \u2014 It Has Its Own Plumbing",
+   "topic": "Earth & Ocean",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1742,
+   "title": "A River in the Sky Can Carry 15 Mississippi Rivers",
+   "topic": "Weather",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1743,
+   "title": "An Artichoke Is a Flower You Eat Before It Opens",
+   "topic": "Food",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1744,
+   "title": "The First Planet Found Around a Sun-Like Star",
+   "topic": "Space",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1745,
+   "title": "Hair Goes Gray When Its Color-Making Stem Cells Run Out",
+   "topic": "The Body",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1746,
+   "title": "\"Tantalize\" Is a King's Punishment, Turned Into a Word",
+   "topic": "Words & Language",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1747,
+   "title": "A King's Library of 30,000 Clay Tablets \u2014 Saved by the Fire That Destroyed It",
+   "topic": "History & Firsts",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1748,
+   "title": "The First Spam Email Was Sent in 1978 \u2014 in All Caps",
+   "topic": "Technology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1749,
+   "title": "The Zip Tie Was Born to Spare Workers' Hands",
+   "topic": "How Everyday Things Work",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1750,
+   "title": "Drywall Is Rock, Powdered and Turned Back Into Rock",
+   "topic": "How It's Made",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1751,
+   "title": "A Mountain-Top Giant in Concrete and Stone Tiles",
+   "topic": "Engineering Wonders",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1752,
+   "title": "Silver Tarnish Runs a Rainbow Before It Turns Black",
+   "topic": "Light & Color",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1753,
+   "title": "A King Once Told Time by a Burning Candle",
+   "topic": "Time & Calendar",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1754,
+   "title": "Applying for Credit Leaves a Mark \u2014 Checking Your Own Report Doesn't",
+   "topic": "Know-How \u2014 Money Basics",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1755,
+   "title": "When the Pump Clicks Off, the Tank Is Full \u2014 Stop There",
+   "topic": "Know-How \u2014 Car Tips",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1756,
+   "title": "PyTorch Keeps the GPU Memory It Frees \u2014 That's Why the Meter Still Reads Full",
+   "topic": "AI & Tech",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1757,
+   "title": "One Standard Plug for AI Tools: MCP",
+   "topic": "AI & Tech",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1758,
+   "title": "The Coin Game Whose Fair Price Is Infinite \u2014 and Nobody Would Pay It",
+   "topic": "Philosophy & Big Questions",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1759,
+   "title": "Expecting Pain Can Make Pain Worse \u2014 From a Treatment That Does Nothing",
+   "topic": "Proven Psychology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1760,
+   "title": "Being Studied Can Change What People Do \u2014 but the Size Is Hard to Pin Down",
+   "topic": "Proven Psychology",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1761,
+   "title": "She Modeled Earth's Exact Shape \u2014 and GPS Learned to Find You",
+   "topic": "Biography & Lives",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1762,
+   "title": "Sinopia: The Red Drawing Hidden Under the Fresco",
+   "topic": "Art & How It's Made",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
+   "num": 1763,
+   "title": "Luxembourg: Highlands in the North, Good Land in the South",
+   "topic": "Geography, Places & Peoples",
+   "state": "banked"
+  },
+  {
+   "kind": "card",
+   "area": "Stay Curious",
    "num": 196,
    "title": "The 30% Credit Rule Is a Ceiling, Not a Target",
    "topic": "Know-How \u2014 Money Basics",
@@ -20837,7 +21237,7 @@
    "kind": "forge-folder",
    "area": "FORGE / Designs",
    "title": "asset-army-seasonal",
-   "count": 503,
+   "count": 506,
    "state": "banked files",
    "sample": [
     "asset-army-seasonal/christmas/cf-xm-alert-burst-alt12.jpg",
@@ -20996,7 +21396,7 @@
    "kind": "forge-folder",
    "area": "FORGE / Designs",
    "title": "print-ready",
-   "count": 119,
+   "count": 128,
    "state": "banked files",
    "sample": [
     "print-ready/FH-001_stay-awesome-humans.png",
@@ -32049,7 +32449,7 @@
    "topic": "asset-army-seasonal",
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/local-xm-brb-alt10.png",
-   "count": 12,
+   "count": 13,
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-17b7936830ad0a.webp"
   },
   {
@@ -32069,7 +32469,7 @@
    "topic": "asset-army-seasonal",
    "state": "banked",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/asset-army-seasonal/christmas/local-xm-starting-soon-alt10.png",
-   "count": 9,
+   "count": 10,
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-b8a9011b83d347.webp"
   },
   {
@@ -37589,6 +37989,87 @@
    "state": "print-ready",
    "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/print-ready/FH-045_human-energy-no-update-required-white.png",
    "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-d10febe3baf842.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "FH 046 built by hand powered by heart black",
+   "topic": "print-ready",
+   "state": "print-ready",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/print-ready/FH-046_built-by-hand-powered-by-heart-black.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-9d1dd816b16985.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "FH 046 built by hand powered by heart green",
+   "topic": "print-ready",
+   "state": "print-ready",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/print-ready/FH-046_built-by-hand-powered-by-heart-green.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-c068da37422359.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "FH 046 built by hand powered by heart white",
+   "topic": "print-ready",
+   "state": "print-ready",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/print-ready/FH-046_built-by-hand-powered-by-heart-white.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-9f100dbdefda90.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "FH 047 i did the thinking robot typing black",
+   "topic": "print-ready",
+   "state": "print-ready",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/print-ready/FH-047_i-did-the-thinking-robot-typing-black.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-e303062e6be76c.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "FH 047 i did the thinking robot typing green",
+   "topic": "print-ready",
+   "state": "print-ready",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/print-ready/FH-047_i-did-the-thinking-robot-typing-green.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-2053b2d3732b3d.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "FH 047 i did the thinking robot typing white",
+   "topic": "print-ready",
+   "state": "print-ready",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/print-ready/FH-047_i-did-the-thinking-robot-typing-white.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-284df02fb31cd7.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "FH 048 stay weird stay human black",
+   "topic": "print-ready",
+   "state": "print-ready",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/print-ready/FH-048_stay-weird-stay-human-black.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-905a1bbbe5694a.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "FH 048 stay weird stay human green",
+   "topic": "print-ready",
+   "state": "print-ready",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/print-ready/FH-048_stay-weird-stay-human-green.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-42e6433bea50db.webp"
+  },
+  {
+   "kind": "asset",
+   "area": "FORGE / Designs",
+   "title": "FH 048 stay weird stay human white",
+   "topic": "print-ready",
+   "state": "print-ready",
+   "path": "goals/foreverhumans-streamer-toolkit-and-referral-network/files/designs/print-ready/FH-048_stay-weird-stay-human-white.png",
+   "thumb": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/production/thumbs/t-e8edda28965d97.webp"
   },
   {
    "kind": "asset",
