@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T18:08:21-06:00",
+ "generated_at": "2026-12-17T18:13:17-06:00",
  "season": {
-  "fleet_pnl": -3456.46,
-  "closed_total": 1093,
-  "open_total": 7,
+  "fleet_pnl": -3459.63,
+  "closed_total": 1094,
+  "open_total": 6,
   "milestones": [
    {
     "name": "First Blood",
@@ -88,16 +88,16 @@
    "name": "AMP",
    "role": "Chatter trader",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Listening for Reddit chatter spikes \u2014 quiet right now",
    "stats": {
     "Block": "Block 1",
-    "Closed": 60,
-    "Road to 100": "60/100",
-    "Record": "21W\u201339L",
-    "Win rate": "35%",
-    "PnL": "$-57.74",
-    "Open": 1,
-    "Profit factor": "0.39"
+    "Closed": 61,
+    "Road to 100": "61/100",
+    "Record": "21W\u201340L",
+    "Win rate": "34%",
+    "PnL": "$-60.91",
+    "Open": 0,
+    "Profit factor": "0.38"
    },
    "demerits": [
     "Bag Holder \u00d710",
