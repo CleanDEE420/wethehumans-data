@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T07:27:40-06:00",
+ "generated_at": "2026-12-18T07:37:55-06:00",
  "season": {
   "fleet_pnl": -3466.54,
   "closed_total": 1103,
-  "open_total": 2,
+  "open_total": 4,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,7 +47,7 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 114,
@@ -55,7 +55,7 @@
     "Record": "71W\u201343L",
     "Win rate": "62%",
     "PnL": "$-39.84",
-    "Open": 1,
+    "Open": 2,
     "Profit factor": "0.59"
    },
    "demerits": [
@@ -68,7 +68,7 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 47,
@@ -76,7 +76,7 @@
     "Record": "26W\u201321L",
     "Win rate": "55%",
     "PnL": "$-18.66",
-    "Open": 1,
+    "Open": 2,
     "Profit factor": "0.45"
    },
    "demerits": [
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 311, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 309, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 62,
@@ -118,7 +118,7 @@
     "Win rate": "18%",
     "PnL": "$-242.55",
     "Profit factor": "0.34",
-    "Watching": 311,
+    "Watching": 309,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -196,7 +196,7 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the evening quotes \u2014 ",
+   "doing": "Posting the morning quotes \u2014 ",
    "stats": {
     "Jobs tracked on the board": 22,
     "Crew reporting in": "3 racers + ORBIT",
