@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18T00:08:07.907123+00:00",
+ "generated_at": "2026-12-18T00:13:03.288238+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-17 18:05 CST \u2014 96 new coins seen. \u00b7 323151 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-17 18:10 CST \u2014 104 new coins seen. \u00b7 323255 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-18T00:06:17.274823+00:00"
+   "detail": "journal last entry 2026-12-18T00:11:20.913287+00:00"
   },
   {
    "seat": "EQUITY",
@@ -261,17 +261,17 @@
    "crew": "amp",
    "block_no": 1,
    "start": 500.0,
-   "now_worth": 442.26,
-   "open": 1,
-   "last_close": "2026-12-17T23:05:26.045000+00:00",
-   "last_activity": "2026-12-17T23:05:26.045000+00:00",
-   "closed": 60,
+   "now_worth": 439.09,
+   "open": 0,
+   "last_close": "2026-12-18T00:11:00.636000+00:00",
+   "last_activity": "2026-12-18T00:11:00.636000+00:00",
+   "closed": 61,
    "wins": 21,
-   "losses": 39,
-   "win_pct": 35.0,
-   "pf": 0.39,
+   "losses": 40,
+   "win_pct": 34.4,
+   "pf": 0.38,
    "pf_inf": false,
-   "pnl": -57.74,
+   "pnl": -60.91,
    "best_pct": 0.049668867282672696,
    "best_streak": 5
   }
@@ -1804,11 +1804,11 @@
   },
   {
    "racer": "AMP",
-   "equity": 442.26,
+   "equity": 439.09,
    "basis": 500.0,
    "basis_source": "dry_run_wallet in user_data/config-chatter.runtime.json",
-   "dd_usd": 60.0,
-   "dd_pct": 12.0,
+   "dd_usd": 63.17,
+   "dd_pct": 12.6,
    "flagged": true
   },
   {
@@ -1822,6 +1822,14 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-18T00:11:00.636000+00:00",
+   "racer": "AMP",
+   "kind": "exit",
+   "symbol": "SOL/USD",
+   "pnl": -3.17,
+   "reason": "max_hold_6h"
+  },
   {
    "ts": "2026-12-18T00:00:03.275668+00:00",
    "racer": "GOVERNOR",
@@ -2063,14 +2071,6 @@
    "suspect": false
   },
   {
-   "ts": "2026-12-16T00:38:31.178000+00:00",
-   "racer": "AMP",
-   "kind": "exit",
-   "symbol": "SOL/USD",
-   "pnl": -1.13,
-   "reason": "max_hold_6h"
-  },
-  {
    "ts": "2026-12-16T00:15:03.676945+00:00",
    "racer": "GOVERNOR",
    "kind": "enter",
@@ -2088,6 +2088,14 @@
   }
  ],
  "decision_log": [
+  {
+   "ts": "2026-12-18T00:11:00.636000+00:00",
+   "racer": "AMP",
+   "kind": "exit",
+   "symbol": "SOL/USD",
+   "pnl": -3.17,
+   "reason": "max_hold_6h"
+  },
   {
    "ts": "2026-12-17T23:05:26.045000+00:00",
    "racer": "AMP",
@@ -2195,14 +2203,6 @@
    "reason": "trailing_-5%_from_peak",
    "stake": null,
    "suspect": false
-  },
-  {
-   "ts": "2026-12-16T00:38:31.178000+00:00",
-   "racer": "AMP",
-   "kind": "exit",
-   "symbol": "SOL/USD",
-   "pnl": -1.13,
-   "reason": "max_hold_6h"
   },
   {
    "ts": "2026-12-15T09:15:27.518000+00:00",
