@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:28:16-06:00",
+ "generated_at": "2026-12-17T23:38:00-06:00",
  "season": {
   "fleet_pnl": -3459.63,
   "closed_total": 1094,
@@ -139,12 +139,12 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": null,
-   "doing": "Last review filed: KRYPTON nightly review \u2014 fix.js.",
+   "doing": "Last review filed: StoreFab owner exemption \u2014 KRYPTON vet (run 2026-12-16-storefab-owner-exemption, vetted 2026-12-17).",
    "stats": {
     "Reviews done": "223/230",
-    "Reviews filed": 174,
+    "Reviews filed": 175,
     "Held in queue": 5,
-    "Latest report": "2026-12-17-fix.js.md",
+    "Latest report": "2026-12-16-storefab-owner-exemption-VET.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
