@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T23:53:14-06:00",
+ "generated_at": "2026-12-18T00:08:21-06:00",
  "season": {
-  "fleet_pnl": -3462.61,
-  "closed_total": 1098,
-  "open_total": 2,
+  "fleet_pnl": -3464.72,
+  "closed_total": 1100,
+  "open_total": 0,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,16 +47,16 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 112,
-    "Road to 100": "112/100",
-    "Record": "70W\u201342L",
+    "Closed": 113,
+    "Road to 100": "113/100",
+    "Record": "70W\u201343L",
     "Win rate": "62%",
-    "PnL": "$-38.78",
-    "Open": 1,
-    "Profit factor": "0.59"
+    "PnL": "$-40.36",
+    "Open": 0,
+    "Profit factor": "0.58"
    },
    "demerits": [
     "Bag Holder \u00d710",
@@ -68,16 +68,16 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 45,
-    "Road to 100": "45/100",
-    "Record": "25W\u201320L",
-    "Win rate": "56%",
-    "PnL": "$-18.65",
-    "Open": 1,
-    "Profit factor": "0.44"
+    "Closed": 46,
+    "Road to 100": "46/100",
+    "Record": "25W\u201321L",
+    "Win rate": "54%",
+    "PnL": "$-19.18",
+    "Open": 0,
+    "Profit factor": "0.43"
    },
    "demerits": [
     "Bag Holder \u00d73"
