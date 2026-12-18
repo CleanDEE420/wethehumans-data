@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:27:59-06:00",
+ "generated_at": "2026-12-18T05:32:50-06:00",
  "season": {
   "fleet_pnl": -3466.54,
   "closed_total": 1103,
@@ -311,7 +311,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Machine first: grandma photo matcher (running now, head of the GPU line) \u2014 KRYPTON nightly clean re-runs of drip.js + fix.js, rotation-advance guard fix, watchdog-coverage build (1795496672237) \u2014 Photo Fixer fresh seat read of listing 22737\u2026"
+   "next_gate": "Machine first: Gumby's vet is DONE on the owner-exemption review \u2014 the fix is staged, so its next gate is the deploy sitting \u2014 KRYPTON nightly rotation-advance guard fix + clean re-runs of drip.js + fix.js, watchdog-coverage build (17954966\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-18 05:26 AM CT",
+ "projects_as_of": "2026-12-18 05:29 AM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
