@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T08:32:50-06:00",
+ "generated_at": "2026-12-18T08:47:43-06:00",
  "season": {
-  "fleet_pnl": -3466.54,
-  "closed_total": 1103,
-  "open_total": 4,
+  "fleet_pnl": -3460.31,
+  "closed_total": 1107,
+  "open_total": 0,
   "milestones": [
    {
     "name": "First Blood",
@@ -47,16 +47,16 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Watching BTC/ETH/SOL for a sharp dip to buy \u2014 none yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 114,
-    "Road to 100": "114/100",
-    "Record": "71W\u201343L",
-    "Win rate": "62%",
-    "PnL": "$-39.84",
-    "Open": 2,
-    "Profit factor": "0.59"
+    "Closed": 116,
+    "Road to 100": "116/100",
+    "Record": "73W\u201343L",
+    "Win rate": "63%",
+    "PnL": "$-36.71",
+    "Open": 0,
+    "Profit factor": "0.62"
    },
    "demerits": [
     "Bag Holder \u00d710",
@@ -68,16 +68,16 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 47,
-    "Road to 100": "47/100",
-    "Record": "26W\u201321L",
-    "Win rate": "55%",
-    "PnL": "$-18.66",
-    "Open": 2,
-    "Profit factor": "0.45"
+    "Closed": 49,
+    "Road to 100": "49/100",
+    "Record": "28W\u201321L",
+    "Win rate": "57%",
+    "PnL": "$-15.56",
+    "Open": 0,
+    "Profit factor": "0.54"
    },
    "demerits": [
     "Bag Holder \u00d73"
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 313, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 315, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 62,
@@ -118,7 +118,7 @@
     "Win rate": "18%",
     "PnL": "$-242.55",
     "Profit factor": "0.34",
-    "Watching": 313,
+    "Watching": 315,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
