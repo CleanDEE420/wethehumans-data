@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-20T11:57:34.518276+00:00",
+ "generated_at": "2026-12-20T12:03:04.168032+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-20 05:55 CST \u2014 57 new coins seen. \u00b7 369413 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-20 06:00 CST \u2014 53 new coins seen. \u00b7 369466 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-20T11:55:57.593246+00:00"
+   "detail": "journal last entry 2026-12-20T12:00:46.025361+00:00"
   },
   {
    "seat": "EQUITY",
@@ -242,9 +242,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 480.84,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-12-20T11:00:12.184000+00:00",
-   "last_activity": "2026-12-20T11:00:12.184000+00:00",
+   "last_activity": "2026-12-20T12:00:02.155717+00:00",
    "closed": 54,
    "wins": 28,
    "losses": 26,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-20T12:00:02.155717+00:00",
+   "racer": "GOVERNOR",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-20T11:00:12.184000+00:00",
    "racer": "GOVERNOR",
    "kind": "exit",
@@ -1909,14 +1917,6 @@
    "symbol": "BTC/USD",
    "pnl": null,
    "reason": null
-  },
-  {
-   "ts": "2026-12-20T03:00:06.232000+00:00",
-   "racer": "GOVERNOR",
-   "kind": "exit",
-   "symbol": "ETH/USD",
-   "pnl": -0.92,
-   "reason": "exit_signal"
   },
   {
    "ts": "2026-12-19T16:06:05.157572+00:00",
@@ -2137,14 +2137,6 @@
    "reason": "exit_signal"
   },
   {
-   "ts": "2026-12-20T03:00:06.232000+00:00",
-   "racer": "GOVERNOR",
-   "kind": "exit",
-   "symbol": "ETH/USD",
-   "pnl": -0.92,
-   "reason": "exit_signal"
-  },
-  {
    "ts": "2026-12-19T16:06:05.157572+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2245,6 +2237,16 @@
    "symbol": "Achimas",
    "pnl": 4.23,
    "reason": "trailing_-5%_from_peak",
+   "stake": null,
+   "suspect": false
+  },
+  {
+   "ts": "2026-12-16T16:56:12.036119+00:00",
+   "racer": "ORBIT",
+   "kind": "exit",
+   "symbol": "DOOMSDAY",
+   "pnl": -25.0,
+   "reason": "rugged",
    "stake": null,
    "suspect": false
   }
