@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-19T11:39:48",
+ "generated": "2026-12-20T11:38:41",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 172,
-   "visits7d": 158,
+   "pageviews7d": 178,
+   "visits7d": 163,
    "by_day": [
-    {
-     "date": "2026-12-13",
-     "pageviews": 17,
-     "visits": 17
-    },
     {
      "date": "2026-12-14",
      "pageviews": 72,
@@ -39,8 +34,13 @@
     },
     {
      "date": "2026-12-19",
-     "pageviews": 12,
-     "visits": 12
+     "pageviews": 15,
+     "visits": 15
+    },
+    {
+     "date": "2026-12-20",
+     "pageviews": 20,
+     "visits": 19
     }
    ],
    "top_pages": [
@@ -50,32 +50,27 @@
     },
     {
      "path": "/want-checker/",
-     "pageviews": 20
-    },
-    {
-     "path": "/links/",
-     "pageviews": 8
-    },
-    {
-     "path": "/pokedex/",
-     "pageviews": 8
+     "pageviews": 12
     },
     {
      "path": "/minecraft/skins/",
-     "pageviews": 7
+     "pageviews": 9
+    },
+    {
+     "path": "/pokedex/",
+     "pageviews": 9
+    },
+    {
+     "path": "/minecraft/mods/",
+     "pageviews": 8
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 18,
-   "visits7d": 11,
+   "pageviews7d": 17,
+   "visits7d": 10,
    "by_day": [
-    {
-     "date": "2026-12-13",
-     "pageviews": 1,
-     "visits": 1
-    },
     {
      "date": "2026-12-14",
      "pageviews": 14,
@@ -100,14 +95,14 @@
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 18
+     "pageviews": 17
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 9,
-   "visits7d": 9,
+   "pageviews7d": 11,
+   "visits7d": 11,
    "by_day": [
     {
      "date": "2026-12-14",
@@ -133,12 +128,17 @@
      "date": "2026-12-18",
      "pageviews": 1,
      "visits": 1
+    },
+    {
+     "date": "2026-12-19",
+     "pageviews": 2,
+     "visits": 2
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 4
+     "pageviews": 6
     },
     {
      "path": "/grading/",
