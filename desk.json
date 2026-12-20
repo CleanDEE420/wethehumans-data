@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-20T06:33:07.292467+00:00",
+ "generated_at": "2026-12-20T06:38:34.276419+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-20 00:30 CST \u2014 51 new coins seen. \u00b7 365909 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-20 00:35 CST \u2014 57 new coins seen. \u00b7 365966 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-20T06:30:58.213612+00:00"
+   "detail": "journal last entry 2026-12-20T06:35:58.953589+00:00"
   },
   {
    "seat": "EQUITY",
@@ -212,7 +212,7 @@
    }
   ],
   "open": 0,
-  "watching": 351
+  "watching": 352
  },
  "racers": [
   {
@@ -221,17 +221,17 @@
    "crew": "recoil",
    "block_no": 1,
    "start": 500.0,
-   "now_worth": 465.91,
-   "open": 1,
-   "last_close": "2026-12-20T06:21:53.260000+00:00",
-   "last_activity": "2026-12-20T06:21:53.260000+00:00",
-   "closed": 121,
-   "wins": 78,
+   "now_worth": 466.46,
+   "open": 0,
+   "last_close": "2026-12-20T06:31:47.369000+00:00",
+   "last_activity": "2026-12-20T06:31:47.369000+00:00",
+   "closed": 122,
+   "wins": 79,
    "losses": 43,
-   "win_pct": 64.5,
-   "pf": 0.65,
+   "win_pct": 64.8,
+   "pf": 0.66,
    "pf_inf": false,
-   "pnl": -34.09,
+   "pnl": -33.54,
    "best_pct": 0.03451177884041159,
    "best_streak": 10
   },
@@ -1786,11 +1786,11 @@
   },
   {
    "racer": "RECOIL",
-   "equity": 465.91,
+   "equity": 466.46,
    "basis": 500.0,
    "basis_source": "dry_run_wallet in user_data/config-dip.runtime.json",
-   "dd_usd": 41.49,
-   "dd_pct": 8.3,
+   "dd_usd": 40.94,
+   "dd_pct": 8.2,
    "flagged": false
   },
   {
@@ -1822,6 +1822,14 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-20T06:31:47.369000+00:00",
+   "racer": "RECOIL",
+   "kind": "exit",
+   "symbol": "SOL/USD",
+   "pnl": 0.54,
+   "reason": "exit_signal"
+  },
   {
    "ts": "2026-12-20T06:21:53.260000+00:00",
    "racer": "RECOIL",
@@ -1901,14 +1909,6 @@
    "symbol": "BTC/USD",
    "pnl": null,
    "reason": null
-  },
-  {
-   "ts": "2026-12-19T21:00:06.010000+00:00",
-   "racer": "RECOIL",
-   "kind": "exit",
-   "symbol": "ETH/USD",
-   "pnl": 0.58,
-   "reason": "exit_signal"
   },
   {
    "ts": "2026-12-19T16:06:05.157572+00:00",
@@ -2089,6 +2089,14 @@
  ],
  "decision_log": [
   {
+   "ts": "2026-12-20T06:31:47.369000+00:00",
+   "racer": "RECOIL",
+   "kind": "exit",
+   "symbol": "SOL/USD",
+   "pnl": 0.54,
+   "reason": "exit_signal"
+  },
+  {
    "ts": "2026-12-20T06:21:53.260000+00:00",
    "racer": "RECOIL",
    "kind": "exit",
@@ -2118,14 +2126,6 @@
    "kind": "exit",
    "symbol": "BTC/USD",
    "pnl": -0.87,
-   "reason": "exit_signal"
-  },
-  {
-   "ts": "2026-12-19T21:00:06.010000+00:00",
-   "racer": "RECOIL",
-   "kind": "exit",
-   "symbol": "ETH/USD",
-   "pnl": 0.58,
    "reason": "exit_signal"
   },
   {
