@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:38:41",
+ "generated": "2026-12-20T14:39:23",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
@@ -68,8 +68,8 @@
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 17,
-   "visits7d": 10,
+   "pageviews7d": 18,
+   "visits7d": 11,
    "by_day": [
     {
      "date": "2026-12-14",
@@ -90,12 +90,17 @@
      "date": "2026-12-17",
      "pageviews": 1,
      "visits": 1
+    },
+    {
+     "date": "2026-12-20",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 17
+     "pageviews": 18
     }
    ]
   },
