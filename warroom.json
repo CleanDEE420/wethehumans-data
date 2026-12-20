@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:39:23-06:00",
+ "generated_at": "2026-12-20T16:44:26-06:00",
  "season": {
   "fleet_pnl": -3514.33,
   "closed_total": 1124,
@@ -198,7 +198,7 @@
    "alive": true,
    "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 22,
+    "Jobs tracked on the board": 21,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 99,
     "Open decisions": 1,
