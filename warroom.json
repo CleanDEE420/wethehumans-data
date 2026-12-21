@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:08:35-06:00",
+ "generated_at": "2026-12-21T05:18:18-06:00",
  "season": {
   "fleet_pnl": -3515.53,
   "closed_total": 1130,
@@ -214,7 +214,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 04:14 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 05:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
