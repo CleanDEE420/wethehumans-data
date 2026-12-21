@@ -1,37 +1,37 @@
 {
- "generated_at": "2026-12-20 05:38 CST",
- "generated_date": "2026-12-20",
+ "generated_at": "2026-12-21 05:41 CST",
+ "generated_date": "2026-12-21",
  "ebay": {
-  "listings_live": 9137,
-  "store_dex_species": 782,
-  "as_of": "2026-12-20"
+  "listings_live": 9173,
+  "store_dex_species": 785,
+  "as_of": "2026-12-21"
  },
  "site": {
   "pages": 363,
-  "quotes_cards": 126,
+  "quotes_cards": 140,
   "office_feed": 24,
   "projects_cards": 15,
   "fb_posts_shelf": 6,
-  "as_of": "2026-12-20"
+  "as_of": "2026-12-21"
  },
  "pinterest": {
   "followers": 4952,
-  "monthly_views": 40564,
-  "pins": 8326,
+  "monthly_views": 41082,
+  "pins": 8350,
   "boards": 30,
-  "as_of": "2026-12-20"
+  "as_of": "2026-12-21"
  },
  "youtube": {
   "subscribers": 148,
   "views": 104756,
   "videos": 85,
-  "as_of": "2026-12-20"
+  "as_of": "2026-12-21"
  },
  "pinterest_pack": {
-  "engine_pins_total": 773,
+  "engine_pins_total": 788,
   "image_posted": 30,
   "image_total": 30,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "video_posted": 12,
   "video_total": 12
  },
@@ -44,14 +44,14 @@
  },
  "ebay_sales": {
   "last_7d": {
-   "orders": 5,
-   "gross": 37.21
+   "orders": 4,
+   "gross": 22.02
   },
   "last_30d": {
    "orders": 25,
    "gross": 139.11
   },
-  "as_of": "2026-12-20"
+  "as_of": "2026-12-21"
  },
  "inspiration_lines": 2243,
  "manual": {
@@ -134,5 +134,7 @@
   "shop_url": "https://foreverhumans-shop.fourthwall.com/",
   "site_status": "site-v2 LIVE at foreverhumans.com (deployed + domain verified Oct 29)"
  },
- "warnings": []
+ "warnings": [
+  "bluesky read failed — carried last known"
+ ]
 }
