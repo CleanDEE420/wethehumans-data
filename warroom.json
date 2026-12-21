@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:49:03-06:00",
+ "generated_at": "2026-12-20T19:54:34-06:00",
  "season": {
   "fleet_pnl": -3505.73,
   "closed_total": 1126,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 362, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 359, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 68,
@@ -118,7 +118,7 @@
     "Win rate": "19%",
     "PnL": "$-286.86",
     "Profit factor": "0.33",
-    "Watching": 362,
+    "Watching": 359,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -167,7 +167,7 @@
    "id": "dragnet",
    "name": "DRAGNET",
    "role": "Lead hunter",
-   "alive": true,
+   "alive": null,
    "doing": "Banking card shops state by state and small streamers on the side \u2014 outreach on hold, zero sends.",
    "stats": {
     "Shops banked": 4692,
