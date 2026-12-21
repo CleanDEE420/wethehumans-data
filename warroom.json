@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:18:18-06:00",
+ "generated_at": "2026-12-21T05:28:30-06:00",
  "season": {
   "fleet_pnl": -3515.53,
   "closed_total": 1130,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 329, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 327, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 69,
@@ -118,7 +118,7 @@
     "Win rate": "19%",
     "PnL": "$-294.93",
     "Profit factor": "0.32",
-    "Watching": 329,
+    "Watching": 327,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-20 08:30 PM CT",
+ "projects_as_of": "2026-12-21 05:26 AM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
