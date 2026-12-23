@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T04:44:10-06:00",
+ "generated_at": "2026-12-23T04:54:15-06:00",
  "season": {
   "fleet_pnl": -3535.2,
   "closed_total": 1151,
@@ -167,7 +167,7 @@
    "id": "dragnet",
    "name": "DRAGNET",
    "role": "Lead hunter",
-   "alive": true,
+   "alive": null,
    "doing": "Banking card shops state by state and small streamers on the side \u2014 outreach on hold, zero sends.",
    "stats": {
     "Shops banked": 5147,
