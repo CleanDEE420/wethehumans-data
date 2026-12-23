@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-22T11:40:13",
+ "generated": "2026-12-23T11:40:30",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
    "pageviews7d": 134,
-   "visits7d": 112,
+   "visits7d": 108,
    "by_day": [
-    {
-     "date": "2026-12-16",
-     "pageviews": 13,
-     "visits": 10
-    },
     {
      "date": "2026-12-17",
      "pageviews": 40,
@@ -39,14 +34,19 @@
     },
     {
      "date": "2026-12-22",
-     "pageviews": 6,
-     "visits": 6
+     "pageviews": 14,
+     "visits": 7
+    },
+    {
+     "date": "2026-12-23",
+     "pageviews": 5,
+     "visits": 5
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 24
+     "pageviews": 21
     },
     {
      "path": "/minecraft/farms/",
@@ -54,14 +54,14 @@
     },
     {
      "path": "/minecraft/mechanics/",
-     "pageviews": 7
+     "pageviews": 8
     },
     {
      "path": "/pokedex/",
      "pageviews": 7
     },
     {
-     "path": "/minecraft/skins/",
+     "path": "/minecraft/guides/backup-and-export-your-world/",
      "pageviews": 6
     }
    ]
@@ -71,11 +71,6 @@
    "pageviews7d": 6,
    "visits7d": 6,
    "by_day": [
-    {
-     "date": "2026-12-16",
-     "pageviews": 1,
-     "visits": 1
-    },
     {
      "date": "2026-12-17",
      "pageviews": 1,
@@ -88,8 +83,8 @@
     },
     {
      "date": "2026-12-22",
-     "pageviews": 3,
-     "visits": 3
+     "pageviews": 4,
+     "visits": 4
     }
    ],
    "top_pages": [
@@ -104,11 +99,6 @@
    "pageviews7d": 9,
    "visits7d": 9,
    "by_day": [
-    {
-     "date": "2026-12-16",
-     "pageviews": 1,
-     "visits": 1
-    },
     {
      "date": "2026-12-17",
      "pageviews": 3,
@@ -128,6 +118,11 @@
      "date": "2026-12-21",
      "pageviews": 2,
      "visits": 2
+    },
+    {
+     "date": "2026-12-22",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "top_pages": [
