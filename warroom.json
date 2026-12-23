@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:05:19-06:00",
+ "generated_at": "2026-12-23T17:10:44-06:00",
  "season": {
   "fleet_pnl": -3548.85,
   "closed_total": 1159,
@@ -142,7 +142,7 @@
    "doing": "Last review filed: Tax Pack + Sourcer \u2014 KRYPTON raw extract (qwen3.5-9b, 2026-12-23).",
    "stats": {
     "Reviews done": "224/231",
-    "Reviews filed": 181,
+    "Reviews filed": 182,
     "Held in queue": 5,
     "Latest report": "2026-12-23-taxpack-sourcer-EXTRACT.md",
     "Brain": "qwen3.5-9b (fast)"
@@ -196,9 +196,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "On watch over the machine.",
+   "doing": "Review complete \u2014 chunk-20-done",
    "stats": {
-    "Jobs tracked on the board": 15,
+    "Jobs tracked on the board": 16,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 98,
     "Open decisions": 1,
