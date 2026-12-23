@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:04:33-06:00",
+ "generated_at": "2026-12-23T01:19:38-06:00",
  "season": {
   "fleet_pnl": -3534.64,
   "closed_total": 1150,
@@ -198,7 +198,7 @@
    "alive": true,
    "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 21,
+    "Jobs tracked on the board": 5,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 98,
     "Open decisions": 1,
@@ -214,7 +214,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 12:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 01:13 AM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
