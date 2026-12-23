@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-23T08:14:23.042702+00:00",
+ "generated_at": "2026-12-23T08:19:02.971719+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-23 02:10 CST \u2014 95 new coins seen. \u00b7 420164 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-23 02:15 CST \u2014 69 new coins seen. \u00b7 420233 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-23T08:11:00.202412+00:00"
+   "detail": "journal last entry 2026-12-23T08:16:01.838331+00:00"
   },
   {
    "seat": "EQUITY",
@@ -242,9 +242,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 478.07,
-   "open": 2,
+   "open": 3,
    "last_close": "2026-12-23T05:31:56.957000+00:00",
-   "last_activity": "2026-12-23T07:00:02.090943+00:00",
+   "last_activity": "2026-12-23T08:15:02.324360+00:00",
    "closed": 63,
    "wins": 31,
    "losses": 32,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-23T08:15:02.324360+00:00",
+   "racer": "GOVERNOR",
+   "kind": "enter",
+   "symbol": "SOL/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-23T07:00:02.090943+00:00",
    "racer": "GOVERNOR",
    "kind": "enter",
@@ -1859,14 +1867,6 @@
    "racer": "GOVERNOR",
    "kind": "enter",
    "symbol": "ETH/USD",
-   "pnl": null,
-   "reason": null
-  },
-  {
-   "ts": "2026-12-23T04:45:02.348901+00:00",
-   "racer": "GOVERNOR",
-   "kind": "enter",
-   "symbol": "BTC/USD",
    "pnl": null,
    "reason": null
   },
