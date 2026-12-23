@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-23T09:43:42.009390+00:00",
+ "generated_at": "2026-12-23T09:53:47.618715+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-23 03:40 CST \u2014 64 new coins seen. \u00b7 421257 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-23 03:50 CST \u2014 60 new coins seen. \u00b7 421365 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (25 coins)"
+     "status": "answered (26 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-23T09:40:58.507265+00:00"
+   "detail": "journal last entry 2026-12-23T09:50:59.207199+00:00"
   },
   {
    "seat": "EQUITY",
@@ -212,7 +212,7 @@
    }
   ],
   "open": 0,
-  "watching": 336
+  "watching": 339
  },
  "racers": [
   {
@@ -241,17 +241,17 @@
    "crew": "governor",
    "block_no": 1,
    "start": 500.0,
-   "now_worth": 478.07,
-   "open": 3,
-   "last_close": "2026-12-23T05:31:56.957000+00:00",
-   "last_activity": "2026-12-23T08:15:02.324360+00:00",
-   "closed": 63,
+   "now_worth": 477.51,
+   "open": 2,
+   "last_close": "2026-12-23T09:45:21.008000+00:00",
+   "last_activity": "2026-12-23T09:45:21.008000+00:00",
+   "closed": 64,
    "wins": 31,
-   "losses": 32,
-   "win_pct": 49.2,
-   "pf": 0.49,
+   "losses": 33,
+   "win_pct": 48.4,
+   "pf": 0.48,
    "pf_inf": false,
-   "pnl": -21.93,
+   "pnl": -22.49,
    "best_pct": 0.020035098872480447,
    "best_streak": 9
   },
@@ -1795,11 +1795,11 @@
   },
   {
    "racer": "GOVERNOR",
-   "equity": 478.07,
+   "equity": 477.51,
    "basis": 500.0,
    "basis_source": "dry_run_wallet in user_data/config-regime.runtime.json",
-   "dd_usd": 28.57,
-   "dd_pct": 5.7,
+   "dd_usd": 29.13,
+   "dd_pct": 5.8,
    "flagged": false
   },
   {
@@ -1822,6 +1822,14 @@
   }
  ],
  "flow": [
+  {
+   "ts": "2026-12-23T09:45:21.008000+00:00",
+   "racer": "GOVERNOR",
+   "kind": "exit",
+   "symbol": "ETH/USD",
+   "pnl": -0.56,
+   "reason": "exit_signal"
+  },
   {
    "ts": "2026-12-23T08:15:02.324360+00:00",
    "racer": "GOVERNOR",
@@ -1861,14 +1869,6 @@
    "symbol": "BTC/USD",
    "pnl": -0.78,
    "reason": "exit_signal"
-  },
-  {
-   "ts": "2026-12-23T04:45:02.731491+00:00",
-   "racer": "GOVERNOR",
-   "kind": "enter",
-   "symbol": "ETH/USD",
-   "pnl": null,
-   "reason": null
   },
   {
    "ts": "2026-12-23T04:15:55.791004+00:00",
@@ -2101,6 +2101,14 @@
  ],
  "decision_log": [
   {
+   "ts": "2026-12-23T09:45:21.008000+00:00",
+   "racer": "GOVERNOR",
+   "kind": "exit",
+   "symbol": "ETH/USD",
+   "pnl": -0.56,
+   "reason": "exit_signal"
+  },
+  {
    "ts": "2026-12-23T05:31:56.957000+00:00",
    "racer": "GOVERNOR",
    "kind": "exit",
@@ -2255,16 +2263,6 @@
    "symbol": "SPACEBALLS",
    "pnl": -8.96,
    "reason": "trailing_-5%_from_peak",
-   "stake": null,
-   "suspect": false
-  },
-  {
-   "ts": "2026-12-18T17:45:52.325556+00:00",
-   "racer": "ORBIT",
-   "kind": "exit",
-   "symbol": "BUDDY",
-   "pnl": -25.0,
-   "reason": "rugged",
    "stake": null,
    "suspect": false
   }
