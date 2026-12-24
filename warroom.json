@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T19:30:53-06:00",
+ "generated_at": "2026-12-23T19:35:00-06:00",
  "season": {
-  "fleet_pnl": -3548.85,
-  "closed_total": 1159,
-  "open_total": 3,
+  "fleet_pnl": -3549.08,
+  "closed_total": 1160,
+  "open_total": 2,
   "milestones": [
    {
     "name": "First Blood",
@@ -68,15 +68,15 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 3 open trades and watching the market.",
+   "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 67,
-    "Road to 100": "67/100",
-    "Record": "31W\u201336L",
+    "Closed": 68,
+    "Road to 100": "68/100",
+    "Record": "31W\u201337L",
     "Win rate": "46%",
-    "PnL": "$-25.13",
-    "Open": 3,
+    "PnL": "$-25.36",
+    "Open": 2,
     "Profit factor": "0.45"
    },
    "demerits": [
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 336, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 334, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 77,
@@ -118,7 +118,7 @@
     "Win rate": "18%",
     "PnL": "$-324.88",
     "Profit factor": "0.30",
-    "Watching": 336,
+    "Watching": 334,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
