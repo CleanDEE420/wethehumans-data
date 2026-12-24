@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-24T23:00:27.876622+00:00",
+ "generated_at": "2026-12-24T23:05:47.223273+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-24 16:55 CST \u2014 168 new coins seen. \u00b7 470009 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-24 17:00 CST \u2014 191 new coins seen. \u00b7 470200 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (25 coins)"
+     "status": "answered (26 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-24T22:55:57.779409+00:00"
+   "detail": "journal last entry 2026-12-24T23:01:10.025454+00:00"
   },
   {
    "seat": "EQUITY",
@@ -242,9 +242,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 478.41,
-   "open": 1,
+   "open": 2,
    "last_close": "2026-12-24T08:31:11.009000+00:00",
-   "last_activity": "2026-12-24T08:31:11.009000+00:00",
+   "last_activity": "2026-12-24T23:00:02.280718+00:00",
    "closed": 71,
    "wins": 33,
    "losses": 38,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-24T23:00:02.280718+00:00",
+   "racer": "GOVERNOR",
+   "kind": "enter",
+   "symbol": "BTC/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-24T22:15:06.006000+00:00",
    "racer": "RECOIL",
    "kind": "exit",
@@ -1877,14 +1885,6 @@
    "symbol": "SOL/USD",
    "pnl": null,
    "reason": null
-  },
-  {
-   "ts": "2026-12-24T01:30:06.013000+00:00",
-   "racer": "GOVERNOR",
-   "kind": "exit",
-   "symbol": "SOL/USD",
-   "pnl": -0.23,
-   "reason": "exit_signal"
   },
   {
    "ts": "2026-12-23T17:30:55.493151+00:00",
@@ -2133,14 +2133,6 @@
    "reason": "exit_signal"
   },
   {
-   "ts": "2026-12-24T01:30:06.013000+00:00",
-   "racer": "GOVERNOR",
-   "kind": "exit",
-   "symbol": "SOL/USD",
-   "pnl": -0.23,
-   "reason": "exit_signal"
-  },
-  {
    "ts": "2026-12-23T17:30:55.493151+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2263,6 +2255,16 @@
    "symbol": "SCLAUDE",
    "pnl": 9.53,
    "reason": "trailing_-5%_from_peak",
+   "stake": null,
+   "suspect": false
+  },
+  {
+   "ts": "2026-12-19T16:06:05.157572+00:00",
+   "racer": "ORBIT",
+   "kind": "exit",
+   "symbol": "WAVE",
+   "pnl": -25.0,
+   "reason": "rugged",
    "stake": null,
    "suspect": false
   }
