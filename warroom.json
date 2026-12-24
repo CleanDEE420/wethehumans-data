@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:45:44-06:00",
+ "generated_at": "2026-12-24T10:51:00-06:00",
  "season": {
   "fleet_pnl": -3545.31,
   "closed_total": 1163,
@@ -154,10 +154,10 @@
    "name": "FORGE",
    "role": "Image maker",
    "alive": null,
-   "doing": "Nightly stacker \u2014 last run 2026-12-23 10:37 CT (run 46, daytime stacker): 12 pieces made. Next run tonight.",
+   "doing": "Nightly stacker \u2014 last run 2026-12-24 10:37 CT (run 47, daytime stacker): 18 pieces made. Next run tonight.",
    "stats": {
-    "Last run": "2026-12-23 10:37 CT (run 46, daytime stacker)",
-    "Pieces last run": 12,
+    "Last run": "2026-12-24 10:37 CT (run 47, daytime stacker)",
+    "Pieces last run": 18,
     "Lanes": "ComfyUI local + Cloudflare + draft",
     "Master index files": "12293"
    },
