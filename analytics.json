@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-23T11:40:30",
+ "generated": "2026-12-24T11:39:52",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 134,
-   "visits7d": 108,
+   "pageviews7d": 108,
+   "visits7d": 85,
    "by_day": [
-    {
-     "date": "2026-12-17",
-     "pageviews": 40,
-     "visits": 33
-    },
     {
      "date": "2026-12-18",
      "pageviews": 9,
@@ -39,14 +34,19 @@
     },
     {
      "date": "2026-12-23",
-     "pageviews": 5,
-     "visits": 5
+     "pageviews": 18,
+     "visits": 14
+    },
+    {
+     "date": "2026-12-24",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 21
+     "pageviews": 12
     },
     {
      "path": "/minecraft/farms/",
@@ -57,25 +57,20 @@
      "pageviews": 8
     },
     {
-     "path": "/pokedex/",
+     "path": "/minecraft/guides/backup-and-export-your-world/",
      "pageviews": 7
     },
     {
-     "path": "/minecraft/guides/backup-and-export-your-world/",
-     "pageviews": 6
+     "path": "/minecraft/mods/",
+     "pageviews": 5
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 6,
-   "visits7d": 6,
+   "pageviews7d": 5,
+   "visits7d": 5,
    "by_day": [
-    {
-     "date": "2026-12-17",
-     "pageviews": 1,
-     "visits": 1
-    },
     {
      "date": "2026-12-20",
      "pageviews": 1,
@@ -90,20 +85,15 @@
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 6
+     "pageviews": 5
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 9,
-   "visits7d": 9,
+   "pageviews7d": 6,
+   "visits7d": 6,
    "by_day": [
-    {
-     "date": "2026-12-17",
-     "pageviews": 3,
-     "visits": 3
-    },
     {
      "date": "2026-12-18",
      "pageviews": 1,
@@ -128,18 +118,10 @@
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 5
-    },
-    {
-     "path": "/sample-report/",
-     "pageviews": 1
+     "pageviews": 4
     },
     {
      "path": "/free-grade/",
-     "pageviews": 1
-    },
-    {
-     "path": "/grading/",
      "pageviews": 1
     },
     {
