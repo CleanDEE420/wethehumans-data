@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-24T11:39:52",
+ "generated": "2026-12-25T11:39:43",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 108,
-   "visits7d": 85,
+   "pageviews7d": 124,
+   "visits7d": 101,
    "by_day": [
-    {
-     "date": "2026-12-18",
-     "pageviews": 9,
-     "visits": 9
-    },
     {
      "date": "2026-12-19",
      "pageviews": 15,
@@ -39,22 +34,27 @@
     },
     {
      "date": "2026-12-24",
-     "pageviews": 1,
-     "visits": 1
+     "pageviews": 9,
+     "visits": 9
+    },
+    {
+     "date": "2026-12-25",
+     "pageviews": 17,
+     "visits": 17
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 12
+     "pageviews": 14
     },
     {
      "path": "/minecraft/farms/",
-     "pageviews": 9
+     "pageviews": 11
     },
     {
      "path": "/minecraft/mechanics/",
-     "pageviews": 8
+     "pageviews": 10
     },
     {
      "path": "/minecraft/guides/backup-and-export-your-world/",
@@ -62,14 +62,14 @@
     },
     {
      "path": "/minecraft/mods/",
-     "pageviews": 5
+     "pageviews": 6
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 5,
-   "visits7d": 5,
+   "pageviews7d": 6,
+   "visits7d": 6,
    "by_day": [
     {
      "date": "2026-12-20",
@@ -80,25 +80,25 @@
      "date": "2026-12-22",
      "pageviews": 4,
      "visits": 4
+    },
+    {
+     "date": "2026-12-24",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 5
+     "pageviews": 6
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 6,
-   "visits7d": 6,
+   "pageviews7d": 5,
+   "visits7d": 5,
    "by_day": [
-    {
-     "date": "2026-12-18",
-     "pageviews": 1,
-     "visits": 1
-    },
     {
      "date": "2026-12-19",
      "pageviews": 2,
@@ -118,7 +118,7 @@
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 4
+     "pageviews": 3
     },
     {
      "path": "/free-grade/",
