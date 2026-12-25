@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-25T15:15:44.453021+00:00",
+ "generated_at": "2026-12-25T15:20:28.416737+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-25 09:10 CST \u2014 73 new coins seen. \u00b7 487738 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-25 09:15 CST \u2014 65 new coins seen. \u00b7 487803 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-25T15:10:59.324388+00:00"
+   "detail": "journal last entry 2026-12-25T15:15:45.446128+00:00"
   },
   {
    "seat": "EQUITY",
@@ -222,9 +222,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 467.24,
-   "open": 0,
+   "open": 2,
    "last_close": "2026-12-24T22:15:06.006000+00:00",
-   "last_activity": "2026-12-24T22:15:06.006000+00:00",
+   "last_activity": "2026-12-25T15:15:02.724824+00:00",
    "closed": 136,
    "wins": 88,
    "losses": 48,
@@ -1823,6 +1823,22 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-25T15:15:02.724824+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "SOL/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
+   "ts": "2026-12-25T15:15:01.990190+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-25T09:31:06.230000+00:00",
    "racer": "GOVERNOR",
    "kind": "exit",
@@ -1981,22 +1997,6 @@
    "reason": null,
    "stake": 25.0,
    "suspect": false
-  },
-  {
-   "ts": "2026-12-23T14:30:03.709125+00:00",
-   "racer": "RECOIL",
-   "kind": "enter",
-   "symbol": "ETH/USD",
-   "pnl": null,
-   "reason": null
-  },
-  {
-   "ts": "2026-12-23T14:30:02.907043+00:00",
-   "racer": "RECOIL",
-   "kind": "enter",
-   "symbol": "BTC/USD",
-   "pnl": null,
-   "reason": null
   },
   {
    "ts": "2026-12-23T04:15:55.791004+00:00",
