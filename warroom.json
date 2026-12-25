@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:20:08-06:00",
+ "generated_at": "2026-12-25T05:30:06-06:00",
  "season": {
   "fleet_pnl": -3543.6,
   "closed_total": 1167,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 262, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 263, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 78,
@@ -118,7 +118,7 @@
     "Win rate": "18%",
     "PnL": "$-327.80",
     "Profit factor": "0.30",
-    "Watching": 262,
+    "Watching": 263,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -311,7 +311,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Machine first: Gumby's vet of the Dec 20-22 nightly reports + the rotation-advance guard fix + clean re-runs (fix.js \u2014 Dec 23 run DIED at chunk 8, no report; drip.js; rarity.js chunk 4) + watchdog-coverage build (1795496672237) \u2014 X video sl\u2026"
+   "next_gate": "Machine first: profile-post approved-file -> runner gap fix (Dec 24 approved profile 4/7/9 PM never fired) \u2014 Gumby's vet of the Dec 20-22 nightly reports + the rotation-advance guard fix + clean re-runs (fix.js \u2014 Dec 24 run DIED at chunk 19\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-24 06:01 AM CT",
+ "projects_as_of": "2026-12-25 05:27 AM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
