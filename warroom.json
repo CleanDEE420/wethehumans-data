@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:55:36-06:00",
+ "generated_at": "2026-12-25T15:11:20-06:00",
  "season": {
   "fleet_pnl": -3542.84,
   "closed_total": 1169,
@@ -139,12 +139,12 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": null,
-   "doing": "Last review filed: Tax Pack + Sourcer \u2014 KRYPTON raw extract (qwen3.5-9b, 2026-12-23).",
+   "doing": "Last review filed: KRYPTON nightly review \u2014 fix.js.",
    "stats": {
     "Reviews done": "224/231",
-    "Reviews filed": 182,
+    "Reviews filed": 183,
     "Held in queue": 5,
-    "Latest report": "2026-12-23-taxpack-sourcer-EXTRACT.md",
+    "Latest report": "2026-12-25-fix.js.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
