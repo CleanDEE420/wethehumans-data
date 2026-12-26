@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-26T04:30:49.483707+00:00",
+ "generated_at": "2026-12-26T04:36:19.912092+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-25 22:25 CST \u2014 173 new coins seen. \u00b7 512689 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-25 22:30 CST \u2014 167 new coins seen. \u00b7 512856 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (20 coins)"
+     "status": "answered (18 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-26T04:26:02.836564+00:00"
+   "detail": "journal last entry 2026-12-26T04:31:06.243461+00:00"
   },
   {
    "seat": "EQUITY",
@@ -222,9 +222,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 468.0,
-   "open": 2,
+   "open": 3,
    "last_close": "2026-12-25T18:30:06.039000+00:00",
-   "last_activity": "2026-12-26T04:00:02.667301+00:00",
+   "last_activity": "2026-12-26T04:30:01.776418+00:00",
    "closed": 138,
    "wins": 90,
    "losses": 48,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2026-12-26T04:30:01.776418+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-26T04:00:02.667301+00:00",
    "racer": "RECOIL",
    "kind": "enter",
@@ -1891,14 +1899,6 @@
    "racer": "RECOIL",
    "kind": "enter",
    "symbol": "SOL/USD",
-   "pnl": null,
-   "reason": null
-  },
-  {
-   "ts": "2026-12-25T15:15:01.990190+00:00",
-   "racer": "RECOIL",
-   "kind": "enter",
-   "symbol": "ETH/USD",
    "pnl": null,
    "reason": null
   },
