@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T05:44:52-06:00",
+ "generated_at": "2026-12-26T06:05:01-06:00",
  "season": {
   "fleet_pnl": -3545.11,
   "closed_total": 1173,
-  "open_total": 3,
+  "open_total": 4,
   "milestones": [
    {
     "name": "First Blood",
@@ -68,7 +68,7 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 3 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 75,
@@ -76,7 +76,7 @@
     "Record": "35W\u201340L",
     "Win rate": "47%",
     "PnL": "$-19.84",
-    "Open": 2,
+    "Open": 3,
     "Profit factor": "0.59"
    },
    "demerits": [
