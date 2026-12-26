@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-25T11:39:43",
+ "generated": "2026-12-26T11:41:00",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 124,
-   "visits7d": 101,
+   "pageviews7d": 135,
+   "visits7d": 111,
    "by_day": [
-    {
-     "date": "2026-12-19",
-     "pageviews": 15,
-     "visits": 15
-    },
     {
      "date": "2026-12-20",
      "pageviews": 34,
@@ -39,25 +34,30 @@
     },
     {
      "date": "2026-12-25",
-     "pageviews": 17,
-     "visits": 17
+     "pageviews": 24,
+     "visits": 24
+    },
+    {
+     "date": "2026-12-26",
+     "pageviews": 19,
+     "visits": 18
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 14
+     "pageviews": 13
     },
     {
      "path": "/minecraft/farms/",
-     "pageviews": 11
+     "pageviews": 12
     },
     {
      "path": "/minecraft/mechanics/",
      "pageviews": 10
     },
     {
-     "path": "/minecraft/guides/backup-and-export-your-world/",
+     "path": "/minecraft/skins/",
      "pageviews": 7
     },
     {
@@ -96,14 +96,9 @@
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 5,
-   "visits7d": 5,
+   "pageviews7d": 3,
+   "visits7d": 3,
    "by_day": [
-    {
-     "date": "2026-12-19",
-     "pageviews": 2,
-     "visits": 2
-    },
     {
      "date": "2026-12-21",
      "pageviews": 2,
@@ -118,7 +113,7 @@
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 3
+     "pageviews": 1
     },
     {
      "path": "/free-grade/",
