@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-26T11:41:00",
+ "generated": "2026-12-27T11:38:59",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 135,
-   "visits7d": 111,
+   "pageviews7d": 132,
+   "visits7d": 117,
    "by_day": [
-    {
-     "date": "2026-12-20",
-     "pageviews": 34,
-     "visits": 22
-    },
     {
      "date": "2026-12-21",
      "pageviews": 17,
@@ -39,43 +34,43 @@
     },
     {
      "date": "2026-12-26",
-     "pageviews": 19,
-     "visits": 18
+     "pageviews": 37,
+     "visits": 36
+    },
+    {
+     "date": "2026-12-27",
+     "pageviews": 13,
+     "visits": 10
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 13
-    },
-    {
-     "path": "/minecraft/farms/",
-     "pageviews": 12
+     "pageviews": 16
     },
     {
      "path": "/minecraft/mechanics/",
      "pageviews": 10
     },
     {
-     "path": "/minecraft/skins/",
-     "pageviews": 7
+     "path": "/minecraft/farms/",
+     "pageviews": 9
+    },
+    {
+     "path": "/minecraft/guides/backup-and-export-your-world/",
+     "pageviews": 6
     },
     {
      "path": "/minecraft/mods/",
-     "pageviews": 6
+     "pageviews": 5
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 6,
-   "visits7d": 6,
+   "pageviews7d": 5,
+   "visits7d": 5,
    "by_day": [
-    {
-     "date": "2026-12-20",
-     "pageviews": 1,
-     "visits": 1
-    },
     {
      "date": "2026-12-22",
      "pageviews": 4,
@@ -90,14 +85,14 @@
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 6
+     "pageviews": 5
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 3,
-   "visits7d": 3,
+   "pageviews7d": 4,
+   "visits7d": 4,
    "by_day": [
     {
      "date": "2026-12-21",
@@ -108,12 +103,17 @@
      "date": "2026-12-22",
      "pageviews": 1,
      "visits": 1
+    },
+    {
+     "date": "2026-12-26",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 1
+     "pageviews": 2
     },
     {
      "path": "/free-grade/",
