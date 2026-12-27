@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-27T11:38:59",
+ "generated": "2026-12-27T14:38:37",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 132,
-   "visits7d": 117,
+   "pageviews7d": 133,
+   "visits7d": 118,
    "by_day": [
     {
      "date": "2026-12-21",
@@ -39,8 +39,8 @@
     },
     {
      "date": "2026-12-27",
-     "pageviews": 13,
-     "visits": 10
+     "pageviews": 14,
+     "visits": 11
     }
    ],
    "top_pages": [
@@ -61,7 +61,7 @@
      "pageviews": 6
     },
     {
-     "path": "/minecraft/mods/",
+     "path": "/minecraft/skins/",
      "pageviews": 5
     }
    ]
