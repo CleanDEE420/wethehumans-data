@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T21:01:09-06:00",
+ "generated_at": "2026-12-27T21:06:32-06:00",
  "season": {
   "fleet_pnl": -3571.89,
   "closed_total": 1180,
@@ -196,9 +196,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the 9:00 PM profile post \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 15,
+    "Jobs tracked on the board": 14,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 98,
     "Open decisions": 1,
@@ -226,7 +226,7 @@
   },
   {
    "label": "National Pok\u00e9dex chase",
-   "value": "982 of 1,025 collected \u2014 43 to go"
+   "value": "983 of 1,025 collected \u2014 42 to go"
   },
   {
    "label": "Stay Curious fact bank",
