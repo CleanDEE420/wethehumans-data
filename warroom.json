@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:25:27-06:00",
+ "generated_at": "2026-12-28T05:30:47-06:00",
  "season": {
   "fleet_pnl": -3563.5,
   "closed_total": 1185,
@@ -311,7 +311,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Machine first: profile-post runner evening-slot gap (Dec 26: 3/5 landed, 7 PM + 9 PM truly absent) \u2014 KRYPTON nightly clean re-run (fix.js chunks 20-28; rarity.js re-run completed clean Dec 27 19:58 CT) + rotation-advance guard fix + Gumby's\u2026"
+   "next_gate": "Machine first: profile-post runner evening-slot gap (Dec 26: 3/5 landed, 7 PM + 9 PM truly absent; Dec 27 all 5 landed incl. evening slots \u2014 Dec 26 re-fire still his call) \u2014 KRYPTON nightly clean re-run (fix.js chunks 20-28; rarity.js re-ru\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-27 08:30 PM CT",
+ "projects_as_of": "2026-12-28 05:30 AM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
