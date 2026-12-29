@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-29T11:41:52",
+ "generated": "2026-12-29T13:57:13",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 139,
-   "visits7d": 131,
+   "pageviews7d": 140,
+   "visits7d": 132,
    "by_day": [
     {
      "date": "2026-12-23",
@@ -39,8 +39,8 @@
     },
     {
      "date": "2026-12-29",
-     "pageviews": 10,
-     "visits": 10
+     "pageviews": 11,
+     "visits": 11
     }
    ],
    "top_pages": [
@@ -57,11 +57,11 @@
      "pageviews": 6
     },
     {
-     "path": "/minecraft/farms/",
+     "path": "/home/",
      "pageviews": 5
     },
     {
-     "path": "/home/",
+     "path": "/minecraft/farms/",
      "pageviews": 5
     }
    ]
