@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T02:00:53-06:00",
+ "generated_at": "2026-12-29T02:06:23-06:00",
  "season": {
-  "fleet_pnl": -3563.5,
-  "closed_total": 1185,
+  "fleet_pnl": -3562.97,
+  "closed_total": 1186,
   "open_total": 2,
   "milestones": [
    {
@@ -47,7 +47,7 @@
    "name": "RECOIL",
    "role": "Dip buyer",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Holding 2 open trades and watching the market.",
    "stats": {
     "Block": "Block 1",
     "Closed": 143,
@@ -55,7 +55,7 @@
     "Record": "92W\u201351L",
     "Win rate": "64%",
     "PnL": "$-33.86",
-    "Open": 1,
+    "Open": 2,
     "Profit factor": "0.68"
    },
    "demerits": [
@@ -68,16 +68,16 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 1 open trade and watching the market.",
+   "doing": "Reading the market weather before picking a play \u2014 no trade yet",
    "stats": {
     "Block": "Block 1",
-    "Closed": 80,
-    "Road to 100": "80/100",
-    "Record": "37W\u201343L",
-    "Win rate": "46%",
-    "PnL": "$-20.89",
-    "Open": 1,
-    "Profit factor": "0.58"
+    "Closed": 81,
+    "Road to 100": "81/100",
+    "Record": "38W\u201343L",
+    "Win rate": "47%",
+    "PnL": "$-20.36",
+    "Open": 0,
+    "Profit factor": "0.59"
    },
    "demerits": [
     "Bag Holder \u00d73"
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 281, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 282, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 82,
@@ -118,7 +118,7 @@
     "Win rate": "20%",
     "PnL": "$-343.26",
     "Profit factor": "0.31",
-    "Watching": 281,
+    "Watching": 282,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
