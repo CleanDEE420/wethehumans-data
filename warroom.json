@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:06:37-06:00",
+ "generated_at": "2026-12-28T19:15:53-06:00",
  "season": {
   "fleet_pnl": -3563.5,
   "closed_total": 1185,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 284, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 283, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 82,
@@ -118,7 +118,7 @@
     "Win rate": "20%",
     "PnL": "$-343.26",
     "Profit factor": "0.31",
-    "Watching": 284,
+    "Watching": 283,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -128,7 +128,7 @@
     "Block 6 (final)": "100 closed \u00b7 24W\u201376L \u00b7 $-376.05",
     "All-time": "901 closed \u00b7 231W\u2013670L \u00b7 $-3447.84",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 3
+    "Entries (24h)": 2
    },
    "demerits": [
     "Bag Holder \u00d7245"
@@ -214,7 +214,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 06:14 PM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 07:14 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
