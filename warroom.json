@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T18:06:45-06:00",
+ "generated_at": "2026-12-29T18:16:56-06:00",
  "season": {
-  "fleet_pnl": -3574.38,
-  "closed_total": 1189,
-  "open_total": 1,
+  "fleet_pnl": -3598.87,
+  "closed_total": 1190,
+  "open_total": 0,
   "milestones": [
    {
     "name": "First Blood",
@@ -110,28 +110,28 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 264 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 262, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
-    "Closed": 83,
-    "Record": "16W\u201367L",
+    "Closed": 84,
+    "Record": "16W\u201368L",
     "Win rate": "19%",
-    "PnL": "$-353.63",
-    "Profit factor": "0.30",
-    "Watching": 264,
-    "Open": 1,
+    "PnL": "$-378.12",
+    "Profit factor": "0.29",
+    "Watching": 262,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "Block 6 (final)": "100 closed \u00b7 24W\u201376L \u00b7 $-376.05",
-    "All-time": "902 closed \u00b7 231W\u2013671L \u00b7 $-3458.21",
+    "All-time": "903 closed \u00b7 231W\u2013672L \u00b7 $-3482.70",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 2
    },
    "demerits": [
-    "Bag Holder \u00d7245"
+    "Bag Holder \u00d7246"
    ]
   },
   {
@@ -214,7 +214,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 05:14 PM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 06:14 PM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
