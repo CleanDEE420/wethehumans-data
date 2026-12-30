@@ -1,17 +1,12 @@
 {
- "generated": "2026-12-29T13:57:13",
+ "generated": "2026-12-30T11:40:07",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 140,
-   "visits7d": 132,
+   "pageviews7d": 135,
+   "visits7d": 129,
    "by_day": [
-    {
-     "date": "2026-12-23",
-     "pageviews": 18,
-     "visits": 14
-    },
     {
      "date": "2026-12-24",
      "pageviews": 9,
@@ -39,37 +34,42 @@
     },
     {
      "date": "2026-12-29",
-     "pageviews": 11,
-     "visits": 11
+     "pageviews": 18,
+     "visits": 16
+    },
+    {
+     "date": "2026-12-30",
+     "pageviews": 6,
+     "visits": 6
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 15
+     "pageviews": 12
     },
     {
      "path": "/minecraft/mods/",
-     "pageviews": 7
-    },
-    {
-     "path": "/minecraft/guides/backup-and-export-your-world/",
      "pageviews": 6
     },
     {
-     "path": "/home/",
+     "path": "/minecraft/farms/",
      "pageviews": 5
     },
     {
-     "path": "/minecraft/farms/",
+     "path": "/minecraft/skins/",
+     "pageviews": 5
+    },
+    {
+     "path": "/links/",
      "pageviews": 5
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 8,
-   "visits7d": 8,
+   "pageviews7d": 9,
+   "visits7d": 9,
    "by_day": [
     {
      "date": "2026-12-24",
@@ -90,19 +90,24 @@
      "date": "2026-12-29",
      "pageviews": 1,
      "visits": 1
+    },
+    {
+     "date": "2026-12-30",
+     "pageviews": 1,
+     "visits": 1
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 8
+     "pageviews": 9
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 9,
-   "visits7d": 7,
+   "pageviews7d": 19,
+   "visits7d": 17,
    "by_day": [
     {
      "date": "2026-12-26",
@@ -111,18 +116,35 @@
     },
     {
      "date": "2026-12-29",
-     "pageviews": 8,
-     "visits": 6
+     "pageviews": 9,
+     "visits": 7
+    },
+    {
+     "date": "2026-12-30",
+     "pageviews": 9,
+     "visits": 9
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 7
+     "pageviews": 11
     },
     {
      "path": "/app/",
      "pageviews": 2
+    },
+    {
+     "path": "/free-grade/",
+     "pageviews": 1
+    },
+    {
+     "path": "/privacy/",
+     "pageviews": 1
+    },
+    {
+     "path": "/terms",
+     "pageviews": 1
     }
    ]
   }
