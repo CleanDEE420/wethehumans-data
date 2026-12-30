@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-30T02:16:19.038269+00:00",
+ "generated_at": "2026-12-30T02:26:52.541642+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-29 20:10 CST \u2014 164 new coins seen. \u00b7 613498 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-29 20:20 CST \u2014 121 new coins seen. \u00b7 613689 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -14,11 +14,11 @@
     },
     {
      "name": "dexscreener_profiles",
-     "status": "answered (26 coins)"
+     "status": "FAILED \u2014 ConnectionError: HTTPSConnectionPool(host='api.dexscreener.com', port=443): Max retries exceeded with url: /token-profiles/latest/v1 (Caused by NameResolutionError(\"HTTPSConnection(host='api.dexscreener.com', port=443): Failed to resolve 'api.dexscreener.com' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (23 coins)"
+     "status": "FAILED \u2014 ConnectionError: HTTPSConnectionPool(host='api.dexscreener.com', port=443): Max retries exceeded with url: /token-boosts/latest/v1 (Caused by NameResolutionError(\"HTTPSConnection(host='api.dexscreener.com', port=443): Failed to resolve 'api.dexscreener.com' ([Errno -3] Temporary failure in name resolution)\"))"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2026-12-30T02:11:03.302440+00:00"
+   "detail": "journal last entry 2026-12-30T02:20:24.422763+00:00"
   },
   {
    "seat": "EQUITY",
