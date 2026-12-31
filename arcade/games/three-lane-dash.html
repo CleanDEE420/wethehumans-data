@@ -31,17 +31,20 @@ canvas{display:block;width:100%;height:auto;background:#0e0e12;border:1px solid 
 .howto{max-width:440px;margin:14px auto 26px;padding:0 16px;color:var(--muted);font-size:15px;text-align:left}
 .howto b{color:var(--text)}
 </style>
-<!-- Arcade shell bootstrap (v1): fetch the shared shell from the
-     shelf (arcade/shell/shell-v1.js) and inject it, then boot the
+<!-- Arcade shell bootstrap (v2): fetch the shared shell from the
+     shelf (arcade/shell/shell-v2.js) and inject it, then boot the
      game with it via WTHBoot. raw.githubusercontent serves nosniff
      text, so this is fetch+inject — the house shelf pattern. If
      the shell cannot load within 2.5s, the game boots with the
      local fallback below: the same API with local-only behavior
      (tones, best, streak, local credits, beacon measurement; no
-     ghost, no sync) so the game never breaks. -->
+     ghost, no sync) so the game never breaks. v2 change: the
+     game-over SHARE button (Web Share API + clipboard fallback)
+     lives in the shell AND in this fallback's end() stub, so the
+     share behavior is identical on both paths. -->
 <script>
 window.WTH_SHELL_READY = (function () {
-  var SHELL_URL = "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/shell/shell-v1.js";
+  var SHELL_URL = "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/shell/shell-v2.js";
   function hashStr(s) { var h = 0x811c9dc5; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = (h * 0x01000193) >>> 0; } return h >>> 0; }
   function mulberry32(a) { return function () { a |= 0; a = (a + 0x6D2B79F5) | 0; var t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
   function fallback() {
@@ -52,6 +55,37 @@ window.WTH_SHELL_READY = (function () {
     function localDay(d) { d = d || new Date(); var m = String(d.getMonth() + 1), da = String(d.getDate()); return d.getFullYear() + "-" + (m.length < 2 ? "0" + m : m) + "-" + (da.length < 2 ? "0" + da : da); }
     var BEST_KEYS = { "sky-high-stacker": "wth-stacker-best", "bank-it-or-bust": "wth-bankit-best", "three-lane-dash": "wth-dash-best" };
     var AWARDS = { "sky-high-stacker": function (s) { return Math.max(0, Math.floor(s)); }, "bank-it-or-bust": function (s) { return Math.floor(Math.max(0, s) / 10); }, "three-lane-dash": function (s) { return Math.floor(Math.max(0, s) / 10); } };
+    var TITLES = { "sky-high-stacker": "Sky-High Stacker", "bank-it-or-bust": "Bank It or Bust", "three-lane-dash": "Three-Lane Dash" };
+    var shareBar = null, shareBtn = null;
+    function shareScoreFb(slug, score) {
+      var text = "I scored " + Math.floor(score) + " on " + (TITLES[slug] || slug) + " — beat that:";
+      var url = "https://www.wethehumans.cool/arcade/" + slug + "/";
+      function copied() { if (!shareBtn) return; var o = shareBtn.textContent; shareBtn.textContent = "LINK COPIED"; setTimeout(function () { if (shareBtn) shareBtn.textContent = o; }, 2000); }
+      function copyFb() {
+        var payload = text + " " + url;
+        function legacy() { try { var ta = document.createElement("textarea"); ta.value = payload; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); document.body.removeChild(ta); copied(); } catch (e) {} }
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(payload).then(copied, legacy); else legacy();
+      }
+      try { if (navigator.share) { navigator.share({ title: TITLES[slug] || "We The Humans Arcade", text: text, url: url }).catch(function (e) { if (!e || e.name !== "AbortError") copyFb(); }); return; } } catch (e) {}
+      copyFb();
+    }
+    function showShareFb(slug, score) {
+      try {
+        if (!shareBar) {
+          if (!document.getElementById("wth-shell-share-style")) { var st = document.createElement("style"); st.id = "wth-shell-share-style"; st.textContent = ".wth-shell-share{max-width:520px;margin:10px auto 0;padding:0 16px;text-align:center;display:none}.wth-shell-share.on{display:block}.wth-shell-share button{background:#39ff14;color:#061206;font:inherit;font-weight:800;font-size:16px;letter-spacing:.03em;border:0;border-radius:8px;padding:12px 26px;cursor:pointer;width:100%}.wth-shell-share button:active{transform:translateY(1px)}"; document.head.appendChild(st); }
+          shareBar = document.createElement("div"); shareBar.className = "wth-shell-share";
+          shareBtn = document.createElement("button"); shareBtn.type = "button"; shareBtn.textContent = "SHARE YOUR SCORE";
+          shareBar.appendChild(shareBtn);
+          var stage = document.querySelector(".stage"), bar = document.querySelector(".topbar");
+          if (stage && stage.parentNode) stage.parentNode.insertBefore(shareBar, stage);
+          else if (bar && bar.parentNode) bar.parentNode.insertBefore(shareBar, bar.nextSibling);
+          else if (document.body) document.body.insertBefore(shareBar, document.body.firstChild);
+        }
+        shareBtn.onclick = function () { shareScoreFb(slug, score); };
+        shareBar.classList.add("on");
+      } catch (e) {}
+    }
+    function hideShareFb() { if (shareBar) shareBar.classList.remove("on"); }
     var bal = jGet("wth-shell-credits-v1", { server: 0, queue: [] });
     function disp() { var d = bal.server; (bal.queue || []).forEach(function (q) { d += q.kind === "earn" ? q.amount : -q.amount; }); return Math.max(0, d); }
     var streak = {
@@ -75,7 +109,7 @@ window.WTH_SHELL_READY = (function () {
       lose: function () { tone(220, 0.32, "sawtooth", 0.055, 0, 110); }
     };
     return {
-      version: "1.0.0-fallback", fallback: true,
+      version: "2.0.0-fallback", fallback: true,
       sound: soundObj,
       music: { play: function () {}, stop: function () {}, setVolume: function () {}, volume: function () { return 0; }, mute: function () {}, unmute: function () {}, toggleMute: function () { return true; }, muted: function () { return true; }, current: function () { return null; }, duck: function () {}, _debug: function () { return { fallback: true }; } },
       best: {
@@ -96,13 +130,13 @@ window.WTH_SHELL_READY = (function () {
           best: { get: function () { try { return parseInt(localStorage.getItem(BEST_KEYS[slug] || ("wth-best-" + slug)) || "0", 10) || 0; } catch (e) { return 0; } }, set: function (v) { try { localStorage.setItem(BEST_KEYS[slug] || ("wth-best-" + slug), String(Math.floor(v))); } catch (e) {} } },
           rng: function () { return rng; },
           rngFor: function (sd) { return mulberry32(hashStr(String(sd) + ":" + slug)); },
-          start: function () { if (state === "playing") return; state = "playing"; ended = false; t0 = performance.now(); inputs = []; touched = streak.touch(); rng = mulberry32(hashStr(seed + ":" + slug)); measure("play_start", slug); },
+          start: function () { if (state === "playing") return; hideShareFb(); state = "playing"; ended = false; t0 = performance.now(); inputs = []; touched = streak.touch(); rng = mulberry32(hashStr(seed + ":" + slug)); measure("play_start", slug); },
           pause: function () { if (state !== "playing") return; state = "paused"; if (cfg.onPause) try { cfg.onPause(); } catch (e) {} },
           resume: function () { if (state !== "paused") return; state = "playing"; if (cfg.onResume) try { cfg.onResume(); } catch (e) {} },
-          reset: function () { state = "idle"; ended = false; inputs = []; },
+          reset: function () { hideShareFb(); state = "idle"; ended = false; inputs = []; },
           report: function () {},
           input: function (code, arg) { if (state !== "playing" || inputs.length >= 300) return; var r = [Math.round(performance.now() - t0), String(code)]; if (arg != null) r.push(arg); inputs.push(r); },
-          end: function (score) { if (ended) return { earned: 0, balance: disp(), streak: streak.get().count }; ended = true; state = "over"; measure("play_end", slug); var fn = AWARDS[slug]; var earned = fn ? fn(score) : 0; if (touched && touched.isNewDay) earned += 5; if (earned > 0) credits.earn(earned); return { earned: earned, balance: disp(), streak: streak.get().count }; },
+          end: function (score) { if (ended) return { earned: 0, balance: disp(), streak: streak.get().count }; ended = true; state = "over"; measure("play_end", slug); var fn = AWARDS[slug]; var earned = fn ? fn(score) : 0; if (touched && touched.isNewDay) earned += 5; if (earned > 0) credits.earn(earned); showShareFb(slug, score); return { earned: earned, balance: disp(), streak: streak.get().count }; },
           cleanup: function () { document.removeEventListener("visibilitychange", onVis); }
         };
         return H;

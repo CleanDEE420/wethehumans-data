@@ -3,6 +3,7 @@
   {
    "file": "games/sky-high-stacker.html",
    "howTo": "Tap, click, or press Space to drop the moving block. Whatever hangs over the edge gets sliced off \u2014 miss the stack completely and the run ends. Perfect drops keep your full width and build a streak.",
+   "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/sky-high-stacker.jpg",
    "mechanic": "Juice + Completion",
    "path": "/arcade/sky-high-stacker/",
    "slug": "sky-high-stacker",
@@ -12,6 +13,7 @@
   {
    "file": "games/bank-it-or-bust.html",
    "howTo": "Tap ROLL to add to the pot. Five faces pay, one face says BUST and wipes the pot. Tap BANK any time to lock the pot into your score. Bust with an empty bank and the game is over.",
+   "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/bank-it-or-bust.jpg",
    "mechanic": "Press Your Luck",
    "path": "/arcade/bank-it-or-bust/",
    "slug": "bank-it-or-bust",
@@ -21,6 +23,7 @@
   {
    "file": "games/three-lane-dash.html",
    "howTo": "Steer with the Left and Right arrow keys (or A and D), or tap the left and right side of the road. Dodge the barriers, survive as long as you can, and skim past a barrier for near-miss bonus points.",
+   "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/three-lane-dash.jpg",
    "mechanic": "Flow State + Near Miss",
    "path": "/arcade/three-lane-dash/",
    "slug": "three-lane-dash",
