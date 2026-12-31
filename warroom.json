@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T07:50:52-06:00",
+ "generated_at": "2026-12-31T07:55:58-06:00",
  "season": {
-  "fleet_pnl": -3597.31,
-  "closed_total": 1198,
-  "open_total": 2,
+  "fleet_pnl": -3595.29,
+  "closed_total": 1199,
+  "open_total": 1,
   "milestones": [
    {
     "name": "First Blood",
@@ -68,16 +68,16 @@
    "name": "GOVERNOR",
    "role": "Regime switcher",
    "alive": true,
-   "doing": "Holding 2 open trades and watching the market.",
+   "doing": "Holding 1 open trade and watching the market.",
    "stats": {
     "Block": "Block 1",
-    "Closed": 83,
-    "Road to 100": "83/100",
-    "Record": "40W\u201343L",
-    "Win rate": "48%",
-    "PnL": "$-16.14",
-    "Open": 2,
-    "Profit factor": "0.68"
+    "Closed": 84,
+    "Road to 100": "84/100",
+    "Record": "41W\u201343L",
+    "Win rate": "49%",
+    "PnL": "$-14.12",
+    "Open": 1,
+    "Profit factor": "0.72"
    },
    "demerits": [
     "Bag Holder \u00d73"
