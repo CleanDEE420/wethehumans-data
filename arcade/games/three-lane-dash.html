@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three-Lane Dash | We The Humans Arcade</title>
+<meta name="description" content="Three-Lane Dash: a free lane-dodging game. Weave between three lanes, dodge the falling barriers, and skim past them for near-miss bonuses. No download, no signup.">
+<link rel="canonical" href="https://www.wethehumans.cool/arcade/three-lane-dash/">
+<meta property="og:site_name" content="We The Humans">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Three-Lane Dash | We The Humans Arcade">
+<meta property="og:description" content="Three lanes, falling barriers, and a road that only gets faster. Free, instant play.">
+<meta property="og:url" content="https://www.wethehumans.cool/arcade/three-lane-dash/">
+<meta property="og:image" content="https://www.wethehumans.cool/assets/og-image-2026-11-24.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Three-Lane Dash | We The Humans Arcade">
+<meta name="twitter:description" content="Three lanes, falling barriers, and a road that only gets faster.">
+<meta name="twitter:image" content="https://www.wethehumans.cool/assets/og-image-2026-11-24.png">
+<style>
+:root{--bg:#0b0b0d;--panel:#141417;--line:#232327;--neon:#39ff14;--text:#f2f2f2;--muted:#9a9aa0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;text-align:center}
+a{color:var(--neon);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{max-width:520px;margin:0 auto;padding:14px 16px 0;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:600}
+h1{font-size:clamp(26px,6vw,36px);margin:10px 0 2px}
+h1 .n{color:var(--neon)}
+.sub{color:var(--muted);max-width:440px;margin:0 auto 12px;padding:0 16px;font-size:16px}
+.stage{max-width:440px;margin:0 auto;padding:0 12px}
+canvas{display:block;width:100%;height:auto;background:#0e0e12;border:1px solid var(--line);border-radius:12px;touch-action:none;cursor:pointer}
+.howto{max-width:440px;margin:14px auto 26px;padding:0 16px;color:var(--muted);font-size:15px;text-align:left}
+.howto b{color:var(--text)}
+</style>
+</head>
+<body>
+<div class="topbar"><a href="/arcade/">&larr; The Arcade</a><span>We The <span style="color:var(--neon)">Humans</span></span></div>
+<h1>Three-Lane <span class="n">Dash</span></h1>
+<p class="sub">Three lanes. Falling barriers. A road that only gets faster.</p>
+<div class="stage"><canvas id="game" width="400" height="600" aria-label="Three-Lane Dash game canvas"></canvas></div>
+<div class="howto">
+<p><b>How to play:</b> Steer with the <b>Left</b> and <b>Right</b> arrow keys (or <b>A</b> and <b>D</b>), or tap the left and right side of the road. Dodge the red barriers — one hit ends the run. The road speeds up the longer you survive, and skimming past a barrier in the next lane earns a near-miss bonus. Tap or press Space to start, and to restart instantly after a crash.</p>
+</div>
+<script>
+(function () {
+  "use strict";
+  var cv = document.getElementById("game");
+  var ctx = cv.getContext("2d");
+  var W = 400, H = 600;
+  var LANES = [W * 0.22, W * 0.5, W * 0.78];
+  var PLAYER_Y = H - 110, PLAYER_W = 46, PLAYER_H = 62;
+  var OBS_W = 74, OBS_H = 30;
+  var BEST_KEY = "wth-dash-best";
+
+  function loadBest() { try { return parseInt(localStorage.getItem(BEST_KEY) || "0", 10) || 0; } catch (e) { return 0; } }
+  function saveBest(v) { try { localStorage.setItem(BEST_KEY, String(v)); } catch (e) {} }
+
+  var AC = null;
+  function beep(freq, dur, type, gain) {
+    try {
+      if (!AC) { var Ctor = window.AudioContext || window.webkitAudioContext; if (!Ctor) return; AC = new Ctor(); }
+      if (AC.state === "suspended") AC.resume();
+      var o = AC.createOscillator(), g = AC.createGain();
+      o.type = type || "square"; o.frequency.value = freq;
+      g.gain.value = gain || 0.04;
+      o.connect(g); g.connect(AC.destination);
+      var t = AC.currentTime;
+      g.gain.setValueAtTime(g.gain.value, t);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      o.start(t); o.stop(t + dur);
+    } catch (e) {}
+  }
+
+  var state, lane, px, obstacles, particles, floaters, elapsed, score, bonus, best, spawnIn, roadOff, overAt, lastTs;
+
+  function reset() {
+    state = "ready";
+    lane = 1; px = LANES[1];
+    obstacles = []; particles = []; floaters = [];
+    elapsed = 0; score = 0; bonus = 0; spawnIn = 0.9; roadOff = 0;
+    overAt = 0;
+    best = loadBest();
+  }
+
+  function speed() { return Math.min(270 + elapsed * 7, 580); }
+
+  function spawnObstacle(forceLane) {
+    var l = typeof forceLane === "number" ? forceLane : Math.floor(Math.random() * 3);
+    // never wall off all three lanes at the same height
+    var recent = obstacles.filter(function (o) { return o.y < 130; });
+    var used = recent.map(function (o) { return o.lane; });
+    if (used.length >= 2 && used.indexOf(l) !== -1) l = [0, 1, 2].filter(function (x) { return used.indexOf(x) === -1; })[0];
+    obstacles.push({ lane: l, y: -OBS_H - 10, passed: false, nearCounted: false });
+  }
+
+  function move(dir) {
+    if (state === "ready") state = "playing";
+    if (state !== "playing") return;
+    lane = Math.max(0, Math.min(2, lane + dir));
+  }
+
+  function startOrRestart() {
+    if (state === "ready") { state = "playing"; return; }
+    if (state === "over" && performance.now() - overAt > 450) reset(), state = "playing";
+  }
+
+  function crash() {
+    state = "over";
+    overAt = performance.now();
+    beep(120, 0.4, "sawtooth", 0.06);
+    for (var i = 0; i < 26; i++) {
+      particles.push({ x: px, y: PLAYER_Y, vx: (Math.random() - 0.5) * 420, vy: (Math.random() - 0.5) * 420, life: 1, color: i % 3 ? "#39ff14" : "#ffd23e", r: 2 + Math.random() * 3 });
+    }
+    if (score > best) { best = score; saveBest(best); }
+  }
+
+  cv.addEventListener("pointerdown", function (e) {
+    e.preventDefault();
+    var rect = cv.getBoundingClientRect();
+    var x = (e.clientX - rect.left) / rect.width * W;
+    if (state === "playing") move(x < W / 2 ? -1 : 1);
+    else startOrRestart();
+  });
+  window.addEventListener("keydown", function (e) {
+    if (e.code === "ArrowLeft" || e.code === "KeyA") { e.preventDefault(); if (state === "playing") move(-1); else startOrRestart(); }
+    else if (e.code === "ArrowRight" || e.code === "KeyD") { e.preventDefault(); if (state === "playing") move(1); else startOrRestart(); }
+    else if (e.code === "Space") { e.preventDefault(); startOrRestart(); }
+  });
+
+  function drawPlayer() {
+    ctx.save();
+    ctx.translate(px, PLAYER_Y);
+    // little neon rocket-car, drawn from plain shapes
+    ctx.fillStyle = "#39ff14";
+    ctx.beginPath();
+    ctx.moveTo(0, -PLAYER_H / 2);
+    ctx.lineTo(PLAYER_W / 2, PLAYER_H / 2);
+    ctx.lineTo(PLAYER_W / 4, PLAYER_H / 2 - 10);
+    ctx.lineTo(-PLAYER_W / 4, PLAYER_H / 2 - 10);
+    ctx.lineTo(-PLAYER_W / 2, PLAYER_H / 2);
+    ctx.closePath();
+    ctx.fill();
+    ctx.fillStyle = "#0b0b0d";
+    ctx.beginPath();
+    ctx.arc(0, -6, 8, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = "#7dff5e";
+    ctx.beginPath();
+    ctx.moveTo(-7, PLAYER_H / 2 - 2);
+    ctx.lineTo(0, PLAYER_H / 2 + 12 + Math.random() * 8);
+    ctx.lineTo(7, PLAYER_H / 2 - 2);
+    ctx.closePath();
+    ctx.fill();
+    ctx.restore();
+  }
+
+  function draw(ts) {
+    requestAnimationFrame(draw);
+    var dt = Math.min(0.033, lastTs ? (ts - lastTs) / 1000 : 0.016);
+    lastTs = ts;
+    var sp = speed();
+
+    if (state === "playing") {
+      elapsed += dt;
+      score = Math.floor(elapsed * 10) + bonus;
+      roadOff = (roadOff + sp * dt) % 48;
+      spawnIn -= dt;
+      if (spawnIn <= 0) { spawnObstacle(); spawnIn = Math.max(0.55, 1.05 - elapsed * 0.008) * (130 / Math.max(1, sp / 3)); }
+      // smooth lane change
+      px += (LANES[lane] - px) * Math.min(1, dt * 14);
+
+      for (var i = obstacles.length - 1; i >= 0; i--) {
+        var o = obstacles[i];
+        o.y += sp * dt;
+        // near miss: obstacle passes player height in an adjacent lane
+        if (!o.nearCounted && o.y > PLAYER_Y - 10 && o.y < PLAYER_Y + 40) {
+          if (Math.abs(o.lane - lane) === 1 && Math.abs(px - LANES[lane]) < 30) {
+            o.nearCounted = true;
+            bonus += 5;
+            floaters.push({ x: LANES[lane], y: PLAYER_Y - 60, text: "CLOSE! +5", life: 1 });
+            beep(880, 0.08, "square", 0.035);
+          }
+        }
+        // collision: same lane, overlapping box (forgiving hitbox)
+        if (Math.abs(LANES[o.lane] - px) < (OBS_W + PLAYER_W) / 2 - 14 &&
+            Math.abs(o.y - PLAYER_Y) < (OBS_H + PLAYER_H) / 2 - 12) {
+          crash();
+        }
+        if (o.y > H + 60) obstacles.splice(i, 1);
+      }
+    }
+    for (var j = particles.length - 1; j >= 0; j--) {
+      var p = particles[j];
+      p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 300 * dt; p.life -= dt * 1.4;
+      if (p.life <= 0) particles.splice(j, 1);
+    }
+    for (var f = floaters.length - 1; f >= 0; f--) {
+      floaters[f].y -= 40 * dt; floaters[f].life -= dt * 1.1;
+      if (floaters[f].life <= 0) floaters.splice(f, 1);
+    }
+
+    // scene
+    ctx.fillStyle = "#0e0e12";
+    ctx.fillRect(0, 0, W, H);
+    // road
+    ctx.fillStyle = "#101016";
+    ctx.fillRect(W * 0.06, 0, W * 0.88, H);
+    ctx.strokeStyle = "rgba(57,255,20,0.5)";
+    ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(W * 0.06, 0); ctx.lineTo(W * 0.06, H); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(W * 0.94, 0); ctx.lineTo(W * 0.94, H); ctx.stroke();
+    // lane dashes
+    ctx.strokeStyle = "rgba(255,255,255,0.28)";
+    ctx.lineWidth = 4;
+    ctx.setLineDash([26, 22]);
+    ctx.lineDashOffset = -roadOff;
+    [W * 0.36, W * 0.64].forEach(function (x) {
+      ctx.beginPath(); ctx.moveTo(x, -48); ctx.lineTo(x, H); ctx.stroke();
+    });
+    ctx.setLineDash([]);
+
+    // obstacles
+    for (var k = 0; k < obstacles.length; k++) {
+      var ob = obstacles[k];
+      ctx.save();
+      ctx.translate(LANES[ob.lane], ob.y);
+      ctx.fillStyle = "#ff4545";
+      ctx.beginPath(); ctx.roundRect(-OBS_W / 2, -OBS_H / 2, OBS_W, OBS_H, 6); ctx.fill();
+      ctx.fillStyle = "rgba(0,0,0,0.55)";
+      for (var s = -OBS_W / 2 + 10; s < OBS_W / 2 - 6; s += 16) {
+        ctx.save(); ctx.translate(s, 0); ctx.rotate(0.6); ctx.fillRect(-3, -OBS_H / 2 + 4, 6, OBS_H - 8); ctx.restore();
+      }
+      ctx.restore();
+    }
+
+    if (state !== "over") drawPlayer();
+
+    for (var q = 0; q < particles.length; q++) {
+      var pp = particles[q];
+      ctx.save(); ctx.globalAlpha = Math.max(0, pp.life); ctx.fillStyle = pp.color;
+      ctx.beginPath(); ctx.arc(pp.x, pp.y, pp.r, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+    }
+    for (var t = 0; t < floaters.length; t++) {
+      var fl = floaters[t];
+      ctx.save(); ctx.globalAlpha = Math.max(0, fl.life);
+      ctx.fillStyle = "#ffd23e"; ctx.font = "800 17px system-ui, sans-serif"; ctx.textAlign = "center";
+      ctx.fillText(fl.text, fl.x, fl.y); ctx.restore();
+    }
+
+    // HUD
+    ctx.fillStyle = "#f2f2f2";
+    ctx.font = "800 30px system-ui, sans-serif";
+    ctx.textAlign = "left";
+    ctx.fillText(String(score), 16, 40);
+    ctx.font = "600 13px system-ui, sans-serif";
+    ctx.fillStyle = "#9a9aa0";
+    ctx.fillText("SCORE", 16, 58);
+    ctx.textAlign = "right";
+    ctx.fillStyle = "#f2f2f2";
+    ctx.font = "800 20px system-ui, sans-serif";
+    ctx.fillText(String(best), W - 16, 36);
+    ctx.font = "600 12px system-ui, sans-serif";
+    ctx.fillStyle = "#9a9aa0";
+    ctx.fillText("BEST", W - 16, 54);
+    if (state === "playing") {
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#9a9aa0";
+      ctx.font = "600 13px system-ui, sans-serif";
+      ctx.fillText("SPEED " + Math.round(sp / 10) + "0", W / 2, 30);
+    }
+
+    if (state === "ready") {
+      ctx.fillStyle = "rgba(0,0,0,0.5)";
+      ctx.fillRect(0, H / 2 - 70, W, 140);
+      ctx.fillStyle = "#f2f2f2";
+      ctx.font = "700 19px system-ui, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("TAP OR PRESS SPACE TO START", W / 2, H / 2 - 18);
+      ctx.font = "600 15px system-ui, sans-serif";
+      ctx.fillStyle = "#39ff14";
+      ctx.fillText("Arrow keys / A,D / tap sides to steer", W / 2, H / 2 + 12);
+      ctx.fillStyle = "#9a9aa0";
+      ctx.fillText("Dodge the red barriers. Skim one for +5.", W / 2, H / 2 + 38);
+    }
+    if (state === "over") {
+      ctx.fillStyle = "rgba(0,0,0,0.62)";
+      ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = "#f2f2f2";
+      ctx.font = "800 38px system-ui, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("CRASHED!", W / 2, H / 2 - 40);
+      ctx.font = "700 22px system-ui, sans-serif";
+      ctx.fillStyle = "#39ff14";
+      ctx.fillText("Score " + score, W / 2, H / 2);
+      ctx.font = "600 16px system-ui, sans-serif";
+      ctx.fillStyle = "#9a9aa0";
+      ctx.fillText("Best: " + best + "  ·  Survived " + elapsed.toFixed(1) + "s", W / 2, H / 2 + 30);
+      ctx.fillStyle = "#f2f2f2";
+      ctx.font = "700 17px system-ui, sans-serif";
+      ctx.fillText("Tap to dash again", W / 2, H / 2 + 70);
+    }
+  }
+
+  reset();
+  requestAnimationFrame(draw);
+
+  window.GAME = {
+    getState: function () {
+      return { game: "three-lane-dash", state: state, score: score, best: best, lane: lane, elapsed: Math.round(elapsed * 10) / 10, obstacles: obstacles.length };
+    },
+    move: move,
+    start: startOrRestart,
+    spawnObstacle: spawnObstacle
+  };
+})();
+</script>
+<!-- Arcade measurement (2026-12-31, founder's route): a tiny beacon
+     to our own Cloudflare Worker at hits.wethehumans.cool/hit, which sets
+     an anonymous first-party player cookie (Domain=wethehumans.cool,
+     server-set — Safari's 7-day script-storage wipe cannot undercount
+     day-7 return) and logs first_visit / play_start / play_end to a D1
+     table. No tag, no names, no IPs. Fire-and-forget: if the endpoint is
+     unreachable, nothing happens and the game plays exactly as before. -->
+<script>
+(function () {
+  var HIT = "https://hits.wethehumans.cool/hit";
+  function hit(e, g) {
+    try {
+      fetch(HIT, { method: "POST", body: JSON.stringify({ e: e, g: g || "" }),
+        headers: { "Content-Type": "text/plain" }, credentials: "include",
+        keepalive: true, mode: "cors" }).catch(function () {});
+    } catch (err) {}
+  }
+  try {
+    var seen = false;
+    try { seen = !!localStorage.getItem("wth-arcade-seen"); } catch (e) {}
+    if (!seen) {
+      hit("first_visit", "");
+      try { localStorage.setItem("wth-arcade-seen", "1"); } catch (e) {}
+    }
+    var playing = false;
+    setInterval(function () {
+      try {
+        if (!window.GAME || !window.GAME.getState) return;
+        var s = window.GAME.getState();
+        var inRun = s.state !== "over" && (s.state === "playing" || s.state === "rolling" ||
+          (typeof s.rolls === "number" && s.rolls > 0));
+        if (inRun && !playing) { playing = true; hit("play_start", s.game); }
+        else if (s.state === "over" && playing) { playing = false; hit("play_end", s.game); }
+      } catch (e) {}
+    }, 250);
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>

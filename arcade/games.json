@@ -1,0 +1,33 @@
+{
+ "games": [
+  {
+   "file": "games/sky-high-stacker.html",
+   "howTo": "Tap, click, or press Space to drop the moving block. Whatever hangs over the edge gets sliced off \u2014 miss the stack completely and the run ends. Perfect drops keep your full width and build a streak.",
+   "mechanic": "Juice + Completion",
+   "path": "/arcade/sky-high-stacker/",
+   "slug": "sky-high-stacker",
+   "tagline": "Drop the sliding block, slice the overhang, build a tower to the sky.",
+   "title": "Sky-High Stacker"
+  },
+  {
+   "file": "games/bank-it-or-bust.html",
+   "howTo": "Tap ROLL to add to the pot. Five faces pay, one face says BUST and wipes the pot. Tap BANK any time to lock the pot into your score. Bust with an empty bank and the game is over.",
+   "mechanic": "Press Your Luck",
+   "path": "/arcade/bank-it-or-bust/",
+   "slug": "bank-it-or-bust",
+   "tagline": "Every roll grows the pot. Bank it while you can \u2014 one BUST face takes it all.",
+   "title": "Bank It or Bust"
+  },
+  {
+   "file": "games/three-lane-dash.html",
+   "howTo": "Steer with the Left and Right arrow keys (or A and D), or tap the left and right side of the road. Dodge the barriers, survive as long as you can, and skim past a barrier for near-miss bonus points.",
+   "mechanic": "Flow State + Near Miss",
+   "path": "/arcade/three-lane-dash/",
+   "slug": "three-lane-dash",
+   "tagline": "Three lanes, falling barriers, and a road that only gets faster.",
+   "title": "Three-Lane Dash"
+  }
+ ],
+ "section": "We The Humans Arcade",
+ "updated": "2026-12-31"
+}

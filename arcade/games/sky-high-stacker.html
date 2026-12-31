@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky-High Stacker | We The Humans Arcade</title>
+<meta name="description" content="Sky-High Stacker: a free one-tap timing game. Drop the sliding block, slice the overhang, and stack a tower as high as you can. No download, no signup — just play.">
+<link rel="canonical" href="https://www.wethehumans.cool/arcade/sky-high-stacker/">
+<meta property="og:site_name" content="We The Humans">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sky-High Stacker | We The Humans Arcade">
+<meta property="og:description" content="Drop the sliding block, slice the overhang, stack to the sky. Free, instant play.">
+<meta property="og:url" content="https://www.wethehumans.cool/arcade/sky-high-stacker/">
+<meta property="og:image" content="https://www.wethehumans.cool/assets/og-image-2026-11-24.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sky-High Stacker | We The Humans Arcade">
+<meta name="twitter:description" content="Drop the sliding block, slice the overhang, stack to the sky. Free, instant play.">
+<meta name="twitter:image" content="https://www.wethehumans.cool/assets/og-image-2026-11-24.png">
+<style>
+:root{--bg:#0b0b0d;--panel:#141417;--line:#232327;--neon:#39ff14;--text:#f2f2f2;--muted:#9a9aa0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;text-align:center}
+a{color:var(--neon);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{max-width:520px;margin:0 auto;padding:14px 16px 0;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:600}
+h1{font-size:clamp(26px,6vw,36px);margin:10px 0 2px}
+h1 .n{color:var(--neon)}
+.sub{color:var(--muted);max-width:440px;margin:0 auto 12px;padding:0 16px;font-size:16px}
+.stage{max-width:440px;margin:0 auto;padding:0 12px}
+canvas{display:block;width:100%;height:auto;background:#0e0e12;border:1px solid var(--line);border-radius:12px;touch-action:none;cursor:pointer}
+.howto{max-width:440px;margin:14px auto 26px;padding:0 16px;color:var(--muted);font-size:15px;text-align:left}
+.howto b{color:var(--text)}
+</style>
+</head>
+<body>
+<div class="topbar"><a href="/arcade/">&larr; The Arcade</a><span>We The <span style="color:var(--neon)">Humans</span></span></div>
+<h1>Sky-High <span class="n">Stacker</span></h1>
+<p class="sub">Drop the sliding block. Slice the overhang. Stack to the sky.</p>
+<div class="stage"><canvas id="game" width="400" height="600" aria-label="Sky-High Stacker game canvas"></canvas></div>
+<div class="howto">
+<p><b>How to play:</b> Tap the game, click, or press <b>Space</b> to drop the moving block onto the stack. Whatever hangs over the edge gets sliced off and falls. Land it perfectly to keep your full width and build a streak. Miss the stack completely and the run is over — tap again to restart instantly.</p>
+</div>
+<script>
+(function () {
+  "use strict";
+  var cv = document.getElementById("game");
+  var ctx = cv.getContext("2d");
+  var W = 400, H = 600, BH = 26; // block height
+  var BEST_KEY = "wth-stacker-best";
+
+  function loadBest() { try { return parseInt(localStorage.getItem(BEST_KEY) || "0", 10) || 0; } catch (e) { return 0; } }
+  function saveBest(v) { try { localStorage.setItem(BEST_KEY, String(v)); } catch (e) {} }
+
+  // ---- tiny audio blips (created on first gesture, fully optional) ----
+  var AC = null;
+  function beep(freq, dur, type, gain) {
+    try {
+      if (!AC) { var Ctor = window.AudioContext || window.webkitAudioContext; if (!Ctor) return; AC = new Ctor(); }
+      if (AC.state === "suspended") AC.resume();
+      var o = AC.createOscillator(), g = AC.createGain();
+      o.type = type || "square"; o.frequency.value = freq;
+      g.gain.value = gain || 0.05;
+      o.connect(g); g.connect(AC.destination);
+      var t = AC.currentTime;
+      g.gain.setValueAtTime(g.gain.value, t);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      o.start(t); o.stop(t + dur);
+    } catch (e) {}
+  }
+
+  var state, blocks, mover, falling, particles, camY, camTarget, score, best, streak, flash, flashText, overAt, lastTs;
+
+  function hue(i) { return (95 + i * 9) % 360; }
+
+  function reset() {
+    state = "ready"; // ready -> playing -> over
+    blocks = [{ x: 100, w: 200, y: H - BH }]; // base block, y = top edge
+    mover = null;
+    falling = [];
+    particles = [];
+    camY = 0; camTarget = 0;
+    score = 0; streak = 0;
+    flash = 0; flashText = "";
+    overAt = 0;
+    best = loadBest();
+    spawnMover();
+  }
+
+  function topBlock() { return blocks[blocks.length - 1]; }
+
+  function spawnMover() {
+    var prev = topBlock();
+    var lvl = blocks.length - 1;
+    mover = {
+      x: -prev.w, w: prev.w, y: prev.y - BH,
+      dir: 1, speed: Math.min(150 + lvl * 9, 430)
+    };
+  }
+
+  function burst(x, y, color, n) {
+    for (var i = 0; i < n; i++) {
+      particles.push({
+        x: x, y: y, vx: (Math.random() - 0.5) * 260, vy: -Math.random() * 220 - 40,
+        life: 1, color: color, r: 2 + Math.random() * 3
+      });
+    }
+  }
+
+  function drop() {
+    if (state !== "playing" || !mover) return;
+    var prev = topBlock();
+    var left = Math.max(mover.x, prev.x);
+    var right = Math.min(mover.x + mover.w, prev.x + prev.w);
+    var overlap = right - left;
+    if (overlap <= 0) {
+      // total miss: the block tumbles away, run over
+      falling.push({ x: mover.x, w: mover.w, y: mover.y, vy: 0, alpha: 1, lvl: blocks.length });
+      mover = null;
+      gameOver();
+      return;
+    }
+    var dx = mover.x - prev.x;
+    var perfect = Math.abs(dx) <= 6;
+    var placedX = perfect ? prev.x : left;
+    var placedW = perfect ? mover.w : overlap;
+    // sliced-off piece falls
+    if (!perfect && overlap < mover.w) {
+      if (mover.x < prev.x) falling.push({ x: mover.x, w: prev.x - mover.x, y: mover.y, vy: 0, alpha: 1, lvl: blocks.length });
+      else falling.push({ x: prev.x + prev.w, w: mover.x + mover.w - (prev.x + prev.w), y: mover.y, vy: 0, alpha: 1, lvl: blocks.length });
+    }
+    blocks.push({ x: placedX, w: placedW, y: mover.y });
+    score++;
+    if (perfect) {
+      streak++;
+      flash = 1; flashText = streak > 1 ? "PERFECT x" + streak : "PERFECT!";
+      beep(660 + streak * 40, 0.12, "square", 0.05);
+      burst(placedX + placedW / 2, mover.y, "#39ff14", 14);
+    } else {
+      streak = 0;
+      beep(330, 0.07, "square", 0.04);
+      burst(placedX + placedW / 2, mover.y + BH, "#9a9aa0", 5);
+    }
+    if (score > best) { best = score; saveBest(best); }
+    spawnMover();
+    // keep the stack top around 38% of the screen height
+    camTarget = Math.max(0, blocks.length * BH - H * 0.62);
+  }
+
+  function gameOver() {
+    state = "over";
+    overAt = performance.now();
+    beep(140, 0.35, "sawtooth", 0.06);
+  }
+
+  function act() {
+    if (state === "over") {
+      if (performance.now() - overAt > 450) reset();
+      return;
+    }
+    if (state === "ready") { state = "playing"; return; } // first tap starts; it does not drop
+    drop();
+  }
+
+  cv.addEventListener("pointerdown", function (e) { e.preventDefault(); act(); });
+  window.addEventListener("keydown", function (e) {
+    if (e.code === "Space" || e.code === "ArrowDown") { e.preventDefault(); act(); }
+  });
+
+  function drawBlock(x, y, w, lvl, alpha) {
+    ctx.save();
+    ctx.globalAlpha = alpha == null ? 1 : alpha;
+    ctx.fillStyle = "hsl(" + hue(lvl) + ",90%,55%)";
+    ctx.fillRect(x, y, w, BH - 3);
+    ctx.fillStyle = "rgba(255,255,255,0.25)";
+    ctx.fillRect(x, y, w, 4);
+    ctx.restore();
+  }
+
+  function draw(ts) {
+    requestAnimationFrame(draw);
+    var dt = Math.min(0.033, lastTs ? (ts - lastTs) / 1000 : 0.016);
+    lastTs = ts;
+
+    // physics
+    if ((state === "playing" || state === "ready") && mover) {
+      mover.x += mover.dir * mover.speed * dt;
+      if (mover.x + mover.w > W + 60) mover.dir = -1;
+      if (mover.x < -60) mover.dir = 1;
+    }
+    for (var i = falling.length - 1; i >= 0; i--) {
+      var f = falling[i];
+      f.vy += 1500 * dt; f.y += f.vy * dt; f.alpha -= dt * 0.7;
+      if (f.alpha <= 0 || f.y > H + camY + 80) falling.splice(i, 1);
+    }
+    for (var j = particles.length - 1; j >= 0; j--) {
+      var p = particles[j];
+      p.vy += 700 * dt; p.x += p.vx * dt; p.y += p.vy * dt; p.life -= dt * 1.6;
+      if (p.life <= 0) particles.splice(j, 1);
+    }
+    camY += (camTarget - camY) * Math.min(1, dt * 7);
+    if (flash > 0) flash = Math.max(0, flash - dt * 1.4);
+
+    // scene
+    ctx.fillStyle = "#0e0e12";
+    ctx.fillRect(0, 0, W, H);
+    // faint stars/grid dots
+    ctx.fillStyle = "rgba(255,255,255,0.05)";
+    for (var gy = 0; gy < H; gy += 40) for (var gx = 20; gx < W; gx += 40) ctx.fillRect(gx, (gy + camY % 40), 2, 2);
+
+    ctx.save();
+    ctx.translate(0, camY);
+    for (var b = 0; b < blocks.length; b++) drawBlock(blocks[b].x, blocks[b].y, blocks[b].w, b, 1);
+    for (var k = 0; k < falling.length; k++) drawBlock(falling[k].x, falling[k].y, falling[k].w, falling[k].lvl, Math.max(0, falling[k].alpha));
+    if (mover) drawBlock(mover.x, mover.y, mover.w, blocks.length, 1);
+    for (var q = 0; q < particles.length; q++) {
+      var pp = particles[q];
+      ctx.save();
+      ctx.globalAlpha = Math.max(0, pp.life);
+      ctx.fillStyle = pp.color;
+      ctx.beginPath();
+      ctx.arc(pp.x, pp.y, pp.r, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+    ctx.restore();
+
+    // HUD
+    ctx.fillStyle = "#f2f2f2";
+    ctx.font = "800 30px system-ui, sans-serif";
+    ctx.textAlign = "left";
+    ctx.fillText(String(score), 16, 40);
+    ctx.font = "600 13px system-ui, sans-serif";
+    ctx.fillStyle = "#9a9aa0";
+    ctx.fillText("SCORE", 16, 58);
+    ctx.textAlign = "right";
+    ctx.fillStyle = "#f2f2f2";
+    ctx.font = "800 20px system-ui, sans-serif";
+    ctx.fillText(String(best), W - 16, 36);
+    ctx.font = "600 12px system-ui, sans-serif";
+    ctx.fillStyle = "#9a9aa0";
+    ctx.fillText("BEST", W - 16, 54);
+
+    if (flash > 0) {
+      ctx.save();
+      ctx.globalAlpha = Math.min(1, flash * 1.6);
+      ctx.fillStyle = "#39ff14";
+      ctx.font = "800 30px system-ui, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(flashText, W / 2, 120);
+      ctx.restore();
+    }
+
+    if (state === "ready") {
+      ctx.fillStyle = "rgba(0,0,0,0.45)";
+      ctx.fillRect(0, H - 170, W, 90);
+      ctx.fillStyle = "#f2f2f2";
+      ctx.font = "700 19px system-ui, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("TAP, CLICK, OR PRESS SPACE", W / 2, H - 128);
+      ctx.font = "600 15px system-ui, sans-serif";
+      ctx.fillStyle = "#39ff14";
+      ctx.fillText("to drop the block", W / 2, H - 104);
+    }
+    if (state === "over") {
+      ctx.fillStyle = "rgba(0,0,0,0.62)";
+      ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = "#f2f2f2";
+      ctx.font = "800 38px system-ui, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("GAME OVER", W / 2, H / 2 - 40);
+      ctx.font = "700 22px system-ui, sans-serif";
+      ctx.fillStyle = "#39ff14";
+      ctx.fillText("You stacked " + score, W / 2, H / 2);
+      ctx.font = "600 16px system-ui, sans-serif";
+      ctx.fillStyle = "#9a9aa0";
+      ctx.fillText("Best: " + best, W / 2, H / 2 + 30);
+      ctx.fillStyle = "#f2f2f2";
+      ctx.font = "700 17px system-ui, sans-serif";
+      ctx.fillText("Tap to play again", W / 2, H / 2 + 70);
+    }
+  }
+
+  reset();
+  requestAnimationFrame(draw);
+
+  // test/debug hook (used by the lab smoke + play tests)
+  window.GAME = {
+    getState: function () {
+      var t = topBlock();
+      return { game: "sky-high-stacker", state: state, score: score, best: best, streak: streak, blocks: blocks.length, moverX: mover ? mover.x : null, moverW: mover ? mover.w : null, topX: t.x, topW: t.w };
+    },
+    act: act,
+    drop: drop
+  };
+})();
+</script>
+<!-- Arcade measurement (2026-12-31, founder's route): a tiny beacon
+     to our own Cloudflare Worker at hits.wethehumans.cool/hit, which sets
+     an anonymous first-party player cookie (Domain=wethehumans.cool,
+     server-set — Safari's 7-day script-storage wipe cannot undercount
+     day-7 return) and logs first_visit / play_start / play_end to a D1
+     table. No tag, no names, no IPs. Fire-and-forget: if the endpoint is
+     unreachable, nothing happens and the game plays exactly as before. -->
+<script>
+(function () {
+  var HIT = "https://hits.wethehumans.cool/hit";
+  function hit(e, g) {
+    try {
+      fetch(HIT, { method: "POST", body: JSON.stringify({ e: e, g: g || "" }),
+        headers: { "Content-Type": "text/plain" }, credentials: "include",
+        keepalive: true, mode: "cors" }).catch(function () {});
+    } catch (err) {}
+  }
+  try {
+    var seen = false;
+    try { seen = !!localStorage.getItem("wth-arcade-seen"); } catch (e) {}
+    if (!seen) {
+      hit("first_visit", "");
+      try { localStorage.setItem("wth-arcade-seen", "1"); } catch (e) {}
+    }
+    var playing = false;
+    setInterval(function () {
+      try {
+        if (!window.GAME || !window.GAME.getState) return;
+        var s = window.GAME.getState();
+        var inRun = s.state !== "over" && (s.state === "playing" || s.state === "rolling" ||
+          (typeof s.rolls === "number" && s.rolls > 0));
+        if (inRun && !playing) { playing = true; hit("play_start", s.game); }
+        else if (s.state === "over" && playing) { playing = false; hit("play_end", s.game); }
+      } catch (e) {}
+    }, 250);
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>

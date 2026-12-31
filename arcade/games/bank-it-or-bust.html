@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bank It or Bust | We The Humans Arcade</title>
+<meta name="description" content="Bank It or Bust: a free press-your-luck game. Every roll grows the pot — bank it while you can, because one BUST face takes it all. No download, no signup.">
+<link rel="canonical" href="https://www.wethehumans.cool/arcade/bank-it-or-bust/">
+<meta property="og:site_name" content="We The Humans">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bank It or Bust | We The Humans Arcade">
+<meta property="og:description" content="Every roll grows the pot. Bank it while you can — one BUST face takes it all. Free, instant play.">
+<meta property="og:url" content="https://www.wethehumans.cool/arcade/bank-it-or-bust/">
+<meta property="og:image" content="https://www.wethehumans.cool/assets/og-image-2026-11-24.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bank It or Bust | We The Humans Arcade">
+<meta name="twitter:description" content="Every roll grows the pot. Bank it while you can — one BUST face takes it all.">
+<meta name="twitter:image" content="https://www.wethehumans.cool/assets/og-image-2026-11-24.png">
+<style>
+:root{--bg:#0b0b0d;--panel:#141417;--line:#232327;--neon:#39ff14;--red:#ff4545;--text:#f2f2f2;--muted:#9a9aa0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;text-align:center}
+a{color:var(--neon);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{max-width:520px;margin:0 auto;padding:14px 16px 0;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:600}
+h1{font-size:clamp(26px,6vw,36px);margin:10px 0 2px}
+h1 .n{color:var(--neon)}
+.sub{color:var(--muted);max-width:440px;margin:0 auto 12px;padding:0 16px;font-size:16px}
+.stage{max-width:440px;margin:0 auto;padding:0 12px}
+canvas{display:block;width:100%;height:auto;background:#0e0e12;border:1px solid var(--line);border-radius:12px}
+.stats{display:flex;gap:10px;max-width:440px;margin:12px auto 0;padding:0 12px}
+.stat{flex:1;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 4px}
+.stat .v{font-size:24px;font-weight:800}
+.stat .l{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:1px}
+.stat.pot .v{color:var(--neon)}
+.btns{display:flex;gap:10px;max-width:440px;margin:12px auto 0;padding:0 12px}
+button{flex:1;font:inherit;font-size:19px;font-weight:800;padding:15px 0;border-radius:10px;border:2px solid var(--neon);cursor:pointer;background:var(--neon);color:#061206}
+button.bank{background:transparent;color:var(--neon)}
+button:active{transform:scale(0.97)}
+button:disabled{opacity:0.4;cursor:default;transform:none}
+.msg{min-height:26px;margin:10px auto 0;font-weight:700;font-size:17px;max-width:440px;padding:0 12px}
+.msg.bad{color:var(--red)}
+.msg.good{color:var(--neon)}
+.howto{max-width:440px;margin:12px auto 26px;padding:0 16px;color:var(--muted);font-size:15px;text-align:left}
+.howto b{color:var(--text)}
+.over{display:none;max-width:440px;margin:14px auto 0;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.over.show{display:block}
+.over h2{font-size:26px;margin-bottom:4px}
+.over p{color:var(--muted);margin-bottom:12px}
+.over button{flex:none;padding:12px 30px}
+</style>
+</head>
+<body>
+<div class="topbar"><a href="/arcade/">&larr; The Arcade</a><span>We The <span style="color:var(--neon)">Humans</span></span></div>
+<h1>Bank It <span class="n">or Bust</span></h1>
+<p class="sub">Every roll grows the pot. Bank it while you can — one face takes it all.</p>
+<div class="stage"><canvas id="game" width="400" height="300" aria-label="Bank It or Bust pot and die display"></canvas></div>
+<div class="stats">
+  <div class="stat pot"><div class="v" id="pot">0</div><div class="l">POT AT RISK</div></div>
+  <div class="stat"><div class="v" id="banked">0</div><div class="l">BANKED</div></div>
+  <div class="stat"><div class="v" id="rolls">0</div><div class="l">ROLLS</div></div>
+</div>
+<div class="msg" id="msg">Roll to start growing the pot.</div>
+<div class="btns">
+  <button id="rollBtn" type="button">ROLL</button>
+  <button id="bankBtn" type="button" class="bank" disabled>BANK</button>
+</div>
+<div class="over" id="overBox">
+  <h2>BUST!</h2>
+  <p id="overText">The pot is gone.</p>
+  <button id="againBtn" type="button">PLAY AGAIN</button>
+</div>
+<div class="howto">
+<p><b>How to play:</b> Tap <b>ROLL</b> (or press <b>Space</b>) to roll the block. Five faces pay — 10, 20, 30, 40, or 50 — and every payout stacks into the pot. One face says <b>BUST</b> and wipes the whole pot. Tap <b>BANK</b> (or press <b>B</b>) any time to lock the pot into your banked score and start a fresh pot. The game ends when you bust — whatever you banked is your score. Greed is the whole game.</p>
+</div>
+<script>
+(function () {
+  "use strict";
+  var cv = document.getElementById("game");
+  var ctx = cv.getContext("2d");
+  var W = 400, H = 300;
+  var FACES = [10, 20, 30, 40, 50, "BUST"];
+  var BEST_KEY = "wth-bankit-best";
+
+  var potEl = document.getElementById("pot");
+  var bankedEl = document.getElementById("banked");
+  var rollsEl = document.getElementById("rolls");
+  var msgEl = document.getElementById("msg");
+  var rollBtn = document.getElementById("rollBtn");
+  var bankBtn = document.getElementById("bankBtn");
+  var overBox = document.getElementById("overBox");
+  var overText = document.getElementById("overText");
+  var againBtn = document.getElementById("againBtn");
+
+  function loadBest() { try { return parseInt(localStorage.getItem(BEST_KEY) || "0", 10) || 0; } catch (e) { return 0; } }
+  function saveBest(v) { try { localStorage.setItem(BEST_KEY, String(v)); } catch (e) {} }
+
+  var AC = null;
+  function beep(freq, dur, type, gain) {
+    try {
+      if (!AC) { var Ctor = window.AudioContext || window.webkitAudioContext; if (!Ctor) return; AC = new Ctor(); }
+      if (AC.state === "suspended") AC.resume();
+      var o = AC.createOscillator(), g = AC.createGain();
+      o.type = type || "square"; o.frequency.value = freq;
+      g.gain.value = gain || 0.05;
+      o.connect(g); g.connect(AC.destination);
+      var t = AC.currentTime;
+      g.gain.setValueAtTime(g.gain.value, t);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      o.start(t); o.stop(t + dur);
+    } catch (e) {}
+  }
+
+  var state, pot, banked, rolls, best, face, rolling, rollEndsAt, forceNext, coins, shake, lastTs;
+
+  function reset() {
+    state = "idle"; // idle -> rolling -> idle ... -> over
+    pot = 0; banked = 0; rolls = 0;
+    face = null; rolling = false; forceNext = null;
+    coins = []; shake = 0;
+    best = loadBest();
+    overBox.classList.remove("show");
+    msg("Roll to start growing the pot.", "");
+    sync();
+  }
+
+  function msg(text, cls) { msgEl.textContent = text; msgEl.className = "msg" + (cls ? " " + cls : ""); }
+
+  function sync() {
+    potEl.textContent = String(pot);
+    bankedEl.textContent = String(banked);
+    rollsEl.textContent = String(rolls);
+    bankBtn.disabled = !(state === "idle" && pot > 0);
+    rollBtn.disabled = state !== "idle";
+  }
+
+  function roll() {
+    if (state !== "idle") return;
+    state = "rolling";
+    rolling = true;
+    rollEndsAt = performance.now() + 650;
+    beep(220, 0.06, "square", 0.04);
+    sync();
+  }
+
+  function settleRoll() {
+    rolling = false;
+    rolls++;
+    var result = forceNext != null ? forceNext : FACES[Math.floor(Math.random() * FACES.length)];
+    forceNext = null;
+    face = result;
+    if (result === "BUST") {
+      var lost = pot;
+      pot = 0;
+      state = "over";
+      shake = 14;
+      beep(130, 0.4, "sawtooth", 0.07);
+      if (banked > best) { best = banked; saveBest(best); }
+      overText.textContent = lost > 0
+        ? "You lost a pot of " + lost + ". Final banked score: " + banked + " (best " + best + ")."
+        : "Bust on the first roll — brutal. Final banked score: " + banked + " (best " + best + ").";
+      overBox.classList.add("show");
+      msg("BUST! The pot is gone.", "bad");
+    } else {
+      pot += result;
+      state = "idle";
+      beep(520 + Math.min(pot, 400), 0.09, "square", 0.05);
+      msg("+" + result + "! Pot is " + pot + ". Roll again, or bank it?", "good");
+    }
+    sync();
+  }
+
+  function bank() {
+    if (state !== "idle" || pot <= 0) return;
+    banked += pot;
+    for (var i = 0; i < 22; i++) {
+      coins.push({ x: W / 2 + (Math.random() - 0.5) * 60, y: 120, vx: (Math.random() - 0.5) * 300, vy: -Math.random() * 260 - 60, life: 1 });
+    }
+    beep(760, 0.12, "square", 0.05);
+    setTimeout(function () { beep(980, 0.14, "square", 0.05); }, 90);
+    msg("Banked " + pot + "! Fresh pot — roll when you're ready.", "good");
+    pot = 0;
+    if (banked > best) { best = banked; saveBest(best); }
+    sync();
+  }
+
+  rollBtn.addEventListener("click", roll);
+  bankBtn.addEventListener("click", bank);
+  againBtn.addEventListener("click", reset);
+  window.addEventListener("keydown", function (e) {
+    if (e.code === "Space") { e.preventDefault(); if (state === "over") reset(); else roll(); }
+    if (e.code === "KeyB" || e.code === "Enter") { if (state !== "over") bank(); }
+  });
+
+  function drawDie(cx, cy, size, value, tumble) {
+    var s = size;
+    ctx.save();
+    ctx.translate(cx, cy);
+    if (tumble) ctx.rotate(Math.sin(performance.now() / 40) * 0.25);
+    ctx.fillStyle = value === "BUST" ? "#3a0d0d" : "#17171c";
+    ctx.strokeStyle = value === "BUST" ? "#ff4545" : "#39ff14";
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.roundRect(-s / 2, -s / 2, s, s, 16);
+    ctx.fill(); ctx.stroke();
+    ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    if (value == null) {
+      ctx.fillStyle = "#9a9aa0";
+      ctx.font = "800 44px system-ui, sans-serif";
+      ctx.fillText("?", 0, 2);
+    } else if (value === "BUST") {
+      ctx.fillStyle = "#ff4545";
+      ctx.font = "800 30px system-ui, sans-serif";
+      ctx.fillText("BUST", 0, 2);
+    } else {
+      ctx.fillStyle = "#39ff14";
+      ctx.font = "800 46px system-ui, sans-serif";
+      ctx.fillText("+" + value, 0, 2);
+    }
+    ctx.restore();
+  }
+
+  function draw(ts) {
+    requestAnimationFrame(draw);
+    var dt = Math.min(0.033, lastTs ? (ts - lastTs) / 1000 : 0.016);
+    lastTs = ts;
+
+    if (rolling && performance.now() >= rollEndsAt) settleRoll();
+    if (shake > 0) shake = Math.max(0, shake - dt * 30);
+    for (var i = coins.length - 1; i >= 0; i--) {
+      var c = coins[i];
+      c.vy += 800 * dt; c.x += c.vx * dt; c.y += c.vy * dt; c.life -= dt * 0.9;
+      if (c.life <= 0 || c.y > H + 20) coins.splice(i, 1);
+    }
+
+    ctx.fillStyle = "#0e0e12";
+    ctx.fillRect(0, 0, W, H);
+    ctx.save();
+    if (shake > 0) ctx.translate((Math.random() - 0.5) * shake, (Math.random() - 0.5) * shake);
+
+    // pot pile: a growing stack of coin bars under the die
+    ctx.fillStyle = "#9a9aa0";
+    ctx.font = "600 13px system-ui, sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText("THE POT", W / 2, 34);
+    ctx.fillStyle = pot > 0 ? "#39ff14" : "#f2f2f2";
+    ctx.font = "800 40px system-ui, sans-serif";
+    ctx.fillText(String(pot), W / 2, 74);
+
+    var shownFace = rolling ? FACES[Math.floor(performance.now() / 70) % FACES.length] : face;
+    drawDie(W / 2, 185, 118, shownFace, rolling);
+
+    for (var j = 0; j < coins.length; j++) {
+      var cc = coins[j];
+      ctx.save();
+      ctx.globalAlpha = Math.max(0, cc.life);
+      ctx.fillStyle = "#ffd23e";
+      ctx.beginPath(); ctx.arc(cc.x, cc.y, 7, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "#b8860b";
+      ctx.font = "800 9px system-ui, sans-serif";
+      ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.fillText("$", cc.x, cc.y + 0.5);
+      ctx.restore();
+    }
+    ctx.restore();
+  }
+
+  reset();
+  requestAnimationFrame(draw);
+
+  window.GAME = {
+    getState: function () {
+      return { game: "bank-it-or-bust", state: state, pot: pot, banked: banked, rolls: rolls, face: face, best: best };
+    },
+    roll: roll,
+    bank: bank,
+    reset: reset,
+    forceNext: function (f) { forceNext = f; }
+  };
+})();
+</script>
+<!-- Arcade measurement (2026-12-31, founder's route): a tiny beacon
+     to our own Cloudflare Worker at hits.wethehumans.cool/hit, which sets
+     an anonymous first-party player cookie (Domain=wethehumans.cool,
+     server-set — Safari's 7-day script-storage wipe cannot undercount
+     day-7 return) and logs first_visit / play_start / play_end to a D1
+     table. No tag, no names, no IPs. Fire-and-forget: if the endpoint is
+     unreachable, nothing happens and the game plays exactly as before. -->
+<script>
+(function () {
+  var HIT = "https://hits.wethehumans.cool/hit";
+  function hit(e, g) {
+    try {
+      fetch(HIT, { method: "POST", body: JSON.stringify({ e: e, g: g || "" }),
+        headers: { "Content-Type": "text/plain" }, credentials: "include",
+        keepalive: true, mode: "cors" }).catch(function () {});
+    } catch (err) {}
+  }
+  try {
+    var seen = false;
+    try { seen = !!localStorage.getItem("wth-arcade-seen"); } catch (e) {}
+    if (!seen) {
+      hit("first_visit", "");
+      try { localStorage.setItem("wth-arcade-seen", "1"); } catch (e) {}
+    }
+    var playing = false;
+    setInterval(function () {
+      try {
+        if (!window.GAME || !window.GAME.getState) return;
+        var s = window.GAME.getState();
+        var inRun = s.state !== "over" && (s.state === "playing" || s.state === "rolling" ||
+          (typeof s.rolls === "number" && s.rolls > 0));
+        if (inRun && !playing) { playing = true; hit("play_start", s.game); }
+        else if (s.state === "over" && playing) { playing = false; hit("play_end", s.game); }
+      } catch (e) {}
+    }, 250);
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>
