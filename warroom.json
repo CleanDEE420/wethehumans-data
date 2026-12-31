@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T05:26:23-06:00",
+ "generated_at": "2026-12-31T05:30:58-06:00",
  "season": {
   "fleet_pnl": -3597.31,
   "closed_total": 1198,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 302, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 303, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 88,
@@ -118,7 +118,7 @@
     "Win rate": "20%",
     "PnL": "$-381.88",
     "Profit factor": "0.31",
-    "Watching": 302,
+    "Watching": 303,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -311,7 +311,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Machine first: KRYPTON nightly Dec 28 + 29 vet (photo-rescue batch_full.py \u2014 no report filed either night) + fix.js chunks 20-28 re-run + rotation-advance guard fix \u2014 X slot-filler feed fix \u2014 Photo Fixer resume (fresh buyer-seat check at sl\u2026"
+   "next_gate": "Machine first: KRYPTON vet of the Dec 30 batch_full.py report (3 findings) + fix.js chunks 20-28 re-run + rotation-advance guard fix \u2014 X slot-filler feed fix \u2014 Photo Fixer resume (fresh buyer-seat check at slot 115 first) \u2014 TrueProfit impor\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-30 06:00 AM CT",
+ "projects_as_of": "2026-12-31 05:29 AM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
