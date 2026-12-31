@@ -49,6 +49,99 @@ button:disabled{opacity:0.4;cursor:default;transform:none}
 .over p{color:var(--muted);margin-bottom:12px}
 .over button{flex:none;padding:12px 30px}
 </style>
+<!-- Arcade shell bootstrap (v1): fetch the shared shell from the
+     shelf (arcade/shell/shell-v1.js) and inject it, then boot the
+     game with it via WTHBoot. raw.githubusercontent serves nosniff
+     text, so this is fetch+inject — the house shelf pattern. If
+     the shell cannot load within 2.5s, the game boots with the
+     local fallback below: the same API with local-only behavior
+     (tones, best, streak, local credits, beacon measurement; no
+     ghost, no sync) so the game never breaks. -->
+<script>
+window.WTH_SHELL_READY = (function () {
+  var SHELL_URL = "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/shell/shell-v1.js";
+  function hashStr(s) { var h = 0x811c9dc5; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = (h * 0x01000193) >>> 0; } return h >>> 0; }
+  function mulberry32(a) { return function () { a |= 0; a = (a + 0x6D2B79F5) | 0; var t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  function fallback() {
+    var AC = null;
+    function tone(f, d, ty, g, w, sl) { try { if (!AC) { var C = window.AudioContext || window.webkitAudioContext; if (!C) return; AC = new C(); } if (AC.state === "suspended") AC.resume(); var t = AC.currentTime + (w || 0), o = AC.createOscillator(), gn = AC.createGain(); o.type = ty || "square"; o.frequency.setValueAtTime(f, t); if (sl) o.frequency.exponentialRampToValueAtTime(sl, t + d); gn.gain.setValueAtTime(g || 0.05, t); gn.gain.exponentialRampToValueAtTime(0.0001, t + d); o.connect(gn); gn.connect(AC.destination); o.start(t); o.stop(t + d); } catch (e) {} }
+    function jGet(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+    function jSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+    function localDay(d) { d = d || new Date(); var m = String(d.getMonth() + 1), da = String(d.getDate()); return d.getFullYear() + "-" + (m.length < 2 ? "0" + m : m) + "-" + (da.length < 2 ? "0" + da : da); }
+    var BEST_KEYS = { "sky-high-stacker": "wth-stacker-best", "bank-it-or-bust": "wth-bankit-best", "three-lane-dash": "wth-dash-best" };
+    var AWARDS = { "sky-high-stacker": function (s) { return Math.max(0, Math.floor(s)); }, "bank-it-or-bust": function (s) { return Math.floor(Math.max(0, s) / 10); }, "three-lane-dash": function (s) { return Math.floor(Math.max(0, s) / 10); } };
+    var bal = jGet("wth-shell-credits-v1", { server: 0, queue: [] });
+    function disp() { var d = bal.server; (bal.queue || []).forEach(function (q) { d += q.kind === "earn" ? q.amount : -q.amount; }); return Math.max(0, d); }
+    var streak = {
+      get: function () { var s = jGet("wth-shell-streak-v1", { count: 0, lastDay: "" }); return { count: s.count || 0, lastDay: s.lastDay || "", playedToday: s.lastDay === localDay() }; },
+      touch: function () { var s = streak.get(), today = localDay(); if (s.lastDay === today) return { count: s.count, isNewDay: false }; var y = new Date(); y.setDate(y.getDate() - 1); var c = s.lastDay === localDay(y) ? s.count + 1 : 1; jSet("wth-shell-streak-v1", { count: c, lastDay: today }); return { count: c, isNewDay: true }; }
+    };
+    function measure(e, g) { try { fetch("https://hits.wethehumans.cool/hit", { method: "POST", body: JSON.stringify({ e: e, g: g || "" }), headers: { "Content-Type": "text/plain" }, credentials: "include", keepalive: true, mode: "cors" }).catch(function () {}); } catch (err) {} }
+    try { if (!localStorage.getItem("wth-arcade-seen")) { measure("first_visit", ""); localStorage.setItem("wth-arcade-seen", "1"); } } catch (e) {}
+    var credits = {
+      balance: disp,
+      earn: function (n) { n = Math.floor(n); if (n > 0) { bal.queue.push({ id: "e" + Date.now().toString(36), kind: "earn", amount: n, g: "", r: "award" }); jSet("wth-shell-credits-v1", bal); } return disp(); },
+      spend: function (n) { n = Math.floor(n); if (!(n > 0) || disp() < n) return false; bal.queue.push({ id: "e" + Date.now().toString(36), kind: "spend", amount: n, g: "", r: "spend" }); jSet("wth-shell-credits-v1", bal); return true; },
+      sync: function () { return Promise.resolve(disp()); },
+      onChange: function () {}
+    };
+    var soundObj = {
+      tap: function (o) { tone(440 * ((o && o.pitch) || 1), 0.06, "square", 0.045); },
+      click: function (o) { tone(660 * ((o && o.pitch) || 1), 0.035, "square", 0.03); },
+      coin: function (o) { var p = (o && o.pitch) || 1; tone(990 * p, 0.06, "square", 0.045); tone(1320 * p, 0.1, "square", 0.045, 0.055); },
+      win: function (o) { var p = (o && o.pitch) || 1; tone(523 * p, 0.09, "square", 0.05); tone(659 * p, 0.09, "square", 0.05, 0.08); tone(784 * p, 0.14, "square", 0.05, 0.16); },
+      lose: function () { tone(220, 0.32, "sawtooth", 0.055, 0, 110); }
+    };
+    return {
+      version: "1.0.0-fallback", fallback: true,
+      sound: soundObj,
+      music: { play: function () {}, stop: function () {}, setVolume: function () {}, volume: function () { return 0; }, mute: function () {}, unmute: function () {}, toggleMute: function () { return true; }, muted: function () { return true; }, current: function () { return null; }, duck: function () {}, _debug: function () { return { fallback: true }; } },
+      best: {
+        get: function (slug) { var v = 0; try { v = parseInt(localStorage.getItem(BEST_KEYS[slug] || ("wth-best-" + slug)) || "0", 10) || 0; } catch (e) {} return v; },
+        set: function (slug, v) { try { localStorage.setItem(BEST_KEYS[slug] || ("wth-best-" + slug), String(Math.floor(v))); } catch (e) {} }
+      },
+      streak: streak, credits: credits, measure: measure,
+      createGame: function (cfg) {
+        var slug = cfg.slug, state = "idle", t0 = 0, inputs = [], ended = false, touched = null, rng = Math.random;
+        var day = localDay(), seed = String(hashStr(day + ":" + slug));
+        function onVis() { if (document.hidden && state === "playing") H.pause(); else if (!document.hidden && state === "paused") H.resume(); }
+        document.addEventListener("visibilitychange", onVis);
+        var H = {
+          slug: slug, get state() { return state; },
+          seed: Promise.resolve({ day: day, seed: seed }),
+          ghost: Promise.resolve(null),
+          credits: credits, sound: soundObj,
+          best: { get: function () { try { return parseInt(localStorage.getItem(BEST_KEYS[slug] || ("wth-best-" + slug)) || "0", 10) || 0; } catch (e) { return 0; } }, set: function (v) { try { localStorage.setItem(BEST_KEYS[slug] || ("wth-best-" + slug), String(Math.floor(v))); } catch (e) {} } },
+          rng: function () { return rng; },
+          rngFor: function (sd) { return mulberry32(hashStr(String(sd) + ":" + slug)); },
+          start: function () { if (state === "playing") return; state = "playing"; ended = false; t0 = performance.now(); inputs = []; touched = streak.touch(); rng = mulberry32(hashStr(seed + ":" + slug)); measure("play_start", slug); },
+          pause: function () { if (state !== "playing") return; state = "paused"; if (cfg.onPause) try { cfg.onPause(); } catch (e) {} },
+          resume: function () { if (state !== "paused") return; state = "playing"; if (cfg.onResume) try { cfg.onResume(); } catch (e) {} },
+          reset: function () { state = "idle"; ended = false; inputs = []; },
+          report: function () {},
+          input: function (code, arg) { if (state !== "playing" || inputs.length >= 300) return; var r = [Math.round(performance.now() - t0), String(code)]; if (arg != null) r.push(arg); inputs.push(r); },
+          end: function (score) { if (ended) return { earned: 0, balance: disp(), streak: streak.get().count }; ended = true; state = "over"; measure("play_end", slug); var fn = AWARDS[slug]; var earned = fn ? fn(score) : 0; if (touched && touched.isNewDay) earned += 5; if (earned > 0) credits.earn(earned); return { earned: earned, balance: disp(), streak: streak.get().count }; },
+          cleanup: function () { document.removeEventListener("visibilitychange", onVis); }
+        };
+        return H;
+      }
+    };
+  }
+  var load = fetch(SHELL_URL, { credentials: "omit" }) // versioned file: HTTP cache is safe
+    .then(function (r) { if (!r.ok) throw new Error("shell " + r.status); return r.text(); })
+    .then(function (code) {
+      var s = document.createElement("script");
+      s.textContent = code;
+      document.head.appendChild(s);
+      if (!window.WTHShell) throw new Error("shell did not register");
+      return window.WTHShell;
+    });
+  var timeout = new Promise(function (res) { setTimeout(function () { res(null); }, 2500); });
+  return Promise.race([load, timeout]).then(function (SH) { return SH || fallback(); }, function () { return fallback(); });
+})();
+window.WTHBoot = function (fn) { window.WTH_SHELL_READY.then(fn); };
+</script>
+
 </head>
 <body>
 <div class="topbar"><a href="/arcade/">&larr; The Arcade</a><span>We The <span style="color:var(--neon)">Humans</span></span></div>
@@ -74,13 +167,25 @@ button:disabled{opacity:0.4;cursor:default;transform:none}
 <p><b>How to play:</b> Tap <b>ROLL</b> (or press <b>Space</b>) to roll the block. Five faces pay — 10, 20, 30, 40, or 50 — and every payout stacks into the pot. One face says <b>BUST</b> and wipes the whole pot. Tap <b>BANK</b> (or press <b>B</b>) any time to lock the pot into your banked score and start a fresh pot. The game ends when you bust — whatever you banked is your score. Greed is the whole game.</p>
 </div>
 <script>
-(function () {
+window.WTHBoot(function (SH) {
   "use strict";
   var cv = document.getElementById("game");
   var ctx = cv.getContext("2d");
   var W = 400, H = 300;
   var FACES = [10, 20, 30, 40, 50, "BUST"];
-  var BEST_KEY = "wth-bankit-best";
+
+  // ---- shared shell (v1): sound, best, streak, credits, ghost ----
+  var H = SH.createGame({ slug: "bank-it-or-bust" });
+  var runActive = false;
+  var ghostTop = null; // yesterday's top banked score, if any
+  H.ghost.then(function (g) {
+    if (g && g.ghosts.length) {
+      ghostTop = g.ghosts[0];
+      if (state === "idle" && rolls === 0 && pot === 0) {
+        msg("Yesterday's top bank: " + ghostTop.score + ". Beat the ghost.", "");
+      }
+    }
+  });
 
   var potEl = document.getElementById("pot");
   var bankedEl = document.getElementById("banked");
@@ -92,25 +197,6 @@ button:disabled{opacity:0.4;cursor:default;transform:none}
   var overText = document.getElementById("overText");
   var againBtn = document.getElementById("againBtn");
 
-  function loadBest() { try { return parseInt(localStorage.getItem(BEST_KEY) || "0", 10) || 0; } catch (e) { return 0; } }
-  function saveBest(v) { try { localStorage.setItem(BEST_KEY, String(v)); } catch (e) {} }
-
-  var AC = null;
-  function beep(freq, dur, type, gain) {
-    try {
-      if (!AC) { var Ctor = window.AudioContext || window.webkitAudioContext; if (!Ctor) return; AC = new Ctor(); }
-      if (AC.state === "suspended") AC.resume();
-      var o = AC.createOscillator(), g = AC.createGain();
-      o.type = type || "square"; o.frequency.value = freq;
-      g.gain.value = gain || 0.05;
-      o.connect(g); g.connect(AC.destination);
-      var t = AC.currentTime;
-      g.gain.setValueAtTime(g.gain.value, t);
-      g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
-      o.start(t); o.stop(t + dur);
-    } catch (e) {}
-  }
-
   var state, pot, banked, rolls, best, face, rolling, rollEndsAt, forceNext, coins, shake, lastTs;
 
   function reset() {
@@ -118,9 +204,9 @@ button:disabled{opacity:0.4;cursor:default;transform:none}
     pot = 0; banked = 0; rolls = 0;
     face = null; rolling = false; forceNext = null;
     coins = []; shake = 0;
-    best = loadBest();
+    best = H.best.get();
     overBox.classList.remove("show");
-    msg("Roll to start growing the pot.", "");
+    msg(ghostTop ? "Yesterday's top bank: " + ghostTop.score + ". Beat the ghost." : "Roll to start growing the pot.", "");
     sync();
   }
 
@@ -136,17 +222,19 @@ button:disabled{opacity:0.4;cursor:default;transform:none}
 
   function roll() {
     if (state !== "idle") return;
+    if (!runActive) { runActive = true; H.start(); }
+    H.input("r"); // ghost replay log
     state = "rolling";
     rolling = true;
     rollEndsAt = performance.now() + 650;
-    beep(220, 0.06, "square", 0.04);
+    SH.sound.tap();
     sync();
   }
 
   function settleRoll() {
     rolling = false;
     rolls++;
-    var result = forceNext != null ? forceNext : FACES[Math.floor(Math.random() * FACES.length)];
+    var result = forceNext != null ? forceNext : FACES[Math.floor(H.rng()() * FACES.length)];
     forceNext = null;
     face = result;
     if (result === "BUST") {
@@ -154,17 +242,21 @@ button:disabled{opacity:0.4;cursor:default;transform:none}
       pot = 0;
       state = "over";
       shake = 14;
-      beep(130, 0.4, "sawtooth", 0.07);
-      if (banked > best) { best = banked; saveBest(best); }
-      overText.textContent = lost > 0
+      SH.sound.lose();
+      if (banked > best) { best = banked; H.best.set(best); }
+      runActive = false;
+      var earned = H.end(banked).earned; // play_end + credits + ghost submit
+      overText.textContent = (lost > 0
         ? "You lost a pot of " + lost + ". Final banked score: " + banked + " (best " + best + ")."
-        : "Bust on the first roll — brutal. Final banked score: " + banked + " (best " + best + ").";
+        : "Bust on the first roll — brutal. Final banked score: " + banked + " (best " + best + ").")
+        + (earned > 0 ? " +" + earned + " Spray Credits." : "")
+        + (ghostTop ? (banked > ghostTop.score ? " You beat yesterday's ghost (" + ghostTop.score + ")!" : " Ghost bank to beat: " + ghostTop.score + ".") : "");
       overBox.classList.add("show");
       msg("BUST! The pot is gone.", "bad");
     } else {
       pot += result;
       state = "idle";
-      beep(520 + Math.min(pot, 400), 0.09, "square", 0.05);
+      SH.sound.coin();
       msg("+" + result + "! Pot is " + pot + ". Roll again, or bank it?", "good");
     }
     sync();
@@ -172,23 +264,23 @@ button:disabled{opacity:0.4;cursor:default;transform:none}
 
   function bank() {
     if (state !== "idle" || pot <= 0) return;
+    H.input("b"); // ghost replay log
     banked += pot;
     for (var i = 0; i < 22; i++) {
       coins.push({ x: W / 2 + (Math.random() - 0.5) * 60, y: 120, vx: (Math.random() - 0.5) * 300, vy: -Math.random() * 260 - 60, life: 1 });
     }
-    beep(760, 0.12, "square", 0.05);
-    setTimeout(function () { beep(980, 0.14, "square", 0.05); }, 90);
+    SH.sound.win();
     msg("Banked " + pot + "! Fresh pot — roll when you're ready.", "good");
     pot = 0;
-    if (banked > best) { best = banked; saveBest(best); }
+    if (banked > best) { best = banked; H.best.set(best); }
     sync();
   }
 
   rollBtn.addEventListener("click", roll);
   bankBtn.addEventListener("click", bank);
-  againBtn.addEventListener("click", reset);
+  againBtn.addEventListener("click", function () { reset(); H.reset(); runActive = false; });
   window.addEventListener("keydown", function (e) {
-    if (e.code === "Space") { e.preventDefault(); if (state === "over") reset(); else roll(); }
+    if (e.code === "Space") { e.preventDefault(); if (state === "over") { reset(); H.reset(); runActive = false; } else roll(); }
     if (e.code === "KeyB" || e.code === "Enter") { if (state !== "over") bank(); }
   });
 
@@ -270,52 +362,14 @@ button:disabled{opacity:0.4;cursor:default;transform:none}
 
   window.GAME = {
     getState: function () {
-      return { game: "bank-it-or-bust", state: state, pot: pot, banked: banked, rolls: rolls, face: face, best: best };
+      return { game: "bank-it-or-bust", state: state, pot: pot, banked: banked, rolls: rolls, face: face, best: best, shell: SH.version, credits: SH.credits.balance(), flame: SH.streak.get().count, ghost: ghostTop ? ghostTop.score : null };
     },
     roll: roll,
     bank: bank,
-    reset: reset,
+    reset: function () { reset(); H.reset(); runActive = false; },
     forceNext: function (f) { forceNext = f; }
   };
-})();
-</script>
-<!-- Arcade measurement (2026-12-31, founder's route): a tiny beacon
-     to our own Cloudflare Worker at hits.wethehumans.cool/hit, which sets
-     an anonymous first-party player cookie (Domain=wethehumans.cool,
-     server-set — Safari's 7-day script-storage wipe cannot undercount
-     day-7 return) and logs first_visit / play_start / play_end to a D1
-     table. No tag, no names, no IPs. Fire-and-forget: if the endpoint is
-     unreachable, nothing happens and the game plays exactly as before. -->
-<script>
-(function () {
-  var HIT = "https://hits.wethehumans.cool/hit";
-  function hit(e, g) {
-    try {
-      fetch(HIT, { method: "POST", body: JSON.stringify({ e: e, g: g || "" }),
-        headers: { "Content-Type": "text/plain" }, credentials: "include",
-        keepalive: true, mode: "cors" }).catch(function () {});
-    } catch (err) {}
-  }
-  try {
-    var seen = false;
-    try { seen = !!localStorage.getItem("wth-arcade-seen"); } catch (e) {}
-    if (!seen) {
-      hit("first_visit", "");
-      try { localStorage.setItem("wth-arcade-seen", "1"); } catch (e) {}
-    }
-    var playing = false;
-    setInterval(function () {
-      try {
-        if (!window.GAME || !window.GAME.getState) return;
-        var s = window.GAME.getState();
-        var inRun = s.state !== "over" && (s.state === "playing" || s.state === "rolling" ||
-          (typeof s.rolls === "number" && s.rolls > 0));
-        if (inRun && !playing) { playing = true; hit("play_start", s.game); }
-        else if (s.state === "over" && playing) { playing = false; hit("play_end", s.game); }
-      } catch (e) {}
-    }, 250);
-  } catch (e) {}
-})();
+});
 </script>
 </body>
 </html>
