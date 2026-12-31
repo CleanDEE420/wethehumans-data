@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:43:24-06:00",
+ "generated_at": "2026-12-31T13:47:42-06:00",
  "season": {
   "fleet_pnl": -3596.31,
   "closed_total": 1200,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 287, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 285, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 88,
@@ -118,7 +118,7 @@
     "Win rate": "20%",
     "PnL": "$-381.88",
     "Profit factor": "0.31",
-    "Watching": 287,
+    "Watching": 285,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -139,12 +139,12 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": null,
-   "doing": "Last review filed: KRYPTON nightly review \u2014 batch_full.py.",
+   "doing": "Last review filed: KRYPTON nightly review \u2014 bluesky_api.py.",
    "stats": {
     "Reviews done": "224/231",
-    "Reviews filed": 185,
+    "Reviews filed": 186,
     "Held in queue": 5,
-    "Latest report": "2026-12-30-batch_full.py.md",
+    "Latest report": "2026-12-31-bluesky_api.py.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
