@@ -113,8 +113,8 @@
   {
    "slug": "wreck-shop",
    "title": "Wreck Shop",
-   "tagline": "Drag the ball back, let it rip, and flatten the tower — every piece off the platform scores.",
-   "howTo": "Drag back on the wrecking ball — the farther you pull, the harder it swings — then release. Every crate, can, and plank knocked off the platform scores 10 points. Flatten the whole tower for a demolition bonus (100 × the tower number) and a taller tower rises. You get 3 balls per run; when they're spent and the dust settles, the run ends.",
+   "tagline": "Tank artillery vs. physics forts — five shell types, twenty levels, spray cans that chain-detonate.",
+   "howTo": "Drag back from the tank to aim — the dotted line shows the shot, the pull sets the power — then release to fire. Pick your shell: STD all-rounder, HVY heavy ball, CLU splits into three bomblets at the top of its arc, BOOM explodes on impact, PRC piercer dart. Every piece wrecked or knocked off its deck scores 10; flatten the whole fort to clear the level (clear bonus 100 × level, +25 per shell left over). Spray cans explode when hit hard — chain them. Your campaign total across all 20 levels is your leaderboard score.",
    "mechanic": "Physics + Demolition",
    "path": "/arcade/wreck-shop/",
    "file": "games/wreck-shop.html",
