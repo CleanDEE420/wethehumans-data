@@ -282,12 +282,12 @@ window.WTHBoot(function (SH) {
     for (var i = 0; i < chart.length; i++) {
       var n = chart[i]; if (n.hit || n.lane !== lane) continue;
       var d = Math.abs(n.t - t); if (d < bestD) { bestD = d; bestN = n; }
-      if (n.t > t + 200) break;
+      if (n.t > t + 300) break;
     }
     GH.input("t", String(lane));
-    if (bestN && bestD <= 170) {
+    if (bestN && bestD <= 255) { /* hit window widened 1.5x (was 170ms) */
       bestN.hit = 1; judged++;
-      if (bestD <= 70) { score += 300 * mult(); lastJudge = "PERFECT"; try { SH.sound.coin({ pitch: 1 + Math.min(0.5, combo * 0.01) }); } catch (e) {} }
+      if (bestD <= 105) { score += 300 * mult(); /* PERFECT window widened 1.5x (was 70ms) */ lastJudge = "PERFECT"; try { SH.sound.coin({ pitch: 1 + Math.min(0.5, combo * 0.01) }); } catch (e) {} }
       else { score += 100 * mult(); lastJudge = "GREAT"; try { SH.sound.tap(); } catch (e) {} }
       combo++; hits++; if (combo > bestCombo) bestCombo = combo;
       judgeAt = performance.now();
@@ -330,7 +330,7 @@ window.WTHBoot(function (SH) {
       var beat = Math.floor(t / BEAT);
       if (beat !== lastBeat) { lastBeat = beat; if (beat % 2 === 0) { try { SH.sound.click({ pitch: 0.5 }); } catch (e) {} } }
       // auto-miss sweep
-      for (var i = 0; i < chart.length; i++) { var n = chart[i]; if (!n.hit && t - n.t > 170) { n.hit = 2; judged++; combo = 0; } else if (n.t > t + 200) break; }
+      for (var i = 0; i < chart.length; i++) { var n = chart[i]; if (!n.hit && t - n.t > 255) { n.hit = 2; judged++; combo = 0; } else if (n.t > t + 300) break; } /* auto-miss deadline matches widened 255ms window (was 170ms) */
       timeEl.textContent = String(Math.max(0, Math.ceil((TRACK_MS - t) / 1000)));
       if (t >= TRACK_MS + 400) finish();
     }
@@ -350,7 +350,7 @@ window.WTHBoot(function (SH) {
     ctx.fillStyle = "#39ff14"; ctx.beginPath(); ctx.arc(W / 2, 88, 3 + pulse, 0, Math.PI * 2); ctx.fill();
     // hit line
     ctx.fillStyle = "#f2f2f2"; ctx.fillRect(0, HIT_Y - 2, W, 4);
-    ctx.fillStyle = "rgba(57,255,20,0.15)"; ctx.fillRect(0, HIT_Y - 26, W, 52);
+    ctx.fillStyle = "rgba(57,255,20,0.15)"; ctx.fillRect(0, HIT_Y - 39, W, 78); /* glow band widened with the 1.5x hit window */
     // notes
     if (state === "playing" || state === "over") {
       for (var j = 0; j < chart.length; j++) {
