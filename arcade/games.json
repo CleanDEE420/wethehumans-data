@@ -109,8 +109,18 @@
    "path": "/arcade/spot-the-tag/",
    "file": "games/spot-the-tag.html",
    "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/spot-the-tag.jpg"
+  },
+  {
+   "slug": "wreck-shop",
+   "title": "Wreck Shop",
+   "tagline": "Drag the ball back, let it rip, and flatten the tower — every piece off the platform scores.",
+   "howTo": "Drag back on the wrecking ball — the farther you pull, the harder it swings — then release. Every crate, can, and plank knocked off the platform scores 10 points. Flatten the whole tower for a demolition bonus (100 × the tower number) and a taller tower rises. You get 3 balls per run; when they're spent and the dust settles, the run ends.",
+   "mechanic": "Physics + Demolition",
+   "path": "/arcade/wreck-shop/",
+   "file": "games/wreck-shop.html",
+   "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/wreck-shop.jpg"
   }
  ],
  "section": "We The Humans Arcade",
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }
