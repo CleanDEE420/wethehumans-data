@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T11:47:25-06:00",
+ "generated_at": "2027-01-01T11:52:14-06:00",
  "season": {
-  "fleet_pnl": -3614.11,
-  "closed_total": 1207,
-  "open_total": 2,
+  "fleet_pnl": -3625.72,
+  "closed_total": 1208,
+  "open_total": 1,
   "milestones": [
    {
     "name": "First Blood",
@@ -110,23 +110,23 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Holding 1 snipe and tracking 295 fresh Solana launches.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 295, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
-    "Closed": 90,
-    "Record": "18W\u201372L",
+    "Closed": 91,
+    "Record": "18W\u201373L",
     "Win rate": "20%",
-    "PnL": "$-395.06",
-    "Profit factor": "0.31",
+    "PnL": "$-406.67",
+    "Profit factor": "0.30",
     "Watching": 295,
-    "Open": 1,
+    "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
     "Block 3 (final)": "100 closed \u00b7 16W\u201384L \u00b7 $-248.02",
     "Block 4 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-686.47",
     "Block 5 (final)": "100 closed \u00b7 34W\u201366L \u00b7 $-180.17",
     "Block 6 (final)": "100 closed \u00b7 24W\u201376L \u00b7 $-376.05",
-    "All-time": "909 closed \u00b7 233W\u2013676L \u00b7 $-3499.64",
+    "All-time": "910 closed \u00b7 233W\u2013677L \u00b7 $-3511.25",
     "Best trade": "BUTTHOLE +$116.35",
     "Entries (24h)": 3
    },
@@ -196,9 +196,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the morning pins \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 20,
+    "Jobs tracked on the board": 19,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 98,
     "Open decisions": 1,
@@ -234,7 +234,7 @@
   },
   {
    "label": "Quote card pool",
-   "value": "125 posted of 155 cards \u2014 30 fresh on the bench"
+   "value": "126 posted of 155 cards \u2014 29 fresh on the bench"
   }
  ],
  "projects": [
