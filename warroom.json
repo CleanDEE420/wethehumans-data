@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:42:10-06:00",
+ "generated_at": "2026-12-31T19:47:17-06:00",
  "season": {
   "fleet_pnl": -3600.93,
   "closed_total": 1205,
@@ -198,7 +198,7 @@
    "alive": true,
    "doing": "Posting the evening pins \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 20,
+    "Jobs tracked on the board": 19,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 98,
     "Open decisions": 1,
@@ -234,7 +234,7 @@
   },
   {
    "label": "Quote card pool",
-   "value": "123 posted of 155 cards \u2014 32 fresh on the bench"
+   "value": "124 posted of 155 cards \u2014 31 fresh on the bench"
   }
  ],
  "projects": [
