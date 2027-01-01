@@ -1,12 +1,12 @@
 {
- "generated_at": "2027-01-01T00:16:38.395250+00:00",
+ "generated_at": "2027-01-01T00:22:05.250992+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2026-12-31 18:10 CST \u2014 77 new coins seen. \u00b7 658145 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2026-12-31 18:15 CST \u2014 64 new coins seen. \u00b7 658209 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (26 coins)"
+     "status": "answered (27 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2027-01-01T00:10:58.587566+00:00"
+   "detail": "journal last entry 2027-01-01T00:15:48.865941+00:00"
   },
   {
    "seat": "EQUITY",
@@ -212,7 +212,7 @@
    }
   ],
   "open": 0,
-  "watching": 304
+  "watching": 303
  },
  "racers": [
   {
@@ -242,9 +242,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 484.14,
-   "open": 0,
+   "open": 1,
    "last_close": "2026-12-31T23:15:21.019000+00:00",
-   "last_activity": "2026-12-31T23:15:21.019000+00:00",
+   "last_activity": "2027-01-01T00:15:04.415990+00:00",
    "closed": 86,
    "wins": 41,
    "losses": 45,
@@ -1823,6 +1823,14 @@
  ],
  "flow": [
   {
+   "ts": "2027-01-01T00:15:04.415990+00:00",
+   "racer": "GOVERNOR",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2026-12-31T23:15:21.019000+00:00",
    "racer": "GOVERNOR",
    "kind": "exit",
@@ -1907,14 +1915,6 @@
    "racer": "GOVERNOR",
    "kind": "enter",
    "symbol": "SOL/USD",
-   "pnl": null,
-   "reason": null
-  },
-  {
-   "ts": "2026-12-31T11:45:02.161597+00:00",
-   "racer": "GOVERNOR",
-   "kind": "enter",
-   "symbol": "ETH/USD",
    "pnl": null,
    "reason": null
   },
