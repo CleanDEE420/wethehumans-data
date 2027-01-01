@@ -2,7 +2,7 @@
  "games": [
   {
    "file": "games/sky-high-stacker.html",
-   "howTo": "Tap, click, or press Space to drop the moving block. Whatever hangs over the edge gets sliced off \u2014 miss the stack completely and the run ends. Perfect drops keep your full width and build a streak.",
+   "howTo": "Tap, click, or press Space to drop the moving block. Whatever hangs over the edge gets sliced off — miss the stack completely and the run ends. Perfect drops keep your full width and build a streak.",
    "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/sky-high-stacker.jpg",
    "mechanic": "Juice + Completion",
    "path": "/arcade/sky-high-stacker/",
@@ -17,7 +17,7 @@
    "mechanic": "Press Your Luck",
    "path": "/arcade/bank-it-or-bust/",
    "slug": "bank-it-or-bust",
-   "tagline": "Every roll grows the pot. Bank it while you can \u2014 one BUST face takes it all.",
+   "tagline": "Every roll grows the pot. Bank it while you can — one BUST face takes it all.",
    "title": "Bank It or Bust"
   },
   {
@@ -29,6 +29,86 @@
    "slug": "three-lane-dash",
    "tagline": "Three lanes, falling barriers, and a road that only gets faster.",
    "title": "Three-Lane Dash"
+  },
+  {
+   "file": "games/daily-tag-dash.html",
+   "howTo": "Tap the wall to start. Spray tags the second they pop — quick hits in a row build your combo multiplier. When the buff patrol rolls through, hands off: spraying a covered tag (or the buffer himself) costs 30 points and kills your combo. Yesterday's top run races you live as a ghost.",
+   "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/daily-tag-dash.jpg",
+   "mechanic": "Daily Seed + Ghost Race",
+   "path": "/arcade/daily-tag-dash/",
+   "slug": "daily-tag-dash",
+   "tagline": "60 seconds, one wall, the same tags for everybody today — spray fast and race yesterday's ghost.",
+   "title": "Daily Tag Dash"
+  },
+  {
+   "file": "games/paint-can-merge.html",
+   "howTo": "Move to aim the drop line, then tap, click, or press Space to drop the can. Two cans of the same size that touch merge into the next size up — chain merges in one drop for bonus points. If a settled can sits above the dashed line for more than 2 seconds, the bin overflows and the run ends.",
+   "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/paint-can-merge.jpg",
+   "mechanic": "Merge + Physics",
+   "path": "/arcade/paint-can-merge/",
+   "slug": "paint-can-merge",
+   "tagline": "Drop cans, merge matches, and chain your way up to the jumbo spray can — just don't overflow the bin.",
+   "title": "Paint-Can Merge"
+  },
+  {
+   "slug": "ledge-leaper",
+   "title": "Ledge Leaper",
+   "tagline": "DRIP auto-runs the graffiti tower — you just jump. Hold to charge, release to leap, ledge to ledge.",
+   "howTo": "DRIP the marker kid auto-runs along the ledges. Press and hold (tap, click, or Space) to charge a jump and release to leap — longer hold, higher jump. Land on ledges to climb and build streak bonuses. Fall and the run is over. Score is feet climbed plus streak bonuses.",
+   "mechanic": "One-Button Climb",
+   "path": "/arcade/ledge-leaper/",
+   "file": "games/ledge-leaper.html",
+   "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/ledge-leaper.jpg"
+  },
+  {
+   "slug": "sling-putt",
+   "title": "Sling Putt",
+   "tagline": "Drag back, let it fly, sink it. Same daily course for everyone — 3 holes, under par if you can.",
+   "howTo": "Drag back on the ball to aim and set power, release to fling. The ball bounces off walls and rolls out with friction. Sink each hole to move on; 12 strokes on a hole and you pick up. Score starts at 1,000: -120 per stroke, -5 per second, +150 per hole under par.",
+   "mechanic": "Daily Course + Sling",
+   "path": "/arcade/sling-putt/",
+   "file": "games/sling-putt.html",
+   "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/sling-putt.jpg"
+  },
+  {
+   "slug": "tag-tycoon",
+   "title": "Tag Tycoon",
+   "tagline": "Three minutes, one wall: tap to spray, hire the crew, and stack tags before the clock runs out.",
+   "howTo": "Tap the wall to spray a tag (+1 score, +credits). Spend credits on a Fat Cap for more per tap and crew members (Stencil, Boom, Cap) who tag every second. Score is total tags sprayed in the 3-minute session; tap CALL IT to end early.",
+   "mechanic": "Idle + Tap",
+   "path": "/arcade/tag-tycoon/",
+   "file": "games/tag-tycoon.html",
+   "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/tag-tycoon.jpg"
+  },
+  {
+   "slug": "dice-delver",
+   "title": "Dice Delver",
+   "tagline": "Roll your dice, slay the monster — then delve deeper or bank your gold.",
+   "howTo": "Tap ROLL to throw your dice — the sum is damage to the monster, and it hits back if it survives. After each kill, DELVE to the next floor or BANK to keep your score. Every 3rd floor offers a potion or a third die. Score is floors cleared times 100 plus gold.",
+   "mechanic": "Dice Roguelike",
+   "path": "/arcade/dice-delver/",
+   "file": "games/dice-delver.html",
+   "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/dice-delver.jpg"
+  },
+  {
+   "slug": "boom-beats",
+   "title": "Boom Beats",
+   "tagline": "BOOM the boombox drops the beat. Tap the lanes as the notes land.",
+   "howTo": "Notes fall down four lanes toward the hit line. Tap a lane (or press D F J K) as a note crosses the line: PERFECT pays 300, GREAT pays 100, and combos raise your multiplier up to x8. The track runs about 60 seconds at 112 BPM and is fully playable muted.",
+   "mechanic": "Rhythm Tap",
+   "path": "/arcade/boom-beats/",
+   "file": "games/boom-beats.html",
+   "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/boom-beats.jpg"
+  },
+  {
+   "slug": "spot-the-tag",
+   "title": "Spot the Tag",
+   "tagline": "Five tag signatures hide in this wall. Find them all before time runs out.",
+   "howTo": "Five tag signatures — BOOM, KAZE, NEON, REX and ZIG — hide in a busy graffiti wall. Tap one to find it for +200 and +5 seconds; wrong taps cost -25. Three hints per run pulse an unfound tag for -100. Find all five and leftover seconds pay x5.",
+   "mechanic": "Hidden Object",
+   "path": "/arcade/spot-the-tag/",
+   "file": "games/spot-the-tag.html",
+   "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/spot-the-tag.jpg"
   }
  ],
  "section": "We The Humans Arcade",
