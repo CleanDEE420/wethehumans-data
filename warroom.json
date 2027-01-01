@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T05:26:59-06:00",
+ "generated_at": "2027-01-01T05:31:00-06:00",
  "season": {
   "fleet_pnl": -3605.95,
   "closed_total": 1206,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 294, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 293, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 89,
@@ -118,7 +118,7 @@
     "Win rate": "20%",
     "PnL": "$-386.90",
     "Profit factor": "0.31",
-    "Watching": 294,
+    "Watching": 293,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -241,7 +241,7 @@
   {
    "name": "StoreFab \u2014 seller tools",
    "status": "active",
-   "next_gate": "Dec 12 deploy SHIPPED on his word (deploy 6b1e23f1a55a955cfb6a1eef, 22:50 CT): pile lines 1-24 live (Jumping Gumby, 9 scan fixes, orange note, Ask Fab phrase, bucket WHY, blog at certified 5,886) under the new section hold - TrueProfit (/pr\u2026"
+   "next_gate": "Dec 31 DEPLOYED + charging ARMED on his explicit word ('Deploy and arm charging now, checks after'): TrueProfit + Tax Pack + Sourcer live (/mo or /yr, Schedule C packet , last-100-sales free, Sourcer free); owner-exemption LIVE Dec 31 (his\u2026"
   },
   {
    "name": "Gemini chatbot \u2014 wethehumans.cool",
@@ -311,7 +311,7 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Machine first: KRYPTON vet of the Dec 30 batch_full.py report (3 findings) + fix.js chunks 20-28 re-run + rotation-advance guard fix \u2014 X slot-filler feed fix \u2014 Photo Fixer resume (fresh buyer-seat check at slot 115 first) \u2014 TrueProfit impor\u2026"
+   "next_gate": "Machine first: KRYPTON vet of the Dec 31 bluesky_api.py nightly report + the Dec 30 batch_full.py report (3 findings) - fix.js chunks 20-28 re-run + rotation-advance guard fix - Photo Fixer resume (fresh buyer-seat check first; slots 113-11\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2026-12-31 06:01 AM CT",
+ "projects_as_of": "2027-01-01 05:30 AM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
