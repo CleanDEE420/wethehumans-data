@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:02:58-06:00",
+ "generated_at": "2027-01-01T14:12:47-06:00",
  "season": {
   "fleet_pnl": -3625.64,
   "closed_total": 1209,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 292, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 291, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 91,
@@ -118,7 +118,7 @@
     "Win rate": "20%",
     "PnL": "$-406.67",
     "Profit factor": "0.30",
-    "Watching": 292,
+    "Watching": 291,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -139,12 +139,12 @@
    "name": "KRYPTON",
    "role": "Code reviewer",
    "alive": null,
-   "doing": "Last review filed: VET \u2014 tools-reconcile KRYPTON pass \u2014 2026-12-31.",
+   "doing": "Last review filed: KRYPTON nightly review \u2014 drip.js.",
    "stats": {
     "Reviews done": "225/232",
-    "Reviews filed": 188,
+    "Reviews filed": 189,
     "Held in queue": 5,
-    "Latest report": "2026-12-31-tools-reconcile-VET.md",
+    "Latest report": "2027-01-01-drip.js.md",
     "Brain": "qwen3.5-9b (fast)"
    },
    "demerits": []
