@@ -26,7 +26,9 @@ a:hover{text-decoration:underline}
 h1{font-size:clamp(26px,6vw,36px);margin:10px 0 2px}
 h1 .n{color:var(--neon)}
 .sub{color:var(--muted);max-width:440px;margin:0 auto 12px;padding:0 16px;font-size:16px}
-.stage{max-width:440px;margin:0 auto;padding:0 12px}
+.stage{max-width:440px;max-width:min(440px,calc((100vh - 150px)*2/3));max-width:min(440px,calc((100dvh - 150px)*2/3));margin:0 auto;padding:0 12px}
+@media (max-height:680px){h1{margin:4px 0 0;font-size:26px}.sub{margin-bottom:6px;font-size:14px}.topbar{padding-top:8px}}
+@media (max-width:500px){.stage{max-width:352px}.howto{font-size:14px;margin:10px auto 18px}} /* narrow phones: stage is screen-width-bound, so cap it narrower to pull the canvas height inside 844px-tall viewports (canvas 328x492 at 390px wide) */
 canvas{display:block;width:100%;height:auto;background:#0e0e12;border:1px solid var(--line);border-radius:12px;touch-action:none;cursor:pointer}
 .howto{max-width:440px;margin:14px auto 26px;padding:0 16px;color:var(--muted);font-size:15px;text-align:left}
 .howto b{color:var(--text)}
@@ -198,12 +200,12 @@ window.WTHBoot(function (SH) {
   var NAME = ["TOUCH-UP", "MARKER", "RATTLE", "TALLBOY", "FAT CAP", "MEGA", "JUMBO"];
 
   var GH = SH.createGame({ slug: "paint-can-merge" });
-  var state, cans, score, best, cur, nxt, dropX, cool, chain, overT, floats, parts, lastAward, overAt, endDone, lastTs;
+  var state, cans, score, best, cur, nxt, dropX, cool, chain, overT, floats, parts, lastAward, overAt, endDone, lastTs, pendDrop;
 
   function pickTier() { var r = Math.random(); return r < 0.5 ? 0 : (r < 0.82 ? 1 : 2); }
   function reset() {
     state = "ready"; cans = []; score = 0; cur = pickTier(); nxt = pickTier();
-    dropX = W / 2; cool = 0; chain = 0; overT = 0; floats = []; parts = [];
+    dropX = W / 2; cool = 0; chain = 0; overT = 0; floats = []; parts = []; pendDrop = false;
     lastAward = 0; overAt = 0; endDone = false; best = GH.best.get();
   }
   function gameOver() {
@@ -213,7 +215,8 @@ window.WTHBoot(function (SH) {
     lastAward = GH.end(score).earned;
   }
   function drop() {
-    if (state === "over" || cool > 0) return;
+    if (state === "over") return;
+    if (cool > 0) { pendDrop = true; return; } // FIX(2027-01-01): queue a click that lands inside the cooldown instead of silently losing it; it fires the moment the cooldown ends, so the 0.55s cadence is unchanged.
     if (state === "ready") { state = "playing"; GH.start(); }
     var r = RAD[cur];
     var x = Math.max(BINL + r, Math.min(BINR - r, dropX));
@@ -254,7 +257,7 @@ window.WTHBoot(function (SH) {
       for (i = 0; i < cans.length && !merged; i++) for (j = i + 1; j < cans.length && !merged; j++) {
         var p = cans[i], q = cans[j];
         if (p.tier !== q.tier || p.tier >= RAD.length - 1) continue;
-        var mx = q.x - p.x, my = q.y - p.y, mr = (p.r + q.r) * 0.94;
+        var mx = q.x - p.x, my = q.y - p.y, mr = (p.r + q.r) * 1.02; // FIX(2027-01-01): was 0.94 — the collision solver above separates touching cans to exactly p.r+q.r (ratio 1.0) BEFORE this check runs, so 0.94 could never be true and nothing ever merged. 1.02 = touching plus a 2% tolerance.
         if (mx * mx + my * my < mr * mr) {
           var nt = p.tier + 1;
           var nc = { x: (p.x + q.x) / 2, y: (p.y + q.y) / 2, vx: (p.vx + q.vx) / 2, vy: (p.vy + q.vy) / 2 - 40, r: RAD[nt], tier: nt, born: Math.min(p.born, q.born), id: Math.random() };
@@ -317,6 +320,7 @@ window.WTHBoot(function (SH) {
     lastTs = ts;
     if (state !== "over") step(dt);
     if (cool > 0) cool -= rdt;
+    if (pendDrop && cool <= 0 && state !== "over") { pendDrop = false; drop(); } // queued click fires at cooldown end
     for (var i = parts.length - 1; i >= 0; i--) { var p = parts[i]; p.vy += 700 * dt; p.x += p.vx * dt; p.y += p.vy * dt; p.life -= dt * 1.5; if (p.life <= 0) parts.splice(i, 1); }
     for (var f = floats.length - 1; f >= 0; f--) { floats[f].life -= dt; floats[f].y -= 30 * dt; if (floats[f].life <= 0) floats.splice(f, 1); }
 
