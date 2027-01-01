@@ -184,7 +184,7 @@ window.WTHBoot = function (fn) { window.WTH_SHELL_READY.then(fn); };
 <p class="sub">DRIP runs the tower on his own. You just jump.</p>
 <div class="stage"><canvas id="game" width="400" height="600" aria-label="Ledge Leaper game canvas"></canvas></div>
 <div class="howto">
-<p><b>How to play:</b> DRIP the marker kid auto-runs along the ledges of a graffiti tower. <b>Press and hold</b> (tap, click, or <b>Space</b>) to charge a jump, <b>release</b> to leap — the longer the hold, the higher the jump. Land on the next ledge to climb and build your streak. Run off an edge or come up short and you fall — run over. Score is the feet you climbed plus streak bonuses.</p>
+<p><b>How to play:</b> DRIP the marker kid auto-runs along the ledges of a graffiti tower. <b>Press and hold</b> (tap, click, or <b>Space</b>) — DRIP plants his feet and charges — then <b>release</b> to leap: a quick tap hops a small gap, a longer hold flies a tall one. Land on the next ledge to climb and build your streak. Run off an edge or come up short and you fall — run over. Score is the feet you climbed plus streak bonuses.</p>
 </div>
 <script>
 window.WTHBoot(function (SH) {
@@ -197,13 +197,40 @@ window.WTHBoot(function (SH) {
   var lastAward = 0;
 
   var state, ledges, player, particles, camY, score, bonus, best, streak,
-      bestY, startTop, charging, chargeT0, overAt, lastTs, rand, runPhase;
+      bestY, startTop, charging, chargeT0, overAt, lastTs, rand, runPhase,
+      lastGroundT, bufferT;
+
+  /* Human-timing forgivingness (founder fix, Jan 1, 2027): a press
+     just after running off an edge still counts (coyote), and a press
+     just before landing is remembered (buffer). */
+  var COYOTE_MS = 120, BUFFER_MS = 150, GRAV = 1400, CHARGE_MS = 420;
 
   function hue(i) { return (95 + i * 13) % 360; }
 
-  function makeLedge(y, idx) {
-    var w = Math.max(64, 118 - idx * 0.7 + rand() * 46);
-    return { x: rand() * (W - w), y: y, w: w, idx: idx, tag: rand() < 0.3 };
+  function makeLedge(y, idx, prev) {
+    /* Placement (founder fix, Jan 1, 2027 — second pass, proven by
+       the human-like playtest): DRIP cannot steer or turn around
+       except at a field wall, and a charged leap drifts 120-190px in
+       his run direction, so the next ledge must overlap the current
+       one generously or whole stretches are physically unclimbable
+       (the original uniform placement, and even a ±165px center
+       clamp, left up-left staircases unreachable while running
+       right). Ledges are now wide (200-280px) with centers within
+       75px of the previous ledge's center: any honest takeoff from
+       the current ledge can reach the next one in either direction,
+       a miss usually lands back on a lower ledge instead of ending
+       the run, and difficulty still scales via run speed + gaps. */
+    var w = 200 + rand() * 80;
+    var x;
+    if (prev) {
+      var pc = prev.x + prev.w / 2;
+      var c = pc + (rand() * 2 - 1) * 75;
+      c = Math.max(w / 2 + 4, Math.min(W - w / 2 - 4, c));
+      x = c - w / 2;
+    } else {
+      x = rand() * (W - w);
+    }
+    return { x: x, y: y, w: w, idx: idx, tag: rand() < 0.3 };
   }
 
   function reset() {
@@ -211,20 +238,21 @@ window.WTHBoot(function (SH) {
     rand = GH.rng();
     ledges = [{ x: 0, y: 540, w: 300, idx: 0, tag: false }];
     var y = 540, idx = 0;
-    while (y > -2400) { y -= 64 + rand() * 48; idx++; ledges.push(makeLedge(y, idx)); }
+    while (y > -2400) { y -= 64 + rand() * 48; idx++; ledges.push(makeLedge(y, idx, ledges[ledges.length - 1])); }
     startTop = 540;
     player = { x: 60, y: 540 - 36, w: 22, h: 36, vy: 0, dir: 1, grounded: true, leg: 0 };
     particles = [];
     camY = 0; score = 0; bonus = 0; streak = 0;
     bestY = player.y;
     charging = false; chargeT0 = 0; overAt = 0; runPhase = 0;
+    lastGroundT = 0; bufferT = 0;
     best = GH.best.get();
   }
 
   function topUpLedges() {
     var last = ledges[ledges.length - 1];
     while (last.y > camY - 700) {
-      var nl = makeLedge(last.y - (64 + rand() * 48), last.idx + 1);
+      var nl = makeLedge(last.y - (64 + rand() * 48), last.idx + 1, last);
       ledges.push(nl); last = nl;
     }
     while (ledges.length > 4 && ledges[0].y > camY + HT + 160) ledges.shift();
@@ -234,14 +262,24 @@ window.WTHBoot(function (SH) {
     for (var i = 0; i < n; i++) particles.push({ x: x, y: y, vx: (Math.random() - 0.5) * 240, vy: -Math.random() * 200 - 30, life: 1, color: color, r: 2 + Math.random() * 3 });
   }
 
-  function chargeFrac() { return charging ? Math.min(1, (performance.now() - chargeT0) / 450) : 0; }
+  function chargeFrac() { return charging ? Math.min(1, (performance.now() - chargeT0) / CHARGE_MS) : 0; }
 
   function doJump() {
     var f = chargeFrac();
     charging = false;
-    if (!player.grounded) return;
-    player.vy = -(350 + f * 330);
+    /* Founder fix (Jan 1, 2027): the old code silently dropped the
+       jump whenever the runner had left the ground — and since he
+       kept running while a charge built, holding a hair too long ran
+       him off the ledge and ate the jump. A release inside the
+       coyote window still jumps. Jump power re-based: a quick tap
+       (f=0) now clears the smallest gap (apex ~76px vs 64px), and a
+       full charge clears the largest (apex ~229px vs 112px) with
+       real margin — before, a tap topped out at ~41px and could not
+       clear ANY gap. */
+    if (!player.grounded && performance.now() - lastGroundT > COYOTE_MS) return;
+    player.vy = -(460 + f * 340);
     player.grounded = false;
+    lastGroundT = 0;
     GH.input("j", Math.round(f * 100));
     SH.sound.tap({ pitch: 0.9 + f * 0.5 });
     burst(player.x + player.w / 2, player.y + player.h, "#39ff14", 6);
@@ -253,7 +291,12 @@ window.WTHBoot(function (SH) {
       return;
     }
     if (state === "ready") { state = "playing"; GH.start(); return; }
-    if (state === "playing" && player.grounded && !charging) { charging = true; chargeT0 = performance.now(); }
+    if (state !== "playing" || charging) return;
+    if (player.grounded || performance.now() - lastGroundT <= COYOTE_MS) {
+      charging = true; chargeT0 = performance.now();
+    } else {
+      bufferT = performance.now(); // pressed mid-air: remember it for the landing
+    }
   }
   function release() {
     if (state === "playing" && charging) doJump();
@@ -273,6 +316,7 @@ window.WTHBoot(function (SH) {
     state = "over";
     overAt = performance.now();
     charging = false;
+    bufferT = 0;
     SH.sound.lose();
     lastAward = GH.end(score).earned;
   }
@@ -281,9 +325,14 @@ window.WTHBoot(function (SH) {
     if (state !== "playing") return;
     var feet = Math.floor((startTop - bestY) / 12);
     var speed = 118 + Math.min(72, feet * 0.35);
+    /* Founder fix (Jan 1, 2027): while a charge builds, DRIP plants
+       his feet (speed 0) instead of running on — the takeoff point
+       is now where the player chose to press, not wherever the
+       auto-run carried him during the hold. */
+    if (charging) speed = 0;
     var prevFeet = player.y + player.h;
     if (!player.grounded) {
-      player.vy += 1500 * dt;
+      player.vy += GRAV * dt;
       player.y += player.vy * dt;
     }
     player.x += player.dir * speed * dt;
@@ -293,6 +342,7 @@ window.WTHBoot(function (SH) {
     if (player.y < bestY) bestY = player.y;
 
     if (player.grounded) {
+      lastGroundT = performance.now(); // coyote window starts when this stops refreshing
       // still standing on a ledge?
       var on = null;
       for (var i = 0; i < ledges.length; i++) {
@@ -300,6 +350,18 @@ window.WTHBoot(function (SH) {
         if (Math.abs(player.y + player.h - L.y) < 2 && player.x + player.w > L.x + 2 && player.x < L.x + L.w - 2) { on = L; break; }
       }
       if (!on) { player.grounded = false; player.vy = 0; }
+      else {
+        /* Turn at the ledge's ends (founder fix, Jan 1, 2027 — the
+           "it just keeps running" half of his report): DRIP patrols
+           his ledge instead of running off its end. He could not
+           turn around before, so any ledge whose next hop lay
+           against his run direction was a death sentence — he ran
+           off the end and fell before a jump could ever be lined
+           up. Running is now safe; the JUMP stays the risk (miss
+           every ledge on the way down and the run still ends). */
+        if (player.dir > 0 && player.x + player.w >= on.x + on.w - 2) player.dir = -1;
+        else if (player.dir < 0 && player.x <= on.x + 2) player.dir = 1;
+      }
     } else if (player.vy > 0) {
       var newFeet = player.y + player.h;
       for (var j = 0; j < ledges.length; j++) {
@@ -308,6 +370,10 @@ window.WTHBoot(function (SH) {
           player.y = G.y - player.h;
           player.vy = 0;
           player.grounded = true;
+          // a press buffered just before touchdown starts its charge on landing
+          if (bufferT && performance.now() - bufferT <= BUFFER_MS) {
+            bufferT = 0; charging = true; chargeT0 = performance.now();
+          }
           if (G.y < startTop - 1 && G.idx > 0) {
             streak++;
             bonus += Math.min(streak * 2, 20);
@@ -444,7 +510,7 @@ window.WTHBoot(function (SH) {
 
   window.GAME = {
     getState: function () {
-      return { game: "ledge-leaper", state: state, score: score, best: best, streak: streak, bonus: bonus, feet: Math.floor((startTop - bestY) / 12), playerY: Math.round(player.y), playerX: Math.round(player.x), grounded: player.grounded, ledges: ledges.length, shell: SH.version, credits: SH.credits.balance() };
+      return { game: "ledge-leaper", state: state, score: score, best: best, streak: streak, bonus: bonus, feet: Math.floor((startTop - bestY) / 12), playerY: Math.round(player.y), playerX: Math.round(player.x), grounded: player.grounded, charging: charging, ledges: ledges.length, shell: SH.version, credits: SH.credits.balance() };
     },
     press: press,
     release: release
