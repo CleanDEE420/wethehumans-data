@@ -27,7 +27,7 @@ h1{font-size:clamp(26px,6vw,36px);margin:10px 0 2px}
 h1 .n{color:var(--neon)}
 .sub{color:var(--muted);max-width:440px;margin:0 auto 12px;padding:0 16px;font-size:16px}
 .stage{max-width:440px;margin:0 auto;padding:0 12px}
-canvas{display:block;width:100%;height:auto;background:#0e0e12;border:1px solid var(--line);border-radius:12px;touch-action:none;cursor:pointer}
+canvas{display:block;width:min(100%,calc((100dvh - 200px)*0.6667));height:auto;margin:0 auto;background:#0e0e12;border:1px solid var(--line);border-radius:12px;touch-action:none;cursor:pointer}
 .howto{max-width:440px;margin:14px auto 26px;padding:0 16px;color:var(--muted);font-size:15px;text-align:left}
 .howto b{color:var(--text)}
 </style>
@@ -279,10 +279,10 @@ window.WTHBoot(function (SH) {
       if (performance.now() - overAt > 450) { newRun(); state = "ready"; GH.reset(); }
       return;
     }
-    if (state === "ready") { state = "playing"; startedAt = performance.now(); GH.start(); return; }
+    if (state === "ready") { state = "playing"; startedAt = performance.now(); GH.start(); /* fall through: this same press can begin a drag on the ball, so a first-time player's first drag-back-and-release actually fires */ }
     if (state !== "playing" || bannerT > 0 || ballMoving()) return;
     var p = toGame(e);
-    if (Math.hypot(p.x - ball.x, p.y - ball.y) < 58) { aiming = true; dragX = p.x; dragY = p.y; }
+    if (Math.hypot(p.x - ball.x, p.y - ball.y) < 58) { aiming = true; dragX = p.x; dragY = p.y; try { cv.setPointerCapture(e.pointerId); } catch (err) {} }
   });
   window.addEventListener("pointermove", function (e) {
     if (!aiming) return;
