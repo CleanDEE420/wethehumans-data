@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:06:02-06:00",
+ "generated_at": "2027-01-01T08:16:03-06:00",
  "season": {
   "fleet_pnl": -3614.11,
   "closed_total": 1207,
@@ -196,9 +196,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the morning quotes \u2014 ",
+   "doing": "On watch over the machine.",
    "stats": {
-    "Jobs tracked on the board": 20,
+    "Jobs tracked on the board": 19,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 98,
     "Open decisions": 1,
@@ -214,7 +214,7 @@
   },
   {
    "label": "StoreFab drip wake",
-   "value": "Hourly wake returning 200 \u2014 0 in a row (last 07:14 AM CT); posts still landing, latency fix staged awaiting the deploy word"
+   "value": "Hourly wake returning 200 \u2014 0 in a row (last 08:14 AM CT); posts still landing, latency fix staged awaiting the deploy word"
   },
   {
    "label": "Netlify credits",
@@ -234,7 +234,7 @@
   },
   {
    "label": "Quote card pool",
-   "value": "124 posted of 155 cards \u2014 31 fresh on the bench"
+   "value": "125 posted of 155 cards \u2014 30 fresh on the bench"
   }
  ],
  "projects": [
