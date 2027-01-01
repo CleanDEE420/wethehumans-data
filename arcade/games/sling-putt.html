@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sling Putt | We The Humans Arcade</title>
+<meta name="description" content="Sling Putt: free slingshot mini-golf on a daily course — the same 3 holes for everyone today. Drag back, let it fly, sink it under par. No download, no signup — just play.">
+<link rel="canonical" href="https://www.wethehumans.cool/arcade/sling-putt/">
+<meta property="og:site_name" content="We The Humans">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sling Putt | We The Humans Arcade">
+<meta property="og:description" content="Drag back, let it fly, sink it. Today's course is the same for everyone. Free, instant play.">
+<meta property="og:url" content="https://www.wethehumans.cool/arcade/sling-putt/">
+<meta property="og:image" content="https://www.wethehumans.cool/assets/og-image-2026-11-24.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sling Putt | We The Humans Arcade">
+<meta name="twitter:description" content="Drag back, let it fly, sink it. Today's course is the same for everyone. Free, instant play.">
+<meta name="twitter:image" content="https://www.wethehumans.cool/assets/og-image-2026-11-24.png">
+<style>
+:root{--bg:#0b0b0d;--panel:#141417;--line:#232327;--neon:#39ff14;--text:#f2f2f2;--muted:#9a9aa0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;text-align:center}
+a{color:var(--neon);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{max-width:520px;margin:0 auto;padding:14px 16px 0;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:600}
+h1{font-size:clamp(26px,6vw,36px);margin:10px 0 2px}
+h1 .n{color:var(--neon)}
+.sub{color:var(--muted);max-width:440px;margin:0 auto 12px;padding:0 16px;font-size:16px}
+.stage{max-width:440px;margin:0 auto;padding:0 12px}
+canvas{display:block;width:100%;height:auto;background:#0e0e12;border:1px solid var(--line);border-radius:12px;touch-action:none;cursor:pointer}
+.howto{max-width:440px;margin:14px auto 26px;padding:0 16px;color:var(--muted);font-size:15px;text-align:left}
+.howto b{color:var(--text)}
+</style>
+<!-- Arcade shell bootstrap (v2): fetch the shared shell from the
+     shelf (arcade/shell/shell-v2.js) and inject it, then boot the
+     game with it via WTHBoot. raw.githubusercontent serves nosniff
+     text, so this is fetch+inject — the house shelf pattern. If
+     the shell cannot load within 2.5s, the game boots with the
+     local fallback below: the same API with local-only behavior
+     (tones, best, streak, local credits, beacon measurement; no
+     ghost, no sync) so the game never breaks. v2 change: the
+     game-over SHARE button (Web Share API + clipboard fallback)
+     lives in the shell AND in this fallback's end() stub, so the
+     share behavior is identical on both paths. Leaderboard merge
+     (Dec 31, 2026, round 2 part B): after the shell loads, the
+     leaderboard module is fetched from the shelf and wraps the
+     shell's createGame — fire-and-forget with a 1.5s cap, and
+     the fallback path never loads it (same never-break rule). -->
+<script>
+window.WTH_SHELL_READY = (function () {
+  var SHELL_URL = "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/shell/shell-v2.js";
+  function hashStr(s) { var h = 0x811c9dc5; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = (h * 0x01000193) >>> 0; } return h >>> 0; }
+  function mulberry32(a) { return function () { a |= 0; a = (a + 0x6D2B79F5) | 0; var t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  var BOARD_URL = "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/shell/leaderboard-v1.js";
+  function loadBoardModule() {
+    var got = fetch(BOARD_URL, { credentials: "omit" })
+      .then(function (r) { if (!r.ok) throw new Error("board " + r.status); return r.text(); })
+      .then(function (code) {
+        var s = document.createElement("script");
+        s.textContent = code;
+        document.head.appendChild(s);
+        if (window.WTHBoard && window.WTHShell) window.WTHBoard._wrapShell(window.WTHShell);
+      });
+    var slow = new Promise(function (res) { setTimeout(res, 1500); });
+    return Promise.race([got, slow]); // never hold the game hostage
+  }
+  function fallback() {
+    var AC = null;
+    function tone(f, d, ty, g, w, sl) { try { if (!AC) { var C = window.AudioContext || window.webkitAudioContext; if (!C) return; AC = new C(); } if (AC.state === "suspended") AC.resume(); var t = AC.currentTime + (w || 0), o = AC.createOscillator(), gn = AC.createGain(); o.type = ty || "square"; o.frequency.setValueAtTime(f, t); if (sl) o.frequency.exponentialRampToValueAtTime(sl, t + d); gn.gain.setValueAtTime(g || 0.05, t); gn.gain.exponentialRampToValueAtTime(0.0001, t + d); o.connect(gn); gn.connect(AC.destination); o.start(t); o.stop(t + d); } catch (e) {} }
+    function jGet(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+    function jSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+    function localDay(d) { d = d || new Date(); var m = String(d.getMonth() + 1), da = String(d.getDate()); return d.getFullYear() + "-" + (m.length < 2 ? "0" + m : m) + "-" + (da.length < 2 ? "0" + da : da); }
+    var BEST_KEYS = { "sky-high-stacker": "wth-stacker-best", "bank-it-or-bust": "wth-bankit-best", "three-lane-dash": "wth-dash-best" };
+    var AWARDS = { "sky-high-stacker": function (s) { return Math.max(0, Math.floor(s)); }, "bank-it-or-bust": function (s) { return Math.floor(Math.max(0, s) / 10); }, "three-lane-dash": function (s) { return Math.floor(Math.max(0, s) / 10); } };
+    var TITLES = { "sky-high-stacker": "Sky-High Stacker", "bank-it-or-bust": "Bank It or Bust", "three-lane-dash": "Three-Lane Dash" };
+    var shareBar = null, shareBtn = null;
+    function shareScoreFb(slug, score) {
+      var text = "I scored " + Math.floor(score) + " on " + (TITLES[slug] || slug) + " — beat that:";
+      var url = "https://www.wethehumans.cool/arcade/" + slug + "/";
+      function copied() { if (!shareBtn) return; var o = shareBtn.textContent; shareBtn.textContent = "LINK COPIED"; setTimeout(function () { if (shareBtn) shareBtn.textContent = o; }, 2000); }
+      function copyFb() {
+        var payload = text + " " + url;
+        function legacy() { try { var ta = document.createElement("textarea"); ta.value = payload; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); document.body.removeChild(ta); copied(); } catch (e) {} }
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(payload).then(copied, legacy); else legacy();
+      }
+      try { if (navigator.share) { navigator.share({ title: TITLES[slug] || "We The Humans Arcade", text: text, url: url }).catch(function (e) { if (!e || e.name !== "AbortError") copyFb(); }); return; } } catch (e) {}
+      copyFb();
+    }
+    function showShareFb(slug, score) {
+      try {
+        if (!shareBar) {
+          if (!document.getElementById("wth-shell-share-style")) { var st = document.createElement("style"); st.id = "wth-shell-share-style"; st.textContent = ".wth-shell-share{max-width:520px;margin:10px auto 0;padding:0 16px;text-align:center;display:none}.wth-shell-share.on{display:block}.wth-shell-share button{background:#39ff14;color:#061206;font:inherit;font-weight:800;font-size:16px;letter-spacing:.03em;border:0;border-radius:8px;padding:12px 26px;cursor:pointer;width:100%}.wth-shell-share button:active{transform:translateY(1px)}"; document.head.appendChild(st); }
+          shareBar = document.createElement("div"); shareBar.className = "wth-shell-share";
+          shareBtn = document.createElement("button"); shareBtn.type = "button"; shareBtn.textContent = "SHARE YOUR SCORE";
+          shareBar.appendChild(shareBtn);
+          var stage = document.querySelector(".stage"), bar = document.querySelector(".topbar");
+          if (stage && stage.parentNode) stage.parentNode.insertBefore(shareBar, stage);
+          else if (bar && bar.parentNode) bar.parentNode.insertBefore(shareBar, bar.nextSibling);
+          else if (document.body) document.body.insertBefore(shareBar, document.body.firstChild);
+        }
+        shareBtn.onclick = function () { shareScoreFb(slug, score); };
+        shareBar.classList.add("on");
+      } catch (e) {}
+    }
+    function hideShareFb() { if (shareBar) shareBar.classList.remove("on"); }
+    var bal = jGet("wth-shell-credits-v1", { server: 0, queue: [] });
+    function disp() { var d = bal.server; (bal.queue || []).forEach(function (q) { d += q.kind === "earn" ? q.amount : -q.amount; }); return Math.max(0, d); }
+    var streak = {
+      get: function () { var s = jGet("wth-shell-streak-v1", { count: 0, lastDay: "" }); return { count: s.count || 0, lastDay: s.lastDay || "", playedToday: s.lastDay === localDay() }; },
+      touch: function () { var s = streak.get(), today = localDay(); if (s.lastDay === today) return { count: s.count, isNewDay: false }; var y = new Date(); y.setDate(y.getDate() - 1); var c = s.lastDay === localDay(y) ? s.count + 1 : 1; jSet("wth-shell-streak-v1", { count: c, lastDay: today }); return { count: c, isNewDay: true }; }
+    };
+    function measure(e, g) { try { fetch("https://hits.wethehumans.cool/hit", { method: "POST", body: JSON.stringify({ e: e, g: g || "" }), headers: { "Content-Type": "text/plain" }, credentials: "include", keepalive: true, mode: "cors" }).catch(function () {}); } catch (err) {} }
+    try { if (!localStorage.getItem("wth-arcade-seen")) { measure("first_visit", ""); localStorage.setItem("wth-arcade-seen", "1"); } } catch (e) {}
+    var credits = {
+      balance: disp,
+      earn: function (n) { n = Math.floor(n); if (n > 0) { bal.queue.push({ id: "e" + Date.now().toString(36), kind: "earn", amount: n, g: "", r: "award" }); jSet("wth-shell-credits-v1", bal); } return disp(); },
+      spend: function (n) { n = Math.floor(n); if (!(n > 0) || disp() < n) return false; bal.queue.push({ id: "e" + Date.now().toString(36), kind: "spend", amount: n, g: "", r: "spend" }); jSet("wth-shell-credits-v1", bal); return true; },
+      sync: function () { return Promise.resolve(disp()); },
+      onChange: function () {}
+    };
+    var soundObj = {
+      tap: function (o) { tone(440 * ((o && o.pitch) || 1), 0.06, "square", 0.045); },
+      click: function (o) { tone(660 * ((o && o.pitch) || 1), 0.035, "square", 0.03); },
+      coin: function (o) { var p = (o && o.pitch) || 1; tone(990 * p, 0.06, "square", 0.045); tone(1320 * p, 0.1, "square", 0.045, 0.055); },
+      win: function (o) { var p = (o && o.pitch) || 1; tone(523 * p, 0.09, "square", 0.05); tone(659 * p, 0.09, "square", 0.05, 0.08); tone(784 * p, 0.14, "square", 0.05, 0.16); },
+      lose: function () { tone(220, 0.32, "sawtooth", 0.055, 0, 110); }
+    };
+    return {
+      version: "2.0.0-fallback", fallback: true,
+      sound: soundObj,
+      music: { play: function () {}, stop: function () {}, setVolume: function () {}, volume: function () { return 0; }, mute: function () {}, unmute: function () {}, toggleMute: function () { return true; }, muted: function () { return true; }, current: function () { return null; }, duck: function () {}, _debug: function () { return { fallback: true }; } },
+      best: {
+        get: function (slug) { var v = 0; try { v = parseInt(localStorage.getItem(BEST_KEYS[slug] || ("wth-best-" + slug)) || "0", 10) || 0; } catch (e) {} return v; },
+        set: function (slug, v) { try { localStorage.setItem(BEST_KEYS[slug] || ("wth-best-" + slug), String(Math.floor(v))); } catch (e) {} }
+      },
+      streak: streak, credits: credits, measure: measure,
+      createGame: function (cfg) {
+        var slug = cfg.slug, state = "idle", t0 = 0, inputs = [], ended = false, touched = null, rng = Math.random;
+        var day = localDay(), seed = String(hashStr(day + ":" + slug));
+        function onVis() { if (document.hidden && state === "playing") H.pause(); else if (!document.hidden && state === "paused") H.resume(); }
+        document.addEventListener("visibilitychange", onVis);
+        var H = {
+          slug: slug, get state() { return state; },
+          seed: Promise.resolve({ day: day, seed: seed }),
+          ghost: Promise.resolve(null),
+          credits: credits, sound: soundObj,
+          best: { get: function () { try { return parseInt(localStorage.getItem(BEST_KEYS[slug] || ("wth-best-" + slug)) || "0", 10) || 0; } catch (e) { return 0; } }, set: function (v) { try { localStorage.setItem(BEST_KEYS[slug] || ("wth-best-" + slug), String(Math.floor(v))); } catch (e) {} } },
+          rng: function () { return rng; },
+          rngFor: function (sd) { return mulberry32(hashStr(String(sd) + ":" + slug)); },
+          start: function () { if (state === "playing") return; hideShareFb(); state = "playing"; ended = false; t0 = performance.now(); inputs = []; touched = streak.touch(); rng = mulberry32(hashStr(seed + ":" + slug)); measure("play_start", slug); },
+          pause: function () { if (state !== "playing") return; state = "paused"; if (cfg.onPause) try { cfg.onPause(); } catch (e) {} },
+          resume: function () { if (state !== "paused") return; state = "playing"; if (cfg.onResume) try { cfg.onResume(); } catch (e) {} },
+          reset: function () { hideShareFb(); state = "idle"; ended = false; inputs = []; },
+          report: function () {},
+          input: function (code, arg) { if (state !== "playing" || inputs.length >= 300) return; var r = [Math.round(performance.now() - t0), String(code)]; if (arg != null) r.push(arg); inputs.push(r); },
+          end: function (score) { if (ended) return { earned: 0, balance: disp(), streak: streak.get().count }; ended = true; state = "over"; measure("play_end", slug); var fn = AWARDS[slug]; var earned = fn ? fn(score) : 0; if (touched && touched.isNewDay) earned += 5; if (earned > 0) credits.earn(earned); showShareFb(slug, score); return { earned: earned, balance: disp(), streak: streak.get().count }; },
+          cleanup: function () { document.removeEventListener("visibilitychange", onVis); }
+        };
+        return H;
+      }
+    };
+  }
+  var load = fetch(SHELL_URL, { credentials: "omit" }) // versioned file: HTTP cache is safe
+    .then(function (r) { if (!r.ok) throw new Error("shell " + r.status); return r.text(); })
+    .then(function (code) {
+      var s = document.createElement("script");
+      s.textContent = code;
+      document.head.appendChild(s);
+      if (!window.WTHShell) throw new Error("shell did not register");
+      return window.WTHShell;
+    })
+    .then(function (SH) {
+      return loadBoardModule().then(function () { return SH; }, function () { return SH; });
+    });
+  var timeout = new Promise(function (res) { setTimeout(function () { res(null); }, 2500); });
+  return Promise.race([load, timeout]).then(function (SH) { return SH || fallback(); }, function () { return fallback(); });
+})();
+window.WTHBoot = function (fn) { window.WTH_SHELL_READY.then(fn); };
+</script>
+</head>
+<body>
+<div class="topbar"><a href="/arcade/">&larr; The Arcade</a><span>We The <span style="color:var(--neon)">Humans</span></span></div>
+<h1>Sling <span class="n">Putt</span></h1>
+<p class="sub">Drag back. Let it fly. Sink it. Same course for everyone today.</p>
+<div class="stage"><canvas id="game" width="400" height="600" aria-label="Sling Putt game canvas"></canvas></div>
+<div class="howto">
+<p><b>How to play:</b> Today's 3-hole course is dealt from the daily seed — identical for every player. <b>Drag back on the ball</b> to aim (the line shows your shot, the longer the drag the harder the fling), then <b>release</b>. The ball bounces off walls and rolls out with friction. Sink it in the hole to move on; 12 strokes on a hole and you pick up and move on. Score starts at 1,000: −120 per stroke, −5 per second, +150 for every hole finished under par.</p>
+</div>
+<script>
+window.WTHBoot(function (SH) {
+  "use strict";
+  var cv = document.getElementById("game");
+  var ctx = cv.getContext("2d");
+  var W = 400, HT = 600;
+  var FIELD = { x0: 24, y0: 96, x1: 376, y1: 556 };
+
+  var GH = SH.createGame({ slug: "sling-putt" });
+  var lastAward = 0;
+
+  var state = "loading"; // loading -> ready -> playing -> over
+  var seedStr = null;
+  var holeNum, walls, hole, ball, par, strokes, totalStrokes, bonusTotal;
+  var aiming, dragX, dragY, startedAt, elapsed, banner, bannerT, overAt, lastTs, best;
+
+  best = GH.best.get();
+
+  GH.seed.then(function (s) {
+    seedStr = String(s && s.seed != null ? s.seed : "local");
+    newRun();
+    state = "ready";
+  });
+
+  function newRun() {
+    holeNum = 1; totalStrokes = 0; bonusTotal = 0;
+    elapsed = 0; startedAt = 0;
+    buildHole(1);
+  }
+
+  function buildHole(n) {
+    var rand = GH.rngFor(seedStr + ":hole:" + n);
+    hole = { x: 60 + rand() * 280, y: 126 + rand() * 170, r: 15 };
+    ball = { x: 60 + rand() * 280, y: 472 + rand() * 56, vx: 0, vy: 0, r: 10 };
+    par = 2 + Math.floor(rand() * 3);
+    strokes = 0;
+    walls = [];
+    var want = 2 + Math.floor(rand() * 3), tries = 0;
+    while (walls.length < want && tries < 40) {
+      tries++;
+      var horiz = rand() < 0.5;
+      var len = 70 + rand() * 80, th = 12;
+      var wx = 44 + rand() * (W - 88 - (horiz ? len : th));
+      var wy = 130 + rand() * 330;
+      var cand = horiz ? { x: wx, y: wy, w: len, h: th } : { x: wx, y: wy, w: th, h: len };
+      var cx = cand.x + cand.w / 2, cy = cand.y + cand.h / 2;
+      if (Math.hypot(cx - ball.x, cy - ball.y) < 62 || Math.hypot(cx - hole.x, cy - hole.y) < 62) continue;
+      walls.push(cand);
+    }
+    aiming = false;
+    banner = "";
+  }
+
+  function curScore() {
+    var s = 1000 - 120 * totalStrokes - 5 * Math.floor(elapsed) + bonusTotal;
+    return Math.max(0, Math.floor(s));
+  }
+
+  function ballMoving() { return Math.abs(ball.vx) > 0.5 || Math.abs(ball.vy) > 0.5; }
+
+  function finishHole(sunk) {
+    if (sunk && strokes < par) { bonusTotal += 150; banner = "UNDER PAR! +150"; SH.sound.win(); }
+    else if (sunk) { banner = "SUNK IN " + strokes; SH.sound.coin(); }
+    else { banner = "PICKED UP — MOVING ON"; SH.sound.lose(); }
+    bannerT = 1.25;
+    ball.vx = 0; ball.vy = 0;
+  }
+
+  function nextHole() {
+    if (holeNum >= 3) { gameOver(); return; }
+    holeNum++;
+    buildHole(holeNum);
+  }
+
+  function gameOver() {
+    state = "over";
+    overAt = performance.now();
+    var sc = curScore();
+    if (sc > best) { best = sc; GH.best.set(best); }
+    lastAward = GH.end(sc).earned;
+  }
+
+  function toGame(e) {
+    var r = cv.getBoundingClientRect();
+    return { x: (e.clientX - r.left) * (W / r.width), y: (e.clientY - r.top) * (HT / r.height) };
+  }
+
+  cv.addEventListener("pointerdown", function (e) {
+    e.preventDefault();
+    if (state === "over") {
+      if (performance.now() - overAt > 450) { newRun(); state = "ready"; GH.reset(); }
+      return;
+    }
+    if (state === "ready") { state = "playing"; startedAt = performance.now(); GH.start(); return; }
+    if (state !== "playing" || bannerT > 0 || ballMoving()) return;
+    var p = toGame(e);
+    if (Math.hypot(p.x - ball.x, p.y - ball.y) < 58) { aiming = true; dragX = p.x; dragY = p.y; }
+  });
+  window.addEventListener("pointermove", function (e) {
+    if (!aiming) return;
+    var p = toGame(e);
+    dragX = p.x; dragY = p.y;
+  });
+  function release() {
+    if (!aiming) return;
+    aiming = false;
+    if (state !== "playing") return;
+    var dx = ball.x - dragX, dy = ball.y - dragY;
+    var d = Math.hypot(dx, dy);
+    if (d < 12) return; // too soft: no stroke
+    var cap = Math.min(d, 120);
+    var sp = cap * 5.2;
+    ball.vx = (dx / d) * sp;
+    ball.vy = (dy / d) * sp;
+    strokes++; totalStrokes++;
+    GH.input("s", Math.round(cap));
+    SH.sound.tap({ pitch: 0.8 + cap / 150 });
+    if (strokes >= 12) { /* resolved in step() once the ball stops */ }
+  }
+  window.addEventListener("pointerup", function (e) { release(); });
+  window.addEventListener("pointercancel", function () { aiming = false; });
+
+  function step(dt) {
+    if (state === "playing") {
+      elapsed = (performance.now() - startedAt) / 1000;
+      if (bannerT > 0) {
+        bannerT -= dt;
+        if (bannerT <= 0) { banner = ""; nextHole(); }
+        return;
+      }
+      if (ballMoving()) {
+        ball.x += ball.vx * dt;
+        ball.y += ball.vy * dt;
+        var fr = Math.pow(0.32, dt);
+        ball.vx *= fr; ball.vy *= fr;
+        if (Math.hypot(ball.vx, ball.vy) < 9) { ball.vx = 0; ball.vy = 0; }
+        // field borders
+        if (ball.x < FIELD.x0 + ball.r) { ball.x = FIELD.x0 + ball.r; ball.vx = Math.abs(ball.vx) * 0.82; SH.sound.click(); }
+        if (ball.x > FIELD.x1 - ball.r) { ball.x = FIELD.x1 - ball.r; ball.vx = -Math.abs(ball.vx) * 0.82; SH.sound.click(); }
+        if (ball.y < FIELD.y0 + ball.r) { ball.y = FIELD.y0 + ball.r; ball.vy = Math.abs(ball.vy) * 0.82; SH.sound.click(); }
+        if (ball.y > FIELD.y1 - ball.r) { ball.y = FIELD.y1 - ball.r; ball.vy = -Math.abs(ball.vy) * 0.82; SH.sound.click(); }
+        // walls (AABB, closest-point push-out + reflect)
+        for (var i = 0; i < walls.length; i++) {
+          var wl = walls[i];
+          var nx = Math.max(wl.x, Math.min(ball.x, wl.x + wl.w));
+          var ny = Math.max(wl.y, Math.min(ball.y, wl.y + wl.h));
+          var ddx = ball.x - nx, ddy = ball.y - ny;
+          var dd = Math.hypot(ddx, ddy);
+          if (dd < ball.r && dd > 0.001) {
+            var ux = ddx / dd, uy = ddy / dd;
+            ball.x = nx + ux * ball.r; ball.y = ny + uy * ball.r;
+            var dot = ball.vx * ux + ball.vy * uy;
+            if (dot < 0) { ball.vx -= 2 * dot * ux; ball.vy -= 2 * dot * uy; ball.vx *= 0.82; ball.vy *= 0.82; SH.sound.click(); }
+          }
+        }
+        // hole capture
+        var dh = Math.hypot(ball.x - hole.x, ball.y - hole.y);
+        if (dh < 13 && Math.hypot(ball.vx, ball.vy) < 340) {
+          ball.x = hole.x; ball.y = hole.y;
+          finishHole(true);
+        }
+      } else if (strokes >= 12) {
+        finishHole(false);
+      }
+    }
+  }
+
+  function draw(ts) {
+    requestAnimationFrame(draw);
+    var dt = Math.min(0.033, lastTs ? (ts - lastTs) / 1000 : 0.016);
+    lastTs = ts;
+    step(dt);
+
+    ctx.fillStyle = "#0e0e12"; ctx.fillRect(0, 0, W, HT);
+    // court
+    ctx.fillStyle = "#12351c"; ctx.fillRect(FIELD.x0, FIELD.y0, FIELD.x1 - FIELD.x0, FIELD.y1 - FIELD.y0);
+    ctx.fillStyle = "rgba(255,255,255,0.04)";
+    for (var gy = FIELD.y0 + 14; gy < FIELD.y1; gy += 34) ctx.fillRect(FIELD.x0, gy, FIELD.x1 - FIELD.x0, 2);
+    ctx.strokeStyle = "#39ff14"; ctx.lineWidth = 3;
+    ctx.strokeRect(FIELD.x0, FIELD.y0, FIELD.x1 - FIELD.x0, FIELD.y1 - FIELD.y0);
+    // walls
+    for (var i = 0; i < walls.length; i++) {
+      var wl = walls[i];
+      ctx.fillStyle = "#3d3d46"; ctx.fillRect(wl.x, wl.y, wl.w, wl.h);
+      ctx.fillStyle = "#ffd23e"; ctx.fillRect(wl.x, wl.y, wl.w, 3);
+    }
+    // hole + flag
+    ctx.fillStyle = "#000"; ctx.beginPath(); ctx.arc(hole.x, hole.y, hole.r, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = "rgba(255,255,255,0.5)"; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.arc(hole.x, hole.y, hole.r, 0, Math.PI * 2); ctx.stroke();
+    ctx.strokeStyle = "#f2f2f2"; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(hole.x, hole.y); ctx.lineTo(hole.x, hole.y - 30); ctx.stroke();
+    ctx.fillStyle = "#ff2e88";
+    ctx.beginPath(); ctx.moveTo(hole.x, hole.y - 30); ctx.lineTo(hole.x + 16, hole.y - 24); ctx.lineTo(hole.x, hole.y - 18); ctx.fill();
+    // aim line
+    if (aiming) {
+      var dx = ball.x - dragX, dy = ball.y - dragY, d = Math.hypot(dx, dy);
+      var cap = Math.min(d, 120);
+      ctx.save();
+      ctx.strokeStyle = "#ff2e88"; ctx.lineWidth = 3; ctx.setLineDash([6, 5]);
+      ctx.beginPath(); ctx.moveTo(ball.x, ball.y); ctx.lineTo(dragX, dragY); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.strokeStyle = "#ffd23e";
+      ctx.beginPath(); ctx.moveTo(ball.x, ball.y);
+      if (d > 1) ctx.lineTo(ball.x + (dx / d) * cap * 1.6, ball.y + (dy / d) * cap * 1.6);
+      ctx.stroke();
+      ctx.restore();
+      ctx.fillStyle = "#f2f2f2"; ctx.font = "700 13px system-ui, sans-serif"; ctx.textAlign = "center";
+      ctx.fillText("POWER " + Math.round(cap / 1.2), ball.x, ball.y + 34);
+    }
+    // ball
+    ctx.fillStyle = "rgba(0,0,0,0.4)"; ctx.beginPath(); ctx.arc(ball.x + 3, ball.y + 4, ball.r, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = "#f2f2f2"; ctx.beginPath(); ctx.arc(ball.x, ball.y, ball.r, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = "#ff2e88"; ctx.beginPath(); ctx.arc(ball.x - 3, ball.y - 3, 3, 0, Math.PI * 2); ctx.fill();
+
+    // HUD
+    ctx.fillStyle = "#f2f2f2"; ctx.font = "800 26px system-ui, sans-serif"; ctx.textAlign = "left";
+    ctx.fillText(String(curScore()), 16, 38);
+    ctx.font = "600 12px system-ui, sans-serif"; ctx.fillStyle = "#9a9aa0";
+    ctx.fillText("SCORE", 16, 56);
+    ctx.textAlign = "center"; ctx.fillStyle = "#f2f2f2"; ctx.font = "800 19px system-ui, sans-serif";
+    ctx.fillText("HOLE " + holeNum + "/3", W / 2, 36);
+    ctx.font = "600 12px system-ui, sans-serif"; ctx.fillStyle = "#9a9aa0";
+    ctx.fillText("PAR " + par, W / 2, 56);
+    ctx.textAlign = "right"; ctx.fillStyle = "#f2f2f2"; ctx.font = "800 20px system-ui, sans-serif";
+    ctx.fillText(String(strokes), W - 16, 36);
+    ctx.font = "600 12px system-ui, sans-serif"; ctx.fillStyle = "#9a9aa0";
+    ctx.fillText("STROKES", W - 16, 56);
+    ctx.textAlign = "left"; ctx.font = "600 13px system-ui, sans-serif"; ctx.fillStyle = "#9a9aa0";
+    ctx.fillText("Best: " + best, 16, 82);
+
+    if (banner) {
+      ctx.fillStyle = "rgba(0,0,0,0.55)"; ctx.fillRect(0, HT / 2 - 44, W, 62);
+      ctx.fillStyle = "#39ff14"; ctx.font = "800 26px system-ui, sans-serif"; ctx.textAlign = "center";
+      ctx.fillText(banner, W / 2, HT / 2 - 6);
+    }
+    if (state === "loading") {
+      ctx.fillStyle = "#f2f2f2"; ctx.font = "700 19px system-ui, sans-serif"; ctx.textAlign = "center";
+      ctx.fillText("DEALING TODAY'S COURSE…", W / 2, HT / 2);
+    }
+    if (state === "ready") {
+      ctx.fillStyle = "rgba(0,0,0,0.45)"; ctx.fillRect(0, HT - 150, W, 84);
+      ctx.fillStyle = "#f2f2f2"; ctx.font = "700 19px system-ui, sans-serif"; ctx.textAlign = "center";
+      ctx.fillText("TAP TO TEE OFF", W / 2, HT - 108);
+      ctx.font = "600 15px system-ui, sans-serif"; ctx.fillStyle = "#39ff14";
+      ctx.fillText("then drag back on the ball to aim", W / 2, HT - 84);
+    }
+    if (state === "over") {
+      ctx.fillStyle = "rgba(0,0,0,0.62)"; ctx.fillRect(0, 0, W, HT);
+      ctx.fillStyle = "#f2f2f2"; ctx.font = "800 38px system-ui, sans-serif"; ctx.textAlign = "center";
+      ctx.fillText("ROUND OVER", W / 2, HT / 2 - 40);
+      ctx.font = "700 22px system-ui, sans-serif"; ctx.fillStyle = "#39ff14";
+      ctx.fillText("You scored " + curScore(), W / 2, HT / 2);
+      ctx.font = "600 16px system-ui, sans-serif"; ctx.fillStyle = "#9a9aa0";
+      ctx.fillText(totalStrokes + " strokes · Best: " + best, W / 2, HT / 2 + 30);
+      if (lastAward > 0) {
+        ctx.fillStyle = "#ffd23e"; ctx.font = "700 15px system-ui, sans-serif";
+        ctx.fillText("+" + lastAward + " SPRAY CREDITS", W / 2, HT / 2 + 54);
+      }
+      ctx.fillStyle = "#f2f2f2"; ctx.font = "700 17px system-ui, sans-serif";
+      ctx.fillText("Tap to play again", W / 2, HT / 2 + 78);
+    }
+  }
+
+  // placeholder course until the seed lands (draw() runs immediately)
+  holeNum = 1; totalStrokes = 0; bonusTotal = 0; elapsed = 0; bannerT = 0;
+  hole = { x: 200, y: 200, r: 15 }; ball = { x: 200, y: 500, vx: 0, vy: 0, r: 10 };
+  par = 3; strokes = 0; walls = []; aiming = false; banner = "";
+  requestAnimationFrame(draw);
+
+  window.GAME = {
+    getState: function () {
+      return { game: "sling-putt", state: state, score: curScore(), best: best, holeNum: holeNum, par: par, strokes: strokes, totalStrokes: totalStrokes, bonus: bonusTotal, ball: { x: Math.round(ball.x), y: Math.round(ball.y) }, hole: { x: Math.round(hole.x), y: Math.round(hole.y) }, moving: ballMoving(), seed: seedStr, shell: SH.version, credits: SH.credits.balance() };
+    }
+  };
+});
+</script>
+<!-- Arcade measurement (2026-12-31, founder's route): a tiny beacon
+     to our own Cloudflare Worker at hits.wethehumans.cool/hit, which sets
+     an anonymous first-party player cookie (Domain=wethehumans.cool,
+     server-set — Safari's 7-day script-storage wipe cannot undercount
+     day-7 return) and logs first_visit / play_start / play_end to a D1
+     table. No tag, no names, no IPs. Fire-and-forget: if the endpoint is
+     unreachable, nothing happens and the game plays exactly as before. -->
+<script>
+(function () {
+  var HIT = "https://hits.wethehumans.cool/hit";
+  function hit(e, g) {
+    try {
+      fetch(HIT, { method: "POST", body: JSON.stringify({ e: e, g: g || "" }),
+        headers: { "Content-Type": "text/plain" }, credentials: "include",
+        keepalive: true, mode: "cors" }).catch(function () {});
+    } catch (err) {}
+  }
+  try {
+    var seen = false;
+    try { seen = !!localStorage.getItem("wth-arcade-seen"); } catch (e) {}
+    if (!seen) {
+      hit("first_visit", "");
+      try { localStorage.setItem("wth-arcade-seen", "1"); } catch (e) {}
+    }
+    var playing = false;
+    setInterval(function () {
+      try {
+        if (!window.GAME || !window.GAME.getState) return;
+        var s = window.GAME.getState();
+        var inRun = s.state !== "over" && (s.state === "playing" || s.state === "rolling" ||
+          (typeof s.rolls === "number" && s.rolls > 0));
+        if (inRun && !playing) { playing = true; hit("play_start", s.game); }
+        else if (s.state === "over" && playing) { playing = false; hit("play_end", s.game); }
+      } catch (e) {}
+    }, 250);
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>

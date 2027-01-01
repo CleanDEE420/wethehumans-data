@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tag Tycoon | We The Humans Arcade</title>
+<meta name="description" content="Tag Tycoon: a free 3-minute idle tapper. Spray tags on the wall, earn credits, hire your crew and buy fatter caps before the clock runs out. No download, no signup — just play.">
+<link rel="canonical" href="https://www.wethehumans.cool/arcade/tag-tycoon/">
+<meta property="og:site_name" content="We The Humans">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tag Tycoon | We The Humans Arcade">
+<meta property="og:description" content="Tap the wall, build the crew, beat the clock. Free, instant play.">
+<meta property="og:url" content="https://www.wethehumans.cool/arcade/tag-tycoon/">
+<meta property="og:image" content="https://www.wethehumans.cool/assets/og-image-2026-11-24.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tag Tycoon | We The Humans Arcade">
+<meta name="twitter:description" content="Tap the wall, build the crew, beat the clock. Free, instant play.">
+<meta name="twitter:image" content="https://www.wethehumans.cool/assets/og-image-2026-11-24.png">
+<style>
+:root{--bg:#0b0b0d;--panel:#141417;--line:#232327;--neon:#39ff14;--text:#f2f2f2;--muted:#9a9aa0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;text-align:center}
+a{color:var(--neon);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{max-width:520px;margin:0 auto;padding:14px 16px 0;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:600}
+h1{font-size:clamp(26px,6vw,36px);margin:10px 0 2px}
+h1 .n{color:var(--neon)}
+.sub{color:var(--muted);max-width:440px;margin:0 auto 12px;padding:0 16px;font-size:16px}
+.stage{max-width:440px;margin:0 auto;padding:0 12px}
+canvas{display:block;width:100%;height:auto;background:#0e0e12;border:1px solid var(--line);border-radius:12px;touch-action:none;cursor:pointer}
+.howto{max-width:440px;margin:14px auto 26px;padding:0 16px;color:var(--muted);font-size:15px;text-align:left}
+.howto b{color:var(--text)}
+</style>
+<!-- Arcade shell bootstrap (v2): fetch the shared shell from the
+     shelf (arcade/shell/shell-v2.js) and inject it, then boot the
+     game with it via WTHBoot. raw.githubusercontent serves nosniff
+     text, so this is fetch+inject — the house shelf pattern. If
+     the shell cannot load within 2.5s, the game boots with the
+     local fallback below: the same API with local-only behavior
+     (tones, best, streak, local credits, beacon measurement; no
+     ghost, no sync) so the game never breaks. v2 change: the
+     game-over SHARE button (Web Share API + clipboard fallback)
+     lives in the shell AND in this fallback's end() stub, so the
+     share behavior is identical on both paths. Leaderboard merge
+     (Dec 31, 2026, round 2 part B): after the shell loads, the
+     leaderboard module is fetched from the shelf and wraps the
+     shell's createGame — fire-and-forget with a 1.5s cap, and
+     the fallback path never loads it (same never-break rule). -->
+<script>
+window.WTH_SHELL_READY = (function () {
+  var SHELL_URL = "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/shell/shell-v2.js";
+  function hashStr(s) { var h = 0x811c9dc5; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = (h * 0x01000193) >>> 0; } return h >>> 0; }
+  function mulberry32(a) { return function () { a |= 0; a = (a + 0x6D2B79F5) | 0; var t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  var BOARD_URL = "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/shell/leaderboard-v1.js";
+  function loadBoardModule() {
+    var got = fetch(BOARD_URL, { credentials: "omit" })
+      .then(function (r) { if (!r.ok) throw new Error("board " + r.status); return r.text(); })
+      .then(function (code) {
+        var s = document.createElement("script");
+        s.textContent = code;
+        document.head.appendChild(s);
+        if (window.WTHBoard && window.WTHShell) window.WTHBoard._wrapShell(window.WTHShell);
+      });
+    var slow = new Promise(function (res) { setTimeout(res, 1500); });
+    return Promise.race([got, slow]); // never hold the game hostage
+  }
+  function fallback() {
+    var AC = null;
+    function tone(f, d, ty, g, w, sl) { try { if (!AC) { var C = window.AudioContext || window.webkitAudioContext; if (!C) return; AC = new C(); } if (AC.state === "suspended") AC.resume(); var t = AC.currentTime + (w || 0), o = AC.createOscillator(), gn = AC.createGain(); o.type = ty || "square"; o.frequency.setValueAtTime(f, t); if (sl) o.frequency.exponentialRampToValueAtTime(sl, t + d); gn.gain.setValueAtTime(g || 0.05, t); gn.gain.exponentialRampToValueAtTime(0.0001, t + d); o.connect(gn); gn.connect(AC.destination); o.start(t); o.stop(t + d); } catch (e) {} }
+    function jGet(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+    function jSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+    function localDay(d) { d = d || new Date(); var m = String(d.getMonth() + 1), da = String(d.getDate()); return d.getFullYear() + "-" + (m.length < 2 ? "0" + m : m) + "-" + (da.length < 2 ? "0" + da : da); }
+    var BEST_KEYS = { "sky-high-stacker": "wth-stacker-best", "bank-it-or-bust": "wth-bankit-best", "three-lane-dash": "wth-dash-best" };
+    var AWARDS = { "sky-high-stacker": function (s) { return Math.max(0, Math.floor(s)); }, "bank-it-or-bust": function (s) { return Math.floor(Math.max(0, s) / 10); }, "three-lane-dash": function (s) { return Math.floor(Math.max(0, s) / 10); } };
+    var TITLES = { "sky-high-stacker": "Sky-High Stacker", "bank-it-or-bust": "Bank It or Bust", "three-lane-dash": "Three-Lane Dash" };
+    var shareBar = null, shareBtn = null;
+    function shareScoreFb(slug, score) {
+      var text = "I scored " + Math.floor(score) + " on " + (TITLES[slug] || slug) + " — beat that:";
+      var url = "https://www.wethehumans.cool/arcade/" + slug + "/";
+      function copied() { if (!shareBtn) return; var o = shareBtn.textContent; shareBtn.textContent = "LINK COPIED"; setTimeout(function () { if (shareBtn) shareBtn.textContent = o; }, 2000); }
+      function copyFb() {
+        var payload = text + " " + url;
+        function legacy() { try { var ta = document.createElement("textarea"); ta.value = payload; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); document.body.removeChild(ta); copied(); } catch (e) {} }
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(payload).then(copied, legacy); else legacy();
+      }
+      try { if (navigator.share) { navigator.share({ title: TITLES[slug] || "We The Humans Arcade", text: text, url: url }).catch(function (e) { if (!e || e.name !== "AbortError") copyFb(); }); return; } } catch (e) {}
+      copyFb();
+    }
+    function showShareFb(slug, score) {
+      try {
+        if (!shareBar) {
+          if (!document.getElementById("wth-shell-share-style")) { var st = document.createElement("style"); st.id = "wth-shell-share-style"; st.textContent = ".wth-shell-share{max-width:520px;margin:10px auto 0;padding:0 16px;text-align:center;display:none}.wth-shell-share.on{display:block}.wth-shell-share button{background:#39ff14;color:#061206;font:inherit;font-weight:800;font-size:16px;letter-spacing:.03em;border:0;border-radius:8px;padding:12px 26px;cursor:pointer;width:100%}.wth-shell-share button:active{transform:translateY(1px)}"; document.head.appendChild(st); }
+          shareBar = document.createElement("div"); shareBar.className = "wth-shell-share";
+          shareBtn = document.createElement("button"); shareBtn.type = "button"; shareBtn.textContent = "SHARE YOUR SCORE";
+          shareBar.appendChild(shareBtn);
+          var stage = document.querySelector(".stage"), bar = document.querySelector(".topbar");
+          if (stage && stage.parentNode) stage.parentNode.insertBefore(shareBar, stage);
+          else if (bar && bar.parentNode) bar.parentNode.insertBefore(shareBar, bar.nextSibling);
+          else if (document.body) document.body.insertBefore(shareBar, document.body.firstChild);
+        }
+        shareBtn.onclick = function () { shareScoreFb(slug, score); };
+        shareBar.classList.add("on");
+      } catch (e) {}
+    }
+    function hideShareFb() { if (shareBar) shareBar.classList.remove("on"); }
+    var bal = jGet("wth-shell-credits-v1", { server: 0, queue: [] });
+    function disp() { var d = bal.server; (bal.queue || []).forEach(function (q) { d += q.kind === "earn" ? q.amount : -q.amount; }); return Math.max(0, d); }
+    var streak = {
+      get: function () { var s = jGet("wth-shell-streak-v1", { count: 0, lastDay: "" }); return { count: s.count || 0, lastDay: s.lastDay || "", playedToday: s.lastDay === localDay() }; },
+      touch: function () { var s = streak.get(), today = localDay(); if (s.lastDay === today) return { count: s.count, isNewDay: false }; var y = new Date(); y.setDate(y.getDate() - 1); var c = s.lastDay === localDay(y) ? s.count + 1 : 1; jSet("wth-shell-streak-v1", { count: c, lastDay: today }); return { count: c, isNewDay: true }; }
+    };
+    function measure(e, g) { try { fetch("https://hits.wethehumans.cool/hit", { method: "POST", body: JSON.stringify({ e: e, g: g || "" }), headers: { "Content-Type": "text/plain" }, credentials: "include", keepalive: true, mode: "cors" }).catch(function () {}); } catch (err) {} }
+    try { if (!localStorage.getItem("wth-arcade-seen")) { measure("first_visit", ""); localStorage.setItem("wth-arcade-seen", "1"); } } catch (e) {}
+    var credits = {
+      balance: disp,
+      earn: function (n) { n = Math.floor(n); if (n > 0) { bal.queue.push({ id: "e" + Date.now().toString(36), kind: "earn", amount: n, g: "", r: "award" }); jSet("wth-shell-credits-v1", bal); } return disp(); },
+      spend: function (n) { n = Math.floor(n); if (!(n > 0) || disp() < n) return false; bal.queue.push({ id: "e" + Date.now().toString(36), kind: "spend", amount: n, g: "", r: "spend" }); jSet("wth-shell-credits-v1", bal); return true; },
+      sync: function () { return Promise.resolve(disp()); },
+      onChange: function () {}
+    };
+    var soundObj = {
+      tap: function (o) { tone(440 * ((o && o.pitch) || 1), 0.06, "square", 0.045); },
+      click: function (o) { tone(660 * ((o && o.pitch) || 1), 0.035, "square", 0.03); },
+      coin: function (o) { var p = (o && o.pitch) || 1; tone(990 * p, 0.06, "square", 0.045); tone(1320 * p, 0.1, "square", 0.045, 0.055); },
+      win: function (o) { var p = (o && o.pitch) || 1; tone(523 * p, 0.09, "square", 0.05); tone(659 * p, 0.09, "square", 0.05, 0.08); tone(784 * p, 0.14, "square", 0.05, 0.16); },
+      lose: function () { tone(220, 0.32, "sawtooth", 0.055, 0, 110); }
+    };
+    return {
+      version: "2.0.0-fallback", fallback: true,
+      sound: soundObj,
+      music: { play: function () {}, stop: function () {}, setVolume: function () {}, volume: function () { return 0; }, mute: function () {}, unmute: function () {}, toggleMute: function () { return true; }, muted: function () { return true; }, current: function () { return null; }, duck: function () {}, _debug: function () { return { fallback: true }; } },
+      best: {
+        get: function (slug) { var v = 0; try { v = parseInt(localStorage.getItem(BEST_KEYS[slug] || ("wth-best-" + slug)) || "0", 10) || 0; } catch (e) {} return v; },
+        set: function (slug, v) { try { localStorage.setItem(BEST_KEYS[slug] || ("wth-best-" + slug), String(Math.floor(v))); } catch (e) {} }
+      },
+      streak: streak, credits: credits, measure: measure,
+      createGame: function (cfg) {
+        var slug = cfg.slug, state = "idle", t0 = 0, inputs = [], ended = false, touched = null, rng = Math.random;
+        var day = localDay(), seed = String(hashStr(day + ":" + slug));
+        function onVis() { if (document.hidden && state === "playing") H.pause(); else if (!document.hidden && state === "paused") H.resume(); }
+        document.addEventListener("visibilitychange", onVis);
+        var H = {
+          slug: slug, get state() { return state; },
+          seed: Promise.resolve({ day: day, seed: seed }),
+          ghost: Promise.resolve(null),
+          credits: credits, sound: soundObj,
+          best: { get: function () { try { return parseInt(localStorage.getItem(BEST_KEYS[slug] || ("wth-best-" + slug)) || "0", 10) || 0; } catch (e) { return 0; } }, set: function (v) { try { localStorage.setItem(BEST_KEYS[slug] || ("wth-best-" + slug), String(Math.floor(v))); } catch (e) {} } },
+          rng: function () { return rng; },
+          rngFor: function (sd) { return mulberry32(hashStr(String(sd) + ":" + slug)); },
+          start: function () { if (state === "playing") return; hideShareFb(); state = "playing"; ended = false; t0 = performance.now(); inputs = []; touched = streak.touch(); rng = mulberry32(hashStr(seed + ":" + slug)); measure("play_start", slug); },
+          pause: function () { if (state !== "playing") return; state = "paused"; if (cfg.onPause) try { cfg.onPause(); } catch (e) {} },
+          resume: function () { if (state !== "paused") return; state = "playing"; if (cfg.onResume) try { cfg.onResume(); } catch (e) {} },
+          reset: function () { hideShareFb(); state = "idle"; ended = false; inputs = []; },
+          report: function () {},
+          input: function (code, arg) { if (state !== "playing" || inputs.length >= 300) return; var r = [Math.round(performance.now() - t0), String(code)]; if (arg != null) r.push(arg); inputs.push(r); },
+          end: function (score) { if (ended) return { earned: 0, balance: disp(), streak: streak.get().count }; ended = true; state = "over"; measure("play_end", slug); var fn = AWARDS[slug]; var earned = fn ? fn(score) : 0; if (touched && touched.isNewDay) earned += 5; if (earned > 0) credits.earn(earned); showShareFb(slug, score); return { earned: earned, balance: disp(), streak: streak.get().count }; },
+          cleanup: function () { document.removeEventListener("visibilitychange", onVis); }
+        };
+        return H;
+      }
+    };
+  }
+  var load = fetch(SHELL_URL, { credentials: "omit" }) // versioned file: HTTP cache is safe
+    .then(function (r) { if (!r.ok) throw new Error("shell " + r.status); return r.text(); })
+    .then(function (code) {
+      var s = document.createElement("script");
+      s.textContent = code;
+      document.head.appendChild(s);
+      if (!window.WTHShell) throw new Error("shell did not register");
+      return window.WTHShell;
+    })
+    .then(function (SH) {
+      return loadBoardModule().then(function () { return SH; }, function () { return SH; });
+    });
+  var timeout = new Promise(function (res) { setTimeout(function () { res(null); }, 2500); });
+  return Promise.race([load, timeout]).then(function (SH) { return SH || fallback(); }, function () { return fallback(); });
+})();
+window.WTHBoot = function (fn) { window.WTH_SHELL_READY.then(fn); };
+</script>
+</head>
+<body>
+<div class="topbar"><a href="/arcade/">&larr; The Arcade</a><span>We The <span style="color:var(--neon)">Humans</span></span></div>
+<h1>Tag <span class="n">Tycoon</span></h1>
+<p class="sub">Three minutes. One wall. Build a tagging empire.</p>
+<div class="stage"><canvas id="game" width="400" height="600" aria-label="Tag Tycoon game canvas"></canvas></div>
+<div class="howto">
+<p><b>How to play:</b> You have <b>3 minutes</b>. <b>Tap the wall</b> to spray a tag: every tag is +1 score and earns credits. Spend credits in the shop — a <b>Fat Cap</b> sprays more per tap, and crew members (<b>Stencil</b>, <b>Boom</b>, <b>Cap</b>) tag for you every second. Your score is the total tags sprayed this session. When the clock hits zero — or you tap <b>CALL IT</b> to end early — the run is scored.</p>
+</div>
+<script>
+window.WTHBoot(function (SH) {
+  "use strict";
+  var cv = document.getElementById("game");
+  var ctx = cv.getContext("2d");
+  var W = 400, HT = 600, SESSION = 180;
+  var WALL = { x0: 14, y0: 74, x1: 386, y1: 330 };
+  var CALLIT = { x: 14, y: 548, w: 372, h: 42 };
+
+  var GH = SH.createGame({ slug: "tag-tycoon" });
+  var lastAward = 0;
+
+  var WORDS = ["DRIP", "WTH", "HUMANS", "TAG!", "CREW", "FRESH", "LOUD", "WILD"];
+  var COLORS = ["#39ff14", "#ff2e88", "#ffd23e", "#22d3ee", "#f97316", "#a78bfa"];
+
+  var ITEMS = [
+    { name: "FAT CAP", desc: "+1 per tap", base: 25, growth: 1.6, kind: "tap", amt: 1 },
+    { name: "STENCIL", desc: "crew · +1/sec", base: 60, growth: 1.55, kind: "crew", amt: 1 },
+    { name: "BOOM", desc: "crew · +3/sec", base: 240, growth: 1.55, kind: "crew", amt: 3 },
+    { name: "CAP", desc: "crew · +8/sec", base: 700, growth: 1.55, kind: "crew", amt: 8 }
+  ];
+  function btnRect(i) { return { x: 14, y: 372 + i * 44, w: 372, h: 38 }; }
+
+  var state, tags, credits, perTap, owned, acc, timeLeft, decals, pops, best, overAt, lastTs, wordIdx, denyFlash;
+
+  function cost(i) { return Math.floor(ITEMS[i].base * Math.pow(ITEMS[i].growth, owned[i])); }
+  function perSec() { var s = 0; for (var i = 0; i < ITEMS.length; i++) if (ITEMS[i].kind === "crew") s += ITEMS[i].amt * owned[i]; return s; }
+
+  function reset() {
+    state = "ready";
+    tags = 0; credits = 0; perTap = 1;
+    owned = [0, 0, 0, 0];
+    acc = 0; timeLeft = SESSION;
+    decals = []; pops = [];
+    overAt = 0; wordIdx = 0; denyFlash = 0;
+    best = GH.best.get();
+  }
+
+  function addDecal(x, y) {
+    decals.push({ x: x, y: y, word: WORDS[wordIdx % WORDS.length], color: COLORS[wordIdx % COLORS.length], rot: (Math.random() - 0.5) * 0.3, s: 0.8 + Math.random() * 0.5 });
+    wordIdx++;
+    if (decals.length > 42) decals.shift();
+  }
+
+  function spray(x, y, n) {
+    tags += n; credits += n;
+    addDecal(x, y);
+    pops.push({ x: x, y: y - 8, text: "+" + n, life: 1 });
+    SH.sound.tap({ pitch: 0.9 + Math.random() * 0.4 });
+  }
+
+  function gameOver() {
+    state = "over";
+    overAt = performance.now();
+    if (tags > best) { best = tags; GH.best.set(best); }
+    SH.sound.win();
+    lastAward = GH.end(tags).earned;
+  }
+
+  function buy(i) {
+    var c = cost(i);
+    if (credits < c) { denyFlash = 0.35; SH.sound.click({ pitch: 0.6 }); return; }
+    credits -= c;
+    owned[i]++;
+    if (ITEMS[i].kind === "tap") perTap += ITEMS[i].amt;
+    GH.input("b", i);
+    SH.sound.coin();
+  }
+
+  function toGame(e) {
+    var r = cv.getBoundingClientRect();
+    return { x: (e.clientX - r.left) * (W / r.width), y: (e.clientY - r.top) * (HT / r.height) };
+  }
+
+  cv.addEventListener("pointerdown", function (e) {
+    e.preventDefault();
+    var p = toGame(e);
+    if (state === "over") {
+      if (performance.now() - overAt > 450) { reset(); GH.reset(); }
+      return;
+    }
+    if (state === "ready") { state = "playing"; GH.start(); spray(p.x, Math.max(WALL.y0 + 16, Math.min(p.y, WALL.y1 - 10)), perTap); return; }
+    if (state !== "playing") return;
+    if (p.x >= CALLIT.x && p.x <= CALLIT.x + CALLIT.w && p.y >= CALLIT.y && p.y <= CALLIT.y + CALLIT.h) { GH.input("q"); gameOver(); return; }
+    for (var i = 0; i < ITEMS.length; i++) {
+      var b = btnRect(i);
+      if (p.x >= b.x && p.x <= b.x + b.w && p.y >= b.y && p.y <= b.y + b.h) { buy(i); return; }
+    }
+    if (p.x >= WALL.x0 && p.x <= WALL.x1 && p.y >= WALL.y0 && p.y <= WALL.y1) spray(p.x, p.y, perTap);
+  });
+
+  function step(dt) {
+    if (state !== "playing") return;
+    timeLeft -= dt;
+    if (timeLeft <= 0) { timeLeft = 0; gameOver(); return; }
+    var ps = perSec();
+    if (ps > 0) {
+      acc += ps * dt;
+      var whole = Math.floor(acc);
+      if (whole > 0) {
+        acc -= whole;
+        tags += whole; credits += whole;
+        if (Math.random() < 0.5) addDecal(WALL.x0 + 30 + Math.random() * (WALL.x1 - WALL.x0 - 60), WALL.y0 + 26 + Math.random() * (WALL.y1 - WALL.y0 - 52));
+      }
+    }
+    if (denyFlash > 0) denyFlash -= dt;
+  }
+
+  function fmtTime(s) {
+    s = Math.max(0, Math.ceil(s));
+    return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2);
+  }
+
+  function draw(ts) {
+    requestAnimationFrame(draw);
+    var dt = Math.min(0.033, lastTs ? (ts - lastTs) / 1000 : 0.016);
+    lastTs = ts;
+    step(dt);
+    for (var i = pops.length - 1; i >= 0; i--) { pops[i].y -= 34 * dt; pops[i].life -= dt * 1.3; if (pops[i].life <= 0) pops.splice(i, 1); }
+
+    ctx.fillStyle = "#0e0e12"; ctx.fillRect(0, 0, W, HT);
+
+    // HUD
+    ctx.fillStyle = "#f2f2f2"; ctx.font = "800 30px system-ui, sans-serif"; ctx.textAlign = "left";
+    ctx.fillText(String(tags), 16, 40);
+    ctx.font = "600 12px system-ui, sans-serif"; ctx.fillStyle = "#9a9aa0";
+    ctx.fillText("TAGS (SCORE)", 16, 58);
+    ctx.textAlign = "center"; ctx.fillStyle = timeLeft <= 30 && state === "playing" ? "#ff7a7a" : "#f2f2f2";
+    ctx.font = "800 24px system-ui, sans-serif";
+    ctx.fillText(fmtTime(timeLeft), W / 2, 40);
+    ctx.font = "600 12px system-ui, sans-serif"; ctx.fillStyle = "#9a9aa0";
+    ctx.fillText("ON THE CLOCK", W / 2, 58);
+    ctx.textAlign = "right"; ctx.fillStyle = "#ffd23e"; ctx.font = "800 20px system-ui, sans-serif";
+    ctx.fillText(String(credits), W - 16, 36);
+    ctx.font = "600 12px system-ui, sans-serif"; ctx.fillStyle = "#9a9aa0";
+    ctx.fillText("CREDITS", W - 16, 56);
+
+    // timer bar
+    ctx.fillStyle = "#232327"; ctx.fillRect(14, 64, W - 28, 5);
+    ctx.fillStyle = "#39ff14"; ctx.fillRect(14, 64, (W - 28) * Math.max(0, timeLeft / SESSION), 5);
+
+    // brick wall
+    ctx.fillStyle = "#26232a"; ctx.fillRect(WALL.x0, WALL.y0, WALL.x1 - WALL.x0, WALL.y1 - WALL.y0);
+    ctx.strokeStyle = "rgba(255,255,255,0.06)"; ctx.lineWidth = 1;
+    for (var by = WALL.y0 + 22; by < WALL.y1; by += 22) { ctx.beginPath(); ctx.moveTo(WALL.x0, by); ctx.lineTo(WALL.x1, by); ctx.stroke(); }
+    for (var bx = WALL.x0 + 34; bx < WALL.x1; bx += 34) { ctx.beginPath(); ctx.moveTo(bx, WALL.y0); ctx.lineTo(bx, WALL.y1); ctx.stroke(); }
+    ctx.strokeStyle = "#39ff14"; ctx.lineWidth = 2;
+    ctx.strokeRect(WALL.x0, WALL.y0, WALL.x1 - WALL.x0, WALL.y1 - WALL.y0);
+    // sprayed tags
+    for (var d = 0; d < decals.length; d++) {
+      var dc = decals[d];
+      ctx.save();
+      ctx.translate(dc.x, dc.y); ctx.rotate(dc.rot); ctx.scale(dc.s, dc.s);
+      ctx.font = "800 21px system-ui, sans-serif"; ctx.textAlign = "center";
+      ctx.fillStyle = "rgba(0,0,0,0.6)"; ctx.fillText(dc.word, 2, 2);
+      ctx.fillStyle = dc.color; ctx.fillText(dc.word, 0, 0);
+      ctx.restore();
+    }
+    // float pops
+    for (var q = 0; q < pops.length; q++) {
+      ctx.save(); ctx.globalAlpha = Math.max(0, pops[q].life);
+      ctx.fillStyle = "#39ff14"; ctx.font = "800 16px system-ui, sans-serif"; ctx.textAlign = "center";
+      ctx.fillText(pops[q].text, pops[q].x, pops[q].y); ctx.restore();
+    }
+    // rate line
+    ctx.fillStyle = "#9a9aa0"; ctx.font = "600 14px system-ui, sans-serif"; ctx.textAlign = "center";
+    ctx.fillText("+" + perTap + " per tap · +" + perSec() + " per sec · Best: " + best, W / 2, 356);
+
+    // shop buttons
+    for (var i2 = 0; i2 < ITEMS.length; i2++) {
+      var b = btnRect(i2), c = cost(i2), afford = credits >= c;
+      ctx.fillStyle = afford ? "#1a2b12" : "#17171b";
+      ctx.fillRect(b.x, b.y, b.w, b.h);
+      ctx.strokeStyle = afford ? "#39ff14" : "#3a3a41"; ctx.lineWidth = 2;
+      ctx.strokeRect(b.x, b.y, b.w, b.h);
+      ctx.textAlign = "left"; ctx.fillStyle = "#f2f2f2"; ctx.font = "800 16px system-ui, sans-serif";
+      ctx.fillText(ITEMS[i2].name + (owned[i2] ? "  x" + owned[i2] : ""), b.x + 12, b.y + 24);
+      ctx.fillStyle = "#9a9aa0"; ctx.font = "600 13px system-ui, sans-serif";
+      ctx.fillText(ITEMS[i2].desc, b.x + 150, b.y + 24);
+      ctx.textAlign = "right"; ctx.fillStyle = afford ? "#ffd23e" : (denyFlash > 0 ? "#ff7a7a" : "#9a9aa0");
+      ctx.font = "800 16px system-ui, sans-serif";
+      ctx.fillText(c + " cr", b.x + b.w - 12, b.y + 24);
+    }
+
+    // CALL IT
+    ctx.fillStyle = "#3a1420"; ctx.fillRect(CALLIT.x, CALLIT.y, CALLIT.w, CALLIT.h);
+    ctx.strokeStyle = "#ff2e88"; ctx.lineWidth = 2; ctx.strokeRect(CALLIT.x, CALLIT.y, CALLIT.w, CALLIT.h);
+    ctx.fillStyle = "#f2f2f2"; ctx.font = "800 18px system-ui, sans-serif"; ctx.textAlign = "center";
+    ctx.fillText("CALL IT — END RUN", W / 2, CALLIT.y + 27);
+
+    if (state === "ready") {
+      ctx.fillStyle = "rgba(0,0,0,0.45)"; ctx.fillRect(WALL.x0, WALL.y1 - 92, WALL.x1 - WALL.x0, 92);
+      ctx.fillStyle = "#f2f2f2"; ctx.font = "700 19px system-ui, sans-serif"; ctx.textAlign = "center";
+      ctx.fillText("TAP THE WALL TO START", W / 2, WALL.y1 - 54);
+      ctx.font = "600 15px system-ui, sans-serif"; ctx.fillStyle = "#39ff14";
+      ctx.fillText("3 minutes on the clock", W / 2, WALL.y1 - 30);
+    }
+    if (state === "over") {
+      ctx.fillStyle = "rgba(0,0,0,0.62)"; ctx.fillRect(0, 0, W, HT);
+      ctx.fillStyle = "#f2f2f2"; ctx.font = "800 38px system-ui, sans-serif"; ctx.textAlign = "center";
+      ctx.fillText("TIME — RUN OVER", W / 2, HT / 2 - 40);
+      ctx.font = "700 22px system-ui, sans-serif"; ctx.fillStyle = "#39ff14";
+      ctx.fillText("You sprayed " + tags + " tags", W / 2, HT / 2);
+      ctx.font = "600 16px system-ui, sans-serif"; ctx.fillStyle = "#9a9aa0";
+      ctx.fillText("Best: " + best, W / 2, HT / 2 + 30);
+      if (lastAward > 0) {
+        ctx.fillStyle = "#ffd23e"; ctx.font = "700 15px system-ui, sans-serif";
+        ctx.fillText("+" + lastAward + " SPRAY CREDITS", W / 2, HT / 2 + 54);
+      }
+      ctx.fillStyle = "#f2f2f2"; ctx.font = "700 17px system-ui, sans-serif";
+      ctx.fillText("Tap to play again", W / 2, HT / 2 + 78);
+    }
+  }
+
+  reset();
+  requestAnimationFrame(draw);
+
+  window.GAME = {
+    getState: function () {
+      return { game: "tag-tycoon", state: state, score: tags, tags: tags, credits: credits, best: best, perTap: perTap, perSec: perSec(), owned: owned.slice(), timeLeft: Math.round(timeLeft * 10) / 10, shell: SH.version, shellCredits: SH.credits.balance() };
+    }
+  };
+});
+</script>
+<!-- Arcade measurement (2026-12-31, founder's route): a tiny beacon
+     to our own Cloudflare Worker at hits.wethehumans.cool/hit, which sets
+     an anonymous first-party player cookie (Domain=wethehumans.cool,
+     server-set — Safari's 7-day script-storage wipe cannot undercount
+     day-7 return) and logs first_visit / play_start / play_end to a D1
+     table. No tag, no names, no IPs. Fire-and-forget: if the endpoint is
+     unreachable, nothing happens and the game plays exactly as before. -->
+<script>
+(function () {
+  var HIT = "https://hits.wethehumans.cool/hit";
+  function hit(e, g) {
+    try {
+      fetch(HIT, { method: "POST", body: JSON.stringify({ e: e, g: g || "" }),
+        headers: { "Content-Type": "text/plain" }, credentials: "include",
+        keepalive: true, mode: "cors" }).catch(function () {});
+    } catch (err) {}
+  }
+  try {
+    var seen = false;
+    try { seen = !!localStorage.getItem("wth-arcade-seen"); } catch (e) {}
+    if (!seen) {
+      hit("first_visit", "");
+      try { localStorage.setItem("wth-arcade-seen", "1"); } catch (e) {}
+    }
+    var playing = false;
+    setInterval(function () {
+      try {
+        if (!window.GAME || !window.GAME.getState) return;
+        var s = window.GAME.getState();
+        var inRun = s.state !== "over" && (s.state === "playing" || s.state === "rolling" ||
+          (typeof s.rolls === "number" && s.rolls > 0));
+        if (inRun && !playing) { playing = true; hit("play_start", s.game); }
+        else if (s.state === "over" && playing) { playing = false; hit("play_end", s.game); }
+      } catch (e) {}
+    }, 250);
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>
