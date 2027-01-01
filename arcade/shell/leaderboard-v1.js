@@ -12,6 +12,15 @@
      - After a run ends: YOUR SCORE, your board position
        ("#3 of 12 today"), the top-5 board, a Daily | All-time
        toggle, and your display tag with a change-tag flow.
+     - Classic arcade INITIALS entry (v1.1.0, founder's order
+       Dec 31, 2026 18:26 CT: "input your name like a classic
+       arcade style"): 3 slots cycling A-Z then 0-9 — up/down
+       buttons, tap a slot to select it and cycle it, keyboard
+       arrows + type-to-jump, blinking active slot, ENTER posts
+       the 3 chars through the SAME /handle path as the tag
+       editor (server validation + profanity filter unchanged),
+       SKIP keeps the current tag. Live mode only, like every
+       other control here; the full-tag editor stays.
      - mount(el, slug): the same board as a standalone block —
        the arcade index uses it (see the index hook snippet).
      - Handles: anonymous. A player is the wth_pid cookie and
@@ -35,7 +44,7 @@
   "use strict";
   if (window.WTHBoard) return; // idempotent: one board module per page
 
-  var VERSION = "1.0.0";
+  var VERSION = "1.1.0";
   var API = "https://hits.wethehumans.cool";
   var HANDLE_KEY = "wth-shell-handle-v1";
 
@@ -102,6 +111,13 @@
     ".wth-board-panel .wb-tag b{color:#e8eaf0}",
     ".wth-board-panel input.wb-input{background:#0e1013;color:#e8eaf0;border:1px solid #3a3f4a;border-radius:6px;padding:4px 8px;font-size:13px;width:150px}",
     ".wth-board-panel .wb-err{color:#ff7a7a;font-size:13px;margin-top:4px}",
+    ".wth-board-panel .wb-ini{margin-top:8px;display:flex;gap:10px;align-items:center}",
+    ".wth-board-panel .wb-ini-slot{display:flex;flex-direction:column;align-items:center;gap:2px}",
+    ".wth-board-panel .wb-ini-slot button{padding:0 9px;font-size:11px;line-height:1.7}",
+    ".wth-board-panel .wb-ini-ch{width:36px;height:44px;display:flex;align-items:center;justify-content:center;font-size:25px;font-weight:800;background:#0e1013;border:1px solid #3a3f4a;border-radius:6px;color:#e8eaf0;cursor:pointer;user-select:none;-webkit-user-select:none}",
+    ".wth-board-panel .wb-ini-ch.on{border-color:#ffd23e;color:#ffd23e;animation:wth-ini-blink 1.05s steps(2,start) infinite}",
+    "@keyframes wth-ini-blink{50%{border-color:#3a3f4a;color:#8a93a5}}",
+    ".wth-board-panel .wb-ini-actions{display:flex;flex-direction:column;gap:6px;margin-left:2px}",
     ".wth-board-block{margin-top:8px}"
   ].join("\n");
   function injectStyle() {
@@ -147,6 +163,39 @@
     var lastScore = 0;
     var editingTag = false;
     var tagError = "";
+    var lastHandle = "";
+    // Classic initials entry state (live mode only).
+    var iniOpen = false;
+    var iniChars = ["A", "A", "A"];
+    var iniActive = 0;
+    var INI_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+    function iniPrefill(handle) {
+      var src = String(handle || "").toUpperCase();
+      var out = [];
+      for (var i = 0; i < 3; i++) {
+        var c = src.charAt(i);
+        out.push(c && INI_CHARS.indexOf(c) >= 0 ? c : "A");
+      }
+      return out;
+    }
+    function cycleIni(slot, dir) {
+      var idx = INI_CHARS.indexOf(iniChars[slot]);
+      iniChars[slot] = INI_CHARS.charAt((idx + dir + INI_CHARS.length) % INI_CHARS.length);
+    }
+    function iniHTML() {
+      var html = "<div class=\"wb-ini\" role=\"group\" aria-label=\"Enter your initials\">";
+      for (var i = 0; i < 3; i++) {
+        html += "<div class=\"wb-ini-slot\">" +
+          "<button type=\"button\" data-act=\"ini-up\" data-slot=\"" + i + "\" aria-label=\"letter up\">▲</button>" +
+          "<div class=\"wb-ini-ch" + (i === iniActive ? " on" : "") + "\" data-act=\"ini-slot\" data-slot=\"" + i + "\">" + iniChars[i] + "</div>" +
+          "<button type=\"button\" data-act=\"ini-down\" data-slot=\"" + i + "\" aria-label=\"letter down\">▼</button></div>";
+      }
+      html += "<div class=\"wb-ini-actions\">" +
+        "<button type=\"button\" data-act=\"ini-enter\">ENTER</button>" +
+        "<button type=\"button\" data-act=\"ini-skip\">Skip</button></div></div>";
+      if (tagError) html += "<div class=\"wb-err\">" + esc(tagError) + "</div>";
+      return html;
+    }
 
     function render(html) {
       if (!panel) panel = makePanel();
@@ -161,6 +210,7 @@
         "<div class=\"wb-note\">The leaderboard lights up soon — your best score is saved on this device.</div>");
     }
     function renderLive(board, score) {
+      if (board.handle) lastHandle = board.handle;
       var html = headHTML(score);
       if (board.you) {
         html += "<div class=\"wb-pos\">#" + board.you.rank + " of " + board.total +
@@ -182,8 +232,10 @@
         if (tagError) html += "<div class=\"wb-err\">" + esc(tagError) + "</div>";
       } else {
         html += "<div class=\"wb-tag\">Your tag: <b>" + esc(board.handle || "") + "</b> " +
-          "<button type=\"button\" data-act=\"tag-change\">Change tag</button></div>";
+          "<button type=\"button\" data-act=\"tag-change\">Change tag</button> " +
+          "<button type=\"button\" data-act=\"ini-open\">Enter initials</button></div>";
       }
+      if (iniOpen) html += iniHTML();
       render(html);
     }
     function loadBoard(score, attempt) {
@@ -205,8 +257,27 @@
     function onGameOver(score) {
       lastScore = score;
       editingTag = false; tagError = "";
+      iniOpen = false;
       render(headHTML(score) + "<div class=\"wb-note\">Checking the board…</div>");
       setTimeout(function () { loadBoard(score, 0); }, 650);
+    }
+    function refreshLive() {
+      fetchBoard(slug, view).then(function (b) { if (b) renderLive(b, lastScore); });
+    }
+    function confirmIni() {
+      postHandle(iniChars.join("")).then(function (res) {
+        if (res.ok) {
+          lsSet(HANDLE_KEY, res.handle);
+          iniOpen = false; tagError = "";
+        } else {
+          tagError = res.error || "could not save the tag";
+        }
+        refreshLive();
+      });
+    }
+    function skipIni() {
+      iniOpen = false; tagError = "";
+      refreshLive();
     }
     // Delegated controls — bound once, live-mode buttons only
     // (degraded renders contain no buttons at all).
@@ -222,8 +293,25 @@
         view = act;
         render(headHTML(lastScore) + "<div class=\"wb-note\">Checking the board…</div>");
         loadBoard(lastScore, 1);
+      } else if (act === "ini-open") {
+        iniOpen = true; editingTag = false; tagError = "";
+        iniChars = iniPrefill(lastHandle || lsGet(HANDLE_KEY) || "");
+        iniActive = 0;
+        refreshLive();
+      } else if (act === "ini-up" || act === "ini-down" || act === "ini-slot") {
+        var slot = parseInt(e.target.dataset.slot, 10);
+        if (!(slot >= 0 && slot <= 2)) return;
+        iniActive = slot;
+        if (act === "ini-up") cycleIni(slot, 1);
+        else if (act === "ini-down") cycleIni(slot, -1);
+        else cycleIni(slot, 1); // tap on the slot itself: select + cycle
+        refreshLive();
+      } else if (act === "ini-enter") {
+        confirmIni();
+      } else if (act === "ini-skip") {
+        skipIni();
       } else if (act === "tag-change") {
-        editingTag = true; tagError = "";
+        editingTag = true; tagError = ""; iniOpen = false;
         fetchBoard(slug, view).then(function (b) { if (b) renderLive(b, lastScore); });
       } else if (act === "tag-cancel") {
         editingTag = false; tagError = "";
@@ -242,6 +330,29 @@
           }
         });
       }
+    });
+
+    // Keyboard control for the initials entry — live only while
+    // the entry is open (game-over state; the game is not taking
+    // input then), and never while the player is typing in the
+    // full-tag editor.
+    document.addEventListener("keydown", function (e) {
+      if (!iniOpen || !panel || panel.style.display === "none") return;
+      var t = e.target;
+      if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA")) return;
+      var k = e.key;
+      if (k === "ArrowUp") cycleIni(iniActive, 1);
+      else if (k === "ArrowDown") cycleIni(iniActive, -1);
+      else if (k === "ArrowLeft") iniActive = (iniActive + 2) % 3;
+      else if (k === "ArrowRight") iniActive = (iniActive + 1) % 3;
+      else if (k === "Enter") { if (e.preventDefault) e.preventDefault(); confirmIni(); return; }
+      else if (k === "Escape") { skipIni(); return; }
+      else if (k && k.length === 1 && /[a-z0-9]/i.test(k)) {
+        iniChars[iniActive] = k.toUpperCase();
+        iniActive = Math.min(2, iniActive + 1);
+      } else return;
+      if (e.preventDefault) e.preventDefault();
+      refreshLive();
     });
 
     var origEnd = H.end;

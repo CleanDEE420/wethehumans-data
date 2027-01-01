@@ -120,7 +120,7 @@ window.WTH_SHELL_READY = (function () {
       createGame: function (cfg) {
         var slug = cfg.slug, state = "idle", t0 = 0, inputs = [], ended = false, touched = null, rng = Math.random;
         var day = localDay(), seed = String(hashStr(day + ":" + slug));
-        function onVis() { if (document.hidden && state === "playing") H.pause(); else if (!document.hidden && state === "paused") H.resume(); }
+        function onVis() { if (document.hidden && state === "playing") GH.pause(); else if (!document.hidden && state === "paused") GH.resume(); }
         document.addEventListener("visibilitychange", onVis);
         var H = {
           slug: slug, get state() { return state; },
@@ -175,9 +175,9 @@ window.WTHBoot(function (SH) {
   var W = 400, H = 600, BH = 26; // block height
 
   // ---- shared shell (v1): sound, best, streak, credits, ghost ----
-  var H = SH.createGame({ slug: "sky-high-stacker" });
+  var GH = SH.createGame({ slug: "sky-high-stacker" });
   var ghostData = null; // yesterday's top run, if the backend has one
-  H.ghost.then(function (g) { ghostData = g; });
+  GH.ghost.then(function (g) { ghostData = g; });
   var lastAward = 0, runT0 = 0;
 
   function ghostDropsAt(t) {
@@ -201,7 +201,7 @@ window.WTHBoot(function (SH) {
     score = 0; streak = 0;
     flash = 0; flashText = "";
     overAt = 0;
-    best = H.best.get();
+    best = GH.best.get();
     spawnMover();
   }
 
@@ -227,7 +227,7 @@ window.WTHBoot(function (SH) {
 
   function drop() {
     if (state !== "playing" || !mover) return;
-    H.input("d"); // ghost replay log
+    GH.input("d"); // ghost replay log
     var prev = topBlock();
     var left = Math.max(mover.x, prev.x);
     var right = Math.min(mover.x + mover.w, prev.x + prev.w);
@@ -260,7 +260,7 @@ window.WTHBoot(function (SH) {
       SH.sound.tap();
       burst(placedX + placedW / 2, mover.y + BH, "#9a9aa0", 5);
     }
-    if (score > best) { best = score; H.best.set(best); }
+    if (score > best) { best = score; GH.best.set(best); }
     spawnMover();
     // keep the stack top around 38% of the screen height
     camTarget = Math.max(0, blocks.length * BH - H * 0.62);
@@ -270,15 +270,15 @@ window.WTHBoot(function (SH) {
     state = "over";
     overAt = performance.now();
     SH.sound.lose();
-    lastAward = H.end(score).earned; // play_end + credits + ghost submit
+    lastAward = GH.end(score).earned; // play_end + credits + ghost submit
   }
 
   function act() {
     if (state === "over") {
-      if (performance.now() - overAt > 450) { reset(); H.reset(); }
+      if (performance.now() - overAt > 450) { reset(); GH.reset(); }
       return;
     }
-    if (state === "ready") { state = "playing"; runT0 = performance.now(); H.start(); return; } // first tap starts; it does not drop
+    if (state === "ready") { state = "playing"; runT0 = performance.now(); GH.start(); return; } // first tap starts; it does not drop
     drop();
   }
 

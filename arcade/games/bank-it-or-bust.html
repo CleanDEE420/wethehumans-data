@@ -138,7 +138,7 @@ window.WTH_SHELL_READY = (function () {
       createGame: function (cfg) {
         var slug = cfg.slug, state = "idle", t0 = 0, inputs = [], ended = false, touched = null, rng = Math.random;
         var day = localDay(), seed = String(hashStr(day + ":" + slug));
-        function onVis() { if (document.hidden && state === "playing") H.pause(); else if (!document.hidden && state === "paused") H.resume(); }
+        function onVis() { if (document.hidden && state === "playing") GH.pause(); else if (!document.hidden && state === "paused") GH.resume(); }
         document.addEventListener("visibilitychange", onVis);
         var H = {
           slug: slug, get state() { return state; },
@@ -209,10 +209,10 @@ window.WTHBoot(function (SH) {
   var FACES = [10, 20, 30, 40, 50, "BUST"];
 
   // ---- shared shell (v1): sound, best, streak, credits, ghost ----
-  var H = SH.createGame({ slug: "bank-it-or-bust" });
+  var GH = SH.createGame({ slug: "bank-it-or-bust" });
   var runActive = false;
   var ghostTop = null; // yesterday's top banked score, if any
-  H.ghost.then(function (g) {
+  GH.ghost.then(function (g) {
     if (g && g.ghosts.length) {
       ghostTop = g.ghosts[0];
       if (state === "idle" && rolls === 0 && pot === 0) {
@@ -238,7 +238,7 @@ window.WTHBoot(function (SH) {
     pot = 0; banked = 0; rolls = 0;
     face = null; rolling = false; forceNext = null;
     coins = []; shake = 0;
-    best = H.best.get();
+    best = GH.best.get();
     overBox.classList.remove("show");
     msg(ghostTop ? "Yesterday's top bank: " + ghostTop.score + ". Beat the ghost." : "Roll to start growing the pot.", "");
     sync();
@@ -256,8 +256,8 @@ window.WTHBoot(function (SH) {
 
   function roll() {
     if (state !== "idle") return;
-    if (!runActive) { runActive = true; H.start(); }
-    H.input("r"); // ghost replay log
+    if (!runActive) { runActive = true; GH.start(); }
+    GH.input("r"); // ghost replay log
     state = "rolling";
     rolling = true;
     rollEndsAt = performance.now() + 650;
@@ -268,7 +268,7 @@ window.WTHBoot(function (SH) {
   function settleRoll() {
     rolling = false;
     rolls++;
-    var result = forceNext != null ? forceNext : FACES[Math.floor(H.rng()() * FACES.length)];
+    var result = forceNext != null ? forceNext : FACES[Math.floor(GH.rng()() * FACES.length)];
     forceNext = null;
     face = result;
     if (result === "BUST") {
@@ -277,9 +277,9 @@ window.WTHBoot(function (SH) {
       state = "over";
       shake = 14;
       SH.sound.lose();
-      if (banked > best) { best = banked; H.best.set(best); }
+      if (banked > best) { best = banked; GH.best.set(best); }
       runActive = false;
-      var earned = H.end(banked).earned; // play_end + credits + ghost submit
+      var earned = GH.end(banked).earned; // play_end + credits + ghost submit
       overText.textContent = (lost > 0
         ? "You lost a pot of " + lost + ". Final banked score: " + banked + " (best " + best + ")."
         : "Bust on the first roll — brutal. Final banked score: " + banked + " (best " + best + ").")
@@ -298,7 +298,7 @@ window.WTHBoot(function (SH) {
 
   function bank() {
     if (state !== "idle" || pot <= 0) return;
-    H.input("b"); // ghost replay log
+    GH.input("b"); // ghost replay log
     banked += pot;
     for (var i = 0; i < 22; i++) {
       coins.push({ x: W / 2 + (Math.random() - 0.5) * 60, y: 120, vx: (Math.random() - 0.5) * 300, vy: -Math.random() * 260 - 60, life: 1 });
@@ -306,15 +306,15 @@ window.WTHBoot(function (SH) {
     SH.sound.win();
     msg("Banked " + pot + "! Fresh pot — roll when you're ready.", "good");
     pot = 0;
-    if (banked > best) { best = banked; H.best.set(best); }
+    if (banked > best) { best = banked; GH.best.set(best); }
     sync();
   }
 
   rollBtn.addEventListener("click", roll);
   bankBtn.addEventListener("click", bank);
-  againBtn.addEventListener("click", function () { reset(); H.reset(); runActive = false; });
+  againBtn.addEventListener("click", function () { reset(); GH.reset(); runActive = false; });
   window.addEventListener("keydown", function (e) {
-    if (e.code === "Space") { e.preventDefault(); if (state === "over") { reset(); H.reset(); runActive = false; } else roll(); }
+    if (e.code === "Space") { e.preventDefault(); if (state === "over") { reset(); GH.reset(); runActive = false; } else roll(); }
     if (e.code === "KeyB" || e.code === "Enter") { if (state !== "over") bank(); }
   });
 
@@ -400,7 +400,7 @@ window.WTHBoot(function (SH) {
     },
     roll: roll,
     bank: bank,
-    reset: function () { reset(); H.reset(); runActive = false; },
+    reset: function () { reset(); GH.reset(); runActive = false; },
     forceNext: function (f) { forceNext = f; }
   };
 });

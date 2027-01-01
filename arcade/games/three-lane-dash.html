@@ -120,7 +120,7 @@ window.WTH_SHELL_READY = (function () {
       createGame: function (cfg) {
         var slug = cfg.slug, state = "idle", t0 = 0, inputs = [], ended = false, touched = null, rng = Math.random;
         var day = localDay(), seed = String(hashStr(day + ":" + slug));
-        function onVis() { if (document.hidden && state === "playing") H.pause(); else if (!document.hidden && state === "paused") H.resume(); }
+        function onVis() { if (document.hidden && state === "playing") GH.pause(); else if (!document.hidden && state === "paused") GH.resume(); }
         document.addEventListener("visibilitychange", onVis);
         var H = {
           slug: slug, get state() { return state; },
@@ -178,9 +178,9 @@ window.WTHBoot(function (SH) {
   var OBS_W = 74, OBS_H = 30;
 
   // ---- shared shell (v1): sound, best, streak, credits, ghost ----
-  var H = SH.createGame({ slug: "three-lane-dash" });
+  var GH = SH.createGame({ slug: "three-lane-dash" });
   var ghostData = null; // yesterday's top run, if the backend has one
-  H.ghost.then(function (g) { ghostData = g; });
+  GH.ghost.then(function (g) { ghostData = g; });
   var lastAward = 0;
 
   // The ghost's lane at run-time t (ms): start center, apply its
@@ -204,13 +204,13 @@ window.WTHBoot(function (SH) {
     obstacles = []; particles = []; floaters = [];
     elapsed = 0; score = 0; bonus = 0; spawnIn = 0.9; roadOff = 0;
     overAt = 0;
-    best = H.best.get();
+    best = GH.best.get();
   }
 
   function speed() { return Math.min(270 + elapsed * 7, 580); }
 
   function spawnObstacle(forceLane) {
-    var l = typeof forceLane === "number" ? forceLane : Math.floor(H.rng()() * 3);
+    var l = typeof forceLane === "number" ? forceLane : Math.floor(GH.rng()() * 3);
     // never wall off all three lanes at the same height
     var recent = obstacles.filter(function (o) { return o.y < 130; });
     var used = recent.map(function (o) { return o.lane; });
@@ -219,15 +219,15 @@ window.WTHBoot(function (SH) {
   }
 
   function move(dir) {
-    if (state === "ready") { state = "playing"; H.start(); }
+    if (state === "ready") { state = "playing"; GH.start(); }
     if (state !== "playing") return;
     lane = Math.max(0, Math.min(2, lane + dir));
-    H.input(dir < 0 ? "l" : "r"); // ghost replay log
+    GH.input(dir < 0 ? "l" : "r"); // ghost replay log
   }
 
   function startOrRestart() {
-    if (state === "ready") { state = "playing"; SH.sound.click(); H.start(); return; }
-    if (state === "over" && performance.now() - overAt > 450) { reset(); H.reset(); state = "playing"; H.start(); }
+    if (state === "ready") { state = "playing"; SH.sound.click(); GH.start(); return; }
+    if (state === "over" && performance.now() - overAt > 450) { reset(); GH.reset(); state = "playing"; GH.start(); }
   }
 
   function crash() {
@@ -237,8 +237,8 @@ window.WTHBoot(function (SH) {
     for (var i = 0; i < 26; i++) {
       particles.push({ x: px, y: PLAYER_Y, vx: (Math.random() - 0.5) * 420, vy: (Math.random() - 0.5) * 420, life: 1, color: i % 3 ? "#39ff14" : "#ffd23e", r: 2 + Math.random() * 3 });
     }
-    if (score > best) { best = score; H.best.set(best); }
-    lastAward = H.end(score).earned; // play_end + credits + ghost submit
+    if (score > best) { best = score; GH.best.set(best); }
+    lastAward = GH.end(score).earned; // play_end + credits + ghost submit
   }
 
   cv.addEventListener("pointerdown", function (e) {
