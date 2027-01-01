@@ -119,6 +119,16 @@
    "path": "/arcade/wreck-shop/",
    "file": "games/wreck-shop.html",
    "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/wreck-shop.jpg"
+  },
+  {
+   "slug": "neon-pit-runner",
+   "title": "Neon Pit Runner",
+   "tagline": "Run the light-grid: jump the pits, swing the vines, duck the barriers — one mistake and you're derezzed.",
+   "howTo": "Your runner never stops and the grid keeps getting faster. Tap (or click, or Space) to jump — hold a touch longer for a higher jump. Swipe down, hold the bottom of the screen, or hold the Down arrow to duck under the hanging barriers. Hop the rolling light-beams, and at the wide pits snatch the vine, swing across, and tap to let go on the far side. Glowing data discs pay 25 points each and always sit on the risky line. Score is distance plus discs.",
+   "mechanic": "Endless Runner",
+   "path": "/arcade/neon-pit-runner/",
+   "file": "games/neon-pit-runner.html",
+   "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/neon-pit-runner.jpg"
   }
  ],
  "section": "We The Humans Arcade",
