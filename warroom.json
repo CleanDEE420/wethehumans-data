@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:40:44-06:00",
+ "generated_at": "2027-01-01T07:45:42-06:00",
  "season": {
   "fleet_pnl": -3614.11,
   "closed_total": 1207,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 284, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 283, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 90,
@@ -118,7 +118,7 @@
     "Win rate": "20%",
     "PnL": "$-395.06",
     "Profit factor": "0.31",
-    "Watching": 284,
+    "Watching": 283,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -218,7 +218,7 @@
   },
   {
    "label": "Netlify credits",
-   "value": "~970 left (range 970\u2013970) \u00b7 2 deploys this cycle \u00b7 pool resets Nov 27"
+   "value": "~850 left (range 850\u2013850) \u00b7 10 deploys this cycle \u00b7 pool resets Nov 27"
   },
   {
    "label": "Big Fix \u2014 Waves C + D (queued behind B)",
