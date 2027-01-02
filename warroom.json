@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:48:33-06:00",
+ "generated_at": "2027-01-02T11:52:38-06:00",
  "season": {
   "fleet_pnl": -3631.66,
   "closed_total": 1218,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 280, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 277, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 91,
@@ -118,7 +118,7 @@
     "Win rate": "20%",
     "PnL": "$-406.67",
     "Profit factor": "0.30",
-    "Watching": 280,
+    "Watching": 277,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -201,7 +201,7 @@
     "Jobs tracked on the board": 21,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 98,
-    "Open decisions": 1,
+    "Open decisions": 0,
     "Projects": 21
    },
    "demerits": []
@@ -344,13 +344,8 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2027-01-02 07:42 AM CT",
+ "projects_as_of": "2027-01-02 11:49 AM CT",
  "waiting": [
-  {
-   "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
-   "detail": "Leg 1 runs at its re-armed 15 Browse/day cap and is protected \u2014 this is only about Leg 2, which has been held on Dec 7 and Dec 8 with no next state named, while the eBay Growth Check case (261108-000036) is open and the\u2026",
-   "link": null
-  },
   {
    "title": "Mail the DC Mechanical winding-up envelope",
    "detail": "Form LLC-13 + check to the Secretary of State \u00b7 the kit is filled out and ready Link: no link \u2014 it's a paper envelope. Steps: 1) The kit is filled out: Form LLC-13 + check. 2) Mail it to the Secretary of State. 3) Tell G\u2026 (due: when ready)",
@@ -384,6 +379,11 @@
   {
    "title": "Meta login map \u2014 which login runs the portfolio?",
    "detail": "One sitting at the PC \u2014 we map it once and the login shell game ends. \u2014 The Fourthwall IG/FB Shop connect stays blocked until the login holding full control of the wethehumans.cool business portfolio is identified. The m\u2026 (due: one PC sitting to map which Meta login runs the portfolio (~15 min))",
+   "link": null
+  },
+  {
+   "title": "Spotify: re-run Connect once (2 min)",
+   "detail": "Next PC sitting \u2014 2 minutes, unblocks the queue feature. \u2014 Re-running Connect grants the queueAdd scope so Stream Buddy can add to your Spotify queue; the same test settles the Nov 18 twin-account question. Your separate\u2026 (due: re-run Spotify Connect once on the PC (~2 min))",
    "link": null
   }
  ]
