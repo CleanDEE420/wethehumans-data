@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T19:46:46-06:00",
+ "generated_at": "2027-01-01T19:56:58-06:00",
  "season": {
   "fleet_pnl": -3625.64,
   "closed_total": 1209,
@@ -110,7 +110,7 @@
    "name": "ORBIT",
    "role": "Moonshot sniper",
    "alive": true,
-   "doing": "Scanning brand-new Solana coins \u2014 tracking 268, no open snipes right now.",
+   "doing": "Scanning brand-new Solana coins \u2014 tracking 267, no open snipes right now.",
    "stats": {
     "Block": "Block 7 \u00b7 current",
     "Closed": 91,
@@ -118,7 +118,7 @@
     "Win rate": "20%",
     "PnL": "$-406.67",
     "Profit factor": "0.30",
-    "Watching": 268,
+    "Watching": 267,
     "Open": 0,
     "Block 1 (final)": "100 closed \u00b7 33W\u201367L \u00b7 $-491.05",
     "Block 2 (final)": "100 closed \u00b7 19W\u201381L \u00b7 $-470.63",
@@ -128,7 +128,7 @@
     "Block 6 (final)": "100 closed \u00b7 24W\u201376L \u00b7 $-376.05",
     "All-time": "910 closed \u00b7 233W\u2013677L \u00b7 $-3511.25",
     "Best trade": "BUTTHOLE +$116.35",
-    "Entries (24h)": 3
+    "Entries (24h)": 2
    },
    "demerits": [
     "Bag Holder \u00d7247"
@@ -196,9 +196,9 @@
    "name": "GUMBY",
    "role": "Pit boss",
    "alive": true,
-   "doing": "Posting the evening pins \u2014 ",
+   "doing": "Posting the evening quotes \u2014 ",
    "stats": {
-    "Jobs tracked on the board": 21,
+    "Jobs tracked on the board": 20,
     "Crew reporting in": "3 racers + ORBIT",
     "Open tasks": 98,
     "Open decisions": 1,
@@ -234,7 +234,7 @@
   },
   {
    "label": "Quote card pool",
-   "value": "126 posted of 155 cards \u2014 29 fresh on the bench"
+   "value": "127 posted of 155 cards \u2014 28 fresh on the bench"
   }
  ],
  "projects": [
