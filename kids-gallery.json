@@ -244,6 +244,27 @@
    "kind": "world",
    "img": "kids-gallery/border-leafy-big-proof.webp",
    "blurb": "A leafy tree twice as big as the farm's leafy trees \u2014 about 14 blocks tall, for planting around the edge of the map."
+  },
+  {
+   "id": "prop-market-stall",
+   "kind": "stand",
+   "title": "Market Stall (new prop)",
+   "blurb": "A plaza market stall with a red-and-cream striped awning, built in Blender for the improvement package. 776 triangles, one mesh. Kaegen's call whether it goes in.",
+   "img": "kids-gallery/prop-market-stall-proof.webp"
+  },
+  {
+   "id": "prop-produce-crate",
+   "kind": "world",
+   "title": "Produce Crate (new prop)",
+   "blurb": "A slatted crate heaped with apples - for stand counters and sell mats. 956 triangles, one mesh. From the Jan 2 improvement package.",
+   "img": "kids-gallery/prop-produce-crate-proof.webp"
+  },
+  {
+   "id": "prop-crop-row",
+   "kind": "world",
+   "title": "Crop Row (new prop)",
+   "blurb": "A soil row with five young corn plants for plot edges and planters. 384 triangles, one mesh. From the Jan 2 improvement package.",
+   "img": "kids-gallery/prop-crop-row-proof.webp"
   }
  ]
 }
