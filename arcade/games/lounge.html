@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>THE LOUNGE — We The Humans Arcade</title>
+<style>
+  :root {
+    --bg:#100d16; --panel:#171221; --line:#2b2140;
+    --green:#39ff14; --orange:#ff6a00; --white:#f7f7f2; --dim:#9a8fb5;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html, body { height:100%; }
+  body {
+    background:var(--bg); color:var(--white);
+    font-family:"Helvetica Neue", Arial, sans-serif;
+    display:flex; flex-direction:column; overflow:hidden;
+  }
+  header {
+    display:flex; align-items:center; gap:12px;
+    padding:10px 16px; border-bottom:3px solid var(--green);
+    background:linear-gradient(180deg,#1b1428,#120d1d);
+  }
+  header h1 {
+    font-family:Impact,"Arial Black",sans-serif; font-weight:400;
+    font-size:26px; letter-spacing:2px; color:var(--green);
+    text-shadow:3px 3px 0 #000; transform:rotate(-2deg);
+  }
+  header h1 span { color:var(--orange); }
+  #status { font-size:12px; color:var(--dim); letter-spacing:1px; }
+  #status .dot { display:inline-block; width:9px; height:9px; border-radius:50%; background:#666; margin-right:6px; vertical-align:0; }
+  #status.on .dot { background:var(--green); box-shadow:0 0 8px var(--green); }
+  #count { margin-left:auto; font-family:Impact,"Arial Black",sans-serif; font-size:16px; color:var(--white); letter-spacing:1px; }
+  #count b { color:var(--green); font-weight:400; }
+
+  main { flex:1; display:grid; grid-template-columns:1fr 370px; min-height:0; }
+  #left { display:flex; flex-direction:column; min-width:0; min-height:0; }
+
+  /* ---------- the scene ---------- */
+  #scene {
+    position:relative; flex:1; min-height:260px; overflow:hidden;
+    background:
+      radial-gradient(circle at 82% 12%, #39ff1418, transparent 42%),
+      radial-gradient(circle at 8% 30%, #ff6a0020, transparent 45%),
+      repeating-linear-gradient(0deg, transparent 0 34px, #00000055 34px 36px),
+      repeating-linear-gradient(90deg, transparent 0 74px, #00000044 74px 76px),
+      linear-gradient(180deg,#241a38 0%, #1a1229 72%, #120c1e 72.2%, #0d0916 100%);
+    border-bottom:3px solid #000;
+  }
+  #scene .word {
+    position:absolute; top:9%; left:50%; transform:translateX(-50%) rotate(-4deg);
+    font-family:Impact,"Arial Black",sans-serif; font-size:min(92px,14vw);
+    letter-spacing:4px; color:transparent; white-space:nowrap;
+    -webkit-text-stroke:2px #39ff1455; text-stroke:2px #39ff1455;
+    user-select:none; pointer-events:none;
+  }
+  #scene .word2 {
+    position:absolute; top:26%; left:56%; transform:rotate(3deg);
+    font-family:Impact,"Arial Black",sans-serif; font-size:min(30px,5vw);
+    color:#ff6a0066; letter-spacing:3px; user-select:none; pointer-events:none;
+  }
+  #floor {
+    position:absolute; left:0; right:0; bottom:0; height:64px;
+    background:linear-gradient(180deg,#2e2150,#191126);
+    border-top:3px solid var(--green);
+  }
+  #players {
+    position:absolute; left:0; right:0; bottom:6px;
+    display:flex; align-items:flex-end; gap:8px; padding:0 14px;
+    overflow-x:auto; overflow-y:hidden; scrollbar-width:thin;
+  }
+  .player { display:flex; flex-direction:column; align-items:center; flex:0 0 auto; animation:bob 2.6s ease-in-out infinite; }
+  .player svg { display:block; filter:drop-shadow(0 4px 0 #00000088); }
+  @keyframes bob { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-4px); } }
+  .plate { margin-top:3px; font-family:Impact,"Arial Black",sans-serif; letter-spacing:1px; white-space:nowrap; }
+  .plate.p0 { background:var(--green); color:#000; padding:1px 8px; transform:rotate(-3deg); border:2px solid #000; font-size:13px; }
+  .plate.p1 { background:#000; color:var(--white); padding:1px 9px; border:2px solid var(--green); border-radius:20px; font-size:12px; }
+  .plate.p2 { background:transparent; color:var(--white); font-size:12px; text-shadow:2px 2px 0 #000; }
+
+  /* ---------- customize ---------- */
+  #custom {
+    border-top:3px solid var(--line); background:var(--panel);
+    padding:10px 16px 12px;
+  }
+  #custom h2, #presence h2 {
+    font-family:Impact,"Arial Black",sans-serif; font-weight:400; font-size:15px;
+    letter-spacing:2px; color:var(--orange); margin-bottom:8px;
+  }
+  .row { display:flex; align-items:center; gap:6px; margin-bottom:7px; flex-wrap:wrap; }
+  .row .lab { width:58px; font-size:11px; letter-spacing:1px; color:var(--dim); }
+  .opt {
+    border:2px solid var(--line); background:#0d0a14; color:var(--white);
+    font:12px "Helvetica Neue",Arial,sans-serif; padding:5px 10px; cursor:pointer; border-radius:6px;
+  }
+  .opt.sel { border-color:var(--green); color:var(--green); box-shadow:0 0 0 1px var(--green); }
+  .swatch { width:26px; height:26px; border-radius:50%; border:2px solid var(--line); cursor:pointer; padding:0; }
+  .swatch.sel { border-color:#fff; box-shadow:0 0 0 2px var(--green); }
+
+  /* ---------- chat column ---------- */
+  #right { display:flex; flex-direction:column; min-height:0; border-left:3px solid var(--line); background:#0d0a14; }
+  #presence { padding:10px 14px 4px; border-bottom:2px solid var(--line); }
+  #chips { display:flex; flex-wrap:wrap; gap:6px; }
+  .chip {
+    font-size:12px; padding:3px 9px; border-radius:20px; cursor:pointer;
+    border:2px solid var(--line); background:var(--panel); color:var(--white);
+  }
+  .chip small { color:var(--dim); }
+  .chip.muted { opacity:.45; text-decoration:line-through; }
+  .chip.you { border-color:var(--green); }
+  #rules { padding:8px 14px; font-size:11.5px; color:var(--dim); border-bottom:2px solid var(--line); line-height:1.5; }
+  #rules b { color:var(--white); }
+  #msgs { flex:1; overflow-y:auto; padding:12px 14px; min-height:0; }
+  .msg { margin-bottom:9px; line-height:1.45; font-size:14.5px; word-wrap:break-word; }
+  .msg .who { font-family:Impact,"Arial Black",sans-serif; letter-spacing:.5px; margin-right:7px; font-size:13.5px; }
+  .msg.sys { color:var(--dim); font-size:12.5px; font-style:italic; }
+  .msg.local-hidden { display:none; }
+  #notice { min-height:20px; padding:2px 14px; font-size:12.5px; color:var(--orange); }
+  #composer { display:flex; gap:8px; padding:10px 12px calc(10px + env(safe-area-inset-bottom)); border-top:2px solid var(--line); background:var(--panel); }
+  #text {
+    flex:1; min-width:0; background:#0d0a14; border:2px solid var(--line); border-radius:8px;
+    color:var(--white); font-size:15px; padding:10px 12px; outline:none;
+  }
+  #text:focus { border-color:var(--green); }
+  #send {
+    font-family:Impact,"Arial Black",sans-serif; font-size:16px; letter-spacing:1px;
+    background:var(--orange); color:#000; border:3px solid #000; border-radius:8px;
+    padding:8px 18px; cursor:pointer; box-shadow:3px 3px 0 #000;
+  }
+  #send:active { transform:translate(2px,2px); box-shadow:1px 1px 0 #000; }
+  #chars { align-self:center; font-size:11px; color:var(--dim); width:34px; text-align:right; }
+
+  @media (max-width: 900px) {
+    main { grid-template-columns:1fr; grid-template-rows:300px 1fr; }
+    #scene { min-height:0; }
+    #right { border-left:none; border-top:3px solid var(--line); }
+    #custom { display:none; }
+    #custom.open { display:block; position:absolute; left:0; right:0; bottom:0; z-index:5; border-top:3px solid var(--green); }
+    header h1 { font-size:21px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>THE <span>LOUNGE</span></h1>
+  <div id="status"><span class="dot"></span><span id="statusText">connecting…</span></div>
+  <button id="customBtn" class="opt" style="margin-left:auto" hidden>My look</button>
+  <div id="count"><b>0</b> IN THE ROOM</div>
+</header>
+
+<main>
+  <div id="left">
+    <div id="scene">
+      <div class="word">LOUNGE</div>
+      <div class="word2">WE THE HUMANS</div>
+      <div id="floor"></div>
+      <div id="players"></div>
+    </div>
+    <div id="custom">
+      <h2>YOUR LOOK — PRESET PARTS ONLY</h2>
+      <div class="row"><span class="lab">COLOR</span><span id="optColor"></span></div>
+      <div class="row"><span class="lab">CAP</span><span id="optCap"></span></div>
+      <div class="row"><span class="lab">GEAR</span><span id="optAcc"></span></div>
+      <div class="row"><span class="lab">TAG</span><span id="optPlate"></span></div>
+    </div>
+  </div>
+
+  <div id="right">
+    <div id="presence">
+      <h2>WHO'S IN</h2>
+      <div id="chips"></div>
+    </div>
+    <div id="rules"><b>House rules:</b> be kind · no links · no spam. The filter is strict and mutes are automatic. Tap a name above to hide someone just for you.</div>
+    <div id="msgs"></div>
+    <div id="notice"></div>
+    <form id="composer">
+      <input id="text" type="text" maxlength="200" autocomplete="off" placeholder="Say something…">
+      <span id="chars">200</span>
+      <button id="send" type="submit">SEND</button>
+    </form>
+  </div>
+</main>
+
+<script>
+"use strict";
+/* ================= avatar: preset parts only ================= */
+const BASE_COLORS = ["#39ff14","#ff6a00","#f7f7f2","#ffd23f","#ff3e9a","#2ec4ff","#9d6bff","#ff4757"];
+const CAP_NAMES   = ["None","Cap","Backwards","Beanie","Crown"];
+const ACC_NAMES   = ["None","Shades","Chain","Phones","Star"];
+const PLATE_NAMES = ["Tag","Pill","Plain"];
+
+function shade(hex, f) {
+  const n = parseInt(hex.slice(1), 16);
+  const r = Math.min(255, Math.max(0, Math.round(((n >> 16) & 255) * f)));
+  const g = Math.min(255, Math.max(0, Math.round(((n >> 8) & 255) * f)));
+  const b = Math.min(255, Math.max(0, Math.round((n & 255) * f)));
+  return `rgb(${r},${g},${b})`;
+}
+
+function avatarSVG(cfg, size) {
+  const c = BASE_COLORS[cfg.c] || BASE_COLORS[0];
+  const dark = shade(c, 0.55);
+  let cap = "";
+  if (cfg.cap === 1) cap = `<path d="M18 26 Q50 -2 82 26 L82 30 L18 30 Z" fill="#171221" stroke="#000" stroke-width="3"/><rect x="60" y="24" width="34" height="8" rx="4" fill="#171221" stroke="#000" stroke-width="3"/>`;
+  if (cfg.cap === 2) cap = `<path d="M18 26 Q50 -2 82 26 L82 30 L18 30 Z" fill="#171221" stroke="#000" stroke-width="3"/><rect x="6" y="24" width="34" height="8" rx="4" fill="#171221" stroke="#000" stroke-width="3"/>`;
+  if (cfg.cap === 3) cap = `<path d="M16 30 Q18 2 50 2 Q82 2 84 30 L84 34 L16 34 Z" fill="#ff3e9a" stroke="#000" stroke-width="3"/><circle cx="50" cy="4" r="7" fill="#f7f7f2" stroke="#000" stroke-width="3"/>`;
+  if (cfg.cap === 4) cap = `<path d="M26 24 L32 6 L44 18 L50 2 L56 18 L68 6 L74 24 Z" fill="#ffd23f" stroke="#000" stroke-width="3"/>`;
+  let acc = "";
+  if (cfg.acc === 1) acc = `<rect x="24" y="44" width="52" height="13" rx="6" fill="#0a0a0a" stroke="#000" stroke-width="2"/><rect x="28" y="47" width="18" height="5" fill="#39ff14" opacity=".65"/>`;
+  if (cfg.acc === 2) acc = `<path d="M32 78 Q50 92 68 78" fill="none" stroke="#ffd23f" stroke-width="5"/><circle cx="50" cy="90" r="6" fill="#ffd23f" stroke="#000" stroke-width="2"/>`;
+  if (cfg.acc === 3) acc = `<path d="M16 52 Q14 26 50 24 Q86 26 84 52" fill="none" stroke="#171221" stroke-width="7"/><rect x="8" y="48" width="13" height="22" rx="5" fill="#171221" stroke="#000" stroke-width="2"/><rect x="79" y="48" width="13" height="22" rx="5" fill="#171221" stroke="#000" stroke-width="2"/>`;
+  if (cfg.acc === 4) acc = `<path d="M70 62 l3.5 7 7.7 1.1 -5.6 5.4 1.3 7.6 -6.9 -3.6 -6.9 3.6 1.3 -7.6 -5.6 -5.4 7.7 -1.1 Z" fill="#ffd23f" stroke="#000" stroke-width="2"/>`;
+  const tuft = cfg.cap === 0 ? `<path d="M38 12 Q44 0 50 10 Q56 -2 62 12" fill="none" stroke="#000" stroke-width="4"/>` : "";
+  return `<svg width="${size}" height="${size}" viewBox="0 0 100 100" aria-hidden="true">
+    <rect x="30" y="86" width="14" height="10" rx="4" fill="#171221"/>
+    <rect x="56" y="86" width="14" height="10" rx="4" fill="#171221"/>
+    <rect x="16" y="10" width="68" height="80" rx="20" fill="${c}" stroke="#000" stroke-width="3.5"/>
+    <rect x="16" y="66" width="68" height="24" rx="12" fill="${dark}" opacity=".45"/>
+    ${tuft}${cap}
+    <circle cx="37" cy="48" r="5.5" fill="#fff"/><circle cx="63" cy="48" r="5.5" fill="#fff"/>
+    <circle cx="38" cy="49" r="2.8" fill="#000"/><circle cx="62" cy="49" r="2.8" fill="#000"/>
+    <path d="M40 66 Q50 74 60 66" fill="none" stroke="#000" stroke-width="3.5" stroke-linecap="round"/>
+    ${acc}
+  </svg>`;
+}
+
+/* ================= state ================= */
+const qs = new URLSearchParams(location.search);
+const WS_URL = qs.get("ws") || "wss://lounge.wethehumans.cool/ws";
+const $ = (id) => document.getElementById(id);
+
+let avatar = { c: 2, cap: 1, acc: 0, plate: 0 };
+try {
+  const saved = JSON.parse(localStorage.getItem("wth-lounge-avatar") || "null");
+  if (saved) avatar = { c: saved.c|0, cap: saved.cap|0, acc: saved.acc|0, plate: saved.plate|0 };
+} catch { /* fresh avatar */ }
+let myHandle = qs.get("handle") || localStorage.getItem("wth-lounge-handle") || "";
+
+const L = {
+  ws: null, connected: false, you: null,
+  roster: [], messages: [], errors: [],
+  mutedLocal: new Set(),
+  send(text) { if (this.ws && this.ws.readyState === 1) this.ws.send(JSON.stringify({ t: "chat", text })); },
+  sendRaw(obj) { if (this.ws && this.ws.readyState === 1) this.ws.send(JSON.stringify(obj)); },
+  setAvatar(cfg) { applyAvatar(cfg, true); },
+};
+window.LOUNGE = L;
+
+/* ================= rendering ================= */
+function renderPlayers() {
+  const wrap = $("players");
+  wrap.textContent = "";
+  for (const p of L.roster) {
+    const d = document.createElement("div");
+    d.className = "player";
+    d.style.animationDelay = (Math.abs([...p.id].reduce((a, ch) => a + ch.charCodeAt(0), 0)) % 12) / 5 + "s";
+    const holder = document.createElement("div");
+    holder.innerHTML = avatarSVG(p.avatar, 62);
+    const plate = document.createElement("div");
+    plate.className = "plate p" + (p.avatar.plate || 0);
+    plate.textContent = p.handle;
+    d.append(holder, plate);
+    wrap.append(d);
+  }
+  $("count").innerHTML = "<b>" + L.roster.length + "</b> IN THE ROOM";
+  const chips = $("chips");
+  chips.textContent = "";
+  for (const p of L.roster) {
+    const chip = document.createElement("button");
+    chip.className = "chip" + (L.you && p.id === L.you.id ? " you" : "") + (L.mutedLocal.has(p.id) ? " muted" : "");
+    chip.textContent = p.handle;
+    if (L.you && p.id === L.you.id) {
+      const s = document.createElement("small");
+      s.textContent = " (you)";
+      chip.append(s);
+    }
+    chip.title = "Tap to hide/show this person, just for you";
+    chip.onclick = () => {
+      if (L.you && p.id === L.you.id) return;
+      if (L.mutedLocal.has(p.id)) L.mutedLocal.delete(p.id); else L.mutedLocal.add(p.id);
+      renderPlayers(); renderMsgs();
+    };
+    chips.append(chip);
+  }
+}
+
+function addMsg(m, sysText) {
+  L.messages.push(m);
+  renderMsgs();
+}
+function renderMsgs() {
+  const box = $("msgs");
+  box.textContent = "";
+  for (const m of L.messages) {
+    const d = document.createElement("div");
+    if (m.sys) {
+      d.className = "msg sys";
+      d.textContent = m.sys;
+    } else {
+      d.className = "msg" + (L.mutedLocal.has(m.id) ? " local-hidden" : "");
+      const who = document.createElement("span");
+      who.className = "who";
+      who.style.color = BASE_COLORS[(m.avatar && m.avatar.c) || 0];
+      who.textContent = m.handle;
+      const body = document.createElement("span");
+      body.textContent = m.text;
+      d.append(who, body);
+    }
+    box.append(d);
+  }
+  box.scrollTop = box.scrollHeight;
+}
+
+let noticeTimer = null;
+function notice(text, sticky) {
+  $("notice").textContent = text || "";
+  if (noticeTimer) clearTimeout(noticeTimer);
+  if (text && !sticky) noticeTimer = setTimeout(() => { $("notice").textContent = ""; }, 6000);
+}
+
+/* ================= customize ================= */
+function buildOptions() {
+  const colorBox = $("optColor");
+  BASE_COLORS.forEach((hex, i) => {
+    const b = document.createElement("button");
+    b.className = "swatch" + (avatar.c === i ? " sel" : "");
+    b.style.background = hex;
+    b.title = "color " + (i + 1);
+    b.onclick = () => applyAvatar({ ...avatar, c: i }, true);
+    colorBox.append(b);
+  });
+  const mk = (boxId, names, key) => {
+    const box = $(boxId);
+    names.forEach((name, i) => {
+      const b = document.createElement("button");
+      b.className = "opt" + (avatar[key] === i ? " sel" : "");
+      b.textContent = name;
+      b.onclick = () => applyAvatar({ ...avatar, [key]: i }, true);
+      box.append(b);
+    });
+  };
+  mk("optCap", CAP_NAMES, "cap");
+  mk("optAcc", ACC_NAMES, "acc");
+  mk("optPlate", PLATE_NAMES, "plate");
+}
+function rebuildOptions() {
+  for (const id of ["optColor", "optCap", "optAcc", "optPlate"]) $(id).textContent = "";
+  buildOptions();
+}
+function applyAvatar(cfg, announce) {
+  avatar = cfg;
+  try { localStorage.setItem("wth-lounge-avatar", JSON.stringify(cfg)); } catch { /* private mode */ }
+  rebuildOptions();
+  if (L.you) {
+    L.you.avatar = cfg;
+    const me = L.roster.find((p) => p.id === L.you.id);
+    if (me) me.avatar = cfg;
+    renderPlayers();
+  }
+  if (announce && L.connected) L.sendRaw({ t: "avatar", avatar: cfg });
+}
+
+/* ================= connection ================= */
+function setStatus(text, on) {
+  $("statusText").textContent = text;
+  $("status").className = on ? "on" : "";
+  $("status").id = "status";
+  if (on) $("status").classList.add("on");
+}
+
+let retry = 0;
+function connect() {
+  setStatus("connecting…", false);
+  const ws = new WebSocket(WS_URL);
+  L.ws = ws;
+  ws.onopen = () => {
+    retry = 0;
+    ws.send(JSON.stringify({ t: "hello", handle: myHandle || undefined, avatar }));
+  };
+  ws.onmessage = (ev) => {
+    let m;
+    try { m = JSON.parse(ev.data); } catch { return; }
+    if (m.t === "welcome") {
+      L.connected = true;
+      L.you = m.you;
+      myHandle = m.you.handle;
+      try { localStorage.setItem("wth-lounge-handle", myHandle); } catch { /* ignore */ }
+      L.roster = m.roster || [];
+      L.messages = [];
+      for (const h of m.history || []) L.messages.push(h);
+      setStatus("live — you are " + myHandle, true);
+      notice("");
+      renderPlayers(); renderMsgs();
+    } else if (m.t === "join") {
+      if (!L.roster.some((p) => p.id === m.who.id)) L.roster.push(m.who);
+      addMsg({ sys: m.who.handle + " walked in" });
+      renderPlayers();
+    } else if (m.t === "leave") {
+      const gone = L.roster.find((p) => p.id === m.id);
+      L.roster = L.roster.filter((p) => p.id !== m.id);
+      if (gone) addMsg({ sys: gone.handle + " left" });
+      renderPlayers();
+    } else if (m.t === "chat") {
+      addMsg(m);
+    } else if (m.t === "avatar") {
+      const p = L.roster.find((x) => x.id === m.id);
+      if (p) { p.avatar = m.avatar; renderPlayers(); }
+    } else if (m.t === "error") {
+      L.errors.push(m);
+      notice(m.msg);
+    } else if (m.t === "muted") {
+      L.errors.push(m);
+      notice("You are auto-muted for " + m.seconds + "s. The filter and flood guard are strict here.", true);
+    }
+  };
+  ws.onclose = () => {
+    L.connected = false;
+    setStatus("disconnected", false);
+    if (retry < 6) {
+      retry += 1;
+      setStatus("connection lost — reconnecting (" + retry + ")…", false);
+      setTimeout(connect, Math.min(8000, 800 * retry));
+    } else {
+      setStatus("could not connect — refresh to try again", false);
+    }
+  };
+  ws.onerror = () => { try { ws.close(); } catch { /* ignore */ } };
+  setInterval(() => { if (ws.readyState === 1) ws.send(JSON.stringify({ t: "ping" })); }, 25000);
+}
+
+/* ================= composer ================= */
+$("composer").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const v = $("text").value.trim();
+  if (!v) return;
+  $("text").value = "";
+  $("chars").textContent = "200";
+  L.send(v);
+});
+$("text").addEventListener("input", () => {
+  $("chars").textContent = String(200 - $("text").value.length);
+});
+$("customBtn").hidden = false;
+$("customBtn").onclick = () => $("custom").classList.toggle("open");
+
+/* If the hits backend already knows this player's tag (they set
+   one on the leaderboards), start from it. Best-effort only —
+   the server is authoritative and falls back to TAG-XXXXXX. */
+(async () => {
+  if (!myHandle) {
+    try {
+      const r = await fetch("https://hits.wethehumans.cool/handle", { credentials: "include" });
+      if (r.ok) {
+        const j = await r.json();
+        if (j && j.handle) myHandle = j.handle;
+      }
+    } catch { /* offline or staging: server assigns a tag */ }
+  }
+  buildOptions();
+  connect();
+})();
+</script>
+</body>
+</html>
