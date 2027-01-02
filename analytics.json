@@ -1,17 +1,12 @@
 {
- "generated": "2027-01-01T11:39:25",
+ "generated": "2027-01-02T11:38:52",
  "window_days": 7,
  "sites": {
   "wethehumans.cool": {
    "status": "live",
-   "pageviews7d": 158,
-   "visits7d": 135,
+   "pageviews7d": 166,
+   "visits7d": 136,
    "by_day": [
-    {
-     "date": "2026-12-26",
-     "pageviews": 37,
-     "visits": 36
-    },
     {
      "date": "2026-12-27",
      "pageviews": 22,
@@ -39,37 +34,42 @@
     },
     {
      "date": "2027-01-01",
-     "pageviews": 15,
-     "visits": 5
+     "pageviews": 37,
+     "visits": 21
+    },
+    {
+     "date": "2027-01-02",
+     "pageviews": 23,
+     "visits": 21
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 23
-    },
-    {
-     "path": "/minecraft/skins/",
-     "pageviews": 7
+     "pageviews": 44
     },
     {
      "path": "/minecraft/guides/backup-and-export-your-world/",
      "pageviews": 6
     },
     {
-     "path": "/minecraft/mods/",
-     "pageviews": 6
+     "path": "/minecraft/",
+     "pageviews": 5
     },
     {
-     "path": "/search/",
+     "path": "/minecraft/mods/",
+     "pageviews": 5
+    },
+    {
+     "path": "/minecraft/skins/",
      "pageviews": 5
     }
    ]
   },
   "foreverhumans.com": {
    "status": "live",
-   "pageviews7d": 10,
-   "visits7d": 10,
+   "pageviews7d": 12,
+   "visits7d": 12,
    "by_day": [
     {
      "date": "2026-12-27",
@@ -98,27 +98,22 @@
     },
     {
      "date": "2027-01-01",
-     "pageviews": 1,
-     "visits": 1
+     "pageviews": 3,
+     "visits": 3
     }
    ],
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 10
+     "pageviews": 12
     }
    ]
   },
   "storefabapp.com": {
    "status": "live",
-   "pageviews7d": 20,
-   "visits7d": 18,
+   "pageviews7d": 19,
+   "visits7d": 17,
    "by_day": [
-    {
-     "date": "2026-12-26",
-     "pageviews": 1,
-     "visits": 1
-    },
     {
      "date": "2026-12-29",
      "pageviews": 9,
@@ -138,7 +133,7 @@
    "top_pages": [
     {
      "path": "/",
-     "pageviews": 11
+     "pageviews": 10
     },
     {
      "path": "/app/",
