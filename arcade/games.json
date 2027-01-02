@@ -129,6 +129,16 @@
    "path": "/arcade/neon-pit-runner/",
    "file": "games/neon-pit-runner.html",
    "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/neon-pit-runner.jpg"
+  },
+  {
+   "slug": "lounge",
+   "title": "The Lounge",
+   "tagline": "The arcade's hangout \u2014 pull up, pick a look, and talk with whoever's in the room.",
+   "howTo": "Walk in and you're in \u2014 no account, no password. You get a handle (yours from the arcade, or a fresh tag) and a preset avatar: pick your color, cap, gear and nameplate under My look. Type in the box and hit SEND. House rules: be kind, no links, no spam \u2014 a strict filter runs on every message and repeat hits earn an automatic 60-second mute. Tap someone's name chip to hide them for you only.",
+   "mechanic": "Live Chat",
+   "path": "/arcade/lounge/",
+   "file": "games/lounge.html",
+   "image": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/arcade/images/lounge.jpg"
   }
  ],
  "section": "We The Humans Arcade",
