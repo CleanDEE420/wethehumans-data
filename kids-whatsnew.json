@@ -15,6 +15,20 @@
   ],
   "plot-1": [
    {
+    "id": "improvement-package-2027-01-02",
+    "version": "Package",
+    "title": "A toolbox upgrade is ready - better buttons, faster loading, 3 new props",
+    "date": "Jan 2, 2027",
+    "lines": [
+     "NOT IN THE GAME YET: this is a package of upgrades Gumby built with the new tools, staged for Kaegen's Studio bench. Nothing about the live game changed - Kaegen's input decides what lands, and the full steps are in the email Gumby sent him.",
+     "BETTER BUTTONS: every button squashes to 0.94 when you press it, fires on touch-DOWN (no waiting for the release), and springs back with a little overshoot. The coin counter COUNTS UP over 0.4 seconds instead of jumping, and pops to 1.25x when it lands.",
+     "SOUNDS FOR THE FIVE VERBS: tap, collect, hit, win, lose - each with its own sound and a +-5% pitch wobble so the tenth tap does not sound like a robot stamping them out.",
+     "FASTER LOADING: a loading screen with a REAL progress bar now preloads every mesh in the game (the list builds itself from Config, so it can never go stale) - no more spawning into a half-built plaza.",
+     "ONE SHOP PANEL FOR ALL THREE SHOPS: Ben, Lily and the decorations stand share one shape, and a row you cannot buy says why right on it - SOLD OUT, or 'Need 35 more coins' - with the button dimmed instead of just dead.",
+     "3 NEW PROPS, on the picture wall now: a market stall with a striped awning (776 triangles), a produce crate heaped with apples (956), and a corn crop row (384). All one mesh each, all in the game's own colors. Verdicts welcome - they only go in if the family likes them."
+    ]
+   },
+   {
     "id": "v36-decorating-made-easy-pets-alive",
     "version": "v36",
     "title": "DECORATING MADE EASY - and the pets came alive!",
@@ -279,6 +293,20 @@
   ],
   "plot-2": [
    {
+    "id": "improvement-package-2027-01-02",
+    "version": "Package",
+    "title": "A toolbox upgrade is ready - better buttons, faster loading, 3 new props",
+    "date": "Jan 2, 2027",
+    "lines": [
+     "NOT IN THE GAME YET: this is a package of upgrades Gumby built with the new tools, staged for Kaegen's Studio bench. Nothing about the live game changed - Kaegen's input decides what lands, and the full steps are in the email Gumby sent him.",
+     "BETTER BUTTONS: every button squashes to 0.94 when you press it, fires on touch-DOWN (no waiting for the release), and springs back with a little overshoot. The coin counter COUNTS UP over 0.4 seconds instead of jumping, and pops to 1.25x when it lands.",
+     "SOUNDS FOR THE FIVE VERBS: tap, collect, hit, win, lose - each with its own sound and a +-5% pitch wobble so the tenth tap does not sound like a robot stamping them out.",
+     "FASTER LOADING: a loading screen with a REAL progress bar now preloads every mesh in the game (the list builds itself from Config, so it can never go stale) - no more spawning into a half-built plaza.",
+     "ONE SHOP PANEL FOR ALL THREE SHOPS: Ben, Lily and the decorations stand share one shape, and a row you cannot buy says why right on it - SOLD OUT, or 'Need 35 more coins' - with the button dimmed instead of just dead.",
+     "3 NEW PROPS, on the picture wall now: a market stall with a striped awning (776 triangles), a produce crate heaped with apples (956), and a corn crop row (384). All one mesh each, all in the game's own colors. Verdicts welcome - they only go in if the family likes them."
+    ]
+   },
+   {
     "id": "v36-decorating-made-easy-pets-alive",
     "version": "v36",
     "title": "DECORATING MADE EASY - and the pets came alive!",
@@ -542,6 +570,20 @@
    }
   ],
   "plot-3": [
+   {
+    "id": "improvement-package-2027-01-02",
+    "version": "Package",
+    "title": "A toolbox upgrade is ready - better buttons, faster loading, 3 new props",
+    "date": "Jan 2, 2027",
+    "lines": [
+     "NOT IN THE GAME YET: this is a package of upgrades Gumby built with the new tools, staged for Kaegen's Studio bench. Nothing about the live game changed - Kaegen's input decides what lands, and the full steps are in the email Gumby sent him.",
+     "BETTER BUTTONS: every button squashes to 0.94 when you press it, fires on touch-DOWN (no waiting for the release), and springs back with a little overshoot. The coin counter COUNTS UP over 0.4 seconds instead of jumping, and pops to 1.25x when it lands.",
+     "SOUNDS FOR THE FIVE VERBS: tap, collect, hit, win, lose - each with its own sound and a +-5% pitch wobble so the tenth tap does not sound like a robot stamping them out.",
+     "FASTER LOADING: a loading screen with a REAL progress bar now preloads every mesh in the game (the list builds itself from Config, so it can never go stale) - no more spawning into a half-built plaza.",
+     "ONE SHOP PANEL FOR ALL THREE SHOPS: Ben, Lily and the decorations stand share one shape, and a row you cannot buy says why right on it - SOLD OUT, or 'Need 35 more coins' - with the button dimmed instead of just dead.",
+     "3 NEW PROPS, on the picture wall now: a market stall with a striped awning (776 triangles), a produce crate heaped with apples (956), and a corn crop row (384). All one mesh each, all in the game's own colors. Verdicts welcome - they only go in if the family likes them."
+    ]
+   },
    {
     "id": "v36-decorating-made-easy-pets-alive",
     "version": "v36",
