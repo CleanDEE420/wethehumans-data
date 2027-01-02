@@ -114,7 +114,12 @@
   "paragraphs": [
    "Owned and operated by Tawana Ashcraft, Shear Expressions has been doing hair in Poplar Bluff for 18 years. Color is the specialty — correction, custom color, foils, and balayage — alongside extensions and cuts.",
    "It is also a beauty supply store: the salon carries its exclusive Milynthia Nichole natural product line, sold at the beauty supply counter right in the shop."
-  ]
+  ],
+  "photo": {
+   "alt": "Collage of recent color work at Shear Expressions, from the salon's own listing photos",
+   "caption": "From the salon's own photos — recent color work.",
+   "src": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/previews/art/shear-photo-work.webp"
+  }
  },
  "tagline": "Salon and Beauty Supply · Poplar Bluff, MO",
  "title": "Shear Expressions Salon and Beauty Supply — Poplar Bluff, MO",
