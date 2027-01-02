@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:27:06-06:00",
+ "generated_at": "2027-01-02T05:31:24-06:00",
  "season": {
   "fleet_pnl": -3633.22,
   "closed_total": 1216,
@@ -311,17 +311,17 @@
   {
    "name": "The Line",
    "status": "active",
-   "next_gate": "Machine first: KRYPTON vet of the Dec 31 bluesky_api.py nightly report + the Dec 30 batch_full.py report (3 findings) - fix.js chunks 20-28 re-run + rotation-advance guard fix - Photo Fixer resume (fresh buyer-seat check first; slots 113-11\u2026"
+   "next_gate": "Machine first: KRYPTON vet of the Dec 31 bluesky_api.py report + Dec 30 batch_full.py report (3 findings) + Jan 1 drip.js report (chunks 1-5 only; gap re-run for chunks 6-14 owed) - fix.js chunks 20-28 re-run + rotation-advance guard fix -\u2026"
   },
   {
    "name": "Trading bot \u2014 paper experiment",
    "status": "active",
-   "next_gate": "Machine - Block 7 running under the ruled tweaks; nothing owed from you until Block 7's hundred closes land and the PF 1.0 verdict is due."
+   "next_gate": "Machine - Block 7 at 91/100 closes (Jan 1 proof run); nothing owed from you until the last 9 closes land and the PF 1.0 verdict is due."
   },
   {
    "name": "StoreFab \u2014 outreach",
    "status": "active",
-   "next_gate": "Machine \u2014 follow-up timing ruled Nov 28: 7 days after a human click, one second touch at 14 days, then the postcard pile. No send is waiting on you today."
+   "next_gate": "Machine \u2014 follow-up timing ruled Nov 28: 7 days after a human click, one second touch at 14 days, then the postcard pile. Jan 1 ruling: the StoreFab pitch is rewritten before any more sends \u2014 a pitch-rewrite draft is banked and awaits your\u2026"
   },
   {
    "name": "Etsy \u2014 WeTheHumansPrints",
@@ -344,7 +344,7 @@
    "next_gate": "The family table: the name (Grow a Town is the working title), the look, whether trucks drive themselves, and whether the town shares the Farm Stand Family group \u2014 plus which game gets built first, this or the Lumber-style machine game from\u2026"
   }
  ],
- "projects_as_of": "2027-01-02 05:26 AM CT",
+ "projects_as_of": "2027-01-02 05:30 AM CT",
  "waiting": [
   {
    "title": "DRAGNET Leg 2 \u2014 name its next state (held since Dec 7)",
