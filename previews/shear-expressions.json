@@ -2,6 +2,23 @@
  "accent": "#7c3aed",
  "accentDeep": "#4c1d95",
  "booking": null,
+ "brand": {
+  "fontPair": "editorial",
+  "heroTreatment": "art",
+  "motion": "reveal",
+  "palette": {
+   "accent": "#7c3aed",
+   "accentDeep": "#4c1d95"
+  },
+  "voice": "Warm, expert, knows-your-name salon voice — color confidence, zero snobbery."
+ },
+ "chips": [
+  "Color correction",
+  "Custom color & balayage",
+  "Foils",
+  "Extensions",
+  "Beauty supply counter"
+ ],
  "conceptLine": "Unofficial concept demo — not the salon's real website.",
  "cta": {
   "heading": "Book your chair",
@@ -36,7 +53,10 @@
  "hero": {
   "headline": "Shear Expressions",
   "kicker": "2102 Shelby Rd · Poplar Bluff",
-  "photo": null,
+  "photo": {
+   "alt": "Inside an elegant salon — plum styling chairs, brass mirrors, and a beauty supply counter",
+   "src": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/previews/art/shear-expressions-hero.webp"
+  },
   "sub": "Salon and Beauty Supply · Poplar Bluff, Missouri",
   "text": "A Poplar Bluff salon with 18 years in business and a 4.7-star reputation for color — correction, custom color, foils, balayage, and extensions."
  },
@@ -88,6 +108,14 @@
  "shortName": "Shear Expressions",
  "slug": "shear-expressions",
  "socials": [],
+ "story": {
+  "heading": "A Poplar Bluff salon, 18 years in",
+  "kicker": "The Salon",
+  "paragraphs": [
+   "Owned and operated by Tawana Ashcraft, Shear Expressions has been doing hair in Poplar Bluff for 18 years. Color is the specialty — correction, custom color, foils, and balayage — alongside extensions and cuts.",
+   "It is also a beauty supply store: the salon carries its exclusive Milynthia Nichole natural product line, sold at the beauty supply counter right in the shop."
+  ]
+ },
  "tagline": "Salon and Beauty Supply · Poplar Bluff, MO",
  "title": "Shear Expressions Salon and Beauty Supply — Poplar Bluff, MO",
  "vertical": "care",

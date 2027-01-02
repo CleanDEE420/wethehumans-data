@@ -2,6 +2,23 @@
  "accent": "#b91c1c",
  "accentDeep": "#450a0a",
  "booking": null,
+ "brand": {
+  "fontPair": "system",
+  "heroTreatment": "art",
+  "motion": "reveal",
+  "palette": {
+   "accent": "#b91c1c",
+   "accentDeep": "#450a0a"
+  },
+  "voice": "Straight-talking card counter — buy, sell, trade; no fluff."
+ },
+ "chips": [
+  "Sports cards",
+  "Pokémon",
+  "Graded slabs",
+  "Memorabilia",
+  "Cash for collections"
+ ],
  "conceptLine": "Unofficial concept demo — not the shop's real website.",
  "cta": {
   "heading": "Got a collection to sell?",
@@ -36,7 +53,10 @@
  "hero": {
   "headline": "Slab City Collectibles",
   "kicker": "Columbia Mall · Columbia, Missouri",
-  "photo": null,
+  "photo": {
+   "alt": "Illustration of a card shop's glass display cases full of graded card slabs, inside Columbia Mall",
+   "src": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/previews/art/slab-city-collectibles-hero.webp"
+  },
   "sub": "Cards & Memorabilia · Columbia, MO",
   "text": "Columbia's card and memorabilia shop — sports cards, Pokémon, and graded slabs. Buy, sell, trade, and consignment, with cash paid for collections."
  },
@@ -97,6 +117,14 @@
    "url": "https://www.facebook.com/slabcitycollect"
   }
  ],
+ "story": {
+  "heading": "Columbia's card shop — and the crew behind the Slab City Super Card Show",
+  "kicker": "The Shop",
+  "paragraphs": [
+   "Slab City Collectibles is Columbia's card and memorabilia shop, set up inside Columbia Mall. In the shop's own words: sports cards, Pokémon, and graded slabs — buy, sell, trade, and consignment, with cash paid for collections.",
+   "The shop also hosts the Slab City Super Card Show at Columbia Mall — the same cases-and-collections crew, scaled up to a full show."
+  ]
+ },
  "tagline": "Cards & Memorabilia · Columbia, MO",
  "title": "Slab City Collectibles — Columbia, MO",
  "vertical": "services",

@@ -2,6 +2,23 @@
  "accent": "#166534",
  "accentDeep": "#052e16",
  "booking": null,
+ "brand": {
+  "fontPair": "franklin",
+  "heroTreatment": "art",
+  "motion": "reveal",
+  "palette": {
+   "accent": "#166534",
+   "accentDeep": "#052e16"
+  },
+  "voice": "Friendly game-store voice — events first, everybody plays."
+ },
+ "chips": [
+  "Lorcana Play Network",
+  "Riftbound events",
+  "Warhammer",
+  "Board games",
+  "Open play space"
+ ],
  "conceptLine": "Unofficial concept demo — not the shop's real website.",
  "cta": {
   "heading": "Game night starts here",
@@ -36,7 +53,10 @@
  "hero": {
   "headline": "Spellbreaker Games",
   "kicker": "528 W Main St · Jackson, Missouri",
-  "photo": null,
+  "photo": {
+   "alt": "Illustration of a cozy game store at night — tables of board games, dice, and cards under warm lamps",
+   "src": "https://raw.githubusercontent.com/CleanDEE420/wethehumans-data/main/previews/art/spellbreaker-games-hero.webp"
+  },
   "sub": "Games & Collectables · Jackson, MO",
   "text": "Jackson's game shop — Magic, Pokémon, Yu-Gi-Oh!, Lorcana, Warhammer, board games, and collectables, with organized play events every week."
  },
@@ -105,6 +125,28 @@
    "url": "https://www.instagram.com/spellbreaker.games"
   }
  ],
+ "stats": [
+  {
+   "label": "In business since",
+   "value": "2019"
+  },
+  {
+   "label": "BBB rating",
+   "value": "A+"
+  },
+  {
+   "label": "99 Google reviews",
+   "value": "4.7★"
+  }
+ ],
+ "story": {
+  "heading": "Jackson's game shop since 2019",
+  "kicker": "The Shop",
+  "paragraphs": [
+   "Spellbreaker Games has been Jackson's hobby shop since 2019 — BBB A+ rated — dealing in trading card games, Warhammer, board and tabletop games, and collectables.",
+   "It is a play space as much as a store: Disney Lorcana Play Network events, Riftbound, One Piece, Pathfinder Society, and Gundam weekly play all run in the shop."
+  ]
+ },
  "tagline": "Games & Collectables · Jackson, MO",
  "title": "Spellbreaker Games — Jackson, MO",
  "vertical": "services",
