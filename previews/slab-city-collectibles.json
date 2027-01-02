@@ -1,0 +1,151 @@
+{
+ "accent": "#b91c1c",
+ "accentDeep": "#450a0a",
+ "booking": null,
+ "conceptLine": "Unofficial concept demo — not the shop's real website.",
+ "cta": {
+  "heading": "Got a collection to sell?",
+  "text": "Cash paid for collections — call (235) 208-4855 or stop by the shop in Columbia Mall."
+ },
+ "email": {
+  "display": "nic@slabcitycollect.com",
+  "href": "mailto:nic@slabcitycollect.com"
+ },
+ "featureBlocks": [
+  {
+   "heading": "Buy · Sell · Trade · Consignment",
+   "intro": "Columbia's card and memorabilia shop — in Columbia Mall, and the crew behind the Slab City card shows.",
+   "items": [
+    {
+     "text": "Singles, boxes, and graded slabs — sports cards and Pokémon.",
+     "title": "Sports cards & Pokémon"
+    },
+    {
+     "text": "Graded slabs and memorabilia, bought and sold every day.",
+     "title": "Graded slabs"
+    },
+    {
+     "text": "Cash paid for collections — and consignment if you'd rather we sell it for you.",
+     "title": "Cash for collections"
+    }
+   ],
+   "kicker": "The Shop"
+  }
+ ],
+ "footerAbout": "Slab City Collectibles · 2300 Bernadette Dr Spc 414, Columbia, MO 65203 · Columbia's card and memorabilia shop",
+ "hero": {
+  "headline": "Slab City Collectibles",
+  "kicker": "Columbia Mall · Columbia, Missouri",
+  "photo": null,
+  "sub": "Cards & Memorabilia · Columbia, MO",
+  "text": "Columbia's card and memorabilia shop — sports cards, Pokémon, and graded slabs. Buy, sell, trade, and consignment, with cash paid for collections."
+ },
+ "name": "Slab City Collectibles",
+ "phone": {
+  "display": "(235) 208-4855",
+  "href": "tel:+12352084855"
+ },
+ "rating": {
+  "count": 76,
+  "source": "Google reviews",
+  "value": "4.1"
+ },
+ "services": {
+  "groups": [
+   {
+    "items": [
+     {
+      "name": "Sports cards"
+     },
+     {
+      "name": "Pokémon"
+     },
+     {
+      "name": "Graded slabs"
+     },
+     {
+      "name": "Memorabilia"
+     },
+     {
+      "name": "Buy — cash paid for collections"
+     },
+     {
+      "name": "Sell"
+     },
+     {
+      "name": "Trade"
+     },
+     {
+      "name": "Consignment"
+     }
+    ],
+    "style": "list",
+    "text": "Singles, slabs, and memorabilia moving every day — call the shop for what's in the cases right now.",
+    "title": "In the Cases"
+   }
+  ],
+  "heading": "Cards, slabs, and memorabilia",
+  "intro": "Sports cards, Pokémon, graded slabs, and memorabilia — buy, sell, trade, or consign.",
+  "kicker": "What We Do"
+ },
+ "shortName": "Slab City",
+ "slug": "slab-city-collectibles",
+ "socials": [
+  {
+   "display": "Slab City Collectibles",
+   "label": "Facebook",
+   "url": "https://www.facebook.com/slabcitycollect"
+  }
+ ],
+ "tagline": "Cards & Memorabilia · Columbia, MO",
+ "title": "Slab City Collectibles — Columbia, MO",
+ "vertical": "services",
+ "visit": {
+  "callAheadLine": null,
+  "heading": "2300 Bernadette Dr, Columbia",
+  "hours": [
+   {
+    "day": "Monday",
+    "time": "11:00 AM – 7:00 PM"
+   },
+   {
+    "day": "Tuesday",
+    "time": "11:00 AM – 7:00 PM"
+   },
+   {
+    "day": "Wednesday",
+    "time": "11:00 AM – 7:00 PM"
+   },
+   {
+    "day": "Thursday",
+    "time": "11:00 AM – 7:00 PM"
+   },
+   {
+    "day": "Friday",
+    "time": "11:00 AM – 8:00 PM"
+   },
+   {
+    "day": "Saturday",
+    "time": "11:00 AM – 8:00 PM"
+   },
+   {
+    "day": "Sunday",
+    "time": "11:00 AM – 6:00 PM"
+   }
+  ],
+  "hoursNote": null,
+  "intro": "Inside Columbia Mall — 2300 Bernadette Dr, Space 414. Call (235) 208-4855.",
+  "kicker": "Find Us",
+  "locations": [
+   {
+    "addressLines": [
+     "2300 Bernadette Dr Spc 414",
+     "Columbia, MO 65203"
+    ],
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Slab+City+Collectibles,+2300+Bernadette+Dr,+Columbia,+MO+65203",
+    "label": null,
+    "name": "Slab City Collectibles"
+   }
+  ]
+ }
+}

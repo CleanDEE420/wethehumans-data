@@ -1,0 +1,142 @@
+{
+ "accent": "#7c3aed",
+ "accentDeep": "#4c1d95",
+ "booking": null,
+ "conceptLine": "Unofficial concept demo — not the salon's real website.",
+ "cta": {
+  "heading": "Book your chair",
+  "text": "Call (573) 785-3473 to book — color, cuts, and beauty supply at 2102 Shelby Rd in Poplar Bluff."
+ },
+ "email": {
+  "display": "shearexpressionsalon@yahoo.com",
+  "href": "mailto:shearexpressionsalon@yahoo.com"
+ },
+ "featureBlocks": [
+  {
+   "heading": "Color is the specialty",
+   "intro": "Shear Expressions is known around Poplar Bluff for color work — from full corrections to custom color built for you.",
+   "items": [
+    {
+     "text": "Color gone wrong somewhere else? Correction work is a house specialty.",
+     "title": "Color correction"
+    },
+    {
+     "text": "Custom color, foils, and balayage — planned with you, not off a chart.",
+     "title": "Custom color & balayage"
+    },
+    {
+     "text": "Extensions, plus a beauty supply counter right in the salon.",
+     "title": "Extensions & beauty supply"
+    }
+   ],
+   "kicker": "The Salon"
+  }
+ ],
+ "footerAbout": "Shear Expressions Salon and Beauty Supply · 2102 Shelby Rd Ste 5, Poplar Bluff, MO 63901 · Owner: Tawana Ashcraft · 18 years in business",
+ "hero": {
+  "headline": "Shear Expressions",
+  "kicker": "2102 Shelby Rd · Poplar Bluff",
+  "photo": null,
+  "sub": "Salon and Beauty Supply · Poplar Bluff, Missouri",
+  "text": "A Poplar Bluff salon with 18 years in business and a 4.7-star reputation for color — correction, custom color, foils, balayage, and extensions."
+ },
+ "name": "Shear Expressions Salon and Beauty Supply",
+ "phone": {
+  "display": "(573) 785-3473",
+  "href": "tel:+15737853473"
+ },
+ "rating": {
+  "count": 90,
+  "source": "Google reviews",
+  "value": "4.7"
+ },
+ "services": {
+  "groups": [
+   {
+    "items": [
+     {
+      "name": "Color correction"
+     },
+     {
+      "name": "Custom color"
+     },
+     {
+      "name": "Foils"
+     },
+     {
+      "name": "Balayage"
+     },
+     {
+      "name": "Hair extensions"
+     },
+     {
+      "name": "Cuts & styling"
+     },
+     {
+      "name": "Beauty supply"
+     }
+    ],
+    "style": "list",
+    "text": "Color-led services plus a beauty supply counter — call the salon for current pricing and booking.",
+    "title": "Salon Services"
+   }
+  ],
+  "heading": "Color, cuts, and beauty supply",
+  "intro": "Owner Tawana Ashcraft and the Shear Expressions team — 18 years in business in Poplar Bluff.",
+  "kicker": "Services"
+ },
+ "shortName": "Shear Expressions",
+ "slug": "shear-expressions",
+ "socials": [],
+ "tagline": "Salon and Beauty Supply · Poplar Bluff, MO",
+ "title": "Shear Expressions Salon and Beauty Supply — Poplar Bluff, MO",
+ "vertical": "care",
+ "visit": {
+  "callAheadLine": null,
+  "heading": "2102 Shelby Rd, Poplar Bluff",
+  "hours": [
+   {
+    "day": "Monday",
+    "time": "Closed"
+   },
+   {
+    "day": "Tuesday",
+    "time": "10:00 AM – 5:00 PM"
+   },
+   {
+    "day": "Wednesday",
+    "time": "10:00 AM – 5:00 PM"
+   },
+   {
+    "day": "Thursday",
+    "time": "10:00 AM – 5:00 PM"
+   },
+   {
+    "day": "Friday",
+    "time": "10:00 AM – 5:00 PM"
+   },
+   {
+    "day": "Saturday",
+    "time": "10:00 AM – 2:00 PM"
+   },
+   {
+    "day": "Sunday",
+    "time": "Closed"
+   }
+  ],
+  "hoursNote": null,
+  "intro": "On Shelby Rd in Poplar Bluff. Call (573) 785-3473 to book.",
+  "kicker": "Find Us",
+  "locations": [
+   {
+    "addressLines": [
+     "2102 Shelby Rd Ste 5",
+     "Poplar Bluff, MO 63901"
+    ],
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Shear+Expressions+Salon+and+Beauty+Supply,+2102+Shelby+Rd+Ste+5,+Poplar+Bluff,+MO+63901",
+    "label": null,
+    "name": "Shear Expressions Salon and Beauty Supply"
+   }
+  ]
+ }
+}

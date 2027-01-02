@@ -1,0 +1,159 @@
+{
+ "accent": "#166534",
+ "accentDeep": "#052e16",
+ "booking": null,
+ "conceptLine": "Unofficial concept demo — not the shop's real website.",
+ "cta": {
+  "heading": "Game night starts here",
+  "text": "Call (573) 204-3681 or stop by 528 W Main St in Jackson — events run every week."
+ },
+ "email": {
+  "display": "spellbreakergames@gmail.com",
+  "href": "mailto:spellbreakergames@gmail.com"
+ },
+ "featureBlocks": [
+  {
+   "heading": "Play in the shop",
+   "intro": "Spellbreaker runs organized play — Disney Lorcana Play Network events, Riftbound, and more, right on W Main St in Jackson.",
+   "items": [
+    {
+     "text": "Magic: The Gathering, Pokémon, Yu-Gi-Oh!, Disney Lorcana, and Riftbound — singles, sealed, and play space.",
+     "title": "Trading card games"
+    },
+    {
+     "text": "Warhammer on the shelf and board and tabletop games for the whole table.",
+     "title": "Warhammer & board games"
+    },
+    {
+     "text": "Funko Pops and collectables alongside the games.",
+     "title": "Collectables"
+    }
+   ],
+   "kicker": "The Shop"
+  }
+ ],
+ "footerAbout": "Spellbreaker Games · 528 W Main St, Jackson, MO 63755 · Board and tabletop games / collectables",
+ "hero": {
+  "headline": "Spellbreaker Games",
+  "kicker": "528 W Main St · Jackson, Missouri",
+  "photo": null,
+  "sub": "Games & Collectables · Jackson, MO",
+  "text": "Jackson's game shop — Magic, Pokémon, Yu-Gi-Oh!, Lorcana, Warhammer, board games, and collectables, with organized play events every week."
+ },
+ "name": "Spellbreaker Games",
+ "phone": {
+  "display": "(573) 204-3681",
+  "href": "tel:+15732043681"
+ },
+ "rating": {
+  "count": 99,
+  "source": "Google reviews",
+  "value": "4.7"
+ },
+ "services": {
+  "groups": [
+   {
+    "items": [
+     {
+      "name": "Magic: The Gathering"
+     },
+     {
+      "name": "Pokémon"
+     },
+     {
+      "name": "Yu-Gi-Oh!"
+     },
+     {
+      "name": "Disney Lorcana"
+     },
+     {
+      "name": "Riftbound"
+     },
+     {
+      "name": "Warhammer"
+     },
+     {
+      "name": "Board & tabletop games"
+     },
+     {
+      "name": "Funko Pops & collectables"
+     },
+     {
+      "name": "In-store play events"
+     }
+    ],
+    "style": "list",
+    "text": "Singles, sealed product, and a place to play — call the shop for what's in stock and what's on the event calendar.",
+    "title": "On the Shelves"
+   }
+  ],
+  "heading": "Games, cards, and collectables",
+  "intro": "Trading card games, Warhammer, board games, and collectables — plus organized play in the shop.",
+  "kicker": "What We Carry"
+ },
+ "shortName": "Spellbreaker Games",
+ "slug": "spellbreaker-games",
+ "socials": [
+  {
+   "display": "Spellbreaker Games",
+   "label": "Facebook",
+   "url": "https://www.facebook.com/SpellbreakerGameZ/"
+  },
+  {
+   "display": "@spellbreaker.games",
+   "label": "Instagram",
+   "url": "https://www.instagram.com/spellbreaker.games"
+  }
+ ],
+ "tagline": "Games & Collectables · Jackson, MO",
+ "title": "Spellbreaker Games — Jackson, MO",
+ "vertical": "services",
+ "visit": {
+  "callAheadLine": null,
+  "heading": "528 W Main St, Jackson",
+  "hours": [
+   {
+    "day": "Monday",
+    "time": "Closed"
+   },
+   {
+    "day": "Tuesday",
+    "time": "1:00 PM – 7:00 PM"
+   },
+   {
+    "day": "Wednesday",
+    "time": "1:00 PM – 7:00 PM"
+   },
+   {
+    "day": "Thursday",
+    "time": "1:00 PM – 7:00 PM"
+   },
+   {
+    "day": "Friday",
+    "time": "1:00 PM – 7:00 PM"
+   },
+   {
+    "day": "Saturday",
+    "time": "12:00 PM – 5:00 PM"
+   },
+   {
+    "day": "Sunday",
+    "time": "Closed"
+   }
+  ],
+  "hoursNote": null,
+  "intro": "On W Main St in Jackson. Call (573) 204-3681.",
+  "kicker": "Find Us",
+  "locations": [
+   {
+    "addressLines": [
+     "528 W Main St",
+     "Jackson, MO 63755"
+    ],
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Spellbreaker+Games,+528+W+Main+St,+Jackson,+MO+63755",
+    "label": null,
+    "name": "Spellbreaker Games"
+   }
+  ]
+ }
+}
