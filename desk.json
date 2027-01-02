@@ -1,12 +1,12 @@
 {
- "generated_at": "2027-01-02T05:32:26.539662+00:00",
+ "generated_at": "2027-01-02T05:37:58.911347+00:00",
  "paper": true,
  "cadence": "The bots' books are mirrored from the PC about every 5 minutes; this feed republishes when the numbers change. The page re-checks every 60 seconds.",
  "seats": [
   {
    "seat": "SCANNER",
    "status": "live",
-   "detail": "launch feed \u00b7 last radar run 2027-01-01 23:25 CST \u2014 42 new coins seen. \u00b7 683718 launches seen all time",
+   "detail": "launch feed \u00b7 last radar run 2027-01-01 23:30 CST \u2014 45 new coins seen. \u00b7 683763 launches seen all time",
    "sources": [
     {
      "name": "pumpportal_launch_feed",
@@ -18,7 +18,7 @@
     },
     {
      "name": "dexscreener_boosts",
-     "status": "answered (26 coins)"
+     "status": "answered (27 coins)"
     }
    ]
   },
@@ -35,7 +35,7 @@
   {
    "seat": "LOGGER",
    "status": "live",
-   "detail": "journal last entry 2027-01-02T05:25:58.604340+00:00"
+   "detail": "journal last entry 2027-01-02T05:31:07.949953+00:00"
   },
   {
    "seat": "EQUITY",
@@ -212,7 +212,7 @@
    }
   ],
   "open": 0,
-  "watching": 266
+  "watching": 268
  },
  "racers": [
   {
@@ -222,9 +222,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 454.56,
-   "open": 0,
+   "open": 2,
    "last_close": "2027-01-02T03:45:11.009000+00:00",
-   "last_activity": "2027-01-02T03:45:11.009000+00:00",
+   "last_activity": "2027-01-02T05:30:02.354829+00:00",
    "closed": 154,
    "wins": 95,
    "losses": 59,
@@ -242,9 +242,9 @@
    "block_no": 1,
    "start": 500.0,
    "now_worth": 483.44,
-   "open": 0,
+   "open": 2,
    "last_close": "2027-01-01T01:00:12.670000+00:00",
-   "last_activity": "2027-01-01T01:00:12.670000+00:00",
+   "last_activity": "2027-01-02T05:30:02.729517+00:00",
    "closed": 87,
    "wins": 41,
    "losses": 46,
@@ -1823,6 +1823,38 @@
  ],
  "flow": [
   {
+   "ts": "2027-01-02T05:30:02.729517+00:00",
+   "racer": "GOVERNOR",
+   "kind": "enter",
+   "symbol": "SOL/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
+   "ts": "2027-01-02T05:30:02.354829+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "SOL/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
+   "ts": "2027-01-02T05:30:02.071813+00:00",
+   "racer": "GOVERNOR",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
+   "ts": "2027-01-02T05:30:02.036544+00:00",
+   "racer": "RECOIL",
+   "kind": "enter",
+   "symbol": "ETH/USD",
+   "pnl": null,
+   "reason": null
+  },
+  {
    "ts": "2027-01-02T03:45:11.009000+00:00",
    "racer": "RECOIL",
    "kind": "exit",
@@ -1851,22 +1883,6 @@
    "racer": "RECOIL",
    "kind": "enter",
    "symbol": "SOL/USD",
-   "pnl": null,
-   "reason": null
-  },
-  {
-   "ts": "2027-01-01T21:15:03.796366+00:00",
-   "racer": "RECOIL",
-   "kind": "enter",
-   "symbol": "ETH/USD",
-   "pnl": null,
-   "reason": null
-  },
-  {
-   "ts": "2027-01-01T21:15:03.432241+00:00",
-   "racer": "RECOIL",
-   "kind": "enter",
-   "symbol": "BTC/USD",
    "pnl": null,
    "reason": null
   },
@@ -1961,22 +1977,6 @@
    "symbol": "ETH/USD",
    "pnl": null,
    "reason": null
-  },
-  {
-   "ts": "2026-12-31T15:15:16.667000+00:00",
-   "racer": "GOVERNOR",
-   "kind": "exit",
-   "symbol": "ETH/USD",
-   "pnl": -1.02,
-   "reason": "exit_signal"
-  },
-  {
-   "ts": "2026-12-31T13:50:37.042000+00:00",
-   "racer": "GOVERNOR",
-   "kind": "exit",
-   "symbol": "SOL/USD",
-   "pnl": 2.02,
-   "reason": "roi"
   },
   {
    "ts": "2026-12-31T08:05:54.300748+00:00",
@@ -2171,22 +2171,6 @@
    "reason": "exit_signal"
   },
   {
-   "ts": "2026-12-31T15:15:16.667000+00:00",
-   "racer": "GOVERNOR",
-   "kind": "exit",
-   "symbol": "ETH/USD",
-   "pnl": -1.02,
-   "reason": "exit_signal"
-  },
-  {
-   "ts": "2026-12-31T13:50:37.042000+00:00",
-   "racer": "GOVERNOR",
-   "kind": "exit",
-   "symbol": "SOL/USD",
-   "pnl": 2.02,
-   "reason": "roi"
-  },
-  {
    "ts": "2026-12-31T08:05:54.300748+00:00",
    "racer": "ORBIT",
    "kind": "exit",
@@ -2263,6 +2247,26 @@
    "symbol": "SI",
    "pnl": 6.56,
    "reason": "trailing_-5%_from_peak",
+   "stake": null,
+   "suspect": false
+  },
+  {
+   "ts": "2026-12-28T01:25:44.373964+00:00",
+   "racer": "ORBIT",
+   "kind": "exit",
+   "symbol": "CLAVICULAR",
+   "pnl": -2.18,
+   "reason": "trailing_-5%_from_peak",
+   "stake": null,
+   "suspect": false
+  },
+  {
+   "ts": "2026-12-27T04:06:00.585746+00:00",
+   "racer": "ORBIT",
+   "kind": "exit",
+   "symbol": "KOL",
+   "pnl": -23.55,
+   "reason": "unarmed_floor_-30%",
    "stake": null,
    "suspect": false
   }
